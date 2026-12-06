@@ -67,12 +67,17 @@ def review(browser, base, width, height, reduced, out):
         [...document.fonts].filter(f => f.family === name).length > 0 &&
         [...document.fonts].filter(f => f.family === name).every(f => f.status === 'loaded'))""")
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-    assert page.locator(".pilot-plate img").evaluate("e => e.complete && e.naturalWidth > 0")
-    expect(page.locator("#horizon .narrative")).to_contain_text("sensors and instruments")
-    expect(page.locator(".pilot-evidence")).to_contain_text("paid European pilot")
-    assert box(page, "#title-1")["y"] < (240 if touch else height * .55)
-    assert box(page, ".pilot-primary")["y"] + 44 < height
-    assert box(page, ".pilot-evidence")["y"] < height
+    expect(page.locator("#sky .sun-disc")).to_be_visible()
+    expect(page.locator("#hero-word .svg-title").first).to_have_text("serenity")
+    expect(page.locator("#hero-word")).to_have_css("opacity", "1")
+    expect(page.locator("#horizon .hero-proof")).to_contain_text("100 W field unit")
+    assert page.locator("#hero-word [clip-path] .svg-title").count() == 1
+    assert page.evaluate("""() => document.fonts.check('italic 400 108px "Serenity Wordmark"', 'serenity')""")
+    expect(page.locator(".water-drift").first).to_have_css("animation-name", "none" if reduced else "water")
+    expect(page.locator("#hero-cue")).to_have_css("opacity", "0" if reduced else "1")
+    for selector in ("#art", "#title-1"):
+        r = box(page, selector)
+        assert r["y"] + r["height"] > 0 and r["y"] < height
     assert page.locator(".chapter").count() == 5
     assert page.evaluate("""() => {
       const ids = [...document.querySelectorAll('[id]')].map(el => el.id);
@@ -86,12 +91,19 @@ def review(browser, base, width, height, reduced, out):
         page.locator(f'.chapter-nav a[href="#{chapter}"]').click()
         expect(page.locator("#" + chapter)).to_have_class(
             re.compile(r"\bis-active\b"))
-    page.get_by_role("link", name="Pilot progress & funding").click()
+        if chapter in ("resource", "horizon"):
+            # The wordmark and sky fade out with the original landscape, and
+            # return together when the visitor jumps back to the beginning.
+            page.wait_for_function("""wantVisible => ['hero-word','sky'].every(id => {
+                const alpha = Number(getComputedStyle(document.getElementById(id)).opacity);
+                return wantVisible ? alpha > .95 : alpha < .05;
+            })""", arg=chapter == "horizon")
+    page.get_by_role("link", name="See progress & funding").click()
     expect(page).to_have_url(base + "/#progress")
     expect(page.locator("#progress")).to_contain_text("Preparing for our first pilot")
     expect(page.locator("#progress")).to_contain_text("2026 capital and grants")
     page.go_back()
-    page.get_by_role("link", name="See the 100 W system").click()
+    page.get_by_role("link", name="See how it works").click()
     expect(page).to_have_url(base + "/#anatomy-figure")
     assert clearance(page, "#anatomy-figure") >= 14
     controls = box(page, ".plate-controls")
@@ -200,8 +212,8 @@ def main():
         nojs = browser.new_context(java_script_enabled=False, viewport={"width":390,"height":844})
         p = nojs.new_page()
         p.goto(base + "/")
-        expect(p.get_by_role("link", name="See the 100 W system")).to_be_visible()
-        p.locator(".pilot-primary").click()
+        expect(p.get_by_role("link", name="See how it works")).to_be_visible()
+        p.get_by_role("link", name="See how it works").click()
         p.locator('label[for="stage-conversion"]').click()
         expect(p.locator("#desc-conversion")).to_be_visible()
         p.goto(base + "/#contact-form")

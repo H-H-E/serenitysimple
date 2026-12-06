@@ -54,6 +54,7 @@
 <link rel="preload" href="assets/fonts/brygada-1918-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Serenity Wordmark";src:url("assets/fonts/serenity-wordmark-italic.v1.woff") format("woff");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Brygada 1918";src:url("assets/fonts/brygada-1918-latin.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
 @font-face{font-family:"Brygada 1918";src:url("assets/fonts/brygada-1918-italic-latin.woff2") format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
 @font-face{font-family:"Commissioner";src:url("assets/fonts/commissioner-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
@@ -101,7 +102,15 @@ h1 em,h2 em{font-family:var(--font-display);font-style:italic;font-weight:400;le
 p.narrative{font-size:15px;line-height:1.8;color:var(--muted);max-width:370px;margin:0;text-wrap:pretty}
 .story-status{display:flex;align-items:center;gap:9px;width:fit-content;max-width:370px;margin-top:20px;min-height:44px;font:12px/1.5 var(--font-sans);color:var(--fg)}
 .story-status .status-dot{flex:none;background:var(--gas)}
+.hero-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 4px;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:440px}
+.hero-proof span{font:10px/1.4 var(--font-label);text-transform:uppercase;letter-spacing:.7px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero-proof strong{display:block;font:500 12px/1.35 var(--font-sans);text-transform:none;letter-spacing:0;color:var(--fg);margin-top:3px}
 .story-status:hover{text-decoration:underline;text-underline-offset:4px}
+.chapter-link{font:10px var(--font-label);letter-spacing:1.2px;display:flex;width:fit-content;align-items:center;gap:10px;margin-top:16px;min-height:44px;text-transform:uppercase}
+.chapter-link svg{width:28px;height:28px;border:1px solid var(--line);border-radius:50%;padding:7px}
+.chapter-link:hover svg{border-color:var(--fg)}
+.evidence-link{display:flex;width:fit-content;align-items:center;min-height:44px;margin-top:4px;font-size:12px;color:var(--muted);text-decoration:underline;text-underline-offset:5px}
+.evidence-link:hover{color:var(--fg)}
 .actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:20px}
 .cta{font-size:12px;padding:14px 17px;min-width:214px;min-height:44px;display:inline-flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid var(--line);border-radius:2px}
 .cta.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
@@ -127,6 +136,7 @@ p.narrative{font-size:15px;line-height:1.8;color:var(--muted);max-width:370px;ma
 .power-line{fill:none;stroke:var(--power);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .svg-label{font-family:var(--font-label);font-size:10px;letter-spacing:1.2px;fill:var(--muted)}
 .svg-small{font-size:9px;letter-spacing:.8px}
+.svg-title{font-family:"Serenity Wordmark",var(--font-display);font-style:italic;font-weight:400;font-size:108px;letter-spacing:-.04em;fill:var(--fg)}
 .technical{opacity:0}
 .water-line{fill:none;stroke:var(--line);stroke-width:1}
 .water-drift{animation:water 10s ease-in-out infinite;transform-origin:center;animation-play-state:paused}
@@ -164,7 +174,12 @@ html:not(.motion-ready) .chapter:first-child{padding-top:12px}
   h1 span,h2 span{display:inline}
   h1 span:after,h2 span:after{content:" "}
   p.narrative{max-width:420px;font-size:13px;line-height:1.6}
+  .hero-proof{gap:10px;padding:8px 0;margin:10px 0 2px}
+  .hero-proof span{font-size:9px}
+  .hero-proof strong{font-size:11px}
   .story-status{margin-top:6px;font-size:11px}
+  .chapter-link{font-size:10px;margin-top:4px}
+  .chapter-link svg{width:24px;height:24px;padding:6px}
   .motion-ready .chapter-nav{top:auto;bottom:6px;right:12px;transform:none;flex-direction:row;gap:0}
   .chapter-nav a{width:36px;height:44px;justify-content:center}
   .chapter-nav a:before{right:auto;left:50%;bottom:44px;transform:translateX(-50%)}
@@ -183,7 +198,7 @@ html:not(.motion-ready) .chapter:first-child{padding-top:12px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.water-drift{animation:none!important}}
 </style>
-<link rel="stylesheet" href="assets/styles.v4.css">
+<link rel="stylesheet" href="assets/styles.v5.css">
 </head>
 <body>
 <a class="skip" href="#technology">Skip the story</a>
@@ -200,8 +215,23 @@ html:not(.motion-ready) .chapter:first-child{padding-top:12px}
 <defs>
 <symbol id="traced-landscape" viewBox="-2 -2 772 124" fill-rule="evenodd"><g fill="currentColor"><path d="M-.5 71L10 66.5l29-18L63.5 40 63 30.5 52.5 30l9-9-5.5-.5-.5-1.5 8-8-5-2L67-.5 76.5 10l-5 1 8 9-7 1 10 9L72 30.5v6l24-9 16-2 20 5 30 12h5l30-6 25-10 18-1 11-3h17l31 13 33 7 29 11h15l20-6h19l18 4 34 12 25 2 28 8L542.5 70 541 66.5l-9.5-.5 9-8-.5-1.5-5.5-.5 8-8-5-1 8.5-9.5 8.5 9.5-5 1 7 8-6 1 9 9-8.5 .5-1 6 23 9 16 4 1.5-1.5-1.5-3.5-6.5-.5 7-7-5-1 6-6-4-1 6.5-7.5 5.5 5.5 1 2-3 2 5 5-5 1 7 7-6.5 .5-1.5 1.5 1 4L612 89.5l14 13 7 1 7-6 6-2 36-5 11 4 12 11 10-4h9l15 9 13-1 6 2 9.5 7.5L0 119.5z"/></g><g fill="var(--art-secondary,currentColor)" opacity="var(--art-detail-opacity,.55)"><path d="M164.5 43L197 36.5l25-10 18-1 11-3h17l31 13 33 7 29 11h15l20-6h19l18 4 34 12 25 2L523.5 74 489 87.5h-22l-22 6h-16l-28-5-30-1-59-15h-45l-16-5-25-12-36-4z"/></g></symbol>
 <symbol id="traced-enclosure" viewBox="-2 -2 772 523" fill-rule="evenodd"><g id="enclosure-mass" fill="currentColor"><path d="M1.5 86L197-.5 766.5 56 753 64.5l-169 84-510-53zM587.5 156l180-90v314L588 477.5zM-.5 97L9 96.5 293.5 128v318l-1.5 1.5L-.5 416zM301.5 129l278 29-.5 317.5L301.5 448zM41.5 147v18l1.5 1.5 184 18 19.5 .5 1-16-1.5-1.5zM41.5 188v18l5.5 1.5L246.5 226l-.5-18.5zM41.5 229v18l5.5 1.5L246.5 267v-18l-5.5-1.5zM42.5 428l82.5 7.5 .5 30.5-3.5 3.5h-3l-76-9zM489.5 473l90.5 8.5 .5 32.5-5.5 4.5-85-9z"/></g><g fill="var(--art-secondary,currentColor)" opacity="var(--art-detail-opacity,.55)"><path d="M1.5 86L197-.5 766.5 56 753 64.5l-169 84-510-53zM587.5 156l180-90v314L588 477.5zM42.5 428l82.5 7.5 .5 30.5-3.5 3.5h-3l-76-9zM489.5 473l90.5 8.5 .5 32.5-5.5 4.5-85-9z"/></g></symbol>
+<radialGradient id="sun-warm" cx="50%" cy="100%" r="100%"><stop stop-color="var(--gas)" stop-opacity=".8"/><stop offset="1" stop-color="var(--gas)" stop-opacity="0"/></radialGradient><clipPath id="sun-clip"><path d="M262 318A286 286 0 0 1 834 318Z"/></clipPath><clipPath id="reflection-clip"><path d="M150 342H950V345H150ZM150 351H950V354H150ZM150 361H950V365H150ZM150 373H950V376H150ZM150 384H950V386H150Z"/></clipPath>
 <symbol id="tree" viewBox="0 0 28 75"><path d="M14 0 5 22H10L1 43H8L0 61H12V75H16V61H28L20 43H27L18 22H23Z" fill="currentColor"/></symbol>
 </defs>
+<g id="sky">
+<g transform="translate(0 60)"><g clip-path="url(#sun-clip)"><circle class="sun-disc" cx="548" cy="318" r="286" fill="url(#sun-warm)"/></g>
+<path d="M262 318A286 286 0 0 1 834 318" class="soft-line" opacity=".35"/>
+<path d="M548 21V34M243 318H258M838 318H853" class="soft-line"/>
+<circle cx="548" cy="76" r="3" fill="var(--gas)"/>
+<text x="548" y="111" text-anchor="middle" class="svg-label svg-small">POWER FROM AVAILABLE GAS</text></g>
+<g id="hero-cue" opacity="0"><path class="hero-travel" transform="translate(0 60)" pathLength="1" d="M262 318A286 286 0 0 1 834 318"/><path class="hero-descent" pathLength="1" d="M834 378C834 430 1027 460 1027 551"/><circle class="hero-signal" r="9"/><g class="hero-rings"><ellipse cx="413" cy="583" rx="36" ry="9"/><ellipse cx="413" cy="583" rx="56" ry="14"/><ellipse cx="413" cy="583" rx="78" ry="19"/></g></g>
+</g>
+<g id="hero-word" transform="translate(0 60)">
+<text x="550" y="309" text-anchor="middle" class="svg-title">serenity</text>
+<g clip-path="url(#reflection-clip)" opacity=".2"><text x="550" y="309" text-anchor="middle" class="svg-title" transform="translate(0 460) scale(1 -.38)">serenity</text></g>
+<path d="M214 334H886" class="soft-line" opacity=".35"/>
+<text x="550" y="404" text-anchor="middle" class="svg-label svg-small">FUEL CELLS FOR REMOTE SITES.</text>
+</g>
 <g id="world">
 <g id="terrain" opacity=".8"><use href="#traced-landscape" x="33" y="423" width="1020" height="195"/><path d="M105 552C235 504 293 554 409 520S664 526 780 501 915 534 995 511" class="soft-line" opacity=".4"/></g>
 <g id="water" opacity=".8">
@@ -263,27 +293,13 @@ html:not(.motion-ready) .chapter:first-child{padding-top:12px}
 </svg>
 </div>
 <div class="chapters">
-<section class="chapter pilot-hero" id="horizon" aria-labelledby="title-1">
-<div class="chapter-inner pilot-copy">
-<div class="eyebrow pilot-kicker"><span aria-hidden="true"></span> Field power <i aria-hidden="true">/</i> 100 W in development</div>
+<section class="chapter" id="horizon" aria-labelledby="title-1"><div class="chapter-inner">
+<div class="eyebrow"><span class="number">01</span>Remote power</div>
 <h1 id="title-1"><span>Power from gas</span> <em>already on site.</em></h1>
-<p class="narrative">We’re developing a 100 W fuel-cell generator for sensors and instruments at remote industrial sites.</p>
-<div class="pilot-actions">
-<a class="pilot-primary" href="#anatomy-figure">See the 100 W system <svg class="icon-arrow down" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2v8m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-<a class="pilot-secondary" href="#progress">Pilot progress &amp; funding <svg class="icon-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-</div>
-<aside class="pilot-evidence" aria-label="Pilot milestone">
-<span class="pilot-date"><span class="status-dot" aria-hidden="true"></span><time datetime="2026-10-21">21 Oct 2026</time> · Pilot update</span>
-<p>Serenity secured a paid European pilot and was preparing its first unit for field testing.</p>
-<a href="https://innovatecalgary.com/news/serenity-power-brings-fuel-cell-technology-closer-to-the-field/" target="_blank" rel="noopener noreferrer">Innovate Calgary <svg class="icon-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-</aside>
-</div>
-<figure class="pilot-plate">
-<div class="pilot-plate-top"><span>Fig. 01 <i>/</i> System architecture</span><span aria-hidden="true">MS–SOFC</span></div>
-<img src="assets/pilot-study.v1.svg" alt="Exploded concept drawing of a metal-supported solid oxide fuel cell showing the gas inlet, fuel-cell stack and electrical output beneath a raised cover." width="484" height="377" fetchpriority="high">
-<figcaption><span class="pilot-key"><span><b>01</b> Fuel</span><span><b>02</b> Cells</span><span><b>03</b> Power</span></span><span>Concept drawing</span></figcaption>
-</figure>
-</section>
+<p class="narrative">Serenity Power is developing fuel-cell systems that turn suitable gas available at remote industrial sites into electricity.</p>
+<div class="hero-proof" aria-label="Company highlights"><span>Origin<strong>U of T MS-SOFC</strong></span><span>Capital<strong>$2M CAD backed</strong></span><span>First pilot<strong>100 W field unit</strong></span></div>
+<a class="chapter-link" href="#anatomy-figure"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v9m-4-4 4 4 4-4" fill="none" stroke="currentColor"/></svg>See how it works</a><a class="evidence-link" href="#progress">See progress &amp; funding</a>
+</div></section>
 <section class="chapter" id="resource" aria-labelledby="title-2"><div class="chapter-inner">
 <div class="eyebrow"><span class="number">02</span>The fuel</div>
 <h2 id="title-2"><span>Put site gas</span> <span>to steady work.</span></h2>
@@ -577,6 +593,6 @@ html:not(.motion-ready) .chapter:first-child{padding-top:12px}
 <nav class="chapter-nav" aria-label="Story chapters"><a href="#horizon" data-label="Remote power" aria-label="Chapter 1: Remote power" aria-current="true"></a><a href="#resource" data-label="The fuel" aria-label="Chapter 2: The fuel"></a><a href="#system" data-label="The system" aria-label="Chapter 3: The system"></a><a href="#work" data-label="First application" aria-label="Chapter 4: First application"></a><a href="#development" data-label="Development" aria-label="Chapter 5: Development"></a></nav>
 <div class="footer-rail" aria-hidden="true"><div class="rail-left"><span class="rail-count"><span id="chapter-count">01</span> / 05</span><span class="rail-line"></span><span class="rail-hint" id="rail-hint">Scroll to learn more</span></div><span class="art-caption" id="art-caption">Conceptual illustration.<br>Technology in development.</span></div>
 <noscript><p style="padding:20px 6vw;font-size:12px;color:var(--muted)">Company information and contact links are available without JavaScript.</p></noscript>
-<script src="assets/app.v4.js" defer></script>
+<script src="assets/app.v5.js" defer></script>
 </body>
 </html>

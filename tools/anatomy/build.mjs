@@ -147,36 +147,3 @@ const rendered = compactPaths(svg)
 html = html.slice(0, html.indexOf(start) + start.length) + '\n' + rendered + '\n' + html.slice(html.indexOf(end));
 writeFileSync(htmlPath, html);
 console.log(`Rendered ${parts.length} parts + unified stage assemblies into index.html`);
-
-// The first screen reuses this same model as a static exploded study. Leaders
-// are projected from real part coordinates, so they track changes to the model.
-const point = (xyz) => k.iso(xyz, P).map((v) => v.toFixed(1)).join(' ');
-const from = (a, b) => 'M' + point(a) + 'L' + point(b);
-const grid = [];
-for (let x = -180; x <= 180; x += 30) grid.push(from([x, -100, -14], [x, 100, -14]));
-for (let y = -100; y <= 100; y += 25) grid.push(from([-180, y, -14], [180, y, -14]));
-const leaders = [
-  { point: [-72, 13, 36], bend: '157 169', end: '119 169', x: 109, y: 169, n: '01' },
-  { point: [0, 20, 36], bend: '335 145', end: '391 145', x: 401, y: 145, n: '02' },
-  { point: [75, 13, 30], bend: '399 245', end: '435 245', x: 445, y: 245, n: '03' },
-].map(({point: xyz, bend, end, x, y, n}) => {
-  const [cx, cy] = point(xyz).split(' ');
-  return `<path d="M${cx} ${cy}L${bend} ${end}"/><circle class="pin" cx="${cx}" cy="${cy}" r="2.2"/><circle class="badge" cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y + 3.1}">${n}</text>`;
-}).join('');
-const shrink = (svg) => compactPaths(svg).replaceAll(/\s(?:data-pulse|data-flow)="[^"]*"/g, '');
-const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="58 0 484 377">
-<title>Fuel-cell system concept</title>
-<style>
-.iso-fill{fill:#426258}.iso-shade{fill:#668678}.iso-shade[data-shade="0"]{fill:#34564b}.iso-shade[data-shade="2"]{fill:#537567}.iso-top{fill:#93ac97}
-.iso-line{stroke:#273f36;stroke-width:.8;fill:none;stroke-linejoin:round;stroke-linecap:round}.iso-line[data-tone="hi"]{stroke:#314b3f}.iso-line[data-tone="faint"]{stroke:#a4b9a1;stroke-width:.55}.iso-dots circle,.iso-wire-end{fill:#334d40}
-.stage-conversion .iso-top{fill:#d5ba86}.stage-conversion .iso-shade{fill:#9a845f}
-.ghost{opacity:.54}.ghost .iso-fill,.ghost .iso-shade,.ghost .iso-top{fill:#29483f}.ghost .iso-line,.ghost .iso-dots circle{stroke:#a6b7a2;stroke-width:.75}
-.leaders{fill:none;stroke:#d3bd96;stroke-width:.85;stroke-linejoin:round}.pin{fill:#e4c291;stroke:#254439}.badge{fill:#18322c}.leaders text{fill:#f1e2c4;stroke:none;font:600 8.5px system-ui,sans-serif;text-anchor:middle;font-variant-numeric:tabular-nums}
-</style>
-<g fill="none" stroke="#465f50" opacity=".55" stroke-width=".6"><path d="${grid.join('')}"/></g>
-<g fill="none" stroke="#a1b09b" opacity=".58" stroke-width=".8" stroke-dasharray="2 4"><path d="${[[-100,-33],[-100,33],[98,-33],[98,33]].map(([x,y])=>from([x,y,0],[x,y,110])).join('')}"/></g>
-${shrink(parts.join(''))}
-<g class="ghost" transform="translate(0 -80)">${shrink(cover)}</g>
-<g class="leaders">${leaders}</g>
-</svg>\n`;
-writeFileSync(new URL('../../assets/pilot-study.v1.svg', import.meta.url), hero);

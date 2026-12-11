@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 317,
+    "height": 153,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.12597678398383538,
+    "translucentFraction": 0.8737345621739758,
+    "opaqueFraction": 0.00028865384218882084,
+    "visibleBoundingBox": [
+      0,
+      0,
+      317,
+      153
+    ],
+    "sha256": "5706b66ed3a72a48a8eca2eab10d5262956e1525fbb4266161ef7d74643635d3"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 10556,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      313,
+      149
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-twin-summit/landscape-twin-summit.webp",
+      "bytes": 15570,
+      "transferBytes": 15570,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.027648378995983318,
+          "p95AbsoluteError": 0.09411764705882353,
+          "ssim": 0.9089105321164102
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0277605280106314,
+          "p95AbsoluteError": 0.09411764705882353,
+          "ssim": 0.9091063546456037
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-twin-summit/landscape-twin-summit.avif",
+      "bytes": 6064,
+      "transferBytes": 6064,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.027905528167447458,
+          "p95AbsoluteError": 0.0980392156862745,
+          "ssim": 0.9102791523119332
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.027944243501068174,
+          "p95AbsoluteError": 0.09411764705882353,
+          "ssim": 0.9104573766638173
+        },
+        "alphaIntersectionOverUnion": 0.999904042988741
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-twin-summit/landscape-twin-summit.svg",
+      "bytes": 14496,
+      "transferBytes": 5973,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03919374661295534,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.7936262935305615
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.038597203714279674,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7853041148746431
+        },
+        "alphaIntersectionOverUnion": 0.9830817610062893
+      },
+      "pathCount": 11,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

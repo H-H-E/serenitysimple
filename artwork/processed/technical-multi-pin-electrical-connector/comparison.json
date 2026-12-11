@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 222,
+    "height": 213,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1419024658461278,
+    "translucentFraction": 0.8575688364420759,
+    "opaqueFraction": 0.0005286977117963034,
+    "visibleBoundingBox": [
+      0,
+      0,
+      222,
+      213
+    ],
+    "sha256": "728421c0a519d3dc93082d83ff235220c007a4f0f96f765f3d4d89f19e036bdd",
+    "belowCleanupAlphaFraction": 0.2345091570443683
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4379,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/technical-multi-pin-electrical-connector/technical-multi-pin-electrical-connector.webp",
+      "bytes": 20104,
+      "transferBytes": 20104,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007973231447409851,
+          "p95AbsoluteError": 0.02745098039215682,
+          "ssim": 0.9942098558994475
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008039384316655789,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9926648018742933
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005799201161946261,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9985226226950296
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005802166545630597,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9984190083841912
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/technical-multi-pin-electrical-connector/technical-multi-pin-electrical-connector.avif",
+      "bytes": 16846,
+      "transferBytes": 16846,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006566273536723689,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9962615259677741
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006617056161380933,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9948051945455593
+        },
+        "alphaIntersectionOverUnion": 0.9999719487222642
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005078491890583394,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9989590054132425
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00503280077463084,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9989426054802871
+          },
+          "alphaIntersectionOverUnion": 0.9999386088771564
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/technical-multi-pin-electrical-connector/technical-multi-pin-electrical-connector.svg",
+      "bytes": 50254,
+      "transferBytes": 18997,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06078992552342456,
+          "p95AbsoluteError": 0.2274509803921569,
+          "ssim": 0.7883327755036609
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.056206551760266205,
+          "p95AbsoluteError": 0.20784313725490194,
+          "ssim": 0.8008423983630861
+        },
+        "alphaIntersectionOverUnion": 0.9850779263844368
+      },
+      "pathCount": 124,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.053489651416122004,
+            "p95AbsoluteError": 0.19215686274509808,
+            "ssim": 0.8518803930920348
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.048899116436698135,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.8598242353648284
+          },
+          "alphaIntersectionOverUnion": 0.9851224674931962
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 14592,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.013226443355119825,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9861045355219399
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013223651960784314,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9852808542750018
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/technical-multi-pin-electrical-connector/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 14592,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.013226443355119825,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9861045355219399
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.013223651960784314,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9852808542750018
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/technical-multi-pin-electrical-connector/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "edge",
+    "title": "Power, made local.",
+    "cls": "hero",
+    "anchor": "edge"
+  },
+  {
+    "id": "fuel",
+    "title": "The energy is already there.",
+    "cls": "copy-left",
+    "anchor": "fuel"
+  },
+  {
+    "id": "conversion",
+    "title": "A different way to make power.",
+    "cls": "copy-left",
+    "anchor": "conversion"
+  },
+  {
+    "id": "system",
+    "title": "One system. Many disciplines.",
+    "cls": "copy-left",
+    "anchor": "system"
+  },
+  {
+    "id": "electrochemistry",
+    "title": "Electricity through chemistry.",
+    "cls": "copy-left scientific",
+    "anchor": "electrochemistry"
+  },
+  {
+    "id": "footprint",
+    "title": "A smaller physical footprint.",
+    "cls": "copy-left",
+    "anchor": "footprint"
+  },
+  {
+    "id": "performance",
+    "title": "The engineering ambition.",
+    "cls": "copy-wide performance",
+    "anchor": "technology"
+  },
+  {
+    "id": "impact",
+    "title": "A lower-emission pathway.",
+    "cls": "copy-left impact",
+    "anchor": "impact"
+  },
+  {
+    "id": "oil-gas",
+    "title": "Power where the work is.",
+    "cls": "copy-left",
+    "anchor": "oil-gas"
+  },
+  {
+    "id": "data-centres",
+    "title": "Resilience at the edge.",
+    "cls": "copy-left",
+    "anchor": "data-centres"
+  },
+  {
+    "id": "distributed",
+    "title": "Beyond the grid.",
+    "cls": "copy-left",
+    "anchor": "distributed"
+  },
+  {
+    "id": "research",
+    "title": "Built from the cell up.",
+    "cls": "copy-left",
+    "anchor": "research"
+  },
+  {
+    "id": "team",
+    "title": "The people building it.",
+    "cls": "copy-wide team",
+    "anchor": "team"
+  },
+  {
+    "id": "momentum",
+    "title": "From research to reality.",
+    "cls": "copy-left momentum",
+    "anchor": "news"
+  },
+  {
+    "id": "future",
+    "title": "A connected possibility.",
+    "cls": "copy-left",
+    "anchor": "future"
+  },
+  {
+    "id": "contact",
+    "title": "Let\u2019s build what comes next.",
+    "cls": "copy-left contact",
+    "anchor": "contact"
+  }
+]

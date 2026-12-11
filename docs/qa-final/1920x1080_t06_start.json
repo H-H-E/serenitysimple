@@ -1,0 +1,137 @@
+{
+  "p": 0.36,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1381,
+      "y0": 23,
+      "x1": 1449,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1479,
+      "y0": 23,
+      "x1": 1521,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1551,
+      "y0": 23,
+      "x1": 1584,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1614,
+      "y0": 23,
+      "x1": 1647,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 23,
+      "x1": 1725,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1755,
+      "y0": 23,
+      "x1": 1834,
+      "y1": 67
+    },
+    {
+      "label": "h2: A smaller physical footprint.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 77.76,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 162,
+      "x1": 749,
+      "y1": 322
+    },
+    {
+      "label": "p: Serenity\u2019s long-term design objective is a 300 kW system in a 1 m\u00b3 vol",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 19,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 344,
+      "x1": 749,
+      "y1": 438
+    },
+    {
+      "label": "strong: 1 m\u00b3",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 90,
+      "fontWeight": 430,
+      "x0": 134,
+      "y0": 466,
+      "x1": 324,
+      "y1": 556
+    },
+    {
+      "label": "span: 300 kW system volume target",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 564,
+      "x1": 284,
+      "y1": 580
+    },
+    {
+      "label": "p: The comparison uses 15 m\u00b3 for diesel and 20 m\u00b3 for conventional SOFC s",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 608,
+      "x1": 749,
+      "y1": 657
+    },
+    {
+      "label": "p: Development objective. This is distinct from the reported 100 W genera",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 677,
+      "x1": 704,
+      "y1": 716
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1920,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "activeScene": 5,
+  "loadedSVGs": 2,
+  "domElements": 751,
+  "contrastAudits": []
+}

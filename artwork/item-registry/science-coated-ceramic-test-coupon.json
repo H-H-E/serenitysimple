@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-coated-ceramic-test-coupon",
+      "name": "Coated ceramic test coupon",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3\u20137 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        18,
+        636,
+        270,
+        189
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-coated-ceramic-test-coupon-d6aaa50e5270.png",
+      "sourceSha256": "d6aaa50e527012243a65c1568e55265bf44e2658d833efda8421cf0db98fc35d",
+      "viewBox": [
+        0,
+        0,
+        270,
+        189
+      ],
+      "anchors": {
+        "center": [
+          135.0,
+          94.5
+        ],
+        "ground": [
+          135.5,
+          185
+        ]
+      },
+      "palette": [
+        "#eee9e1",
+        "#a2acac",
+        "#4b656c",
+        "#344a52",
+        "#3b535b",
+        "#465359",
+        "#415358"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        267,
+        185
+      ],
+      "file": "assets/universe/svg/science-coated-ceramic-test-coupon.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 14889,
+      "compressedTransferBytes": 5182,
+      "svgPathCount": 24,
+      "sha256": "47fcce827c99955ceac0c588d0d184e1ba17700704c02790a585cc67b450aabe",
+      "processing": {
+        "validation": {
+          "width": 270,
+          "height": 189,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.23543013913384284,
+          "translucentFraction": 0.7626690182245738,
+          "opaqueFraction": 0.0019008426415833824,
+          "visibleBoundingBox": [
+            0,
+            0,
+            270,
+            189
+          ],
+          "sha256": "d6aaa50e527012243a65c1568e55265bf44e2658d833efda8421cf0db98fc35d",
+          "belowCleanupAlphaFraction": 0.413188320595728
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 9071,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-coated-ceramic-test-coupon/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.025056541134972504,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.8968353227253452
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.024705882352941178,
+            "p95AbsoluteError": 0.1215686274509804,
+            "ssim": 0.9195397969257777
+          },
+          "alphaIntersectionOverUnion": 0.9874227474791283
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-coated-ceramic-test-coupon/science-coated-ceramic-test-coupon.svg"
+    }
+  ],
+  "updatedAt": "2026-12-11T17:06:15.883857+00:00"
+}

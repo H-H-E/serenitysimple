@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 271,
+    "height": 175,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.06817079599367422,
+    "translucentFraction": 0.9309014232999473,
+    "opaqueFraction": 0.0009277807063784924,
+    "visibleBoundingBox": [
+      0,
+      0,
+      271,
+      175
+    ],
+    "sha256": "f4aac913c8384ec9ce289aff7ed4d02435ae789053e10ae90e3b72e0dfe12d2a",
+    "belowCleanupAlphaFraction": 0.43196626251976805
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 17253,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/machinery-b-fuel-cell-ceramic-interconnect-plate.webp",
+      "bytes": 18978,
+      "transferBytes": 18978,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007971830306538358,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9973152704062241
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008210528491839541,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9961029120320287
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00472223345237293,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9996288197351382
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004701929339891741,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.999611912925373
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/machinery-b-fuel-cell-ceramic-interconnect-plate.avif",
+      "bytes": 15824,
+      "transferBytes": 15824,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006270237492290887,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9984731054109874
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006515330363387667,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9972820584390393
+        },
+        "alphaIntersectionOverUnion": 0.9997733711048159
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003936482267592031,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9998105454800105
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003859578195539384,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9998190372106758
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/machinery-b-fuel-cell-ceramic-interconnect-plate.svg",
+      "bytes": 51881,
+      "transferBytes": 16734,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05539561950241351,
+          "p95AbsoluteError": 0.2313725490196078,
+          "ssim": 0.8363796884270469
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05549823767145234,
+          "p95AbsoluteError": 0.22745098039215692,
+          "ssim": 0.8163768550996663
+        },
+        "alphaIntersectionOverUnion": 0.9853351695388395
+      },
+      "pathCount": 115,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.042586977517238285,
+            "p95AbsoluteError": 0.1725490196078432,
+            "ssim": 0.9023891040013147
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04380405633043595,
+            "p95AbsoluteError": 0.17647058823529405,
+            "ssim": 0.8771722226544645
+          },
+          "alphaIntersectionOverUnion": 0.9841154359160907
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10574,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012566246136697571,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9935574864912763
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01249364138420226,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9932231278653761
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10574,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012566246136697571,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.9935574864912763
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.01249364138420226,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.9932231278653761
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

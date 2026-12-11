@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 270,
+    "height": 170,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.21002178649237474,
+    "translucentFraction": 0.7883006535947712,
+    "opaqueFraction": 0.0016775599128540306,
+    "visibleBoundingBox": [
+      0,
+      0,
+      270,
+      170
+    ],
+    "sha256": "a4ac4964e21a35dbe5719e252522a780af9b3da02a95b223e058d5c5b1fb44b7",
+    "belowCleanupAlphaFraction": 0.42703703703703705
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9961,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-a-angular-granite-foreground-spur/foreground-a-angular-granite-foreground-spur.webp",
+      "bytes": 15668,
+      "transferBytes": 15668,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006752160849815597,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9900332083305214
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006773036011790336,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9885871718272307
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004030222963890048,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9983755781475728
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004023269828025773,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9983871222567043
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-a-angular-granite-foreground-spur/foreground-a-angular-granite-foreground-spur.avif",
+      "bytes": 14309,
+      "transferBytes": 14309,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005304227718683696,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9952625103774321
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005332963105358338,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.993835287900933
+        },
+        "alphaIntersectionOverUnion": 0.9998451532982348
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0033575302461410095,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9991648793861011
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0032864228433690263,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.999237803458578
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-a-angular-granite-foreground-spur/foreground-a-angular-granite-foreground-spur.svg",
+      "bytes": 24348,
+      "transferBytes": 9498,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.037350420778333115,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.7707766618436982
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.034647243937516906,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7858003550001152
+        },
+        "alphaIntersectionOverUnion": 0.9813829787234043
+      },
+      "pathCount": 50,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.030936448338200525,
+            "p95AbsoluteError": 0.12941176470588234,
+            "ssim": 0.860899129524993
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.028801186668520835,
+            "p95AbsoluteError": 0.12156862745098035,
+            "ssim": 0.8773649302681326
+          },
+          "alphaIntersectionOverUnion": 0.9758902077151336
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8468,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.011457827575474635,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.96887225509003
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011436404191306152,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.9688186964809473
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-a-angular-granite-foreground-spur/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8468,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.011457827575474635,
+        "p95AbsoluteError": 0.04705882352941171,
+        "ssim": 0.96887225509003
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011436404191306152,
+        "p95AbsoluteError": 0.04705882352941171,
+        "ssim": 0.9688186964809473
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-a-angular-granite-foreground-spur/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

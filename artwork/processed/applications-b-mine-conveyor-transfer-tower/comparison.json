@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 255,
+    "height": 195,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2064957264957265,
+    "translucentFraction": 0.792780291603821,
+    "opaqueFraction": 0.0007239819004524887,
+    "visibleBoundingBox": [
+      0,
+      0,
+      255,
+      195
+    ],
+    "sha256": "3e57429f618593bddb09f99e2e7ab0dddb918dbf1b5b0fdc0b4e24ba16a9c646",
+    "belowCleanupAlphaFraction": 0.4960281548516843
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 14398,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-mine-conveyor-transfer-tower/applications-b-mine-conveyor-transfer-tower.webp",
+      "bytes": 23370,
+      "transferBytes": 23370,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007435351952076288,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9959697484325089
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007225044936694302,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9941857448251695
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004184294780714217,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9993059230357639
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004185658804584635,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9991190474436705
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-mine-conveyor-transfer-tower/applications-b-mine-conveyor-transfer-tower.avif",
+      "bytes": 19339,
+      "transferBytes": 19339,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006583924000302314,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9972634013841144
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006340966820782276,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9958702089997932
+        },
+        "alphaIntersectionOverUnion": 0.9989182640301155
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0038857251113005595,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9995208222353359
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0037531116794543903,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.999504071066838
+          },
+          "alphaIntersectionOverUnion": 0.9995010602469752
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-mine-conveyor-transfer-tower/applications-b-mine-conveyor-transfer-tower.svg",
+      "bytes": 31883,
+      "transferBytes": 12674,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0689306742640076,
+          "p95AbsoluteError": 0.29803921568627445,
+          "ssim": 0.7351728390670957
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.052319863826207534,
+          "p95AbsoluteError": 0.23921568627450984,
+          "ssim": 0.7805476950887802
+        },
+        "alphaIntersectionOverUnion": 0.9222106860474403
+      },
+      "pathCount": 62,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.06028258027848819,
+            "p95AbsoluteError": 0.2666666666666667,
+            "ssim": 0.8158041209793528
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04599981055224022,
+            "p95AbsoluteError": 0.21568627450980393,
+            "ssim": 0.8511250974627786
+          },
+          "alphaIntersectionOverUnion": 0.9228466144633809
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 20414,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007681910639234746,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9939728372457958
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007664218561565735,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9926042374813144
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-mine-conveyor-transfer-tower/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 20414,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007681910639234746,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9939728372457958
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.007664218561565735,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9926042374813144
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-mine-conveyor-transfer-tower/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

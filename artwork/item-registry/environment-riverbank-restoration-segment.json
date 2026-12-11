@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "environment-riverbank-restoration-segment",
+      "name": "Riverbank restoration segment",
+      "category": "environmental-comparison",
+      "intendedScenes": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel fuel drum; Natural gas meter body; Empty transparent-window fuel gauge housing; Compact water vessel.\nRow2: Carbon-emissions sampling probe; Acoustic measurement microphone; Sound-level meter without labels; Exhaust treatment housing.\nRow3: Industrial ventilation silencer; Fuel volume measuring tank; Single vehicle side silhouette; Group of five vehicle silhouettes.\nRow4: Small broadleaf sapling; Mature deciduous tree; Riverbank restoration segment; Industrial spill containment tray.\nRow5: Weather instrument tripod; Low-emission exhaust vent concept; Fuel-cylinder storage rack; Waste-heat recovery radiator.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-environment.png",
+      "sourceSheetBox": [
+        554,
+        883,
+        271,
+        192
+      ],
+      "sourceSheetSha256": "a937aa8cc162f063e27c065edc0ba6807c1310dbd6ded2bc6f0833481803a380",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/environment-riverbank-restoration-segment-d8853fc423a0.png",
+      "sourceSha256": "d8853fc423a00f995e70f3f20960eeb41a1cc764dfd0966f367b8b621d0ee065",
+      "viewBox": [
+        0,
+        0,
+        271,
+        192
+      ],
+      "anchors": {
+        "center": [
+          135.5,
+          96.0
+        ],
+        "ground": [
+          135.5,
+          188
+        ]
+      },
+      "palette": [
+        "#c8c9be",
+        "#738689",
+        "#4e6267",
+        "#304751",
+        "#3f5b62",
+        "#3b5961",
+        "#3f5662"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        267,
+        188
+      ],
+      "file": "assets/universe/svg/environment-riverbank-restoration-segment.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 13014,
+      "compressedTransferBytes": 13014,
+      "svgPathCount": 0,
+      "sha256": "4ed09a1350a70b93111f10fb77bede5d8b81a1f498824d405454c7c29530cfcd",
+      "processing": {
+        "validation": {
+          "width": 271,
+          "height": 192,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.10343634686346863,
+          "translucentFraction": 0.8965444341943419,
+          "opaqueFraction": 1.9218942189421895e-05,
+          "visibleBoundingBox": [
+            0,
+            0,
+            271,
+            192
+          ],
+          "sha256": "d8853fc423a00f995e70f3f20960eeb41a1cc764dfd0966f367b8b621d0ee065",
+          "belowCleanupAlphaFraction": 0.3402713714637146
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 12325,
+          "removedComponents": 2
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/environment-riverbank-restoration-segment/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006071196612817035,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9991882830696961
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006073745221358983,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9991245982589744
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/environment-riverbank-restoration-segment/environment-riverbank-restoration-segment.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01473013900395839,
+          "p95AbsoluteError": 0.0549019607843137,
+          "ssim": 0.9864179891489403
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014751311792322565,
+          "p95AbsoluteError": 0.0549019607843137,
+          "ssim": 0.9853797393406418
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        142
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

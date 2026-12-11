@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 274,
+    "height": 181,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.22607573496793967,
+    "translucentFraction": 0.7722910029439045,
+    "opaqueFraction": 0.0016332620881558252,
+    "visibleBoundingBox": [
+      0,
+      0,
+      274,
+      181
+    ],
+    "sha256": "7079a44d94f13f03d5986e90bc47979f6707f73a4fe74aed7770e78175a88df7",
+    "belowCleanupAlphaFraction": 0.4911077952978183
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 13144,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/science-alumina-specimen-boat/science-alumina-specimen-boat.webp",
+      "bytes": 12512,
+      "transferBytes": 12512,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0050540322055614454,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9857804501836421
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005992344108672222,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9844673634749486
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003259699390418344,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9966152848172158
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0032374287537686236,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.996684793446141
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/science-alumina-specimen-boat/science-alumina-specimen-boat.avif",
+      "bytes": 11470,
+      "transferBytes": 11470,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.003834587833600996,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.994101198171905
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004790559473644951,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9926746324070849
+        },
+        "alphaIntersectionOverUnion": 0.999838865613922
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002699764529829889,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9983886421372291
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002652846548271385,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9984763689655359
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/science-alumina-specimen-boat/science-alumina-specimen-boat.svg",
+      "bytes": 20431,
+      "transferBytes": 6367,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.027033446223860624,
+          "p95AbsoluteError": 0.1215686274509804,
+          "ssim": 0.8680449066533598
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.025297889450573957,
+          "p95AbsoluteError": 0.1215686274509804,
+          "ssim": 0.8911749571701316
+        },
+        "alphaIntersectionOverUnion": 0.9845708392828811
+      },
+      "pathCount": 9,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.02194115446403028,
+            "p95AbsoluteError": 0.0980392156862745,
+            "ssim": 0.90195686633186
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.020607645078233313,
+            "p95AbsoluteError": 0.0980392156862745,
+            "ssim": 0.9319193944452293
+          },
+          "alphaIntersectionOverUnion": 0.9833333333333333
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 7198,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008099178055060408,
+          "p95AbsoluteError": 0.03529411764705892,
+          "ssim": 0.9741789404997209
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008048425430778373,
+          "p95AbsoluteError": 0.035294117647058865,
+          "ssim": 0.9746858980904958
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/science-alumina-specimen-boat/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 7198,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008099178055060408,
+        "p95AbsoluteError": 0.03529411764705892,
+        "ssim": 0.9741789404997209
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008048425430778373,
+        "p95AbsoluteError": 0.035294117647058865,
+        "ssim": 0.9746858980904958
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/science-alumina-specimen-boat/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

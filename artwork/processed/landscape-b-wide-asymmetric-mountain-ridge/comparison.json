@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 258,
+    "height": 136,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.15110579115367076,
+    "translucentFraction": 0.8484667122663019,
+    "opaqueFraction": 0.0004274965800273598,
+    "visibleBoundingBox": [
+      0,
+      0,
+      258,
+      136
+    ],
+    "sha256": "dac9363472587c6ae85e3000bb3c0362f9b702f0b048c173b0f421d595866bf1",
+    "belowCleanupAlphaFraction": 0.2802667578659371
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4532,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/landscape-b-wide-asymmetric-mountain-ridge.webp",
+      "bytes": 12124,
+      "transferBytes": 12124,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007392244783610357,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9867653557418987
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007405395658795514,
+          "p95AbsoluteError": 0.02745098039215682,
+          "ssim": 0.9861183614158173
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004899920024268498,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9968341949019693
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004876864951325115,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9965859139508932
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/landscape-b-wide-asymmetric-mountain-ridge.avif",
+      "bytes": 10687,
+      "transferBytes": 10687,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005849978690366555,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9937612258591231
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005851319856107818,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9935310157344619
+        },
+        "alphaIntersectionOverUnion": 0.9999595289165891
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004228013568296517,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.997948871927995
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004107663881304983,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9981591353233968
+          },
+          "alphaIntersectionOverUnion": 0.9998797354179194
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/landscape-b-wide-asymmetric-mountain-ridge.svg",
+      "bytes": 13845,
+      "transferBytes": 5869,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04120500761484104,
+          "p95AbsoluteError": 0.14509803921568631,
+          "ssim": 0.7265445759329802
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03450059458347862,
+          "p95AbsoluteError": 0.12549019607843137,
+          "ssim": 0.7692177949972342
+        },
+        "alphaIntersectionOverUnion": 0.9786121673003803
+      },
+      "pathCount": 14,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03495579272496621,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.828055749840053
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.02988477979095999,
+            "p95AbsoluteError": 0.10588235294117648,
+            "ssim": 0.8524318255285119
+          },
+          "alphaIntersectionOverUnion": 0.9680950163018165
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 10132,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008990057491304776,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9760019677615424
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008946357840901979,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9756973482788839
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 10132,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008990057491304776,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9760019677615424
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008946357840901979,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9756973482788839
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-terraced-escarpment",
+      "name": "Terraced Escarpment",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create a transparent RGBA sprite/asset sheet of exactly20 separate isolated illustrations in a perfectly regular 4-column by5-row grid, equal-size cells, generous empty transparent gutter, NO gridlines, NO text, NO labels, NO border, nothing touching any cell boundary. Each item must be a coherent standalone terrain object. Match the attached reference's fine architectural-engraving illustration and exact mineral palette: graphite #1d3034 outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, midnight #102b35, tiny copper #af633d. Flat clean closed colour regions, sparse elegant geological contour line details, no gradients, no photographic grain, no shadows outside objects. Common eye-level landscape perspective, upper-left light in flat planes. All objects fully bounded on all sides, large distinct silhouettes. Row1: (1) long jagged alpine ridgeline (2) twin mountain summit massif (3) stepped limestone ridge (4) rounded shale foothill. Row2: (5) wide glacial valley cross-section (6) rocky shelf plateau (7) forested island of terrain (8) low riverbank with meandering water. Row3: (9) terraced geological escarpment (10) narrow river bend (11) folded sedimentary mountain (12) sloping gravel access embankment. Row4: (13) snow-capped distant peaks (14) low ridge with sparse conifer grove (15) granite rock outcrop (16) curved grassy hillside. Row5: (17) near-camera dark crag framing wedge from lower left (18) complementary rock framing wedge lower right (19) distant blue mountain saddle (20) sparse alpine conifer cluster with 5 different trees. All20 discrete assets and no other imagery. Background must be fully transparent, including between objects. Highest resolution sheet.",
+      "referenceImage": "artwork/reference/master.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+      "sourceSheetBox": [
+        14,
+        497,
+        319,
+        160
+      ],
+      "sourceSheetSha256": "ca3af4fb607266291c8469c8ebf990c9320a5d1a9d973404483e0f7f95359d7a",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-terraced-escarpment-2e4c0c633a04.png",
+      "sourceSha256": "2e4c0c633a049bea92520b91ea9c80174a0cf43697d38869c9352cda2e3574a4",
+      "viewBox": [
+        0,
+        0,
+        311,
+        152
+      ],
+      "anchors": {
+        "center": [
+          155.5,
+          76.0
+        ],
+        "ground": [
+          155.5,
+          152
+        ]
+      },
+      "palette": [
+        "#5e797f",
+        "#e2e1da",
+        "#c8ccc7",
+        "#a0acab",
+        "#a7a8a8"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        311,
+        152
+      ],
+      "file": "assets/universe/svg/landscape-terraced-escarpment.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 24924,
+      "compressedTransferBytes": 9847,
+      "svgPathCount": 46,
+      "sha256": "d80744faf5ab9288d4241236621083f8209cc1ec5cbdd31d32acdbbeac73bdf5",
+      "processing": {
+        "validation": {
+          "width": 319,
+          "height": 160,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.08160266457680251,
+          "translucentFraction": 0.9176528213166144,
+          "opaqueFraction": 0.0007445141065830721,
+          "visibleBoundingBox": [
+            0,
+            0,
+            319,
+            160
+          ],
+          "sha256": "2e4c0c633a049bea92520b91ea9c80174a0cf43697d38869c9352cda2e3574a4"
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 6,
+          "removedPixels": 13799,
+          "removedComponents": 0,
+          "sourceCropBox": [
+            4,
+            4,
+            315,
+            156
+          ]
+        },
+        "colors": 5,
+        "precision": 1,
+        "tolerance": 1.2,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-terraced-escarpment/comparison.json"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-11T16:58:28.830087+00:00"
+}

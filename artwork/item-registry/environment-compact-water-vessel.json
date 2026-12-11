@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "environment-compact-water-vessel",
+      "name": "Compact water vessel",
+      "category": "environmental-comparison",
+      "intendedScenes": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel fuel drum; Natural gas meter body; Empty transparent-window fuel gauge housing; Compact water vessel.\nRow2: Carbon-emissions sampling probe; Acoustic measurement microphone; Sound-level meter without labels; Exhaust treatment housing.\nRow3: Industrial ventilation silencer; Fuel volume measuring tank; Single vehicle side silhouette; Group of five vehicle silhouettes.\nRow4: Small broadleaf sapling; Mature deciduous tree; Riverbank restoration segment; Industrial spill containment tray.\nRow5: Weather instrument tripod; Low-emission exhaust vent concept; Fuel-cylinder storage rack; Waste-heat recovery radiator.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-environment.png",
+      "sourceSheetBox": [
+        886,
+        40,
+        158,
+        257
+      ],
+      "sourceSheetSha256": "a937aa8cc162f063e27c065edc0ba6807c1310dbd6ded2bc6f0833481803a380",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/environment-compact-water-vessel-9218f6887b23.png",
+      "sourceSha256": "9218f6887b2360b555222f857b505623b31824b391249f0f1c6eac92f3d99e63",
+      "viewBox": [
+        0,
+        0,
+        158,
+        257
+      ],
+      "anchors": {
+        "center": [
+          79.0,
+          128.5
+        ],
+        "ground": [
+          79.0,
+          253
+        ]
+      },
+      "palette": [
+        "#e9e3dc",
+        "#4d5e63",
+        "#babcb9",
+        "#8a9191",
+        "#7a8a8a",
+        "#768c8f",
+        "#7a8d8f"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        154,
+        253
+      ],
+      "file": "assets/universe/svg/environment-compact-water-vessel.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 9454,
+      "compressedTransferBytes": 9454,
+      "svgPathCount": 0,
+      "sha256": "f5b82eac84c6fbc6093c4ff1310c01e41fa3fc7958672cdd0532fbcaf373690c",
+      "processing": {
+        "validation": {
+          "width": 158,
+          "height": 257,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.16009949268580997,
+          "translucentFraction": 0.8390631926316308,
+          "opaqueFraction": 0.0008373146825592277,
+          "visibleBoundingBox": [
+            0,
+            0,
+            158,
+            257
+          ],
+          "sha256": "9218f6887b2360b555222f857b505623b31824b391249f0f1c6eac92f3d99e63",
+          "belowCleanupAlphaFraction": 0.367581145643501
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 8425,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/environment-compact-water-vessel/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004470682959174006,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.997926935218901
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004476176944207633,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9978641976052521
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/environment-compact-water-vessel/environment-compact-water-vessel.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.009992029332058025,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9878776375304431
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010012381104203197,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9869545775267162
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        123,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

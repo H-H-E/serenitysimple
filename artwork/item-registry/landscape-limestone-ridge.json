@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-limestone-ridge",
+      "name": "Limestone Ridge",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create a transparent RGBA sprite/asset sheet of exactly20 separate isolated illustrations in a perfectly regular 4-column by5-row grid, equal-size cells, generous empty transparent gutter, NO gridlines, NO text, NO labels, NO border, nothing touching any cell boundary. Each item must be a coherent standalone terrain object. Match the attached reference's fine architectural-engraving illustration and exact mineral palette: graphite #1d3034 outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, midnight #102b35, tiny copper #af633d. Flat clean closed colour regions, sparse elegant geological contour line details, no gradients, no photographic grain, no shadows outside objects. Common eye-level landscape perspective, upper-left light in flat planes. All objects fully bounded on all sides, large distinct silhouettes. Row1: (1) long jagged alpine ridgeline (2) twin mountain summit massif (3) stepped limestone ridge (4) rounded shale foothill. Row2: (5) wide glacial valley cross-section (6) rocky shelf plateau (7) forested island of terrain (8) low riverbank with meandering water. Row3: (9) terraced geological escarpment (10) narrow river bend (11) folded sedimentary mountain (12) sloping gravel access embankment. Row4: (13) snow-capped distant peaks (14) low ridge with sparse conifer grove (15) granite rock outcrop (16) curved grassy hillside. Row5: (17) near-camera dark crag framing wedge from lower left (18) complementary rock framing wedge lower right (19) distant blue mountain saddle (20) sparse alpine conifer cluster with 5 different trees. All20 discrete assets and no other imagery. Background must be fully transparent, including between objects. Highest resolution sheet.",
+      "referenceImage": "artwork/reference/master.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+      "sourceSheetBox": [
+        701,
+        95,
+        313,
+        118
+      ],
+      "sourceSheetSha256": "ca3af4fb607266291c8469c8ebf990c9320a5d1a9d973404483e0f7f95359d7a",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-limestone-ridge-4432ebd3a083.png",
+      "sourceSha256": "4432ebd3a08391f00f5cccf44c0aa5656f1cf97cd8c32c3dfd2fbdebec76e9d6",
+      "viewBox": [
+        0,
+        0,
+        305,
+        110
+      ],
+      "anchors": {
+        "center": [
+          152.5,
+          55.0
+        ],
+        "ground": [
+          152.5,
+          110
+        ]
+      },
+      "palette": [
+        "#667f86",
+        "#dedfd9",
+        "#c4c9c5",
+        "#96a4a5",
+        "#9aa2a2"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        305,
+        110
+      ],
+      "file": "assets/universe/svg/landscape-limestone-ridge.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 17263,
+      "compressedTransferBytes": 6983,
+      "svgPathCount": 35,
+      "sha256": "af4c2eee3da41401e4801587960042d9713ded075c7394c65b01d762c47f9146",
+      "processing": {
+        "validation": {
+          "width": 313,
+          "height": 118,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1308821140412628,
+          "translucentFraction": 0.8653002653381708,
+          "opaqueFraction": 0.003817620620566416,
+          "visibleBoundingBox": [
+            0,
+            0,
+            313,
+            118
+          ],
+          "sha256": "4432ebd3a08391f00f5cccf44c0aa5656f1cf97cd8c32c3dfd2fbdebec76e9d6"
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 6,
+          "removedPixels": 9863,
+          "removedComponents": 0,
+          "sourceCropBox": [
+            4,
+            4,
+            309,
+            114
+          ]
+        },
+        "colors": 5,
+        "precision": 1,
+        "tolerance": 1.2,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-limestone-ridge/comparison.json"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-11T16:58:23.211447+00:00"
+}

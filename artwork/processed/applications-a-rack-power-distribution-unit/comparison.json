@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 91,
+    "height": 258,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2138171905613766,
+    "translucentFraction": 0.7858420649118324,
+    "opaqueFraction": 0.0003407445267910384,
+    "visibleBoundingBox": [
+      0,
+      0,
+      91,
+      258
+    ],
+    "sha256": "70d8ed3f95ee08196ad944e1975c74f6c4ad362200e800800f4d0451636308e7",
+    "belowCleanupAlphaFraction": 0.47142005281540167
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6048,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-rack-power-distribution-unit/applications-a-rack-power-distribution-unit.webp",
+      "bytes": 8092,
+      "transferBytes": 8092,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006830313123062778,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9976285162020502
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005913086761239976,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9966404336601583
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0038327783943766184,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9996812128061762
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003841986270399145,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9995411543840226
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-rack-power-distribution-unit/applications-a-rack-power-distribution-unit.avif",
+      "bytes": 6765,
+      "transferBytes": 6765,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005931181854574464,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9983981547366702
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004961507560686767,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9976517284573925
+        },
+        "alphaIntersectionOverUnion": 0.9994839153621193
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0035483207958235704,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9998158439140274
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0034467053068606896,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9997692206395502
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-rack-power-distribution-unit/applications-a-rack-power-distribution-unit.svg",
+      "bytes": 12416,
+      "transferBytes": 5261,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.07319860561994625,
+          "p95AbsoluteError": 0.30588235294117644,
+          "ssim": 0.7273717506256296
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.054528812121151383,
+          "p95AbsoluteError": 0.2392156862745098,
+          "ssim": 0.8002417861357414
+        },
+        "alphaIntersectionOverUnion": 0.9371723526090814
+      },
+      "pathCount": 45,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05859251037941382,
+            "p95AbsoluteError": 0.24705882352941178,
+            "ssim": 0.8397119106116188
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04401710034118469,
+            "p95AbsoluteError": 0.20392156862745092,
+            "ssim": 0.8759854843324868
+          },
+          "alphaIntersectionOverUnion": 0.9292953099222249
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 5380,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009497008192948542,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9955170985397466
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009505201141489459,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9938703610031443
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-rack-power-distribution-unit/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 5380,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009497008192948542,
+        "p95AbsoluteError": 0.03921568627450983,
+        "ssim": 0.9955170985397466
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009505201141489459,
+        "p95AbsoluteError": 0.03921568627450983,
+        "ssim": 0.9938703610031443
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-rack-power-distribution-unit/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

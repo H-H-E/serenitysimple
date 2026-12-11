@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 157,
+    "height": 237,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.04571474643231476,
+    "translucentFraction": 0.9526458652476552,
+    "opaqueFraction": 0.0016393883200301002,
+    "visibleBoundingBox": [
+      0,
+      0,
+      157,
+      237
+    ],
+    "sha256": "03656cfbf6b011831bdd93ed508be5960c01ba233983d9946d6900324e55f8d6",
+    "belowCleanupAlphaFraction": 0.15023247063882395
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 3889,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/environment-diesel-fuel-drum/environment-diesel-fuel-drum.webp",
+      "bytes": 13452,
+      "transferBytes": 13452,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00844366664400717,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9956723931907505
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00836342742997205,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9948269203766391
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0059312074998349494,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9977025208166933
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005926366057085008,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9976821804360935
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/environment-diesel-fuel-drum/environment-diesel-fuel-drum.avif",
+      "bytes": 11248,
+      "transferBytes": 11248,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007605440879174464,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9971776433717973
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007518456512295762,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9963836585317234
+        },
+        "alphaIntersectionOverUnion": 0.9998071793553364
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005724697959992076,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9981166134222487
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005664752096124642,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9982047006759573
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/environment-diesel-fuel-drum/environment-diesel-fuel-drum.svg",
+      "bytes": 38294,
+      "transferBytes": 14723,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05583760482433004,
+          "p95AbsoluteError": 0.22745098039215683,
+          "ssim": 0.7732623969129991
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05438968047824538,
+          "p95AbsoluteError": 0.22745098039215683,
+          "ssim": 0.7695637730394931
+        },
+        "alphaIntersectionOverUnion": 0.984121963562753
+      },
+      "pathCount": 85,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04497304196650601,
+            "p95AbsoluteError": 0.18823529411764706,
+            "ssim": 0.824257702318167
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0448137144869171,
+            "p95AbsoluteError": 0.1843137254901961,
+            "ssim": 0.8184005915474161
+          },
+          "alphaIntersectionOverUnion": 0.9830588980367321
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8900,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012616310160427805,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9861047329106628
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012593929490988313,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9858449250418096
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/environment-diesel-fuel-drum/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8900,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012616310160427805,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9861047329106628
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012593929490988313,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9858449250418096
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/environment-diesel-fuel-drum/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

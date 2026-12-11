@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 245,
+    "height": 172,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.07933080208827717,
+    "translucentFraction": 0.9199335548172758,
+    "opaqueFraction": 0.0007356430944470811,
+    "visibleBoundingBox": [
+      0,
+      0,
+      245,
+      172
+    ],
+    "sha256": "afceec48ffe75f4043ecb71019c881f030cbf3832b8d10116a60f3bc8dd3207e",
+    "belowCleanupAlphaFraction": 0.2681300427147603
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7957,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-mining-haul-truck/applications-b-mining-haul-truck.webp",
+      "bytes": 20744,
+      "transferBytes": 20744,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009984707061119022,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9938080695746377
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009726216067822478,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9922131721766161
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00679946052495072,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.998720864627859
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006810084033613446,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9983697466053918
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-mining-haul-truck/applications-b-mining-haul-truck.avif",
+      "bytes": 17761,
+      "transferBytes": 17761,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008516491868065055,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.996575620073809
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008213859187085688,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9955226398872856
+        },
+        "alphaIntersectionOverUnion": 0.9994315902099773
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006041041601825915,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991648112371232
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005915385413424629,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991081659852747
+          },
+          "alphaIntersectionOverUnion": 0.999910289764062
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-mining-haul-truck/applications-b-mining-haul-truck.svg",
+      "bytes": 37422,
+      "transferBytes": 14504,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05999568819775972,
+          "p95AbsoluteError": 0.22352941176470587,
+          "ssim": 0.7438430729956714
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05119365575687639,
+          "p95AbsoluteError": 0.180392156862745,
+          "ssim": 0.7706800408264604
+        },
+        "alphaIntersectionOverUnion": 0.968574853403311
+      },
+      "pathCount": 126,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.050583919493723414,
+            "p95AbsoluteError": 0.18039215686274512,
+            "ssim": 0.8407434792391107
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.043668845315904134,
+            "p95AbsoluteError": 0.14509803921568631,
+            "ssim": 0.8520453361004856
+          },
+          "alphaIntersectionOverUnion": 0.9658608439476648
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 17514,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01141293726793043,
+          "p95AbsoluteError": 0.0392156862745098,
+          "ssim": 0.9888186342410843
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011415232759770574,
+          "p95AbsoluteError": 0.0392156862745098,
+          "ssim": 0.9872736166707438
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-mining-haul-truck/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 17514,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01141293726793043,
+        "p95AbsoluteError": 0.0392156862745098,
+        "ssim": 0.9888186342410843
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011415232759770574,
+        "p95AbsoluteError": 0.0392156862745098,
+        "ssim": 0.9872736166707438
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-mining-haul-truck/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

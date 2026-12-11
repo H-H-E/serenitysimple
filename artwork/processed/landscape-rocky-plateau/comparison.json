@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 330,
+    "height": 152,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.07075358851674642,
+    "translucentFraction": 0.9282097288676237,
+    "opaqueFraction": 0.001036682615629984,
+    "visibleBoundingBox": [
+      0,
+      0,
+      330,
+      152
+    ],
+    "sha256": "c7bee69d0213881b4b0af13c7eefaa85db069429827d6a49184a82f4ebb8a442"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 15771,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      326,
+      148
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-rocky-plateau/landscape-rocky-plateau.webp",
+      "bytes": 18200,
+      "transferBytes": 18200,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04351567116379563,
+          "p95AbsoluteError": 0.1333333333333333,
+          "ssim": 0.8750962811022198
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04415125148287978,
+          "p95AbsoluteError": 0.1333333333333333,
+          "ssim": 0.8680946848207246
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-rocky-plateau/landscape-rocky-plateau.avif",
+      "bytes": 7644,
+      "transferBytes": 7644,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04307951844183728,
+          "p95AbsoluteError": 0.1333333333333333,
+          "ssim": 0.8755696418548478
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.043767309661384673,
+          "p95AbsoluteError": 0.1333333333333333,
+          "ssim": 0.8687678625102696
+        },
+        "alphaIntersectionOverUnion": 0.9999338536843497
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-rocky-plateau/landscape-rocky-plateau.svg",
+      "bytes": 17980,
+      "transferBytes": 7233,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.057249534274257205,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7472309107463359
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.053330897576421885,
+          "p95AbsoluteError": 0.16078431372549024,
+          "ssim": 0.7552777433217212
+        },
+        "alphaIntersectionOverUnion": 0.9812410749058809
+      },
+      "pathCount": 39,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

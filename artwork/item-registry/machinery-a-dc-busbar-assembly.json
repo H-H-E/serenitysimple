@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-a-dc-busbar-assembly",
+      "name": "DC busbar assembly",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Conceptual integrated fuel-cell enclosure; Conceptual planar ceramic stack; Lifted enclosure roof panel; Ventilated enclosure side panel.\nRow2: Bolted base frame; Air inlet filter housing; Centrifugal air blower; Tubular heat recuperator.\nRow3: Insulated hotbox shell; Fuel conditioning cartridge; Compact reformer vessel; Anode exhaust manifold.\nRow4: Cathode air manifold; DC busbar assembly; Power electronics module; Inverter housing with fins.\nRow5: Electronic control unit; Flexible thermal expansion coupling; High-temperature insulation block; Stack compression endplate.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-a.png",
+      "sourceSheetBox": [
+        301,
+        866,
+        249,
+        214
+      ],
+      "sourceSheetSha256": "7fdf2dd4fc5416a7a0fad15256ecc0bb3f995d9624c59d7967a2670d73c08323",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-a-dc-busbar-assembly-d1dfa51c27ea.png",
+      "sourceSha256": "d1dfa51c27ea07adbe242abbcf00e3730ebaf0754bdf234ff168ecad7a77b0ce",
+      "viewBox": [
+        0,
+        0,
+        249,
+        214
+      ],
+      "anchors": {
+        "center": [
+          124.5,
+          107.0
+        ],
+        "ground": [
+          124.5,
+          210
+        ]
+      },
+      "palette": [
+        "#73665c",
+        "#d7d4cc",
+        "#baa28f",
+        "#96a2a2",
+        "#99a2a4",
+        "#99a2a0",
+        "#99a2a2"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        245,
+        210
+      ],
+      "file": "assets/universe/svg/machinery-a-dc-busbar-assembly.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 13860,
+      "compressedTransferBytes": 13860,
+      "svgPathCount": 0,
+      "sha256": "66f9bc9b4807d77a02a7f95d517fb33bf69035806e143796c7d48947eb522e87",
+      "processing": {
+        "validation": {
+          "width": 249,
+          "height": 214,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2375295574822655,
+          "translucentFraction": 0.7618323762339075,
+          "opaqueFraction": 0.0006380662838268964,
+          "visibleBoundingBox": [
+            0,
+            0,
+            249,
+            214
+          ],
+          "sha256": "d1dfa51c27ea07adbe242abbcf00e3730ebaf0754bdf234ff168ecad7a77b0ce",
+          "belowCleanupAlphaFraction": 0.4755658146605112
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 12684,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-a-dc-busbar-assembly/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0054976946851091855,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9994002726249359
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005487223657766293,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9993589565656003
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-a-dc-busbar-assembly/machinery-a-dc-busbar-assembly.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.011977960176318588,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9928679886939997
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011957212342301262,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9924091386683337
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        172
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

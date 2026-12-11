@@ -1,0 +1,167 @@
+{
+  "p": 0.2975,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 852,
+      "y0": 23,
+      "x1": 920,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 950,
+      "y0": 23,
+      "x1": 992,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1022,
+      "y0": 23,
+      "x1": 1055,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1085,
+      "y0": 23,
+      "x1": 1118,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1148,
+      "y0": 23,
+      "x1": 1196,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1226,
+      "y0": 23,
+      "x1": 1305,
+      "y1": 67
+    },
+    {
+      "label": "h2: Electricity through chemistry.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 47,
+      "fontWeight": 450,
+      "x0": 89,
+      "y0": 110,
+      "x1": 553,
+      "y1": 207
+    },
+    {
+      "label": "p: At the air electrode, oxygen accepts electrons. Oxide ions pass throug",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 225,
+      "x1": 553,
+      "y1": 292
+    },
+    {
+      "label": "p: Air electrode O\u2082 + 4e\u207b \u2192 2O\u00b2\u207b",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 18,
+      "fontWeight": 400,
+      "x0": 108,
+      "y0": 308,
+      "x1": 553,
+      "y1": 356
+    },
+    {
+      "label": "p: Fuel electrode, hydrogen example 2H\u2082 + 2O\u00b2\u207b \u2192 2H\u2082O + 4e\u207b",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 18,
+      "fontWeight": 400,
+      "x0": 108,
+      "y0": 368,
+      "x1": 553,
+      "y1": 415
+    },
+    {
+      "label": "span: Fuel",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 433,
+      "x1": 141,
+      "y1": 446
+    },
+    {
+      "label": "span: Oxide ions",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 161,
+      "y0": 433,
+      "x1": 245,
+      "y1": 446
+    },
+    {
+      "label": "span: Electrons",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 265,
+      "y0": 433,
+      "x1": 344,
+      "y1": 446
+    },
+    {
+      "label": "p: Hydrogen is shown for clarity. Carbon-containing fuels produce CO\u2082 and",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 462,
+      "x1": 553,
+      "y1": 495
+    },
+    {
+      "label": "a: DOE fuel-cell handbook",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 143,
+      "y0": 473,
+      "x1": 263,
+      "y1": 498
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1366,
+  "viewport": [
+    1366,
+    768
+  ],
+  "activeScene": 4,
+  "loadedSVGs": 2,
+  "domElements": 984,
+  "contrastAudits": []
+}

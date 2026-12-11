@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    289,
+    563,
+    824,
+    1122
+  ],
+  "gridY": [
+    0,
+    254,
+    563,
+    835,
+    1096,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "applications-a-remote-gas-processing-site",
+      "box": [
+        10,
+        67,
+        275,
+        182
+      ]
+    },
+    {
+      "id": "applications-a-small-pipeline-compressor-facility",
+      "box": [
+        300,
+        86,
+        258,
+        154
+      ]
+    },
+    {
+      "id": "applications-a-single-gas-gathering-wellpad",
+      "box": [
+        584,
+        70,
+        232,
+        179
+      ]
+    },
+    {
+      "id": "applications-a-modular-data-center-exterior",
+      "box": [
+        844,
+        87,
+        266,
+        151
+      ]
+    },
+    {
+      "id": "applications-a-open-data-center-structural-section",
+      "box": [
+        15,
+        337,
+        269,
+        203
+      ]
+    },
+    {
+      "id": "applications-a-server-rack-front-view",
+      "box": [
+        358,
+        317,
+        151,
+        241
+      ]
+    },
+    {
+      "id": "applications-a-server-rack-rear-view",
+      "box": [
+        623,
+        317,
+        157,
+        241
+      ]
+    },
+    {
+      "id": "applications-a-rack-power-distribution-unit",
+      "box": [
+        942,
+        299,
+        91,
+        258
+      ]
+    },
+    {
+      "id": "applications-a-data-center-coolant-manifold",
+      "box": [
+        10,
+        628,
+        276,
+        189
+      ]
+    },
+    {
+      "id": "applications-a-computer-room-cooling-unit",
+      "box": [
+        304,
+        613,
+        248,
+        210
+      ]
+    },
+    {
+      "id": "applications-a-fiber-optic-network-distribution-cabinet",
+      "box": [
+        605,
+        602,
+        202,
+        228
+      ]
+    },
+    {
+      "id": "applications-a-battery-backup-cabinet",
+      "box": [
+        869,
+        599,
+        224,
+        231
+      ]
+    },
+    {
+      "id": "applications-a-raised-server-room-floor-bay",
+      "box": [
+        10,
+        915,
+        276,
+        168
+      ]
+    },
+    {
+      "id": "applications-a-data-center-overhead-cable-basket",
+      "box": [
+        299,
+        881,
+        257,
+        209
+      ]
+    },
+    {
+      "id": "applications-a-remote-telecommunications-station",
+      "box": [
+        580,
+        853,
+        241,
+        238
+      ]
+    },
+    {
+      "id": "applications-a-small-edge-compute-shelter",
+      "box": [
+        868,
+        888,
+        232,
+        195
+      ]
+    },
+    {
+      "id": "applications-a-airport-ground-support-charging-unit",
+      "box": [
+        18,
+        1162,
+        256,
+        205
+      ]
+    },
+    {
+      "id": "applications-a-electric-airport-service-cart",
+      "box": [
+        303,
+        1170,
+        257,
+        185
+      ]
+    },
+    {
+      "id": "applications-a-remote-runway-communications-mast",
+      "box": [
+        644,
+        1127,
+        125,
+        246
+      ]
+    },
+    {
+      "id": "applications-a-portable-emergency-communications-shelter",
+      "box": [
+        839,
+        1139,
+        277,
+        230
+      ]
+    }
+  ]
+}

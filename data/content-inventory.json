@@ -1,0 +1,749 @@
+{
+  "version": 1,
+  "auditedAt": "2026-12-11",
+  "source": "https://www.serenitypower.ca",
+  "items": [
+    {
+      "id": "identity",
+      "title": "Company name, logo, positioning and metadata",
+      "kind": "identity",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/#edge",
+      "coverageStatus": "mapped",
+      "notes": "Original logo retained; generated artwork labeled conceptual.",
+      "claimIds": [
+        "company-identity"
+      ]
+    },
+    {
+      "id": "navigation",
+      "title": "Technology, Impact, Team, News, Contact navigation",
+      "kind": "functionality",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/",
+      "coverageStatus": "mapped",
+      "notes": "Direct deep links preserve quick access.",
+      "claimIds": []
+    },
+    {
+      "id": "language",
+      "title": "English/Italian toggle and translated content",
+      "kind": "functionality",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/it/",
+      "coverageStatus": "mapped",
+      "notes": "Italian reading edition retains original site translations; existing untranslated content remains in English.",
+      "claimIds": []
+    },
+    {
+      "id": "hero",
+      "title": "SOFC hero explanation and three proof labels",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/#edge",
+      "coverageStatus": "mapped",
+      "notes": "Use development-target wording from the site’s qualifying comparison.",
+      "claimIds": [
+        "efficiency",
+        "startup",
+        "tco"
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Technology introduction and metrics",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "coverageStatus": "mapped",
+      "notes": "Includes startup, volume, TCO and electrochemical concept.",
+      "claimIds": [
+        "efficiency",
+        "startup",
+        "system-volume",
+        "tco"
+      ]
+    },
+    {
+      "id": "comparison-1",
+      "title": "Efficiency",
+      "kind": "comparison-row",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "coverageStatus": "mapped",
+      "notes": "All three original comparison columns; conventional accessible HTML table.",
+      "claimIds": []
+    },
+    {
+      "id": "comparison-2",
+      "title": "Start-up Time",
+      "kind": "comparison-row",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "coverageStatus": "mapped",
+      "notes": "All three original comparison columns; conventional accessible HTML table.",
+      "claimIds": []
+    },
+    {
+      "id": "comparison-3",
+      "title": "System Volume (300kW target)",
+      "kind": "comparison-row",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "coverageStatus": "mapped",
+      "notes": "All three original comparison columns; conventional accessible HTML table.",
+      "claimIds": []
+    },
+    {
+      "id": "comparison-4",
+      "title": "Fuel Flexibility",
+      "kind": "comparison-row",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "coverageStatus": "mapped",
+      "notes": "All three original comparison columns; conventional accessible HTML table.",
+      "claimIds": []
+    },
+    {
+      "id": "comparison-5",
+      "title": "Emissions",
+      "kind": "comparison-row",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "coverageStatus": "mapped",
+      "notes": "All three original comparison columns; conventional accessible HTML table.",
+      "claimIds": []
+    },
+    {
+      "id": "comparison-caveat",
+      "title": "Technology comparison qualification",
+      "kind": "qualification",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "coverageStatus": "mapped",
+      "notes": "Performance figures shown as development targets and comparison estimates; project-specific results depend on fuel, load profile, and operating conditions.",
+      "claimIds": []
+    },
+    {
+      "id": "impact-co2-per-unit",
+      "title": "CO₂ avoided per unit per year",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "coverageStatus": "mapped",
+      "notes": "No auditable model, rated unit size, operating hours, baseline fuel use or emissions factor is published in this impact section. Do not infer a rating or present as measured avoidance.",
+      "claimIds": [
+        "co2-per-unit"
+      ]
+    },
+    {
+      "id": "impact-noise",
+      "title": "Noise at one metre",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "coverageStatus": "mapped",
+      "notes": "Distance is given as 1 m. No test protocol, weighting, load condition or verified result is supplied.",
+      "claimIds": [
+        "noise"
+      ]
+    },
+    {
+      "id": "impact-fuel-savings",
+      "title": "Fuel savings against diesel",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "coverageStatus": "mapped",
+      "notes": "Site states modeled vs diesel generators. Baseline, duty cycle and calculation inputs are not published. Do not derive this figure from the efficiency table.",
+      "claimIds": [
+        "fuel-savings"
+      ]
+    },
+    {
+      "id": "impact-nox-sox",
+      "title": "NOx/SOx profile",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "coverageStatus": "mapped",
+      "notes": "Qualitative lower-emission claim; not zero emissions or a measured pollution certificate.",
+      "claimIds": [
+        "nox-sox"
+      ]
+    },
+    {
+      "id": "impact-deployment-scenario",
+      "title": "Modeled deployment scale",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "coverageStatus": "mapped",
+      "notes": "A modeled deployment scenario, not installed base, commercial traction or an order book.",
+      "claimIds": [
+        "deployment-scenario"
+      ]
+    },
+    {
+      "id": "impact-scenario-co2",
+      "title": "Modeled annual CO₂ avoided at 1,000 units",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "coverageStatus": "mapped",
+      "notes": "Source arithmetic is 1,000 × 8. The underlying per-unit assumptions are unpublished.",
+      "claimIds": [
+        "scenario-co2"
+      ]
+    },
+    {
+      "id": "impact-scenario-cars",
+      "title": "Estimated car equivalence",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "coverageStatus": "mapped",
+      "notes": "Equivalence reported by the company. No emissions-factor citation or model year is provided; not a literal traffic reduction.",
+      "claimIds": [
+        "scenario-cars"
+      ]
+    },
+    {
+      "id": "team-aleisha-reese-cerny",
+      "title": "Aleisha Reese Cerny — CEO",
+      "kind": "leadership",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "coverageStatus": "mapped",
+      "notes": "Actual photo from https://www.serenitypower.ca/team/aleisha-reese-cerny.webp; no generated replacement face.",
+      "claimIds": []
+    },
+    {
+      "id": "team-yvonne-liu",
+      "title": "Yvonne Liu — COO",
+      "kind": "leadership",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "coverageStatus": "mapped",
+      "notes": "Actual photo from https://www.serenitypower.ca/team/yvonne-liu.webp; no generated replacement face.",
+      "claimIds": []
+    },
+    {
+      "id": "team-michael-pastula",
+      "title": "Michael Pastula — CTO",
+      "kind": "leadership",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "coverageStatus": "mapped",
+      "notes": "Actual photo from https://www.serenitypower.ca/team/michael-pastula.webp; no generated replacement face.",
+      "claimIds": []
+    },
+    {
+      "id": "team-yifei-yan",
+      "title": "Yifei Yan — Head of R&D",
+      "kind": "leadership",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "coverageStatus": "mapped",
+      "notes": "Actual photo from https://www.serenitypower.ca/team/yifei-yan.webp; no generated replacement face.",
+      "claimIds": []
+    },
+    {
+      "id": "release-dair-aviation-funding",
+      "title": "Serenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification",
+      "kind": "company-release",
+      "sourceUrl": "https://www.serenitypower.ca/news/dair-aviation-funding",
+      "destination": "/news/dair-aviation-funding/",
+      "coverageStatus": "mapped",
+      "notes": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "claimIds": []
+    },
+    {
+      "id": "release-michael-pastula-cto",
+      "title": "Serenity Power Announces Michael Pastula as Chief Technology Officer",
+      "kind": "company-release",
+      "sourceUrl": "https://www.serenitypower.ca/news/michael-pastula-cto",
+      "destination": "/news/michael-pastula-cto/",
+      "coverageStatus": "mapped",
+      "notes": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "claimIds": []
+    },
+    {
+      "id": "download-michael-pastula-cto",
+      "title": "Original press-release document",
+      "kind": "document",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+      "coverageStatus": "mapped",
+      "notes": "Original downloadable DOCX link retained.",
+      "claimIds": []
+    },
+    {
+      "id": "release-pre-seed-funding-round",
+      "title": "Serenity Power Closes Oversubscribed $1.16 M Pre-Seed Round for Lower-Emission Industrial Power",
+      "kind": "company-release",
+      "sourceUrl": "https://www.serenitypower.ca/news/pre-seed-funding-round",
+      "destination": "/news/pre-seed-funding-round/",
+      "coverageStatus": "mapped",
+      "notes": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "claimIds": []
+    },
+    {
+      "id": "download-pre-seed-funding-round",
+      "title": "Original press-release document",
+      "kind": "document",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+      "coverageStatus": "mapped",
+      "notes": "Original downloadable DOCX link retained.",
+      "claimIds": []
+    },
+    {
+      "id": "release-ngif-accelerator-grant",
+      "title": "Serenity Power Awarded $231,792 Industry Grant from NGIF Accelerator to Advance Lower-Emission, Compact Fuel Cell Technology for the Energy Sector",
+      "kind": "company-release",
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant",
+      "destination": "/news/ngif-accelerator-grant/",
+      "coverageStatus": "mapped",
+      "notes": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "claimIds": []
+    },
+    {
+      "id": "download-ngif-accelerator-grant",
+      "title": "Original press-release document",
+      "kind": "document",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+      "coverageStatus": "mapped",
+      "notes": "Original downloadable DOCX link retained.",
+      "claimIds": []
+    },
+    {
+      "id": "release-alberta-innovates-grant",
+      "title": "Serenity Power Secures $300,000 from Alberta Innovates to Advance Lower-Emission, Portable Energy Technology",
+      "kind": "company-release",
+      "sourceUrl": "https://www.serenitypower.ca/news/alberta-innovates-grant",
+      "destination": "/news/alberta-innovates-grant/",
+      "coverageStatus": "mapped",
+      "notes": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "claimIds": []
+    },
+    {
+      "id": "download-alberta-innovates-grant",
+      "title": "Original press-release document",
+      "kind": "document",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+      "coverageStatus": "mapped",
+      "notes": "Original downloadable DOCX link retained.",
+      "claimIds": []
+    },
+    {
+      "id": "external-1",
+      "title": "A Founder’s Quest for Better Answers in Clean Energy",
+      "kind": "external-report",
+      "sourceUrl": "https://altitudeaccelerator.ca/aleisha-cerny-of-serenity-power-a-founders-quest-for-better-answers-in-clean-energy/",
+      "destination": "/news/#external-1",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "external-2",
+      "title": "Why Replacing Diesel Can't Wait — Aleisha Cerny, CEO Interview",
+      "kind": "external-report",
+      "sourceUrl": "https://upnext.world/why-replacing-diesel-cant-wait/",
+      "destination": "/news/#external-2",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "external-3",
+      "title": "Startup Serenity Power Moves to Calgary to Scale Clean Energy Solutions",
+      "kind": "external-report",
+      "sourceUrl": "https://www.calgaryeconomicdevelopment.com/newsroom/startup-serenity-power-moves-to-calgary-to-scale-clean-energy-solutions/",
+      "destination": "/news/#external-3",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "external-4",
+      "title": "Serenity Power Wins $100K Women+ Pitch Prize at Elevate",
+      "kind": "external-report",
+      "sourceUrl": "https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/",
+      "destination": "/news/#external-4",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "external-5",
+      "title": "Aleisha Cerny: Winning $100K at StartupFest and the Future of Fuel Cells",
+      "kind": "external-report",
+      "sourceUrl": "https://www.blackventures.org/blackleaders/aleisha-cerny",
+      "destination": "/news/#external-5",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "external-6",
+      "title": "This U of T Engineering Startup Aims to Provide Clean Distributed Power With Compact Fuel Cells",
+      "kind": "external-report",
+      "sourceUrl": "https://news.engineering.utoronto.ca/this-u-of-t-engineering-startup-aims-to-provide-clean-distributed-power-with-compact-fuel-cells/",
+      "destination": "/news/#external-6",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "external-7",
+      "title": "Young Canadians are struggling to find jobs. The oilpatch needs 72,000 workers",
+      "kind": "external-report",
+      "sourceUrl": "https://www.cbc.ca/news/canada/calgary/bakx-careers-in-energy-sidhu-oilpatch-alberta-9.7230589",
+      "destination": "/news/#external-7",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "external-8",
+      "title": "Serenity Power announces $1 million pre-seed investment",
+      "kind": "external-report",
+      "sourceUrl": "https://betakit.com/serenity-power-announces-1-million-pre-seed-investment/",
+      "destination": "/news/#external-8",
+      "coverageStatus": "mapped",
+      "notes": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "claimIds": []
+    },
+    {
+      "id": "news-pagination",
+      "title": "News carousel pages, summaries and article dialogs",
+      "kind": "functionality",
+      "sourceUrl": "https://www.serenitypower.ca/#news",
+      "destination": "/news/",
+      "coverageStatus": "mapped",
+      "notes": "Accessible archive exposes every item without requiring pagination; links replace source modals without losing content.",
+      "claimIds": []
+    },
+    {
+      "id": "career-lab-technician",
+      "title": "Lab Technician Co-op – Serenity Power",
+      "kind": "career",
+      "sourceUrl": "https://www.serenitypower.ca/careers/lab-technician",
+      "destination": "/careers/lab-technician/",
+      "coverageStatus": "mapped",
+      "notes": "Full metadata, responsibilities, qualifications, offer and application information; original source document preserved.",
+      "claimIds": []
+    },
+    {
+      "id": "career-fabrication-materials",
+      "title": "Fabrication & Materials R&D Co-op – Serenity Power",
+      "kind": "career",
+      "sourceUrl": "https://www.serenitypower.ca/careers/fabrication-materials",
+      "destination": "/careers/fabrication-materials/",
+      "coverageStatus": "mapped",
+      "notes": "Full metadata, responsibilities, qualifications, offer and application information; original source document preserved.",
+      "claimIds": []
+    },
+    {
+      "id": "career-mechanical-engineering",
+      "title": "Mechanical R&D Engineering Co-op – Serenity Power",
+      "kind": "career",
+      "sourceUrl": "https://www.serenitypower.ca/careers/mechanical-engineering",
+      "destination": "/careers/mechanical-engineering/",
+      "coverageStatus": "mapped",
+      "notes": "Full metadata, responsibilities, qualifications, offer and application information; original source document preserved.",
+      "claimIds": []
+    },
+    {
+      "id": "careers-index",
+      "title": "Careers landing page",
+      "kind": "functionality",
+      "sourceUrl": "https://www.serenitypower.ca/careers",
+      "destination": "/careers/",
+      "coverageStatus": "mapped",
+      "notes": "All three advertised co-op roles.",
+      "claimIds": []
+    },
+    {
+      "id": "contact",
+      "title": "Contact identity, address and website",
+      "kind": "contact",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#contact",
+      "coverageStatus": "mapped",
+      "notes": "Aleisha Cerny, CEO & Co-Founder; contact@serenitypower.ca; serenitypower.ca.",
+      "claimIds": []
+    },
+    {
+      "id": "contact-form",
+      "title": "Full name, email, company, industry focus and message form",
+      "kind": "functionality",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#contact",
+      "coverageStatus": "mapped",
+      "notes": "Locally prepares email draft with source subject/body format; no server submission. Includes copy fallback.",
+      "claimIds": []
+    },
+    {
+      "id": "market-oil",
+      "title": "Oil & Gas Operations",
+      "kind": "application",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#oil-gas",
+      "coverageStatus": "mapped",
+      "notes": "Potential application; no customer/deployment claim.",
+      "claimIds": []
+    },
+    {
+      "id": "market-data",
+      "title": "Data Centers & Cloud Infrastructure",
+      "kind": "application",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#data-centres",
+      "coverageStatus": "mapped",
+      "notes": "Potential application; no customer/deployment claim.",
+      "claimIds": []
+    },
+    {
+      "id": "market-remote",
+      "title": "Remote Utilities & Microgrids",
+      "kind": "application",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#distributed",
+      "coverageStatus": "mapped",
+      "notes": "Potential application; no customer/deployment claim.",
+      "claimIds": []
+    },
+    {
+      "id": "market-rental",
+      "title": "Rental Power Providers",
+      "kind": "application",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#distributed",
+      "coverageStatus": "mapped",
+      "notes": "Potential application; no customer/deployment claim.",
+      "claimIds": []
+    },
+    {
+      "id": "market-mining",
+      "title": "Mining & Industrial Operations",
+      "kind": "application",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#distributed",
+      "coverageStatus": "mapped",
+      "notes": "Potential application; no customer/deployment claim.",
+      "claimIds": []
+    },
+    {
+      "id": "linkedin",
+      "title": "LinkedIn company profile",
+      "kind": "external-link",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "https://www.linkedin.com/company/105534097/",
+      "coverageStatus": "mapped",
+      "notes": "Original footer social destination.",
+      "claimIds": []
+    },
+    {
+      "id": "footer",
+      "title": "Footer company copyright and positioning",
+      "kind": "content",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/#contact",
+      "coverageStatus": "mapped",
+      "notes": "2026 company name and industrial SOFC positioning retained.",
+      "claimIds": []
+    }
+  ],
+  "images": [
+    {
+      "id": "brand-logo",
+      "sourceUrl": "https://www.serenitypower.ca/assets/SERENITY%20POWER%20LOGOS_1749350946307-BcHuiog3.png",
+      "purpose": "Original company identity",
+      "treatment": "Retain"
+    },
+    {
+      "id": "hero-background",
+      "sourceUrl": "https://www.serenitypower.ca/hero/homepage-bg-1600.jpg",
+      "variants": [
+        "/hero/homepage-bg-960.jpg",
+        "/hero/homepage-bg-2400.jpg",
+        "/hero/homepage-bg-blur.jpg"
+      ],
+      "purpose": "Hero artwork",
+      "treatment": "Replace with clearly conceptual generated vector environment"
+    },
+    {
+      "id": "portrait-aleisha-reese-cerny",
+      "sourceUrl": "https://www.serenitypower.ca/team/aleisha-reese-cerny.webp",
+      "purpose": "Actual portrait of Aleisha Reese Cerny",
+      "treatment": "Retain actual photograph"
+    },
+    {
+      "id": "portrait-yvonne-liu",
+      "sourceUrl": "https://www.serenitypower.ca/team/yvonne-liu.webp",
+      "purpose": "Actual portrait of Yvonne Liu",
+      "treatment": "Retain actual photograph"
+    },
+    {
+      "id": "portrait-michael-pastula",
+      "sourceUrl": "https://www.serenitypower.ca/team/michael-pastula.webp",
+      "purpose": "Actual portrait of Michael Pastula",
+      "treatment": "Retain actual photograph"
+    },
+    {
+      "id": "portrait-yifei-yan",
+      "sourceUrl": "https://www.serenitypower.ca/team/yifei-yan.webp",
+      "purpose": "Actual portrait of Yifei Yan",
+      "treatment": "Retain actual photograph"
+    },
+    {
+      "id": "news-image-104",
+      "sourceUrl": "https://www.serenitypower.ca/news/serenity-dair-funding.webp",
+      "purpose": "Serenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification",
+      "treatment": "Actual original preserved separately; whole-frame responsive WebP compression, no generated substitute.",
+      "localOptimizedFiles": [
+        "assets/news/dair-aviation-funding.v1.webp",
+        "assets/news/dair-aviation-funding.small.v1.webp"
+      ],
+      "sourceOriginalFile": "artwork/source-company/news/dair-aviation-funding.webp"
+    },
+    {
+      "id": "news-image-103",
+      "sourceUrl": "https://www.serenitypower.ca/news/michael-pastula-cto.webp",
+      "purpose": "Serenity Power Announces Michael Pastula as Chief Technology Officer",
+      "treatment": "Actual original preserved separately; whole-frame responsive WebP compression, no generated substitute.",
+      "localOptimizedFiles": [
+        "assets/news/michael-pastula-cto.v1.webp",
+        "assets/news/michael-pastula-cto.small.v1.webp"
+      ],
+      "sourceOriginalFile": "artwork/source-company/news/michael-pastula-cto.webp"
+    },
+    {
+      "id": "news-image-102",
+      "sourceUrl": "https://www.serenitypower.ca/news/serenity-pre-seed-round.webp",
+      "purpose": "Serenity Power Closes Oversubscribed $1.16 M Pre-Seed Round for Lower-Emission Industrial Power",
+      "treatment": "Actual original preserved separately; whole-frame responsive WebP compression, no generated substitute.",
+      "localOptimizedFiles": [
+        "assets/news/pre-seed-funding-round.v1.webp",
+        "assets/news/pre-seed-funding-round.small.v1.webp"
+      ],
+      "sourceOriginalFile": "artwork/source-company/news/pre-seed-funding-round.webp"
+    },
+    {
+      "id": "news-secondary-102",
+      "sourceUrl": "https://www.serenitypower.ca/news/serenity-team-shot.webp",
+      "purpose": "Three Serenity Power team members standing together in an office.",
+      "treatment": "Actual original preserved separately; whole-frame responsive WebP compression, no generated substitute.",
+      "localOptimizedFiles": [
+        "assets/news/pre-seed-funding-round-secondary.v1.webp",
+        "assets/news/pre-seed-funding-round-secondary.small.v1.webp"
+      ],
+      "sourceOriginalFile": "artwork/source-company/news/pre-seed-funding-round-secondary.webp"
+    },
+    {
+      "id": "news-image-100",
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant.webp",
+      "purpose": "Serenity Power Awarded $231,792 Industry Grant from NGIF Accelerator to Advance Lower-Emission, Compact Fuel Cell Technology for the Energy Sector",
+      "treatment": "Actual original preserved separately; whole-frame responsive WebP compression, no generated substitute.",
+      "localOptimizedFiles": [
+        "assets/news/ngif-accelerator-grant.v1.webp",
+        "assets/news/ngif-accelerator-grant.small.v1.webp"
+      ],
+      "sourceOriginalFile": "artwork/source-company/news/ngif-accelerator-grant.webp"
+    },
+    {
+      "id": "news-secondary-100",
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-serenity-grant-cheque.jpeg",
+      "purpose": "NGIF Accelerator and Serenity Power representatives holding an industry grant cheque for $231,792.",
+      "treatment": "Actual original preserved separately; whole-frame responsive WebP compression, no generated substitute.",
+      "localOptimizedFiles": [
+        "assets/news/ngif-accelerator-grant-secondary.v1.webp",
+        "assets/news/ngif-accelerator-grant-secondary.small.v1.webp"
+      ],
+      "sourceOriginalFile": "artwork/source-company/news/ngif-accelerator-grant-secondary.jpeg"
+    },
+    {
+      "id": "news-image-101",
+      "sourceUrl": "https://www.serenitypower.ca/news/AB_Serenity.jpeg",
+      "purpose": "Serenity Power Secures $300,000 from Alberta Innovates to Advance Lower-Emission, Portable Energy Technology",
+      "treatment": "Actual original preserved separately; whole-frame responsive WebP compression, no generated substitute.",
+      "localOptimizedFiles": [
+        "assets/news/alberta-innovates-grant.v1.webp",
+        "assets/news/alberta-innovates-grant.small.v1.webp"
+      ],
+      "sourceOriginalFile": "artwork/source-company/news/alberta-innovates-grant.jpeg"
+    },
+    {
+      "id": "news-image-1",
+      "sourceUrl": "https://www.serenitypower.ca/news/altitude-accelerator-founder-quest.jpg",
+      "purpose": "A Founder’s Quest for Better Answers in Clean Energy",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    },
+    {
+      "id": "news-image-2",
+      "sourceUrl": "https://www.serenitypower.ca/news/upnext-aleisha-cerny.jpg",
+      "purpose": "Why Replacing Diesel Can't Wait — Aleisha Cerny, CEO Interview",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    },
+    {
+      "id": "news-image-3",
+      "sourceUrl": "https://www.serenitypower.ca/news/calgary-economic-development.jpg",
+      "purpose": "Startup Serenity Power Moves to Calgary to Scale Clean Energy Solutions",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    },
+    {
+      "id": "news-image-4",
+      "sourceUrl": "https://www.serenitypower.ca/news/betakit-elevate.jpg",
+      "purpose": "Serenity Power Wins $100K Women+ Pitch Prize at Elevate",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    },
+    {
+      "id": "news-image-5",
+      "sourceUrl": "https://www.serenitypower.ca/news/aleisha-cerny-startupfest.jpg",
+      "purpose": "Aleisha Cerny: Winning $100K at StartupFest and the Future of Fuel Cells",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    },
+    {
+      "id": "news-image-6",
+      "sourceUrl": "https://www.serenitypower.ca/news/utoronto-fuel-cells.jpg",
+      "purpose": "This U of T Engineering Startup Aims to Provide Clean Distributed Power With Compact Fuel Cells",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    },
+    {
+      "id": "news-image-7",
+      "sourceUrl": "https://i.cbc.ca/ais/bac7ab00-ecf2-4244-b3a0-99a35f37ac0b,1781121333418/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
+      "purpose": "Young Canadians are struggling to find jobs. The oilpatch needs 72,000 workers",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    },
+    {
+      "id": "news-image-8",
+      "sourceUrl": "https://cdn.betakit.com/wp-content/uploads/2026/04/image1-3.png",
+      "purpose": "Serenity Power announces $1 million pre-seed investment",
+      "treatment": "Retain in full company release or referenced original; archive may use editorial vector ornament"
+    }
+  ],
+  "documents": [
+    "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+    "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+    "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+    "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx"
+  ],
+  "routeInventory": [
+    "/",
+    "/news/dair-aviation-funding",
+    "/news/michael-pastula-cto",
+    "/news/pre-seed-funding-round",
+    "/news/ngif-accelerator-grant",
+    "/news/alberta-innovates-grant",
+    "/careers",
+    "/careers/lab-technician",
+    "/careers/fabrication-materials",
+    "/careers/mechanical-engineering"
+  ],
+  "sourceBundleSHA256": "624f1d72869148c9fdd2dae2059454b279b146141ada07b6e10fa9feaa2e6d48"
+}

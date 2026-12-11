@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 272,
+    "height": 192,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.23887484681372548,
+    "translucentFraction": 0.7603975183823529,
+    "opaqueFraction": 0.0007276348039215686,
+    "visibleBoundingBox": [
+      0,
+      0,
+      272,
+      192
+    ],
+    "sha256": "3c648592ec01b34dc46dc81d3f2a66d044afca02018329cb62feec13ff1cbba7",
+    "belowCleanupAlphaFraction": 0.4045458026960784
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 8652,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-tubular-heat-recuperator/machinery-a-tubular-heat-recuperator.webp",
+      "bytes": 20474,
+      "transferBytes": 20474,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0073185743864539275,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9975656434296711
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00743128644431629,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9958515680816677
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00464973075183952,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9994480489024569
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004626711061783204,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9994194619878374
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-tubular-heat-recuperator/machinery-a-tubular-heat-recuperator.avif",
+      "bytes": 16628,
+      "transferBytes": 16628,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006490016860502369,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9981955569361936
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006595645304690503,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9964924313630147
+        },
+        "alphaIntersectionOverUnion": 0.9998675365102494
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00438870390923665,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9995619577871417
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004305257532782505,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9995688053819978
+          },
+          "alphaIntersectionOverUnion": 0.9997824194952132
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-tubular-heat-recuperator/machinery-a-tubular-heat-recuperator.svg",
+      "bytes": 43050,
+      "transferBytes": 16729,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0631390520873382,
+          "p95AbsoluteError": 0.26274509803921564,
+          "ssim": 0.8230148946643472
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.053836264898116104,
+          "p95AbsoluteError": 0.2156862745098039,
+          "ssim": 0.8498958178102773
+        },
+        "alphaIntersectionOverUnion": 0.9701828229926421
+      },
+      "pathCount": 110,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04957684876885765,
+            "p95AbsoluteError": 0.20392156862745092,
+            "ssim": 0.8853755577360595
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.042438936161466684,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.9029944372968258
+          },
+          "alphaIntersectionOverUnion": 0.9698184888138455
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 17256,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008639455577982827,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9964712820462504
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008610895849352812,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9962322842977775
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-tubular-heat-recuperator/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 17256,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008639455577982827,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9964712820462504
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008610895849352812,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9962322842977775
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-tubular-heat-recuperator/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

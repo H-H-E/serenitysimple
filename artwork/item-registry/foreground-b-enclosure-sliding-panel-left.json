@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-b-enclosure-sliding-panel-left",
+      "name": "Enclosure sliding panel left",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "depthPlane": "near-camera-transition",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Enclosure sliding panel left; Enclosure sliding panel right; Open louver panel edge; Ceramic plate closeup left edge.\nRow2: Ceramic plate closeup right edge; Copper busbar corner frame; Insulated pipe cross-section ring; Rectangular service hatch surround.\nRow3: Laboratory partition left column; Laboratory partition right column; Workbench front lip; Steel instrument rack side.\nRow4: Glass-free observation window frame; Drafting desk corner; Layered geological section border; Engraved architectural cornice.\nRow5: Flat laboratory ceiling beam; Diagonal structural brace; Portrait plinth left support; Portrait plinth right support.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-b.png",
+      "sourceSheetBox": [
+        24,
+        67,
+        236,
+        209
+      ],
+      "sourceSheetSha256": "8c5c1a56736f60691726c33830f4d386a32ffd7286331bf356508cb791dae81c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-b-enclosure-sliding-panel-left-826b20af7ce8.png",
+      "sourceSha256": "826b20af7ce8e57984f06402c7fe7c2eb591a8d998faa94294f13628d9a5d767",
+      "viewBox": [
+        0,
+        0,
+        236,
+        209
+      ],
+      "anchors": {
+        "center": [
+          118.0,
+          104.5
+        ],
+        "ground": [
+          118.0,
+          205
+        ]
+      },
+      "palette": [
+        "#ebe6dd",
+        "#c2c5c2",
+        "#7d8b8e",
+        "#425357",
+        "#e6e2db",
+        "#f0ece4",
+        "#2c3e45"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        232,
+        205
+      ],
+      "file": "assets/universe/svg/foreground-b-enclosure-sliding-panel-left.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10170,
+      "compressedTransferBytes": 10170,
+      "svgPathCount": 0,
+      "sha256": "91c91c5cb2221b0c0e849545424bd9a0eb1a2ca454547240fc7cb84c8373cb61",
+      "processing": {
+        "validation": {
+          "width": 236,
+          "height": 209,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.07629146054658989,
+          "translucentFraction": 0.9192685102586976,
+          "opaqueFraction": 0.004440029194712513,
+          "visibleBoundingBox": [
+            0,
+            0,
+            236,
+            209
+          ],
+          "sha256": "826b20af7ce8e57984f06402c7fe7c2eb591a8d998faa94294f13628d9a5d767",
+          "belowCleanupAlphaFraction": 0.17666855891655178
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4951,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-b-enclosure-sliding-panel-left/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0049055318033646225,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9981734888193603
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004891444297017054,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9981850942894168
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-b-enclosure-sliding-panel-left/foreground-b-enclosure-sliding-panel-left.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008058917346843043,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9953697524401333
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00804166448024348,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9953915107918784
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        236,
+        209
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

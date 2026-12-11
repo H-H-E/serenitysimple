@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-safety-goggles-side-view",
+      "name": "Safety goggles side view",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        844,
+        923,
+        268,
+        148
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-safety-goggles-side-view-f906dfab8bbe.png",
+      "sourceSha256": "f906dfab8bbeb4e1e3123e8a4c18bfb86983a460ef82c2942588fc7a9b6a15f6",
+      "viewBox": [
+        0,
+        0,
+        268,
+        148
+      ],
+      "anchors": {
+        "center": [
+          134.0,
+          74.0
+        ],
+        "ground": [
+          134.0,
+          144
+        ]
+      },
+      "palette": [
+        "#e7e7e2",
+        "#3e5055",
+        "#bcc2c1",
+        "#6a7f80",
+        "#757f82",
+        "#6f7f87",
+        "#6f7f82"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        264,
+        144
+      ],
+      "file": "assets/universe/svg/technical-safety-goggles-side-view.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8534,
+      "compressedTransferBytes": 8534,
+      "svgPathCount": 0,
+      "sha256": "135ba302a8684603f041af2af3dd78ca38552fb6b0f84e2a3d975626e1403b4b",
+      "processing": {
+        "validation": {
+          "width": 268,
+          "height": 148,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.3473931020572812,
+          "translucentFraction": 0.6511698265429609,
+          "opaqueFraction": 0.001437071399757967,
+          "visibleBoundingBox": [
+            0,
+            0,
+            267,
+            148
+          ],
+          "sha256": "f906dfab8bbeb4e1e3123e8a4c18bfb86983a460ef82c2942588fc7a9b6a15f6",
+          "belowCleanupAlphaFraction": 0.48507462686567165
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5461,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-safety-goggles-side-view/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003252224584612962,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9988957144648634
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003247499803134105,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9987879158571622
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-safety-goggles-side-view/technical-safety-goggles-side-view.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008085918003565064,
+          "p95AbsoluteError": 0.03529411764705892,
+          "ssim": 0.9915612542661948
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0080845513963161,
+          "p95AbsoluteError": 0.035294117647058865,
+          "ssim": 0.9904231556961609
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        110
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

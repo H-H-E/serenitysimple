@@ -1,0 +1,291 @@
+{
+  "p": 0.46375,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: A lower-emission pathway.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 153
+    },
+    {
+      "label": "p: Serenity models lower fuel use and emissions than diesel generation in",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 166,
+      "x1": 351,
+      "y1": 222
+    },
+    {
+      "label": "strong: 8 t",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 30,
+      "fontWeight": 430,
+      "x0": 24,
+      "y0": 239,
+      "x1": 120,
+      "y1": 269
+    },
+    {
+      "label": "span: CO\u2082 avoided per unit yearly, modeled",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 277,
+      "x1": 120,
+      "y1": 303
+    },
+    {
+      "label": "strong: 77%",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 30,
+      "fontWeight": 430,
+      "x0": 140,
+      "y0": 239,
+      "x1": 235,
+      "y1": 269
+    },
+    {
+      "label": "span: Fuel saving versus diesel, modeled",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 140,
+      "y0": 277,
+      "x1": 235,
+      "y1": 303
+    },
+    {
+      "label": "strong: <40 dB",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 30,
+      "fontWeight": 430,
+      "x0": 255,
+      "y0": 239,
+      "x1": 351,
+      "y1": 269
+    },
+    {
+      "label": "span: Operating noise target at 1 m",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 255,
+      "y0": 277,
+      "x1": 351,
+      "y1": 303
+    },
+    {
+      "label": "p: At a modeled 1,000 units: 8,000 tonnes of CO\u2082 avoided each year, descr",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 320,
+      "x1": 351,
+      "y1": 373
+    },
+    {
+      "label": "p: Company model. Rating, run hours, baseline and emissions factors are n",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 385,
+      "x1": 351,
+      "y1": 429
+    },
+    {
+      "label": "a: Source",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 42,
+      "y0": 407,
+      "x1": 76,
+      "y1": 432
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 7,
+  "loadedSVGs": 2,
+  "domElements": 830,
+  "contrastAudits": [
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Index +",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h2: A lower-emission pathway.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: Serenity models lower fuel use and emissions than diesel generation in",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "strong: 8 t",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: CO\u2082 avoided per unit yearly, modeled",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "strong: 77%",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: Fuel saving versus diesel, modeled",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "strong: <40 dB",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: Operating noise target at 1 m",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: At a modeled 1,000 units: 8,000 tonnes of CO\u2082 avoided each year, descr",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: Company model. Rating, run hours, baseline and emissions factors are n",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Source",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    }
+  ]
+}

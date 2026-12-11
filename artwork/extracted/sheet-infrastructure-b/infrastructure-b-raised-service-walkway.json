@@ -1,0 +1,40 @@
+{
+  "id": "infrastructure-b-raised-service-walkway",
+  "name": "Raised service walkway",
+  "category": "industrial-infrastructure",
+  "intendedScenes": [
+    "fuel",
+    "data-centres",
+    "distributed",
+    "future"
+  ],
+  "depthPlane": "primary-environment",
+  "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+  "animationCapabilities": [
+    "translate",
+    "scale",
+    "parent-depth-transform"
+  ],
+  "reuseOpportunities": [
+    "fuel",
+    "data-centres",
+    "distributed",
+    "future"
+  ],
+  "dependencies": [],
+  "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3\u20137 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Electrical substation bay; Lattice transmission pylon; Two-pole distribution structure; Pad-mounted transformer.\nRow2: Medium-voltage switchgear cabinet; Cable-tray bridge; Underground cable access chamber; Compact power conversion shelter.\nRow3: Industrial vent stack; Louvered equipment-room wall; Open steel service gantry; Steel maintenance stairs.\nRow4: Raised service walkway; Concrete machinery foundation; Modular utility enclosure; Site service pickup truck.\nRow5: Fuel storage bund platform; Air-handling rooftop assembly; Corrugated workshop building; Low-profile railway service shed.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+  "referenceImage": "artwork/reference/master-composition.png",
+  "sourceSheet": "artwork/sources/sheet-infrastructure-b.png",
+  "sourceSheetBox": [
+    12,
+    874,
+    269,
+    243
+  ],
+  "sourceSheetSha256": "c0bc2c61ff81cd99d156975d107a4e59e146a42f215bbfacaaab5cbdfb58d2b6",
+  "provenance": {
+    "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+    "provider": "OpenAI built-in image generation (not Nano Banana)",
+    "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+  }
+}

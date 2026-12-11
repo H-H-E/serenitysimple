@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 251,
+    "height": 200,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1497808764940239,
+    "translucentFraction": 0.8483266932270916,
+    "opaqueFraction": 0.0018924302788844622,
+    "visibleBoundingBox": [
+      0,
+      0,
+      251,
+      200
+    ],
+    "sha256": "17d074ae10384e6d869fa97a89e8b81f6d819cf82673f01be5852c3b63a0b367",
+    "belowCleanupAlphaFraction": 0.29639442231075697
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7360,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-drafting-desk-corner/foreground-b-drafting-desk-corner.webp",
+      "bytes": 16996,
+      "transferBytes": 16996,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0076519021951410035,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9939475966026515
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007958570944978257,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9922492032460964
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005078721859114016,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9982932475132518
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005051125635439361,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9983065671354077
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-drafting-desk-corner/foreground-b-drafting-desk-corner.avif",
+      "bytes": 14791,
+      "transferBytes": 14791,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0063365362081087406,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9968649372819721
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00665768299351613,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9951198837076872
+        },
+        "alphaIntersectionOverUnion": 0.9999711832171057
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004445824255628177,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9991461048508503
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004374291938997821,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9991957518739257
+          },
+          "alphaIntersectionOverUnion": 0.999839008291073
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-drafting-desk-corner/foreground-b-drafting-desk-corner.svg",
+      "bytes": 44029,
+      "transferBytes": 16898,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.050076842954977475,
+          "p95AbsoluteError": 0.203921568627451,
+          "ssim": 0.7513255063995996
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05381290524177798,
+          "p95AbsoluteError": 0.207843137254902,
+          "ssim": 0.7078326662000957
+        },
+        "alphaIntersectionOverUnion": 0.9815574350125873
+      },
+      "pathCount": 68,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04047697893972404,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.8330653613695514
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.044694117647058815,
+            "p95AbsoluteError": 0.16470588235294126,
+            "ssim": 0.8125446009271602
+          },
+          "alphaIntersectionOverUnion": 0.9804277484018625
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 9798,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.011717556624326879,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.980783655185631
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011639207464956634,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9809219473594848
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-drafting-desk-corner/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 9798,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.011717556624326879,
+        "p95AbsoluteError": 0.03921568627450989,
+        "ssim": 0.980783655185631
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011639207464956634,
+        "p95AbsoluteError": 0.03921568627450989,
+        "ssim": 0.9809219473594848
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-drafting-desk-corner/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

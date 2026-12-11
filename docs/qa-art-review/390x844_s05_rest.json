@@ -1,0 +1,127 @@
+{
+  "p": 0.27625,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 225,
+      "y0": 18,
+      "x1": 292,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 312,
+      "y0": 18,
+      "x1": 367,
+      "y1": 62
+    },
+    {
+      "label": "h2: Electricity through chemistry.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 43.466,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 100,
+      "x1": 366,
+      "y1": 191
+    },
+    {
+      "label": "p: At the air electrode, oxygen accepts electrons. Oxide ions pass throug",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 207,
+      "x1": 366,
+      "y1": 297
+    },
+    {
+      "label": "p: Air electrode O\u2082 + 4e\u207b \u2192 2O\u00b2\u207b",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 37,
+      "y0": 313,
+      "x1": 148,
+      "y1": 358
+    },
+    {
+      "label": "p: Fuel electrode, hydrogen example 2H\u2082 + 2O\u00b2\u207b \u2192 2H\u2082O + 4e\u207b",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 165,
+      "y0": 313,
+      "x1": 338,
+      "y1": 358
+    },
+    {
+      "label": "span: Fuel",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 374,
+      "x1": 75,
+      "y1": 386
+    },
+    {
+      "label": "span: Oxide ions",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 92,
+      "y0": 374,
+      "x1": 172,
+      "y1": 386
+    },
+    {
+      "label": "span: Electrons",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 189,
+      "y0": 374,
+      "x1": 264,
+      "y1": 386
+    },
+    {
+      "label": "p: Hydrogen is shown for clarity. Carbon-containing fuels produce CO\u2082 and",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 402,
+      "x1": 366,
+      "y1": 433
+    },
+    {
+      "label": "a: DOE fuel-cell handbook",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 123,
+      "y0": 412,
+      "x1": 243,
+      "y1": 437
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 4,
+  "loadedSVGs": 2,
+  "domElements": 934,
+  "contrastAudits": []
+}

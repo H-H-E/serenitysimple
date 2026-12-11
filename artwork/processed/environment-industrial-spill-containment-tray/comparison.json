@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 264,
+    "height": 147,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.14824263038548752,
+    "translucentFraction": 0.8496701710987425,
+    "opaqueFraction": 0.0020871985157699443,
+    "visibleBoundingBox": [
+      0,
+      0,
+      264,
+      147
+    ],
+    "sha256": "e7d9db79c871c214b74698ef524b8d03dc147b76be2aaed3d323029be12c8f66",
+    "belowCleanupAlphaFraction": 0.3816996495567924
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9060,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/environment-industrial-spill-containment-tray/environment-industrial-spill-containment-tray.webp",
+      "bytes": 14676,
+      "transferBytes": 14676,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008071949318447916,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9948155379570871
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008441255289994785,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9933101518667582
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005442888266417679,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.998581201322975
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005440813362381991,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.9985682606974128
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/environment-industrial-spill-containment-tray/environment-industrial-spill-containment-tray.avif",
+      "bytes": 12570,
+      "transferBytes": 12570,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00714177927063081,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9964917709581942
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007501148607591184,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9950891198327936
+        },
+        "alphaIntersectionOverUnion": 0.9997023556424866
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005143687104471417,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9988946001348474
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005097727980080921,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989972841905125
+          },
+          "alphaIntersectionOverUnion": 0.9997378424433084
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/environment-industrial-spill-containment-tray/environment-industrial-spill-containment-tray.svg",
+      "bytes": 34915,
+      "transferBytes": 13320,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05072325226386851,
+          "p95AbsoluteError": 0.2196078431372549,
+          "ssim": 0.8333382572238923
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04994657795778243,
+          "p95AbsoluteError": 0.2078431372549019,
+          "ssim": 0.8303634501773892
+        },
+        "alphaIntersectionOverUnion": 0.9817559387133136
+      },
+      "pathCount": 107,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.040312895528581805,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.8894267133790871
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03950243801224194,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.8888216472825358
+          },
+          "alphaIntersectionOverUnion": 0.9799563150456122
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8668,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012456456456456457,
+          "p95AbsoluteError": 0.05098039215686273,
+          "ssim": 0.988950567662775
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012461225931814165,
+          "p95AbsoluteError": 0.05098039215686273,
+          "ssim": 0.9885940062163393
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/environment-industrial-spill-containment-tray/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8668,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012456456456456457,
+        "p95AbsoluteError": 0.05098039215686273,
+        "ssim": 0.988950567662775
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012461225931814165,
+        "p95AbsoluteError": 0.05098039215686273,
+        "ssim": 0.9885940062163393
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/environment-industrial-spill-containment-tray/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "p": 0.11,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1381,
+      "y0": 23,
+      "x1": 1449,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1479,
+      "y0": 23,
+      "x1": 1521,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1551,
+      "y0": 23,
+      "x1": 1584,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1614,
+      "y0": 23,
+      "x1": 1647,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 23,
+      "x1": 1725,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1755,
+      "y0": 23,
+      "x1": 1834,
+      "y1": 67
+    },
+    {
+      "label": "h2: The energy is already there.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 77.76,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 162,
+      "x1": 749,
+      "y1": 322
+    },
+    {
+      "label": "p: At a remote site, fuel can be nearby while reliable electricity is a l",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 19,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 344,
+      "x1": 749,
+      "y1": 407
+    },
+    {
+      "label": "p: Natural gas, hydrogen and biogas are part of the fuel-flexibility obje",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 425,
+      "x1": 749,
+      "y1": 474
+    },
+    {
+      "label": "span: Fuel supply",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 502,
+      "x1": 222,
+      "y1": 515
+    },
+    {
+      "label": "span: Local electricity",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 242,
+      "y0": 502,
+      "x1": 353,
+      "y1": 515
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1920,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "activeScene": 1,
+  "loadedSVGs": 2,
+  "domElements": 891,
+  "contrastAudits": []
+}

@@ -1,0 +1,227 @@
+{
+  "p": 0.7975,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 852,
+      "y0": 23,
+      "x1": 920,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 950,
+      "y0": 23,
+      "x1": 992,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1022,
+      "y0": 23,
+      "x1": 1055,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1085,
+      "y0": 23,
+      "x1": 1118,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1148,
+      "y0": 23,
+      "x1": 1196,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1226,
+      "y0": 23,
+      "x1": 1305,
+      "y1": 67
+    },
+    {
+      "label": "h2: The people building it.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 47,
+      "fontWeight": 450,
+      "x0": 89,
+      "y0": 110,
+      "x1": 1277,
+      "y1": 158
+    },
+    {
+      "label": "p: Meet the leadership guiding Serenity from fuel-cell research toward fi",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 176,
+      "x1": 739,
+      "y1": 199
+    },
+    {
+      "label": "figcaption: Aleisha Reese Cerny CEO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 496,
+      "x1": 358,
+      "y1": 556
+    },
+    {
+      "label": "strong: Aleisha Reese Cerny",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 550,
+      "x0": 89,
+      "y0": 511,
+      "x1": 358,
+      "y1": 534
+    },
+    {
+      "label": "span: CEO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 540,
+      "x1": 358,
+      "y1": 556
+    },
+    {
+      "label": "figcaption: Yvonne Liu COO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 382,
+      "y0": 496,
+      "x1": 652,
+      "y1": 556
+    },
+    {
+      "label": "strong: Yvonne Liu",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 550,
+      "x0": 382,
+      "y0": 511,
+      "x1": 652,
+      "y1": 534
+    },
+    {
+      "label": "span: COO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 382,
+      "y0": 540,
+      "x1": 652,
+      "y1": 556
+    },
+    {
+      "label": "figcaption: Michael Pastula CTO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 676,
+      "y0": 496,
+      "x1": 945,
+      "y1": 556
+    },
+    {
+      "label": "strong: Michael Pastula",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 550,
+      "x0": 676,
+      "y0": 511,
+      "x1": 945,
+      "y1": 534
+    },
+    {
+      "label": "span: CTO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 676,
+      "y0": 540,
+      "x1": 945,
+      "y1": 556
+    },
+    {
+      "label": "figcaption: Yifei Yan Head of R&D",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 969,
+      "y0": 496,
+      "x1": 1239,
+      "y1": 556
+    },
+    {
+      "label": "strong: Yifei Yan",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 550,
+      "x0": 969,
+      "y0": 511,
+      "x1": 1239,
+      "y1": 534
+    },
+    {
+      "label": "span: Head of R&D",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 969,
+      "y0": 540,
+      "x1": 1239,
+      "y1": 556
+    },
+    {
+      "label": "a: Join the team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 571,
+      "x1": 201,
+      "y1": 613
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1366,
+  "viewport": [
+    1366,
+    768
+  ],
+  "activeScene": 12,
+  "loadedSVGs": 2,
+  "domElements": 799,
+  "contrastAudits": []
+}

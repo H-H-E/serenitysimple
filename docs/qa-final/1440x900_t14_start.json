@@ -1,0 +1,217 @@
+{
+  "p": 0.86,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 923,
+      "y0": 23,
+      "x1": 991,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1021,
+      "y0": 23,
+      "x1": 1063,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1093,
+      "y0": 23,
+      "x1": 1125,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1155,
+      "y0": 23,
+      "x1": 1189,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1219,
+      "y0": 23,
+      "x1": 1267,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1297,
+      "y0": 23,
+      "x1": 1375,
+      "y1": 67
+    },
+    {
+      "label": "h2: From research to reality.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 58.5,
+      "fontWeight": 450,
+      "x0": 94,
+      "y0": 117,
+      "x1": 684,
+      "y1": 238
+    },
+    {
+      "label": "a: November 5, 2026 \u00b7 Company release $75,000 DAIR funding for aviation e",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 260,
+      "x1": 684,
+      "y1": 374
+    },
+    {
+      "label": "time: November 5, 2026 \u00b7 Company release",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 273,
+      "x1": 656,
+      "y1": 285
+    },
+    {
+      "label": "strong: $75,000",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 35,
+      "fontWeight": 440,
+      "x0": 94,
+      "y0": 293,
+      "x1": 656,
+      "y1": 336
+    },
+    {
+      "label": "span: DAIR funding for aviation electrification and remote power.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 344,
+      "x1": 494,
+      "y1": 362
+    },
+    {
+      "label": "a: May 11, 2026 \u00b7 Company release Engineering leadership Michael Pastula ",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 374,
+      "x1": 684,
+      "y1": 488
+    },
+    {
+      "label": "time: May 11, 2026 \u00b7 Company release",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 387,
+      "x1": 656,
+      "y1": 399
+    },
+    {
+      "label": "strong: Engineering leadership",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 35,
+      "fontWeight": 440,
+      "x0": 94,
+      "y0": 407,
+      "x1": 656,
+      "y1": 450
+    },
+    {
+      "label": "span: Michael Pastula appointed Chief Technology Officer.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 458,
+      "x1": 494,
+      "y1": 476
+    },
+    {
+      "label": "a: April 27, 2026 \u00b7 Company release $1.165M CAD Oversubscribed pre-seed r",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 488,
+      "x1": 684,
+      "y1": 602
+    },
+    {
+      "label": "time: April 27, 2026 \u00b7 Company release",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 501,
+      "x1": 656,
+      "y1": 513
+    },
+    {
+      "label": "strong: $1.165M CAD",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 35,
+      "fontWeight": 440,
+      "x0": 94,
+      "y0": 521,
+      "x1": 656,
+      "y1": 564
+    },
+    {
+      "label": "span: Oversubscribed pre-seed round led by Avatar Ventures.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 572,
+      "x1": 494,
+      "y1": 590
+    },
+    {
+      "label": "a: All announcements & coverage",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 624,
+      "x1": 308,
+      "y1": 666
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1440,
+  "viewport": [
+    1440,
+    900
+  ],
+  "activeScene": 13,
+  "loadedSVGs": 2,
+  "domElements": 924,
+  "contrastAudits": []
+}

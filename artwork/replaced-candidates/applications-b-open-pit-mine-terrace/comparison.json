@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 275,
+    "height": 208,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.09493006993006993,
+    "translucentFraction": 0.903006993006993,
+    "opaqueFraction": 0.002062937062937063,
+    "visibleBoundingBox": [
+      0,
+      0,
+      275,
+      208
+    ],
+    "sha256": "742035dc5a5a0b285a26a6061009804628f443533ac62352d2b8a444da4ceec5",
+    "belowCleanupAlphaFraction": 0.20367132867132867
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6220,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-open-pit-mine-terrace/applications-b-open-pit-mine-terrace.webp",
+      "bytes": 24278,
+      "transferBytes": 24278,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009238219297042827,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9909601858181654
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009481443393208099,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9906700177386562
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006029498525073747,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9985885226754468
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006027493396572,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9986350492027751
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-open-pit-mine-terrace/applications-b-open-pit-mine-terrace.avif",
+      "bytes": 20976,
+      "transferBytes": 20976,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007432812285753462,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9954450625961548
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007683806389688743,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9951387459846349
+        },
+        "alphaIntersectionOverUnion": 0.9998443718179595
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005131972159561956,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9991649657575743
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005040353211097614,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9993035730287604
+          },
+          "alphaIntersectionOverUnion": 0.9998497596153846
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-open-pit-mine-terrace/applications-b-open-pit-mine-terrace.svg",
+      "bytes": 60961,
+      "transferBytes": 23270,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.044455162484574255,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.7308377456980916
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04843841126194067,
+          "p95AbsoluteError": 0.16862745098039222,
+          "ssim": 0.7204687147473289
+        },
+        "alphaIntersectionOverUnion": 0.9869653946588839
+      },
+      "pathCount": 126,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.035645323616172134,
+            "p95AbsoluteError": 0.11372549019607842,
+            "ssim": 0.8633556476445942
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03859910926022326,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.8677144049626939
+          },
+          "alphaIntersectionOverUnion": 0.9895175079919709
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 17186,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01422185657479775,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9714930836809885
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014206316559257734,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9717223285835288
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-open-pit-mine-terrace/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 17186,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01422185657479775,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9714930836809885
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.014206316559257734,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9717223285835288
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-open-pit-mine-terrace/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

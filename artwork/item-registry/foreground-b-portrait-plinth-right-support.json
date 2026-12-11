@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-b-portrait-plinth-right-support",
+      "name": "Portrait plinth right support",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "depthPlane": "near-camera-transition",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3\u20137 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Enclosure sliding panel left; Enclosure sliding panel right; Open louver panel edge; Ceramic plate closeup left edge.\nRow2: Ceramic plate closeup right edge; Copper busbar corner frame; Insulated pipe cross-section ring; Rectangular service hatch surround.\nRow3: Laboratory partition left column; Laboratory partition right column; Workbench front lip; Steel instrument rack side.\nRow4: Glass-free observation window frame; Drafting desk corner; Layered geological section border; Engraved architectural cornice.\nRow5: Flat laboratory ceiling beam; Diagonal structural brace; Portrait plinth left support; Portrait plinth right support.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-b.png",
+      "sourceSheetBox": [
+        888,
+        1144,
+        196,
+        221
+      ],
+      "sourceSheetSha256": "8c5c1a56736f60691726c33830f4d386a32ffd7286331bf356508cb791dae81c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-b-portrait-plinth-right-support-0b35b2167b90.png",
+      "sourceSha256": "0b35b2167b9077349b0250ddcc41dee2ecb41a09e96af8f381e31b34cdd61c84",
+      "viewBox": [
+        0,
+        0,
+        196,
+        221
+      ],
+      "anchors": {
+        "center": [
+          98.0,
+          110.5
+        ],
+        "ground": [
+          98.0,
+          217
+        ]
+      },
+      "palette": [
+        "#3e545c",
+        "#e6e2db",
+        "#f1ede5",
+        "#859295",
+        "#c8d0c8",
+        "#cdd0ce",
+        "#c7d0d1"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        192,
+        217
+      ],
+      "file": "assets/universe/svg/foreground-b-portrait-plinth-right-support.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 10807,
+      "compressedTransferBytes": 4549,
+      "svgPathCount": 32,
+      "sha256": "684122bc31bb0710bfd4cdab075a6ac31c069b3533fff5697aa11ec6a937b136",
+      "processing": {
+        "validation": {
+          "width": 196,
+          "height": 221,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.3557807738480007,
+          "translucentFraction": 0.6429033151722228,
+          "opaqueFraction": 0.001315910979776526,
+          "visibleBoundingBox": [
+            0,
+            0,
+            196,
+            221
+          ],
+          "sha256": "0b35b2167b9077349b0250ddcc41dee2ecb41a09e96af8f381e31b34cdd61c84",
+          "belowCleanupAlphaFraction": 0.47502077754178595
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5165,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-b-portrait-plinth-right-support/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.035295690205906935,
+            "p95AbsoluteError": 0.1568627450980392,
+            "ssim": 0.8991941331563092
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03323131357806281,
+            "p95AbsoluteError": 0.15294117647058822,
+            "ssim": 0.8800094001302298
+          },
+          "alphaIntersectionOverUnion": 0.9706469079509832
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-b-portrait-plinth-right-support/foreground-b-portrait-plinth-right-support.svg"
+    }
+  ],
+  "updatedAt": "2026-12-11T17:10:44.074275+00:00"
+}

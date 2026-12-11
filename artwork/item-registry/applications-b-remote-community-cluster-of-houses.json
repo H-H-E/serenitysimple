@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-b-remote-community-cluster-of-houses",
+      "name": "Remote community cluster of houses",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationHistory": [
+        {
+          "sourceImage": "artwork/sources/sheet-applications-b.png",
+          "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote community cluster of houses; Small community utility building; Village distribution pole; Microgrid energy control kiosk.\nRow2: Rental generator trailer; Towable industrial lighting mast; Portable site power distribution board; Construction-site office container.\nRow3: Open-pit mine terrace; Mine conveyor transfer tower; Mining haul truck; Crushing plant hopper.\nRow4: Mine ventilation headframe; Exploration camp cabins; Industrial water pump station; Remote weather monitoring station.\nRow5: Rural cold-storage building; Railside signal hut; Small river-crossing utility bridge; Coastal research field station.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+          "referenceImages": [
+            "artwork/reference/master-composition.png"
+          ],
+          "status": "retained original; superseded for large scene display"
+        },
+        {
+          "sourceImage": "artwork/sources/highres-applications.png",
+          "generationPrompt": "Create a high-resolution production asset sheet with EXACTLY FOUR independent industrial architectural illustrations in a regular 2-column by2-row invisible grid, square canvas, each object large and beautifully detailed but vector-ready. Transparent RGBA everywhere outside objects, generous wide transparent gutters, no grid lines, no border, no lettering, no labels, no shadowsoutsideobjects. Use the attached illustrations as style and object-design references. Top-left: open architectural cross-section of a modest modular data center, steel gabled portal frame, several precise server-rack aisles and overhead cables visible inside, copper power routes, not a gigantic hyperscale campus. Top-right: remote gas processing installation on a solid platform with horizontal separator vessel, small equipment shelter, double slim process towers, accurate industrial pipes and safety handrails. Bottom-left: a small northern remote community, seven modest houses on rocky Canadian ground with three sparse conifers, no people. Bottom-right: open-pit mine geological terrace with four stepped levels and winding access road, no vehicles. All4 fully isolated, no overlap, fill85% of eachcell. Contemporary Swiss/Japanese architectural engraving, crisp clean closed flat shapes, 5–7 solid colours: graphite #1d3034 outlines, ivory #f4f1e9 planes, mineral white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d. Sparse restrained fine hatching only. Common orthographic3quarter perspective, upperleft light. NO gradients, glow, grain, photographic textures, watermarks. Every object conceptual. Render at largest allowed resolution for 500–700px desktop display.",
+          "referenceImages": [
+            "artwork/sources/sheet-applications-a.png",
+            "artwork/sources/sheet-applications-b.png"
+          ],
+          "status": "preferred higher resolution source"
+        }
+      ],
+      "productionRole": "core-scene",
+      "referenceImages": [
+        "artwork/sources/sheet-applications-a.png",
+        "artwork/sources/sheet-applications-b.png"
+      ],
+      "generationPrompt": "Create a high-resolution production asset sheet with EXACTLY FOUR independent industrial architectural illustrations in a regular 2-column by2-row invisible grid, square canvas, each object large and beautifully detailed but vector-ready. Transparent RGBA everywhere outside objects, generous wide transparent gutters, no grid lines, no border, no lettering, no labels, no shadowsoutsideobjects. Use the attached illustrations as style and object-design references. Top-left: open architectural cross-section of a modest modular data center, steel gabled portal frame, several precise server-rack aisles and overhead cables visible inside, copper power routes, not a gigantic hyperscale campus. Top-right: remote gas processing installation on a solid platform with horizontal separator vessel, small equipment shelter, double slim process towers, accurate industrial pipes and safety handrails. Bottom-left: a small northern remote community, seven modest houses on rocky Canadian ground with three sparse conifers, no people. Bottom-right: open-pit mine geological terrace with four stepped levels and winding access road, no vehicles. All4 fully isolated, no overlap, fill85% of eachcell. Contemporary Swiss/Japanese architectural engraving, crisp clean closed flat shapes, 5–7 solid colours: graphite #1d3034 outlines, ivory #f4f1e9 planes, mineral white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d. Sparse restrained fine hatching only. Common orthographic3quarter perspective, upperleft light. NO gradients, glow, grain, photographic textures, watermarks. Every object conceptual. Render at largest allowed resolution for 500–700px desktop display.",
+      "referenceImage": "artwork/sources/sheet-applications-a.png",
+      "sourceSheet": "artwork/sources/highres-applications.png",
+      "sourceSheetBox": [
+        12,
+        720,
+        603,
+        474
+      ],
+      "sourceSheetSha256": "eea788bee0c75df796f6fd73f3fa235443e4c4feea0b841c2b4c8f71cdebca4b",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-b-remote-community-cluster-of-houses-6903fb34e489.png",
+      "sourceSha256": "6903fb34e489ecb484b72c3ab09f0b8f1531a301d50f3e828f95e7155ceff332",
+      "viewBox": [
+        0,
+        0,
+        603,
+        474
+      ],
+      "anchors": {
+        "center": [
+          301.5,
+          237.0
+        ],
+        "ground": [
+          301.5,
+          470
+        ]
+      },
+      "palette": [
+        "#dbd8d1",
+        "#6e7a79",
+        "#2e4146",
+        "#1a3a43",
+        "#122e37",
+        "#1a353c",
+        "#1a2f38"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        599,
+        470
+      ],
+      "file": "assets/universe/svg/applications-b-remote-community-cluster-of-houses.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 71270,
+      "compressedTransferBytes": 71270,
+      "svgPathCount": 0,
+      "sha256": "2b292856b020012e53f75827367f0a20163f4cb80bee07632e7cd8c94b8759b8",
+      "processing": {
+        "validation": {
+          "width": 603,
+          "height": 474,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.27704305476835234,
+          "translucentFraction": 0.722299193204162,
+          "opaqueFraction": 0.000657752027485638,
+          "visibleBoundingBox": [
+            0,
+            0,
+            603,
+            474
+          ],
+          "sha256": "6903fb34e489ecb484b72c3ab09f0b8f1531a301d50f3e828f95e7155ceff332",
+          "belowCleanupAlphaFraction": 0.37956140535018296
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 29304,
+          "removedComponents": 2
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-b-remote-community-cluster-of-houses/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00766129389608951,
+            "p95AbsoluteError": 0.03137254901960784,
+            "ssim": 0.9943955007846079
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0076408690594882015,
+            "p95AbsoluteError": 0.03137254901960784,
+            "ssim": 0.993935515655067
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-b-remote-community-cluster-of-houses/applications-b-remote-community-cluster-of-houses.svg",
+      "rasterPixelDimensions": [
+        603,
+        474
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.010279490645098694,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9864247326590031
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010242797942299936,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9852974034454234
+        },
+        "alphaIntersectionOverUnion": 1.0
+      }
+    }
+  ]
+}

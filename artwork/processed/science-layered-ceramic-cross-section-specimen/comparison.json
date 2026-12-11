@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 249,
+    "height": 201,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1433195468440928,
+    "translucentFraction": 0.8547223720753662,
+    "opaqueFraction": 0.00195808108054107,
+    "visibleBoundingBox": [
+      0,
+      0,
+      249,
+      201
+    ],
+    "sha256": "5aa9e908be00a14b42c840b3fc1d1404981db7fbfab235e6737f1b6ff1886d8c",
+    "belowCleanupAlphaFraction": 0.2862394853044017
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7153,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/science-layered-ceramic-cross-section-specimen/science-layered-ceramic-cross-section-specimen.webp",
+      "bytes": 18776,
+      "transferBytes": 18776,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008148302245498758,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.986099103730683
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008666983480372242,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9855916874230803
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0055540791155764425,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9962756295528684
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005524838401843749,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9964755669469483
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/science-layered-ceramic-cross-section-specimen/science-layered-ceramic-cross-section-specimen.avif",
+      "bytes": 17401,
+      "transferBytes": 17401,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00646075342895988,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9935610344106081
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007020779766547736,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.992834258977995
+        },
+        "alphaIntersectionOverUnion": 0.9998865955999092
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004712724391868778,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.99805921568605
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004647616989862979,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9982624756991865
+          },
+          "alphaIntersectionOverUnion": 0.9999217833398514
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/science-layered-ceramic-cross-section-specimen/science-layered-ceramic-cross-section-specimen.svg",
+      "bytes": 27508,
+      "transferBytes": 10742,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0415397877400409,
+          "p95AbsoluteError": 0.17254901960784313,
+          "ssim": 0.7322823920714311
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04241472115496748,
+          "p95AbsoluteError": 0.17647058823529405,
+          "ssim": 0.7279366403288388
+        },
+        "alphaIntersectionOverUnion": 0.9878725072820972
+      },
+      "pathCount": 48,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03459860638470264,
+            "p95AbsoluteError": 0.14509803921568631,
+            "ssim": 0.8472839460593253
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.035525450584274115,
+            "p95AbsoluteError": 0.14509803921568626,
+            "ssim": 0.8509050951795932
+          },
+          "alphaIntersectionOverUnion": 0.9868776534156696
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 15082,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.010853755476495778,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9695365249281728
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010779553684448063,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.97027102888725
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/science-layered-ceramic-cross-section-specimen/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 15082,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.010853755476495778,
+        "p95AbsoluteError": 0.039215686274509776,
+        "ssim": 0.9695365249281728
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010779553684448063,
+        "p95AbsoluteError": 0.039215686274509776,
+        "ssim": 0.97027102888725
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/science-layered-ceramic-cross-section-specimen/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

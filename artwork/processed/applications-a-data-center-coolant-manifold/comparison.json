@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 276,
+    "height": 189,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1736638294609309,
+    "translucentFraction": 0.8261061268307646,
+    "opaqueFraction": 0.00023004370830457787,
+    "visibleBoundingBox": [
+      0,
+      0,
+      276,
+      189
+    ],
+    "sha256": "041b8a22e41bbd609a5fb64edd10270a14521f2761d0eb50ef82206598b24284",
+    "belowCleanupAlphaFraction": 0.42680776014109345
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 13205,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-data-center-coolant-manifold/applications-a-data-center-coolant-manifold.webp",
+      "bytes": 26548,
+      "transferBytes": 26548,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0086432032107887,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9957250474791883
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00864748833868849,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9919514263436605
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004490640269052605,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.999598673756188
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004483448611375509,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9995106665915531
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-data-center-coolant-manifold/applications-a-data-center-coolant-manifold.avif",
+      "bytes": 21700,
+      "transferBytes": 21700,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007718592894305691,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9969701919390462
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007765879656568299,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9933252340156538
+        },
+        "alphaIntersectionOverUnion": 0.9991527608943898
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004224971973686993,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9997233101518215
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004093153118852719,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9997274921426794
+          },
+          "alphaIntersectionOverUnion": 0.9993757023348733
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-data-center-coolant-manifold/applications-a-data-center-coolant-manifold.svg",
+      "bytes": 39633,
+      "transferBytes": 15207,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.07225600206087086,
+          "p95AbsoluteError": 0.27843137254901956,
+          "ssim": 0.7584533141836874
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05637804952004062,
+          "p95AbsoluteError": 0.20000000000000007,
+          "ssim": 0.7857631876549177
+        },
+        "alphaIntersectionOverUnion": 0.9074581939799331
+      },
+      "pathCount": 168,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.061483004420754286,
+            "p95AbsoluteError": 0.23137254901960788,
+            "ssim": 0.8517863095610412
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04810719800325739,
+            "p95AbsoluteError": 0.1647058823529412,
+            "ssim": 0.8730088051158299
+          },
+          "alphaIntersectionOverUnion": 0.9052572074618428
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 23390,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008148659356388826,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.995201558156721
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008141692891148229,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.994373797611586
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-data-center-coolant-manifold/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 23390,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008148659356388826,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.995201558156721
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008141692891148229,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.994373797611586
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-data-center-coolant-manifold/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

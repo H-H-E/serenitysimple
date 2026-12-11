@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 258,
+    "height": 164,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.008200983172622424,
+    "translucentFraction": 0.991633579126489,
+    "opaqueFraction": 0.00016543770088863678,
+    "visibleBoundingBox": [
+      0,
+      0,
+      258,
+      164
+    ],
+    "sha256": "79e331d27ba052d6d420beda9465728a6903bf3713dc5def5e8af29a2392f65f",
+    "belowCleanupAlphaFraction": 0.23986103233125355
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9802,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-a-industrial-access-gate/infrastructure-a-industrial-access-gate.webp",
+      "bytes": 30026,
+      "transferBytes": 30026,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006154406049304449,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9950740606897667
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005597386115220021,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9915418749559348
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00318770783167068,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9988780843349985
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003182387340901273,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9982700230912506
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-a-industrial-access-gate/infrastructure-a-industrial-access-gate.avif",
+      "bytes": 22470,
+      "transferBytes": 22470,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005817877034219497,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9956364165227845
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004902485983364165,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9939718196750922
+        },
+        "alphaIntersectionOverUnion": 0.9962415759460861
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003474647402820778,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9984152391636957
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0031145969498910676,
+            "p95AbsoluteError": 0.011764705882352941,
+            "ssim": 0.9986660342991787
+          },
+          "alphaIntersectionOverUnion": 0.9984538074990337
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-a-industrial-access-gate/infrastructure-a-industrial-access-gate.svg",
+      "bytes": 33964,
+      "transferBytes": 13059,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.1809049056062836,
+          "p95AbsoluteError": 0.44313725490196076,
+          "ssim": 0.6035205950678156
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.08372899358268547,
+          "p95AbsoluteError": 0.21960784313725487,
+          "ssim": 0.724355486840521
+        },
+        "alphaIntersectionOverUnion": 0.47890433106364455
+      },
+      "pathCount": 93,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.1727829377364981,
+            "p95AbsoluteError": 0.42352941176470593,
+            "ssim": 0.6228137951813432
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0789925925925926,
+            "p95AbsoluteError": 0.19215686274509802,
+            "ssim": 0.7587637970248559
+          },
+          "alphaIntersectionOverUnion": 0.4769770231613915
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 16494,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007594359528588339,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9894092536440574
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00758082445576656,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9837803311803056
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-a-industrial-access-gate/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 16494,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007594359528588339,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9894092536440574
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.00758082445576656,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9837803311803056
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-a-industrial-access-gate/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

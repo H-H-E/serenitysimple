@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 313,
+    "height": 118,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1308821140412628,
+    "translucentFraction": 0.8653002653381708,
+    "opaqueFraction": 0.003817620620566416,
+    "visibleBoundingBox": [
+      0,
+      0,
+      313,
+      118
+    ],
+    "sha256": "4432ebd3a08391f00f5cccf44c0aa5656f1cf97cd8c32c3dfd2fbdebec76e9d6"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 9863,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      309,
+      114
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-limestone-ridge/landscape-limestone-ridge.webp",
+      "bytes": 12910,
+      "transferBytes": 12910,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.022394786826802255,
+          "p95AbsoluteError": 0.07450980392156858,
+          "ssim": 0.930473840300129
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.02290963638311758,
+          "p95AbsoluteError": 0.07450980392156858,
+          "ssim": 0.9279929367276606
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-limestone-ridge/landscape-limestone-ridge.avif",
+      "bytes": 5715,
+      "transferBytes": 5715,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.021851416771378196,
+          "p95AbsoluteError": 0.07058823529411762,
+          "ssim": 0.9325714376109817
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.022444230151076824,
+          "p95AbsoluteError": 0.07058823529411767,
+          "ssim": 0.9300429822534207
+        },
+        "alphaIntersectionOverUnion": 0.999861980125138
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-limestone-ridge/landscape-limestone-ridge.svg",
+      "bytes": 17263,
+      "transferBytes": 6983,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.035477396920019874,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.8096154988523377
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04196335583413693,
+          "p95AbsoluteError": 0.1803921568627451,
+          "ssim": 0.7745141715434141
+        },
+        "alphaIntersectionOverUnion": 0.9771603273086953
+      },
+      "pathCount": 35,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 270,
+    "height": 209,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.24242424242424243,
+    "translucentFraction": 0.7572567783094099,
+    "opaqueFraction": 0.0003189792663476874,
+    "visibleBoundingBox": [
+      0,
+      0,
+      270,
+      209
+    ],
+    "sha256": "573b8794e22fc77f6b8d0bb1c39e79972f11581dc66005336dc9b478824d44bd",
+    "belowCleanupAlphaFraction": 0.3957469431153642
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 8652,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/science-electrode-mesh-square/science-electrode-mesh-square.webp",
+      "bytes": 22742,
+      "transferBytes": 22742,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008926763333368079,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.997364022720489
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009213033905156367,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9964874559377235
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0061940500338066255,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9996600441797799
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0061719630380887985,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9996512460398674
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/science-electrode-mesh-square/science-electrode-mesh-square.avif",
+      "bytes": 22828,
+      "transferBytes": 22828,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006858424863240824,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9987899640505594
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007164825644357808,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9979399459216802
+        },
+        "alphaIntersectionOverUnion": 0.9998511328787923
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004913530163023064,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9998571827778735
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0048557583953121475,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9998635127994433
+          },
+          "alphaIntersectionOverUnion": 0.9999034096397179
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/science-electrode-mesh-square/science-electrode-mesh-square.svg",
+      "bytes": 64880,
+      "transferBytes": 23928,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.052496342857539964,
+          "p95AbsoluteError": 0.19607843137254904,
+          "ssim": 0.8409972495258982
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04963159863744659,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.8504737852566473
+        },
+        "alphaIntersectionOverUnion": 0.9859084637289728
+      },
+      "pathCount": 144,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04131109608594396,
+            "p95AbsoluteError": 0.15294117647058822,
+            "ssim": 0.9310387079802761
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03783029073698445,
+            "p95AbsoluteError": 0.14117647058823524,
+            "ssim": 0.9352912031401063
+          },
+          "alphaIntersectionOverUnion": 0.9865637507146942
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12394,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.015502551127978072,
+          "p95AbsoluteError": 0.05882352941176466,
+          "ssim": 0.9938116103580203
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.015423993253215265,
+          "p95AbsoluteError": 0.05882352941176466,
+          "ssim": 0.9936675150956711
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/science-electrode-mesh-square/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12394,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.015502551127978072,
+        "p95AbsoluteError": 0.05882352941176466,
+        "ssim": 0.9938116103580203
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.015423993253215265,
+        "p95AbsoluteError": 0.05882352941176466,
+        "ssim": 0.9936675150956711
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/science-electrode-mesh-square/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

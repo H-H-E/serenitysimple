@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "environment-mature-deciduous-tree",
+      "name": "Mature deciduous tree",
+      "category": "environmental-comparison",
+      "intendedScenes": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel fuel drum; Natural gas meter body; Empty transparent-window fuel gauge housing; Compact water vessel.\nRow2: Carbon-emissions sampling probe; Acoustic measurement microphone; Sound-level meter without labels; Exhaust treatment housing.\nRow3: Industrial ventilation silencer; Fuel volume measuring tank; Single vehicle side silhouette; Group of five vehicle silhouettes.\nRow4: Small broadleaf sapling; Mature deciduous tree; Riverbank restoration segment; Industrial spill containment tray.\nRow5: Weather instrument tripod; Low-emission exhaust vent concept; Fuel-cylinder storage rack; Waste-heat recovery radiator.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-environment.png",
+      "sourceSheetBox": [
+        292,
+        862,
+        259,
+        235
+      ],
+      "sourceSheetSha256": "a937aa8cc162f063e27c065edc0ba6807c1310dbd6ded2bc6f0833481803a380",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/environment-mature-deciduous-tree-477b20a52dba.png",
+      "sourceSha256": "477b20a52dba49acf1db44096f59461fcb53227fecaa798dee1a5f026c791c97",
+      "viewBox": [
+        0,
+        0,
+        259,
+        235
+      ],
+      "anchors": {
+        "center": [
+          129.5,
+          117.5
+        ],
+        "ground": [
+          129.5,
+          231
+        ]
+      },
+      "palette": [
+        "#304d57",
+        "#d1d1c9",
+        "#566f75",
+        "#8e9493",
+        "#829494",
+        "#8a9494",
+        "#8a9493"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        255,
+        231
+      ],
+      "file": "assets/universe/svg/environment-mature-deciduous-tree.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 24886,
+      "compressedTransferBytes": 24886,
+      "svgPathCount": 0,
+      "sha256": "c3063ed8599b7d42e216c1957b4e322d134d82326a2a5880f8ce1ed06cdd2203",
+      "processing": {
+        "validation": {
+          "width": 259,
+          "height": 235,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2639447958596895,
+          "translucentFraction": 0.7359566253183274,
+          "opaqueFraction": 9.85788219830773e-05,
+          "visibleBoundingBox": [
+            0,
+            0,
+            259,
+            235
+          ],
+          "sha256": "477b20a52dba49acf1db44096f59461fcb53227fecaa798dee1a5f026c791c97",
+          "belowCleanupAlphaFraction": 0.4918590322845642
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 13872,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/environment-mature-deciduous-tree/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004736383442265795,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9994170208785444
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004734268870947072,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991890839385426
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/environment-mature-deciduous-tree/environment-mature-deciduous-tree.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008930425150700494,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9914996490426878
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00891206242895855,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9898617814576494
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        259,
+        235
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

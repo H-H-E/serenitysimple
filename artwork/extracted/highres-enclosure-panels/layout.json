@@ -1,0 +1,35 @@
+{
+  "sheetSize": [
+    1254,
+    1254
+  ],
+  "gridX": [
+    0,
+    1254
+  ],
+  "gridY": [
+    0,
+    552,
+    1254
+  ],
+  "assets": [
+    {
+      "id": "machinery-a-lifted-enclosure-roof-panel",
+      "box": [
+        67,
+        1,
+        1117,
+        465
+      ]
+    },
+    {
+      "id": "machinery-a-ventilated-enclosure-side-panel",
+      "box": [
+        327,
+        560,
+        599,
+        692
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-b-u-shaped-glacial-valley",
+      "name": "U-shaped glacial valley",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Snow-lined triangular summit; Layered shale bluff; Wide asymmetric mountain ridge; U-shaped glacial valley.\nRow2: Eroded river canyon; Coastal promontory; Birch tree cluster; Low alpine shrub group.\nRow3: Ridge of spruce silhouettes; Sparse larch stand; Meandering stream segment; Braided river delta.\nRow4: Gravel service road junction; Road bridge approach; Isolated flat-topped mesa; Rough sloped scree field.\nRow5: Parallel geological contour island; Broken basalt escarpment; Winding upland footpath; Long foreground stone bank.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-b.png",
+      "sourceSheetBox": [
+        843,
+        121,
+        269,
+        125
+      ],
+      "sourceSheetSha256": "88a687e7809e59725071765cc74503fb62a76a9840522dcf5a4b9670709f2029",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-b-u-shaped-glacial-valley-035f0e3209a8.png",
+      "sourceSha256": "035f0e3209a8efd51d0e3c354db06696cdb825f32396e5f301dcb64d9b920b2a",
+      "viewBox": [
+        0,
+        0,
+        269,
+        125
+      ],
+      "anchors": {
+        "center": [
+          134.5,
+          62.5
+        ],
+        "ground": [
+          134.5,
+          121
+        ]
+      },
+      "palette": [
+        "#6b868e",
+        "#516f77",
+        "#dbdcd5",
+        "#b3bab8",
+        "#38575f",
+        "#637176",
+        "#636c76"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        265,
+        121
+      ],
+      "file": "assets/universe/svg/landscape-b-u-shaped-glacial-valley.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 6528,
+      "compressedTransferBytes": 6528,
+      "svgPathCount": 0,
+      "sha256": "544343a5ac829fe06ea073daa029f0364f34dceb3802b728c94635c6372a8b9b",
+      "processing": {
+        "validation": {
+          "width": 269,
+          "height": 125,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.15274349442379181,
+          "translucentFraction": 0.8416654275092936,
+          "opaqueFraction": 0.0055910780669144984,
+          "visibleBoundingBox": [
+            0,
+            0,
+            269,
+            125
+          ],
+          "sha256": "035f0e3209a8efd51d0e3c354db06696cdb825f32396e5f301dcb64d9b920b2a",
+          "belowCleanupAlphaFraction": 0.291092936802974
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4652,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-b-u-shaped-glacial-valley/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004847805788982259,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9983141844040019
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004855026455026455,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9981654293496606
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/landscape-b-u-shaped-glacial-valley/landscape-b-u-shaped-glacial-valley.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.0125494412818891,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.9755155151441932
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01256490266357439,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9752758274940462
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        93
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

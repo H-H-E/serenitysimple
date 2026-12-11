@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 261,
+    "height": 164,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.17005420054200543,
+    "translucentFraction": 0.8286608728156247,
+    "opaqueFraction": 0.001284926642369872,
+    "visibleBoundingBox": [
+      0,
+      0,
+      261,
+      164
+    ],
+    "sha256": "06e644eb0e56fabec05f803962290addf6c1e6fdcbbfd09d8eb87305275d168b",
+    "belowCleanupAlphaFraction": 0.33335669563592185
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6990,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-winding-upland-footpath/landscape-b-winding-upland-footpath.webp",
+      "bytes": 19096,
+      "transferBytes": 19096,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009269001186743892,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9917166636792185
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009202487337021219,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9914816612865351
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005999258332174477,
+            "p95AbsoluteError": 0.023529411764705854,
+            "ssim": 0.9985947143120895
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0059771937143651786,
+            "p95AbsoluteError": 0.023529411764705854,
+            "ssim": 0.9986376426469504
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-winding-upland-footpath/landscape-b-winding-upland-footpath.avif",
+      "bytes": 16863,
+      "transferBytes": 16863,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007269493474740922,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9958341877774373
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007240420387075179,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9954881984182008
+        },
+        "alphaIntersectionOverUnion": 0.9998926116838488
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004649052055810504,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992711289381695
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004576183191952904,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9993843620861731
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-winding-upland-footpath/landscape-b-winding-upland-footpath.svg",
+      "bytes": 33980,
+      "transferBytes": 13143,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04726474772072489,
+          "p95AbsoluteError": 0.17647058823529405,
+          "ssim": 0.697445162208447
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04702901750676285,
+          "p95AbsoluteError": 0.1725490196078432,
+          "ssim": 0.6863850992863797
+        },
+        "alphaIntersectionOverUnion": 0.9793514460999123
+      },
+      "pathCount": 61,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03926324572382144,
+            "p95AbsoluteError": 0.1411764705882353,
+            "ssim": 0.8080883666195555
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.039116210077411576,
+            "p95AbsoluteError": 0.13725490196078438,
+            "ssim": 0.8089777059600968
+          },
+          "alphaIntersectionOverUnion": 0.9775484145562886
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10780,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.014241830065359479,
+          "p95AbsoluteError": 0.05098039215686273,
+          "ssim": 0.9765484884984152
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014190061209669053,
+          "p95AbsoluteError": 0.05098039215686273,
+          "ssim": 0.9768492391925384
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-winding-upland-footpath/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10780,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.014241830065359479,
+        "p95AbsoluteError": 0.05098039215686273,
+        "ssim": 0.9765484884984152
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.014190061209669053,
+        "p95AbsoluteError": 0.05098039215686273,
+        "ssim": 0.9768492391925384
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-winding-upland-footpath/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

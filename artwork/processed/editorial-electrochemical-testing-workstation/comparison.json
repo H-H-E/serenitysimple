@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 265,
+    "height": 215,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.20826678367705134,
+    "translucentFraction": 0.7907327775340062,
+    "opaqueFraction": 0.0010004387889425187,
+    "visibleBoundingBox": [
+      0,
+      0,
+      265,
+      215
+    ],
+    "sha256": "cd83abfb988fc42b2f43b1547d508cd137ff390d935dd52e29f6337c0eb9760f",
+    "belowCleanupAlphaFraction": 0.4557261956998684
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 14099,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/editorial-electrochemical-testing-workstation/editorial-electrochemical-testing-workstation.webp",
+      "bytes": 17266,
+      "transferBytes": 17266,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007000433053139347,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9947679158262877
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006916415008302575,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9933940267841163
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004268295296260581,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9990822058937134
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004255437694203364,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9990811779691897
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/editorial-electrochemical-testing-workstation/editorial-electrochemical-testing-workstation.avif",
+      "bytes": 15006,
+      "transferBytes": 15006,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006137240562452857,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9967299041521601
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006057902933002951,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9953507364966496
+        },
+        "alphaIntersectionOverUnion": 0.9996972551130248
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0039057109182470805,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994230302409993
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003830922532947606,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994563315560723
+          },
+          "alphaIntersectionOverUnion": 0.9995799642969653
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/editorial-electrochemical-testing-workstation/editorial-electrochemical-testing-workstation.svg",
+      "bytes": 31592,
+      "transferBytes": 12587,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.056187193672261944,
+          "p95AbsoluteError": 0.2196078431372549,
+          "ssim": 0.810601603355643
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04626175337767109,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.8433120945357611
+        },
+        "alphaIntersectionOverUnion": 0.9596099828883221
+      },
+      "pathCount": 76,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.045549269616772026,
+            "p95AbsoluteError": 0.1843137254901961,
+            "ssim": 0.8828128627124966
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03790935390549662,
+            "p95AbsoluteError": 0.1568627450980392,
+            "ssim": 0.9019783198256794
+          },
+          "alphaIntersectionOverUnion": 0.9551520016052975
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 14690,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007254552076790933,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9928817983819845
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00721525035346887,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9927063907265388
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/editorial-electrochemical-testing-workstation/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 14690,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007254552076790933,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9928817983819845
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.00721525035346887,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9927063907265388
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/editorial-electrochemical-testing-workstation/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

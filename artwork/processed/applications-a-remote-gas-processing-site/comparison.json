@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 607,
+    "height": 495,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.4204616178257035,
+    "translucentFraction": 0.5780839698467376,
+    "opaqueFraction": 0.0014544123275589502,
+    "visibleBoundingBox": [
+      0,
+      0,
+      606,
+      495
+    ],
+    "sha256": "c0fee2f1b889b80fce3e4700a183d2830da2cfe011c9ede57cbd742644b6cc04",
+    "belowCleanupAlphaFraction": 0.5023114173031801
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 24593,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-remote-gas-processing-site/applications-a-remote-gas-processing-site.webp",
+      "bytes": 76254,
+      "transferBytes": 76254,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006702069308911057,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9971833170706752
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006411404371154994,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9965709294241324
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005787000280684872,
+            "p95AbsoluteError": 0.027450980392156876,
+            "ssim": 0.9980103706292923
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005792698629099448,
+            "p95AbsoluteError": 0.027450980392156876,
+            "ssim": 0.997830205746445
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-remote-gas-processing-site/applications-a-remote-gas-processing-site.avif",
+      "bytes": 62632,
+      "transferBytes": 62632,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0060517396292826715,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9981968069222563
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005734388386454156,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9976972336538455
+        },
+        "alphaIntersectionOverUnion": 0.9997119242772385
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005293306779653465,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9987353500639513
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005233828318875835,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.99874665130904
+          },
+          "alphaIntersectionOverUnion": 0.9997046164233269
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-remote-gas-processing-site/applications-a-remote-gas-processing-site.svg",
+      "bytes": 116048,
+      "transferBytes": 43815,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.058150185295580525,
+          "p95AbsoluteError": 0.2274509803921569,
+          "ssim": 0.822792079139009
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05275342173878853,
+          "p95AbsoluteError": 0.207843137254902,
+          "ssim": 0.8284861991820585
+        },
+        "alphaIntersectionOverUnion": 0.9748657343312132
+      },
+      "pathCount": 316,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05665255222743494,
+            "p95AbsoluteError": 0.2196078431372549,
+            "ssim": 0.8322154526317106
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05167145167542137,
+            "p95AbsoluteError": 0.20392156862745098,
+            "ssim": 0.8332670506897902
+          },
+          "alphaIntersectionOverUnion": 0.9747821376903509
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 64510,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007556426971744994,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9956686658151362
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007561273490142567,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9952403557714645
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-remote-gas-processing-site/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 64510,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007556426971744994,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9956686658151362
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.007561273490142567,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9952403557714645
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-remote-gas-processing-site/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

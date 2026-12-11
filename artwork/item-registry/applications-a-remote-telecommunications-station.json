@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-a-remote-telecommunications-station",
+      "name": "Remote telecommunications station",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote gas processing site; Small pipeline compressor facility; Single gas gathering wellpad; Modular data-center exterior.\nRow2: Open data-center structural section; Server rack front view; Server rack rear view; Rack power distribution unit.\nRow3: Data-center coolant manifold; Computer-room cooling unit; Fiber-optic network distribution cabinet; Battery backup cabinet.\nRow4: Raised server-room floor bay; Data-center overhead cable basket; Remote telecommunications station; Small edge compute shelter.\nRow5: Airport ground-support charging unit; Electric airport service cart; Remote runway communications mast; Portable emergency communications shelter.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-a.png",
+      "sourceSheetBox": [
+        580,
+        853,
+        241,
+        238
+      ],
+      "sourceSheetSha256": "1b52d1987035e47300e0fdc1aa476de9781beabfb7133a22818f90d149e6e174",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-a-remote-telecommunications-station-01f882fe46d6.png",
+      "sourceSha256": "01f882fe46d6f8e3013c34c41c122d7a425f092b7e9e008512bdc2e6f6161b84",
+      "viewBox": [
+        0,
+        0,
+        241,
+        238
+      ],
+      "anchors": {
+        "center": [
+          120.5,
+          119.0
+        ],
+        "ground": [
+          120.5,
+          234
+        ]
+      },
+      "palette": [
+        "#e6e5de",
+        "#4a5d63",
+        "#647578",
+        "#2f434a",
+        "#adb4b1",
+        "#41555b",
+        "#4e555b"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        237,
+        234
+      ],
+      "file": "assets/universe/svg/applications-a-remote-telecommunications-station.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 14310,
+      "compressedTransferBytes": 14310,
+      "svgPathCount": 0,
+      "sha256": "a486380fbf952ba8e6f0f777e9c7f0dd9cafef77b179c33d67eaf126d6a1ea1d",
+      "processing": {
+        "validation": {
+          "width": 241,
+          "height": 238,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.41132884689145366,
+          "translucentFraction": 0.5884619407929147,
+          "opaqueFraction": 0.00020921231563164684,
+          "visibleBoundingBox": [
+            0,
+            0,
+            241,
+            238
+          ],
+          "sha256": "01f882fe46d6f8e3013c34c41c122d7a425f092b7e9e008512bdc2e6f6161b84",
+          "belowCleanupAlphaFraction": 0.6200878691725653
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 11976,
+          "removedComponents": 2
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-a-remote-telecommunications-station/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002189483601248307,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9995359502796202
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002190366837425661,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9991315158564822
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-a-remote-telecommunications-station/applications-a-remote-telecommunications-station.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.005509209744503862,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.995492833618308
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00551056314781805,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9916206810883655
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        198
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

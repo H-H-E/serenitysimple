@@ -1,0 +1,148 @@
+{
+  "input": {
+    "width": 320,
+    "height": 157,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2601512738853503,
+    "translucentFraction": 0.7397492038216561,
+    "opaqueFraction": 9.952229299363058e-05,
+    "visibleBoundingBox": [
+      0,
+      0,
+      320,
+      157
+    ],
+    "sha256": "d7d798dc78d2a0a3b9f7253b998501da1c55875ef331b230aeecb0e4df3007e4",
+    "belowCleanupAlphaFraction": 0.5618431528662421
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 15159,
+    "removedComponents": 1,
+    "sourceCropBox": [
+      4,
+      4,
+      316,
+      153
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-forested-terrain/landscape-forested-terrain.webp",
+      "bytes": 17314,
+      "transferBytes": 17314,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0065888674060801955,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9913445442414107
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004977066258155876,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9887037855547461
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-forested-terrain/landscape-forested-terrain.avif",
+      "bytes": 15563,
+      "transferBytes": 15563,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00548868890755981,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9953029169442026
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0037527429947485217,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9951897126314392
+        },
+        "alphaIntersectionOverUnion": 0.9994093034703421
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-forested-terrain/landscape-forested-terrain.svg",
+      "bytes": 9583,
+      "transferBytes": 4053,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.07635808467825839,
+          "p95AbsoluteError": 0.34901960784313724,
+          "ssim": 0.6959384105030386
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04614872852140914,
+          "p95AbsoluteError": 0.2666666666666667,
+          "ssim": 0.7952867417205962
+        },
+        "alphaIntersectionOverUnion": 0.92280430732882
+      },
+      "pathCount": 8,
+      "tracer": "vtracer",
+      "qualityEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "Original-detail WebP for older Safari compatibility; AVIF retained as measured alternate.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8044,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008567946623093682,
+          "p95AbsoluteError": 0.0392156862745098,
+          "ssim": 0.982371080699404
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008579861111111111,
+          "p95AbsoluteError": 0.0392156862745098,
+          "ssim": 0.9695464063454072
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-forested-terrain/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8044,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008567946623093682,
+        "p95AbsoluteError": 0.0392156862745098,
+        "ssim": 0.982371080699404
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008579861111111111,
+        "p95AbsoluteError": 0.0392156862745098,
+        "ssim": 0.9695464063454072
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-forested-terrain/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

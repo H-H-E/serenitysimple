@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 233,
+    "height": 212,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.09571625232812374,
+    "translucentFraction": 0.903858612033363,
+    "opaqueFraction": 0.00042513563851323994,
+    "visibleBoundingBox": [
+      0,
+      0,
+      233,
+      212
+    ],
+    "sha256": "18594c7cd4ca4f7285541677fb5f19c687ecf98bd967a969ea010b03278e7889",
+    "belowCleanupAlphaFraction": 0.33865090290711797
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 12001,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/environment-fuel-volume-measuring-tank/environment-fuel-volume-measuring-tank.webp",
+      "bytes": 19540,
+      "transferBytes": 19540,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008043121694381856,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9956504486124408
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008053654155267525,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9937000638754174
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0049977572728437765,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9981476763751637
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004998590285787517,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9980917809010671
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/environment-fuel-volume-measuring-tank/environment-fuel-volume-measuring-tank.avif",
+      "bytes": 16871,
+      "transferBytes": 16871,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007039838636347996,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9971171457291996
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007071832971048434,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9952037316447203
+        },
+        "alphaIntersectionOverUnion": 0.9997461204023992
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004523965141612199,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9987677048472487
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004452261950531845,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9987523609423867
+          },
+          "alphaIntersectionOverUnion": 0.9999231891850372
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/environment-fuel-volume-measuring-tank/environment-fuel-volume-measuring-tank.svg",
+      "bytes": 39419,
+      "transferBytes": 15375,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.050337197529158766,
+          "p95AbsoluteError": 0.22352941176470587,
+          "ssim": 0.801500605231154
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04534295862648242,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.7968346651117526
+        },
+        "alphaIntersectionOverUnion": 0.9647876542453842
+      },
+      "pathCount": 123,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04034576444957068,
+            "p95AbsoluteError": 0.18039215686274512,
+            "ssim": 0.8575234323014794
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03707657311290529,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.8522661480659921
+          },
+          "alphaIntersectionOverUnion": 0.9670207234643096
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 16714,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008490089695283733,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9928912091791318
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008494032752248467,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9925558055681274
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/environment-fuel-volume-measuring-tank/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 16714,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008490089695283733,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9928912091791318
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008494032752248467,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9925558055681274
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/environment-fuel-volume-measuring-tank/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

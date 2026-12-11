@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-b-mine-conveyor-transfer-tower",
+      "name": "Mine conveyor transfer tower",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote community cluster of houses; Small community utility building; Village distribution pole; Microgrid energy control kiosk.\nRow2: Rental generator trailer; Towable industrial lighting mast; Portable site power distribution board; Construction-site office container.\nRow3: Open-pit mine terrace; Mine conveyor transfer tower; Mining haul truck; Crushing plant hopper.\nRow4: Mine ventilation headframe; Exploration camp cabins; Industrial water pump station; Remote weather monitoring station.\nRow5: Rural cold-storage building; Railside signal hut; Small river-crossing utility bridge; Coastal research field station.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-b.png",
+      "sourceSheetBox": [
+        294,
+        611,
+        255,
+        195
+      ],
+      "sourceSheetSha256": "59186e79ee19c3ed31a10aa930347800543378857794ab73a66283bb2067348c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-b-mine-conveyor-transfer-tower-3e57429f6185.png",
+      "sourceSha256": "3e57429f618593bddb09f99e2e7ab0dddb918dbf1b5b0fdc0b4e24ba16a9c646",
+      "viewBox": [
+        0,
+        0,
+        255,
+        195
+      ],
+      "anchors": {
+        "center": [
+          127.5,
+          97.5
+        ],
+        "ground": [
+          127.5,
+          191
+        ]
+      },
+      "palette": [
+        "#a0a6a3",
+        "#394d54",
+        "#5e666d",
+        "#51666c",
+        "#786658",
+        "#5e6666",
+        "#5e6669"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        251,
+        191
+      ],
+      "file": "assets/universe/svg/applications-b-mine-conveyor-transfer-tower.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 20414,
+      "compressedTransferBytes": 20414,
+      "svgPathCount": 0,
+      "sha256": "3917b443efe6451198e2484d3d31967abb37a57e820981f5c10b102cb7ac5e5b",
+      "processing": {
+        "validation": {
+          "width": 255,
+          "height": 195,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2064957264957265,
+          "translucentFraction": 0.792780291603821,
+          "opaqueFraction": 0.0007239819004524887,
+          "visibleBoundingBox": [
+            0,
+            0,
+            255,
+            195
+          ],
+          "sha256": "3e57429f618593bddb09f99e2e7ab0dddb918dbf1b5b0fdc0b4e24ba16a9c646",
+          "belowCleanupAlphaFraction": 0.4960281548516843
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 14398,
+          "removedComponents": 1
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-b-mine-conveyor-transfer-tower/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004184294780714217,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9993059230357639
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004185658804584635,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9991190474436705
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-b-mine-conveyor-transfer-tower/applications-b-mine-conveyor-transfer-tower.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.007681910639234746,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9939728372457958
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007664218561565735,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9926042374813144
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        255,
+        195
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

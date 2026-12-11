@@ -1,0 +1,77 @@
+{
+  "p": 0.58875,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 225,
+      "y0": 18,
+      "x1": 292,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 312,
+      "y0": 18,
+      "x1": 367,
+      "y1": 62
+    },
+    {
+      "label": "h2: Resilience at the edge.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 43.466,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 100,
+      "x1": 366,
+      "y1": 191
+    },
+    {
+      "label": "p: Data centres and cloud infrastructure need reliable power. Suitable mo",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 207,
+      "x1": 366,
+      "y1": 297
+    },
+    {
+      "label": "p: Site fuel, power quality, load response, redundancy and system integra",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 310,
+      "x1": 366,
+      "y1": 367
+    },
+    {
+      "label": "p: Potential application. No hyperscale supply contract, gigawatt capabil",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 383,
+      "x1": 366,
+      "y1": 412
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 9,
+  "loadedSVGs": 2,
+  "domElements": 830,
+  "contrastAudits": []
+}

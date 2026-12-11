@@ -1,0 +1,249 @@
+{
+  "p": 0.08875,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 852,
+      "y0": 23,
+      "x1": 920,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 950,
+      "y0": 23,
+      "x1": 992,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1022,
+      "y0": 23,
+      "x1": 1055,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1085,
+      "y0": 23,
+      "x1": 1118,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1148,
+      "y0": 23,
+      "x1": 1196,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1226,
+      "y0": 23,
+      "x1": 1305,
+      "y1": 67
+    },
+    {
+      "label": "h2: The energy is already there.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 47,
+      "fontWeight": 450,
+      "x0": 89,
+      "y0": 110,
+      "x1": 553,
+      "y1": 207
+    },
+    {
+      "label": "p: At a remote site, fuel can be nearby while reliable electricity is a l",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 225,
+      "x1": 553,
+      "y1": 270
+    },
+    {
+      "label": "p: Natural gas, hydrogen and biogas are part of the fuel-flexibility obje",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 288,
+      "x1": 553,
+      "y1": 345
+    },
+    {
+      "label": "span: Fuel supply",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 363,
+      "x1": 177,
+      "y1": 376
+    },
+    {
+      "label": "span: Local electricity",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 197,
+      "y0": 363,
+      "x1": 308,
+      "y1": 376
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1366,
+  "viewport": [
+    1366,
+    768
+  ],
+  "activeScene": 1,
+  "loadedSVGs": 2,
+  "domElements": 891,
+  "contrastAudits": [
+    {
+      "label": "a: Technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Impact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Team",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: News",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Contact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h2: The energy is already there.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: At a remote site, fuel can be nearby while reliable electricity is a l",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: Natural gas, hydrogen and biogas are part of the fuel-flexibility obje",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: Fuel supply",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.045,
+      "reasons": []
+    },
+    {
+      "label": "span: Local electricity",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.109,
+      "reasons": []
+    }
+  ]
+}

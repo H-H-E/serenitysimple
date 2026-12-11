@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 319,
+    "height": 160,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.08160266457680251,
+    "translucentFraction": 0.9176528213166144,
+    "opaqueFraction": 0.0007445141065830721,
+    "visibleBoundingBox": [
+      0,
+      0,
+      319,
+      160
+    ],
+    "sha256": "2e4c0c633a049bea92520b91ea9c80174a0cf43697d38869c9352cda2e3574a4"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 13799,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      315,
+      156
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-terraced-escarpment/landscape-terraced-escarpment.webp",
+      "bytes": 17514,
+      "transferBytes": 17514,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.02345837246163767,
+          "p95AbsoluteError": 0.08235294117647057,
+          "ssim": 0.9135217587892817
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.024050938139118683,
+          "p95AbsoluteError": 0.08235294117647057,
+          "ssim": 0.9125194524049006
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-terraced-escarpment/landscape-terraced-escarpment.avif",
+      "bytes": 7258,
+      "transferBytes": 7258,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.023027518673741285,
+          "p95AbsoluteError": 0.07843137254901966,
+          "ssim": 0.9151211356838718
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.023662918092153654,
+          "p95AbsoluteError": 0.0784313725490196,
+          "ssim": 0.9140471416817268
+        },
+        "alphaIntersectionOverUnion": 0.9998767524264366
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-terraced-escarpment/landscape-terraced-escarpment.svg",
+      "bytes": 24924,
+      "transferBytes": 9847,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.037452810988444565,
+          "p95AbsoluteError": 0.15294117647058825,
+          "ssim": 0.7697566212487235
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04449081770689886,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7316665174294027
+        },
+        "alphaIntersectionOverUnion": 0.9816103079063577
+      },
+      "pathCount": 46,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

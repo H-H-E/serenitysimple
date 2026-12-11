@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    273,
+    549,
+    834,
+    1122
+  ],
+  "gridY": [
+    0,
+    308,
+    593,
+    849,
+    1123,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "editorial-closed-engineering-field-notebook",
+      "box": [
+        31,
+        72,
+        227,
+        231
+      ]
+    },
+    {
+      "id": "editorial-unrolled-technical-drawing-without-text",
+      "box": [
+        274,
+        96,
+        272,
+        185
+      ]
+    },
+    {
+      "id": "editorial-vernier-caliper-instrument",
+      "box": [
+        568,
+        89,
+        259,
+        167
+      ]
+    },
+    {
+      "id": "editorial-precision-micrometer",
+      "box": [
+        850,
+        111,
+        256,
+        158
+      ]
+    },
+    {
+      "id": "editorial-small-laboratory-microscope",
+      "box": [
+        66,
+        331,
+        180,
+        262
+      ]
+    },
+    {
+      "id": "editorial-analytical-balance",
+      "box": [
+        306,
+        341,
+        211,
+        250
+      ]
+    },
+    {
+      "id": "editorial-programmable-laboratory-furnace",
+      "box": [
+        574,
+        351,
+        243,
+        232
+      ]
+    },
+    {
+      "id": "editorial-electrochemical-testing-workstation",
+      "box": [
+        842,
+        347,
+        265,
+        215
+      ]
+    },
+    {
+      "id": "editorial-ceramic-research-sample-display",
+      "box": [
+        13,
+        593,
+        260,
+        228
+      ]
+    },
+    {
+      "id": "editorial-architectural-laboratory-workbench",
+      "box": [
+        293,
+        643,
+        250,
+        201
+      ]
+    },
+    {
+      "id": "editorial-aviation-terminal-silhouette",
+      "box": [
+        567,
+        661,
+        264,
+        152
+      ]
+    },
+    {
+      "id": "editorial-airport-service-vehicle-silhouette",
+      "box": [
+        847,
+        674,
+        261,
+        150
+      ]
+    },
+    {
+      "id": "editorial-small-grant-document-folio-without-text",
+      "box": [
+        17,
+        905,
+        241,
+        209
+      ]
+    },
+    {
+      "id": "editorial-contract-folder-without-text",
+      "box": [
+        285,
+        916,
+        250,
+        187
+      ]
+    },
+    {
+      "id": "editorial-three-stacked-research-journals",
+      "box": [
+        553,
+        913,
+        276,
+        193
+      ]
+    },
+    {
+      "id": "editorial-engineering-award-pedestal",
+      "box": [
+        883,
+        882,
+        174,
+        236
+      ]
+    },
+    {
+      "id": "editorial-simple-podium-microphone",
+      "box": [
+        45,
+        1154,
+        180,
+        229
+      ]
+    },
+    {
+      "id": "editorial-laboratory-sample-shipping-crate",
+      "box": [
+        285,
+        1180,
+        247,
+        181
+      ]
+    },
+    {
+      "id": "editorial-interlocking-structural-collaboration-joint",
+      "box": [
+        568,
+        1164,
+        238,
+        216
+      ]
+    },
+    {
+      "id": "editorial-graduated-test-tube-rack",
+      "box": [
+        839,
+        1190,
+        260,
+        167
+      ]
+    }
+  ]
+}

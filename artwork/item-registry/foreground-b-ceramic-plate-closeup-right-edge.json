@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-b-ceramic-plate-closeup-right-edge",
+      "name": "Ceramic plate closeup right edge",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "depthPlane": "near-camera-transition",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Enclosure sliding panel left; Enclosure sliding panel right; Open louver panel edge; Ceramic plate closeup left edge.\nRow2: Ceramic plate closeup right edge; Copper busbar corner frame; Insulated pipe cross-section ring; Rectangular service hatch surround.\nRow3: Laboratory partition left column; Laboratory partition right column; Workbench front lip; Steel instrument rack side.\nRow4: Glass-free observation window frame; Drafting desk corner; Layered geological section border; Engraved architectural cornice.\nRow5: Flat laboratory ceiling beam; Diagonal structural brace; Portrait plinth left support; Portrait plinth right support.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-b.png",
+      "sourceSheetBox": [
+        29,
+        343,
+        237,
+        210
+      ],
+      "sourceSheetSha256": "8c5c1a56736f60691726c33830f4d386a32ffd7286331bf356508cb791dae81c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-b-ceramic-plate-closeup-right-edge-822b63d71dd6.png",
+      "sourceSha256": "822b63d71dd6a573743948fe7e950c0970d1e97c9b7c2c1b1d0954a01baff959",
+      "viewBox": [
+        0,
+        0,
+        237,
+        210
+      ],
+      "anchors": {
+        "center": [
+          118.5,
+          105.0
+        ],
+        "ground": [
+          118.5,
+          206
+        ]
+      },
+      "palette": [
+        "#788182",
+        "#ece6de",
+        "#e1ded6",
+        "#f0ebe3",
+        "#fffff4",
+        "#fffffc",
+        "#fffff7"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        233,
+        206
+      ],
+      "file": "assets/universe/svg/foreground-b-ceramic-plate-closeup-right-edge.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8770,
+      "compressedTransferBytes": 8770,
+      "svgPathCount": 0,
+      "sha256": "67bc5c304b9559c2fc08df278a91ec1b2165b527b3e7cf4c4bb65cbed2e1e8cf",
+      "processing": {
+        "validation": {
+          "width": 237,
+          "height": 210,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.25991561181434597,
+          "translucentFraction": 0.7370303395619852,
+          "opaqueFraction": 0.0030540486236688767,
+          "visibleBoundingBox": [
+            0,
+            0,
+            237,
+            210
+          ],
+          "sha256": "822b63d71dd6a573743948fe7e950c0970d1e97c9b7c2c1b1d0954a01baff959",
+          "belowCleanupAlphaFraction": 0.39622262407072534
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 6784,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-b-ceramic-plate-closeup-right-edge/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004227365800121219,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.996893110598704
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0042129506773469615,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.996954249099572
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-b-ceramic-plate-closeup-right-edge/foreground-b-ceramic-plate-closeup-right-edge.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.009744322587792181,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9740623444124201
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009701118865625346,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9743254411479426
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        177
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

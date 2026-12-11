@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 240,
+    "height": 209,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.12314593301435407,
+    "translucentFraction": 0.8763755980861244,
+    "opaqueFraction": 0.0004784688995215311,
+    "visibleBoundingBox": [
+      0,
+      0,
+      240,
+      209
+    ],
+    "sha256": "374cb6a688f419e77ae87920f68c41ba7e18fc37b1e05e41988d1429816b6ebb",
+    "belowCleanupAlphaFraction": 0.2771331738437002
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7724,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-centrifugal-air-blower/machinery-a-centrifugal-air-blower.webp",
+      "bytes": 20638,
+      "transferBytes": 20638,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00814588089355891,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9956151996025933
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008471297078108226,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9943259800632694
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0058961898584709545,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989456558747701
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005875567529810907,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989395925121717
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-centrifugal-air-blower/machinery-a-centrifugal-air-blower.avif",
+      "bytes": 18055,
+      "transferBytes": 18055,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006802493458840208,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.997153702140847
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007131401736664896,
+          "p95AbsoluteError": 0.023529411764705896,
+          "ssim": 0.995855851028575
+        },
+        "alphaIntersectionOverUnion": 0.9997479909276734
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005125779573916082,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.999250415264683
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005062914733323355,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9992855749710468
+          },
+          "alphaIntersectionOverUnion": 0.9999284999285
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-centrifugal-air-blower/machinery-a-centrifugal-air-blower.svg",
+      "bytes": 47199,
+      "transferBytes": 18126,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06293552136431393,
+          "p95AbsoluteError": 0.2588235294117647,
+          "ssim": 0.780265325846741
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05714938341099333,
+          "p95AbsoluteError": 0.21568627450980393,
+          "ssim": 0.7995969551319619
+        },
+        "alphaIntersectionOverUnion": 0.9862449937853888
+      },
+      "pathCount": 133,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05192156862745098,
+            "p95AbsoluteError": 0.20000000000000007,
+            "ssim": 0.8388681111242442
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.046832177485073755,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.8595684160791812
+          },
+          "alphaIntersectionOverUnion": 0.9863187588152327
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 17076,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01042999656002752,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9927274138854505
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010401642847463283,
+          "p95AbsoluteError": 0.03529411764705892,
+          "ssim": 0.9926659384457833
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-centrifugal-air-blower/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 17076,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01042999656002752,
+        "p95AbsoluteError": 0.039215686274509776,
+        "ssim": 0.9927274138854505
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010401642847463283,
+        "p95AbsoluteError": 0.03529411764705892,
+        "ssim": 0.9926659384457833
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-centrifugal-air-blower/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

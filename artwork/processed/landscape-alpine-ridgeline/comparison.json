@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 327,
+    "height": 125,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.12726605504587157,
+    "translucentFraction": 0.8706055045871559,
+    "opaqueFraction": 0.0021284403669724773,
+    "visibleBoundingBox": [
+      0,
+      0,
+      327,
+      125
+    ],
+    "sha256": "5cd317203332ae2397a805da68cf95d9cdbf943f8170ae4fa76e72a758dfa3ab"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 10153,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      323,
+      121
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-alpine-ridgeline/landscape-alpine-ridgeline.webp",
+      "bytes": 15068,
+      "transferBytes": 15068,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03519472038741815,
+          "p95AbsoluteError": 0.11764705882352944,
+          "ssim": 0.8475221215390738
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03556702231482488,
+          "p95AbsoluteError": 0.11764705882352944,
+          "ssim": 0.8477157369657993
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-alpine-ridgeline/landscape-alpine-ridgeline.avif",
+      "bytes": 5620,
+      "transferBytes": 5620,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03589691054194097,
+          "p95AbsoluteError": 0.11764705882352944,
+          "ssim": 0.8471281412535386
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.036215381042967246,
+          "p95AbsoluteError": 0.11764705882352944,
+          "ssim": 0.8474756618726815
+        },
+        "alphaIntersectionOverUnion": 0.9998399231631183
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-alpine-ridgeline/landscape-alpine-ridgeline.svg",
+      "bytes": 12391,
+      "transferBytes": 5303,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.046676890084597994,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.7218156223329264
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0438796872873952,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7326899566149685
+        },
+        "alphaIntersectionOverUnion": 0.9798055054505529
+      },
+      "pathCount": 11,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

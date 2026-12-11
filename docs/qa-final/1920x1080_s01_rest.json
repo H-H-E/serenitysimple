@@ -1,0 +1,228 @@
+{
+  "p": 0.02625,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1381,
+      "y0": 23,
+      "x1": 1449,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1479,
+      "y0": 23,
+      "x1": 1521,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1551,
+      "y0": 23,
+      "x1": 1584,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1614,
+      "y0": 23,
+      "x1": 1647,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 23,
+      "x1": 1725,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1755,
+      "y0": 23,
+      "x1": 1834,
+      "y1": 67
+    },
+    {
+      "label": "h1: Power, made local.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 118.8,
+      "fontWeight": 450,
+      "x0": 0,
+      "y0": 140,
+      "x1": 1920,
+      "y1": 265
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 23,
+      "fontWeight": 400,
+      "x0": 595,
+      "y0": 282,
+      "x1": 1325,
+      "y1": 351
+    },
+    {
+      "label": "a: Follow the energy",
+      "color": "rgb(244, 241, 233)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 782,
+      "y0": 375,
+      "x1": 982,
+      "y1": 424
+    },
+    {
+      "label": "a: The technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1012,
+      "y0": 379,
+      "x1": 1138,
+      "y1": 421
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1920,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "activeScene": 0,
+  "loadedSVGs": 3,
+  "domElements": 818,
+  "contrastAudits": [
+    {
+      "label": "a: Technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Impact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Team",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: News",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Contact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h1: Power, made local.",
+      "passed": true,
+      "required": 3.0,
+      "median": 11.934,
+      "p15": 11.934,
+      "worstCell": 11.934,
+      "lastLineP20": 11.934,
+      "backgroundStd": 0.002,
+      "reasons": []
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "passed": true,
+      "required": 4.5,
+      "median": 11.934,
+      "p15": 11.934,
+      "worstCell": 11.934,
+      "lastLineP20": 11.934,
+      "backgroundStd": 0.002,
+      "reasons": []
+    },
+    {
+      "label": "a: Follow the energy",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.017,
+      "reasons": []
+    },
+    {
+      "label": "a: The technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 11.934,
+      "p15": 11.919,
+      "worstCell": 11.934,
+      "lastLineP20": 11.919,
+      "backgroundStd": 0.067,
+      "reasons": []
+    }
+  ]
+}

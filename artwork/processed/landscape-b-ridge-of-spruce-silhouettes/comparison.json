@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 267,
+    "height": 179,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.4057079488628042,
+    "translucentFraction": 0.5917184524930429,
+    "opaqueFraction": 0.0025735986441529093,
+    "visibleBoundingBox": [
+      0,
+      0,
+      267,
+      179
+    ],
+    "sha256": "708e2730cbc6fed24b9f289cde1616b48131727fa71b1e1f516ec170625c7c98",
+    "belowCleanupAlphaFraction": 0.5954219237126775
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9070,
+    "removedComponents": 3
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-ridge-of-spruce-silhouettes/landscape-b-ridge-of-spruce-silhouettes.webp",
+      "bytes": 16188,
+      "transferBytes": 16188,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005171758546422075,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9926943616052063
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0034107053990595887,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9918736962312871
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002343018615587049,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9987025553722152
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0023431048987251667,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9970415747307588
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-ridge-of-spruce-silhouettes/landscape-b-ridge-of-spruce-silhouettes.avif",
+      "bytes": 13543,
+      "transferBytes": 13543,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004746941774638421,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9946808457867543
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0028571471551676626,
+          "p95AbsoluteError": 0.011764705882352955,
+          "ssim": 0.9956939783651612
+        },
+        "alphaIntersectionOverUnion": 0.9987782884402816
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0022550098147069613,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9991490619508252
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0021270519208783623,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9984014613308411
+          },
+          "alphaIntersectionOverUnion": 0.9988940092165899
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-ridge-of-spruce-silhouettes/landscape-b-ridge-of-spruce-silhouettes.svg",
+      "bytes": 9360,
+      "transferBytes": 4024,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.062249086440175225,
+          "p95AbsoluteError": 0.34901960784313724,
+          "ssim": 0.7619750567723702
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.027564651426378657,
+          "p95AbsoluteError": 0.20392156862745103,
+          "ssim": 0.8658140498301676
+        },
+        "alphaIntersectionOverUnion": 0.8879698081993486
+      },
+      "pathCount": 4,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05820625984167043,
+            "p95AbsoluteError": 0.31764705882352945,
+            "ssim": 0.7910179189243872
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.026638452080502174,
+            "p95AbsoluteError": 0.18823529411764706,
+            "ssim": 0.8784864411611264
+          },
+          "alphaIntersectionOverUnion": 0.8814634146341463
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 9992,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.005187689005950639,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9913078853858825
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0052011511072090535,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9852074965341096
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-ridge-of-spruce-silhouettes/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 9992,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.005187689005950639,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9913078853858825
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.0052011511072090535,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9852074965341096
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-ridge-of-spruce-silhouettes/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

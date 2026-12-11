@@ -1,0 +1,54 @@
+{
+  "sheetSize": [
+    1254,
+    1254
+  ],
+  "gridX": [
+    0,
+    616,
+    1254
+  ],
+  "gridY": [
+    0,
+    636,
+    1254
+  ],
+  "assets": [
+    {
+      "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+      "box": [
+        39,
+        52,
+        573,
+        580
+      ]
+    },
+    {
+      "id": "machinery-a-conceptual-planar-ceramic-stack",
+      "box": [
+        678,
+        78,
+        539,
+        492
+      ]
+    },
+    {
+      "id": "machinery-a-bolted-base-frame",
+      "box": [
+        18,
+        780,
+        592,
+        384
+      ]
+    },
+    {
+      "id": "editorial-architectural-laboratory-workbench",
+      "box": [
+        633,
+        681,
+        605,
+        502
+      ]
+    }
+  ]
+}

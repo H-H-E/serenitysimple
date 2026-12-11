@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-a-rack-power-distribution-unit",
+      "name": "Rack power distribution unit",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote gas processing site; Small pipeline compressor facility; Single gas gathering wellpad; Modular data-center exterior.\nRow2: Open data-center structural section; Server rack front view; Server rack rear view; Rack power distribution unit.\nRow3: Data-center coolant manifold; Computer-room cooling unit; Fiber-optic network distribution cabinet; Battery backup cabinet.\nRow4: Raised server-room floor bay; Data-center overhead cable basket; Remote telecommunications station; Small edge compute shelter.\nRow5: Airport ground-support charging unit; Electric airport service cart; Remote runway communications mast; Portable emergency communications shelter.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-a.png",
+      "sourceSheetBox": [
+        942,
+        299,
+        91,
+        258
+      ],
+      "sourceSheetSha256": "1b52d1987035e47300e0fdc1aa476de9781beabfb7133a22818f90d149e6e174",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-a-rack-power-distribution-unit-70d8ed3f95ee.png",
+      "sourceSha256": "70d8ed3f95ee08196ad944e1975c74f6c4ad362200e800800f4d0451636308e7",
+      "viewBox": [
+        0,
+        0,
+        91,
+        258
+      ],
+      "anchors": {
+        "center": [
+          45.5,
+          129.0
+        ],
+        "ground": [
+          45.5,
+          254
+        ]
+      },
+      "palette": [
+        "#a7afad",
+        "#21343b",
+        "#4c5e63",
+        "#5a7076",
+        "#617078",
+        "#747069",
+        "#617075"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        87,
+        254
+      ],
+      "file": "assets/universe/svg/applications-a-rack-power-distribution-unit.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 5380,
+      "compressedTransferBytes": 5380,
+      "svgPathCount": 0,
+      "sha256": "d3289797c8c2872a85cdb846a9a56f6dd425be007a7db5e3234b29572335edd7",
+      "processing": {
+        "validation": {
+          "width": 91,
+          "height": 258,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2138171905613766,
+          "translucentFraction": 0.7858420649118324,
+          "opaqueFraction": 0.0003407445267910384,
+          "visibleBoundingBox": [
+            0,
+            0,
+            91,
+            258
+          ],
+          "sha256": "70d8ed3f95ee08196ad944e1975c74f6c4ad362200e800800f4d0451636308e7",
+          "belowCleanupAlphaFraction": 0.47142005281540167
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 6048,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-a-rack-power-distribution-unit/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0038327783943766184,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9996812128061762
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003841986270399145,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9995411543840226
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-a-rack-power-distribution-unit/applications-a-rack-power-distribution-unit.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.009497008192948542,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9955170985397466
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009505201141489459,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9938703610031443
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        71,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

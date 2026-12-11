@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 261,
+    "height": 233,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.33877624849949844,
+    "translucentFraction": 0.6598424678933781,
+    "opaqueFraction": 0.0013812836071234768,
+    "visibleBoundingBox": [
+      0,
+      0,
+      261,
+      233
+    ],
+    "sha256": "62893be6f08351032e633b8e4c3ebb284d053ca29df7829c8bcfd797f68f7685",
+    "belowCleanupAlphaFraction": 0.5086741321756861
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 10332,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-a-cable-tray-perspective-foreground/foreground-a-cable-tray-perspective-foreground.webp",
+      "bytes": 25792,
+      "transferBytes": 25792,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0073300030770424565,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9965887664909885
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006737529997939682,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9950459823077398
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004231392059311286,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9996299750258428
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004228985790004227,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9994762898523376
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-a-cable-tray-perspective-foreground/foreground-a-cable-tray-perspective-foreground.avif",
+      "bytes": 20453,
+      "transferBytes": 20453,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006346273785414603,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9977686457933728
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0057136476129706106,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9965386639896467
+        },
+        "alphaIntersectionOverUnion": 0.9993296404756025
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0038173186355802686,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9997783818896125
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003705329561343609,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9997459911100786
+          },
+          "alphaIntersectionOverUnion": 0.9998931966250133
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-a-cable-tray-perspective-foreground/foreground-a-cable-tray-perspective-foreground.svg",
+      "bytes": 50723,
+      "transferBytes": 18677,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.058748790490165445,
+          "p95AbsoluteError": 0.25098039215686274,
+          "ssim": 0.8158431521354398
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.047716298190026235,
+          "p95AbsoluteError": 0.2,
+          "ssim": 0.8438528877559995
+        },
+        "alphaIntersectionOverUnion": 0.9497234791352438
+      },
+      "pathCount": 186,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.049523298539979846,
+            "p95AbsoluteError": 0.207843137254902,
+            "ssim": 0.8901927957773754
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04140831788768576,
+            "p95AbsoluteError": 0.1725490196078432,
+            "ssim": 0.8976880885309719
+          },
+          "alphaIntersectionOverUnion": 0.9511377488825681
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 16116,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01022631175375178,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9943290392338519
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010226129185379927,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9925546844133062
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-a-cable-tray-perspective-foreground/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 16116,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01022631175375178,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9943290392338519
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010226129185379927,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9925546844133062
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-a-cable-tray-perspective-foreground/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

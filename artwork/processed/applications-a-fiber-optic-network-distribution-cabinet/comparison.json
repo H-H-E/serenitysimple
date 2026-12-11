@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 202,
+    "height": 228,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.03139656070870245,
+    "translucentFraction": 0.9639786347055758,
+    "opaqueFraction": 0.00462480458572173,
+    "visibleBoundingBox": [
+      0,
+      0,
+      202,
+      228
+    ],
+    "sha256": "8c74fdb61ab289f9e48f12a0d9a42e79ddc228d549c7d45e86c3b767eaf3dc85",
+    "belowCleanupAlphaFraction": 0.14263071043946499
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5123,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-fiber-optic-network-distribution-cabinet/applications-a-fiber-optic-network-distribution-cabinet.webp",
+      "bytes": 19180,
+      "transferBytes": 19180,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.010817947119789381,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9964458387242809
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011120505755425903,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9952370771615859
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.008086949399642898,
+            "p95AbsoluteError": 0.027450980392156876,
+            "ssim": 0.9984861049456761
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00811368290006061,
+            "p95AbsoluteError": 0.027450980392156876,
+            "ssim": 0.9984574880443249
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-fiber-optic-network-distribution-cabinet/applications-a-fiber-optic-network-distribution-cabinet.avif",
+      "bytes": 16462,
+      "transferBytes": 16462,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009630588961888963,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9976444222237913
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00991787775268755,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9964691311094024
+        },
+        "alphaIntersectionOverUnion": 0.9998972329984842
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007434992710534507,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.998846470846264
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.007414942585221224,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9989043577882559
+          },
+          "alphaIntersectionOverUnion": 0.9998818246277476
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-fiber-optic-network-distribution-cabinet/applications-a-fiber-optic-network-distribution-cabinet.svg",
+      "bytes": 41984,
+      "transferBytes": 16563,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0717255265258208,
+          "p95AbsoluteError": 0.26274509803921564,
+          "ssim": 0.7840584841528009
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06880489906575797,
+          "p95AbsoluteError": 0.2431372549019608,
+          "ssim": 0.7927695892687785
+        },
+        "alphaIntersectionOverUnion": 0.9858159621083559
+      },
+      "pathCount": 136,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0596020770881452,
+            "p95AbsoluteError": 0.207843137254902,
+            "ssim": 0.849218561111756
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05804242632725605,
+            "p95AbsoluteError": 0.19607843137254904,
+            "ssim": 0.8522849062856334
+          },
+          "alphaIntersectionOverUnion": 0.9924935491437954
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 13066,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01566016764521251,
+          "p95AbsoluteError": 0.05098039215686276,
+          "ssim": 0.9911381231388515
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.015692773531258076,
+          "p95AbsoluteError": 0.05098039215686276,
+          "ssim": 0.9908514647810688
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-fiber-optic-network-distribution-cabinet/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 13066,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01566016764521251,
+        "p95AbsoluteError": 0.05098039215686276,
+        "ssim": 0.9911381231388515
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.015692773531258076,
+        "p95AbsoluteError": 0.05098039215686276,
+        "ssim": 0.9908514647810688
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-fiber-optic-network-distribution-cabinet/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

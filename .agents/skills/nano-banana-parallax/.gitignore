@@ -1,0 +1,5 @@
+scripts/node_modules/
+qa-captures/
+work/
+.env
+.env.*

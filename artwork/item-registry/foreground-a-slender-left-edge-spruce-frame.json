@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-a-slender-left-edge-spruce-frame",
+      "name": "Slender left-edge spruce frame",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "foreground-framing",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Left-edge rocky foreground ledge; Right-edge rocky foreground ledge; Low full-width stone shelf; Slender left-edge spruce frame.\nRow2: Slender right-edge spruce frame; Overhanging pine branch; Angular granite foreground spur; Low creeping shrub border.\nRow3: Dark basalt aperture left half; Dark basalt aperture right half; Close pipeline bend framing left; Close pipeline bend framing right.\nRow4: Large flange aperture ring; Vertical engraved steel column; Horizontal industrial crossbeam; Steel I-beam corner bracket.\nRow5: Cable-tray perspective foreground; Handrail perspective edge; Industrial doorway left jamb; Industrial doorway right jamb.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-a.png",
+      "sourceSheetBox": [
+        868,
+        13,
+        212,
+        248
+      ],
+      "sourceSheetSha256": "e8d21b33498e353e2642f005c0ddf9e6e15a4581723106fbdf879676720eb803",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-a-slender-left-edge-spruce-frame-b621e5ba7484.png",
+      "sourceSha256": "b621e5ba74845374e8377e386073e587ae68bfb29d3d22c98f820e24a0b45f6f",
+      "viewBox": [
+        0,
+        0,
+        212,
+        248
+      ],
+      "anchors": {
+        "center": [
+          106.0,
+          124.0
+        ],
+        "ground": [
+          106.0,
+          244
+        ]
+      },
+      "palette": [
+        "#122e36",
+        "#364f55",
+        "#0d2930",
+        "#132933",
+        "#0c252e",
+        "#11292f",
+        "#13292e"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        208,
+        244
+      ],
+      "file": "assets/universe/svg/foreground-a-slender-left-edge-spruce-frame.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 11052,
+      "compressedTransferBytes": 11052,
+      "svgPathCount": 0,
+      "sha256": "8982a1333276878f6f2d176eb7c20651699d71854cef5f14c8e81f117bf096c5",
+      "processing": {
+        "validation": {
+          "width": 212,
+          "height": 248,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.5387819537431527,
+          "translucentFraction": 0.46032410225197806,
+          "opaqueFraction": 0.0008939440048691418,
+          "visibleBoundingBox": [
+            0,
+            0,
+            212,
+            248
+          ],
+          "sha256": "b621e5ba74845374e8377e386073e587ae68bfb29d3d22c98f820e24a0b45f6f",
+          "belowCleanupAlphaFraction": 0.7514074863055387
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 11184,
+          "removedComponents": 5
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-a-slender-left-edge-spruce-frame/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0012272603485838779,
+            "p95AbsoluteError": 0.00784313725490196,
+            "ssim": 0.999795624415828
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0012290305010893244,
+            "p95AbsoluteError": 0.00784313725490196,
+            "ssim": 0.9974816445167914
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-a-slender-left-edge-spruce-frame/foreground-a-slender-left-edge-spruce-frame.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.0026130030959752326,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9982589589083027
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0026203417039330355,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9882149637426901
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        171,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

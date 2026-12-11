@@ -1,0 +1,1472 @@
+{
+  "captures": [
+    {
+      "tag": "1440x900_hero",
+      "p": 0,
+      "path": "docs/qa-initial/1440x900_hero.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 0,
+      "loadedSVGs": 2,
+      "domElements": 675,
+      "contrastAudits": [
+        {
+          "label": "h1: Power, made local.",
+          "passed": true,
+          "required": 3.0,
+          "median": 11.934,
+          "p15": 11.934,
+          "worstCell": 11.934,
+          "lastLineP20": 11.934,
+          "backgroundStd": 0.082,
+          "reasons": []
+        },
+        {
+          "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+          "passed": true,
+          "required": 4.5,
+          "median": 11.934,
+          "p15": 11.911,
+          "worstCell": 11.934,
+          "lastLineP20": 11.858,
+          "backgroundStd": 0.179,
+          "reasons": []
+        },
+        {
+          "label": "a: Follow the energy",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.068,
+          "reasons": []
+        },
+        {
+          "label": "a: The technology",
+          "passed": true,
+          "required": 4.5,
+          "median": 11.934,
+          "p15": 11.911,
+          "worstCell": 11.934,
+          "lastLineP20": 11.919,
+          "backgroundStd": 0.162,
+          "reasons": []
+        },
+        {
+          "label": "p: Solid oxide fuel cells. Built for remote and industrial power.",
+          "passed": false,
+          "required": 4.5,
+          "median": 5.757,
+          "p15": 2.073,
+          "worstCell": 2.073,
+          "lastLineP20": 2.073,
+          "backgroundStd": 0.366,
+          "reasons": [
+            "worst-15% contrast below threshold",
+            "subcell contrast below threshold",
+            "last-line contrast below threshold",
+            "busy background across text"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "1440x900_system",
+      "p": 0.21,
+      "path": "docs/qa-initial/1440x900_system.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 3,
+      "loadedSVGs": 2,
+      "domElements": 879,
+      "contrastAudits": [
+        {
+          "label": "a: Technology",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.176,
+          "reasons": []
+        },
+        {
+          "label": "a: Impact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.183,
+          "reasons": []
+        },
+        {
+          "label": "a: Team",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.18,
+          "reasons": []
+        },
+        {
+          "label": "a: News",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "a: Contact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.137,
+          "reasons": []
+        },
+        {
+          "label": "h2: One system. Many disciplines.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.147,
+          "reasons": []
+        },
+        {
+          "label": "p: A fuel-cell stack is one part of an integrated power system. Fuel cond",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.191,
+          "reasons": []
+        },
+        {
+          "label": "button: Fuel",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.194,
+          "reasons": []
+        },
+        {
+          "label": "button: Air",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.1,
+          "reasons": []
+        },
+        {
+          "label": "button: Heat",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.143,
+          "reasons": []
+        },
+        {
+          "label": "button: Power",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.134,
+          "reasons": []
+        },
+        {
+          "label": "p: Fuel conditioning prepares a suitable feed for the stack. Requirements",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.144,
+          "reasons": []
+        },
+        {
+          "label": "p: Conceptual exploded view. Component arrangement is illustrative, not a",
+          "passed": false,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 4.547,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.203,
+          "reasons": [
+            "busy background across text"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "1440x900_electrochemistry",
+      "p": 0.28,
+      "path": "docs/qa-initial/1440x900_electrochemistry.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 4,
+      "loadedSVGs": 2,
+      "domElements": 846,
+      "contrastAudits": [
+        {
+          "label": "a: Technology",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.176,
+          "reasons": []
+        },
+        {
+          "label": "a: Impact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.183,
+          "reasons": []
+        },
+        {
+          "label": "a: Team",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.18,
+          "reasons": []
+        },
+        {
+          "label": "a: News",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "a: Contact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.137,
+          "reasons": []
+        },
+        {
+          "label": "h2: Electricity through chemistry.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.153,
+          "reasons": []
+        },
+        {
+          "label": "p: At the air electrode, oxygen accepts electrons. Oxide ions pass throug",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.183,
+          "reasons": []
+        },
+        {
+          "label": "p: Air electrode O\u2082 + 4e\u207b \u2192 2O\u00b2\u207b",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.091,
+          "reasons": []
+        },
+        {
+          "label": "p: Fuel electrode, hydrogen example 2H\u2082 + 2O\u00b2\u207b \u2192 2H\u2082O + 4e\u207b",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.126,
+          "reasons": []
+        },
+        {
+          "label": "p: Hydrogen is shown for clarity. Carbon-containing fuels produce CO\u2082 and",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.166,
+          "reasons": []
+        },
+        {
+          "label": "a: DOE fuel-cell handbook",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 4.873,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.182,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "1440x900_performance",
+      "p": 0.44,
+      "path": "docs/qa-initial/1440x900_performance.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 7,
+      "loadedSVGs": 2,
+      "domElements": 710,
+      "contrastAudits": [
+        {
+          "label": "a: Technology",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.176,
+          "reasons": []
+        },
+        {
+          "label": "a: Impact",
+          "passed": false,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.206,
+          "reasons": [
+            "busy background across text"
+          ]
+        },
+        {
+          "label": "a: Team",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.18,
+          "reasons": []
+        },
+        {
+          "label": "a: News",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "a: Contact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.137,
+          "reasons": []
+        },
+        {
+          "label": "h2: A lower-emission pathway.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.129,
+          "reasons": []
+        },
+        {
+          "label": "p: Serenity models lower fuel use and emissions than diesel generation in",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.178,
+          "reasons": []
+        },
+        {
+          "label": "p: At a modeled 1,000 units: 8,000 tonnes of CO\u2082 avoided each year, descr",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.567,
+          "worstCell": 5.887,
+          "lastLineP20": 5.106,
+          "backgroundStd": 0.167,
+          "reasons": []
+        },
+        {
+          "label": "p: Company model. Rating, run hours, baseline and emissions factors are n",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.72,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.182,
+          "reasons": []
+        },
+        {
+          "label": "a: Source",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 4.414,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.193,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "1440x900_team",
+      "p": 0.78,
+      "path": "docs/qa-initial/1440x900_team.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 12,
+      "loadedSVGs": 2,
+      "domElements": 622,
+      "contrastAudits": [
+        {
+          "label": "a: Technology",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.176,
+          "reasons": []
+        },
+        {
+          "label": "a: Impact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.183,
+          "reasons": []
+        },
+        {
+          "label": "a: Team",
+          "passed": false,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.203,
+          "reasons": [
+            "busy background across text"
+          ]
+        },
+        {
+          "label": "a: News",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "a: Contact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.137,
+          "reasons": []
+        },
+        {
+          "label": "h2: The people building it.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.112,
+          "reasons": []
+        },
+        {
+          "label": "p: Meet the leadership guiding Serenity from fuel-cell research toward fi",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.164,
+          "reasons": []
+        },
+        {
+          "label": "figcaption: Aleisha Reese Cerny CEO",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.114,
+          "reasons": []
+        },
+        {
+          "label": "figcaption: Yvonne Liu COO",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.087,
+          "reasons": []
+        },
+        {
+          "label": "figcaption: Michael Pastula CTO",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.106,
+          "reasons": []
+        },
+        {
+          "label": "figcaption: Yifei Yan Head of R&D",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.099,
+          "reasons": []
+        },
+        {
+          "label": "a: Join the team",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.165,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "1440x900_news",
+      "p": 0.84,
+      "path": "docs/qa-initial/1440x900_news.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 13,
+      "loadedSVGs": 2,
+      "domElements": 738,
+      "contrastAudits": [
+        {
+          "label": "a: Technology",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.176,
+          "reasons": []
+        },
+        {
+          "label": "a: Impact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.183,
+          "reasons": []
+        },
+        {
+          "label": "a: Team",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.18,
+          "reasons": []
+        },
+        {
+          "label": "a: News",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.197,
+          "reasons": []
+        },
+        {
+          "label": "a: Contact",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.172,
+          "reasons": []
+        },
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.137,
+          "reasons": []
+        },
+        {
+          "label": "h2: From research to reality.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.106,
+          "reasons": []
+        },
+        {
+          "label": "a: November 5, 2026 \u00b7 Company release $75,000 DAIR funding for aviation e",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.109,
+          "reasons": []
+        },
+        {
+          "label": "a: May 11, 2026 \u00b7 Company release Engineering leadership Michael Pastula ",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.124,
+          "reasons": []
+        },
+        {
+          "label": "a: April 27, 2026 \u00b7 Company release $1.165M CAD Oversubscribed pre-seed r",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.114,
+          "reasons": []
+        },
+        {
+          "label": "a: All announcements & coverage",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.171,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "390x844_hero",
+      "p": 0,
+      "path": "docs/qa-initial/390x844_hero.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 0,
+      "loadedSVGs": 2,
+      "domElements": 639,
+      "contrastAudits": [
+        {
+          "label": "h1: Power, made local.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.123,
+          "reasons": []
+        },
+        {
+          "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 11.905,
+          "worstCell": 11.934,
+          "lastLineP20": 11.934,
+          "backgroundStd": 0.194,
+          "reasons": []
+        },
+        {
+          "label": "a: Follow the energy",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.072,
+          "reasons": []
+        },
+        {
+          "label": "a: The technology",
+          "passed": true,
+          "required": 4.5,
+          "median": 11.934,
+          "p15": 11.911,
+          "worstCell": 11.934,
+          "lastLineP20": 11.934,
+          "backgroundStd": 0.151,
+          "reasons": []
+        },
+        {
+          "label": "p: Solid oxide fuel cells. Built for remote and industrial power.",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.757,
+          "p15": 4.656,
+          "worstCell": 5.757,
+          "lastLineP20": 5.746,
+          "backgroundStd": 0.193,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "390x844_system",
+      "p": 0.21,
+      "path": "docs/qa-initial/390x844_system.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 3,
+      "loadedSVGs": 2,
+      "domElements": 853,
+      "contrastAudits": [
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.13,
+          "reasons": []
+        },
+        {
+          "label": "button: Index +",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.135,
+          "reasons": []
+        },
+        {
+          "label": "h2: One system. Many disciplines.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.166,
+          "reasons": []
+        },
+        {
+          "label": "p: A fuel-cell stack is one part of an integrated power system. Fuel cond",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.192,
+          "reasons": []
+        },
+        {
+          "label": "button: Fuel",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.18,
+          "reasons": []
+        },
+        {
+          "label": "button: Air",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.114,
+          "reasons": []
+        },
+        {
+          "label": "button: Heat",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.127,
+          "reasons": []
+        },
+        {
+          "label": "button: Power",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.127,
+          "reasons": []
+        },
+        {
+          "label": "p: Fuel conditioning prepares a suitable feed for the stack. Requirements",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.153,
+          "reasons": []
+        },
+        {
+          "label": "p: Conceptual exploded view. Component arrangement is illustrative, not a",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 3.847,
+          "worstCell": 5.024,
+          "lastLineP20": 5.024,
+          "backgroundStd": 0.194,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "390x844_electrochemistry",
+      "p": 0.28,
+      "path": "docs/qa-initial/390x844_electrochemistry.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 4,
+      "loadedSVGs": 2,
+      "domElements": 826,
+      "contrastAudits": [
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.13,
+          "reasons": []
+        },
+        {
+          "label": "button: Index +",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.135,
+          "reasons": []
+        },
+        {
+          "label": "h2: Electricity through chemistry.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.166,
+          "reasons": []
+        },
+        {
+          "label": "p: At the air electrode, oxygen accepts electrons. Oxide ions pass throug",
+          "passed": false,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 11.331,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.209,
+          "reasons": [
+            "busy background across text"
+          ]
+        },
+        {
+          "label": "p: Air electrode O\u2082 + 4e\u207b \u2192 2O\u00b2\u207b",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.155,
+          "reasons": []
+        },
+        {
+          "label": "p: Fuel electrode, hydrogen example 2H\u2082 + 2O\u00b2\u207b \u2192 2H\u2082O + 4e\u207b",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.175,
+          "reasons": []
+        },
+        {
+          "label": "p: Hydrogen is shown for clarity. Carbon-containing fuels produce CO\u2082 and",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 4.129,
+          "worstCell": 5.887,
+          "lastLineP20": 4.724,
+          "backgroundStd": 0.181,
+          "reasons": []
+        },
+        {
+          "label": "a: DOE fuel-cell handbook",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.324,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.166,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "390x844_performance",
+      "p": 0.44,
+      "path": "docs/qa-initial/390x844_performance.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 7,
+      "loadedSVGs": 2,
+      "domElements": 671,
+      "contrastAudits": [
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.13,
+          "reasons": []
+        },
+        {
+          "label": "button: Index +",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.135,
+          "reasons": []
+        },
+        {
+          "label": "h2: A lower-emission pathway.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.158,
+          "reasons": []
+        },
+        {
+          "label": "p: Serenity models lower fuel use and emissions than diesel generation in",
+          "passed": false,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 10.505,
+          "worstCell": 12.203,
+          "lastLineP20": 11.751,
+          "backgroundStd": 0.215,
+          "reasons": [
+            "busy background across text"
+          ]
+        },
+        {
+          "label": "p: At a modeled 1,000 units: 8,000 tonnes of CO\u2082 avoided each year, descr",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.72,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.157,
+          "reasons": []
+        },
+        {
+          "label": "p: Company model. Rating, run hours, baseline and emissions factors are n",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 4.223,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.177,
+          "reasons": []
+        },
+        {
+          "label": "a: Source",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 4.948,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.175,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "390x844_team",
+      "p": 0.78,
+      "path": "docs/qa-initial/390x844_team.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 12,
+      "loadedSVGs": 2,
+      "domElements": 613,
+      "contrastAudits": [
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.13,
+          "reasons": []
+        },
+        {
+          "label": "button: Index +",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.135,
+          "reasons": []
+        },
+        {
+          "label": "h2: The people building it.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.196,
+          "reasons": []
+        },
+        {
+          "label": "p: Meet the leadership guiding Serenity from fuel-cell research toward fi",
+          "passed": false,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 11.781,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.201,
+          "reasons": [
+            "busy background across text"
+          ]
+        },
+        {
+          "label": "figcaption: Aleisha Reese Cerny CEO",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.135,
+          "reasons": []
+        },
+        {
+          "label": "figcaption: Yvonne Liu COO",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.109,
+          "reasons": []
+        },
+        {
+          "label": "figcaption: Michael Pastula CTO",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.128,
+          "reasons": []
+        },
+        {
+          "label": "figcaption: Yifei Yan Head of R&D",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.126,
+          "reasons": []
+        },
+        {
+          "label": "a: Join the team",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.15,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "tag": "390x844_news",
+      "p": 0.84,
+      "path": "docs/qa-initial/390x844_news.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 13,
+      "loadedSVGs": 2,
+      "domElements": 689,
+      "contrastAudits": [
+        {
+          "label": "button: Reading view",
+          "passed": true,
+          "required": 4.5,
+          "median": 5.887,
+          "p15": 5.887,
+          "worstCell": 5.887,
+          "lastLineP20": 5.887,
+          "backgroundStd": 0.13,
+          "reasons": []
+        },
+        {
+          "label": "button: Index +",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.135,
+          "reasons": []
+        },
+        {
+          "label": "h2: From research to reality.",
+          "passed": true,
+          "required": 3.0,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.144,
+          "reasons": []
+        },
+        {
+          "label": "a: November 5, 2026 \u00b7 Company release $75,000 DAIR funding for aviation e",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.136,
+          "reasons": []
+        },
+        {
+          "label": "a: May 11, 2026 \u00b7 Company release Engineering leadership Michael Pastula ",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.159,
+          "reasons": []
+        },
+        {
+          "label": "a: April 27, 2026 \u00b7 Company release $1.165M CAD Oversubscribed pre-seed r",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.139,
+          "reasons": []
+        },
+        {
+          "label": "a: All announcements & coverage",
+          "passed": true,
+          "required": 4.5,
+          "median": 12.203,
+          "p15": 12.203,
+          "worstCell": 12.203,
+          "lastLineP20": 12.203,
+          "backgroundStd": 0.159,
+          "reasons": []
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "issues": [],
+  "runtimeErrors": []
+}

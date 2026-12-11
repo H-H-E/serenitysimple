@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 272,
+    "height": 146,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.0832745769540693,
+    "translucentFraction": 0.9155670829975826,
+    "opaqueFraction": 0.0011583400483481064,
+    "visibleBoundingBox": [
+      0,
+      0,
+      272,
+      146
+    ],
+    "sha256": "6529d557c9d836481cc9cdac5aeaac5a3e6f095d8ec022d2daf70dd96535b8fd",
+    "belowCleanupAlphaFraction": 0.22494460112812248
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5626,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-rural-cold-storage-building/applications-b-rural-cold-storage-building.webp",
+      "bytes": 14856,
+      "transferBytes": 14856,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009046606152533533,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.995548090650642
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009350328904056923,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9948432954094318
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006270959412571614,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989497321624156
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006248796363538557,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989932222317742
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-rural-cold-storage-building/applications-b-rural-cold-storage-building.avif",
+      "bytes": 12629,
+      "transferBytes": 12629,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007660976020813912,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9974424029299072
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007985238817525398,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9966887205237517
+        },
+        "alphaIntersectionOverUnion": 0.9999668259023354
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005577019285080288,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9993019431565803
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005508270798031147,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.999366376666527
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-rural-cold-storage-building/applications-b-rural-cold-storage-building.svg",
+      "bytes": 35516,
+      "transferBytes": 13806,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05114675335619071,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.8129096319235274
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04709374818957934,
+          "p95AbsoluteError": 0.1725490196078431,
+          "ssim": 0.8243870050269404
+        },
+        "alphaIntersectionOverUnion": 0.9787648548607052
+      },
+      "pathCount": 137,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.041233384437451254,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.9035941017338358
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03734613625971651,
+            "p95AbsoluteError": 0.1215686274509804,
+            "ssim": 0.9205462269903122
+          },
+          "alphaIntersectionOverUnion": 0.9757518000847099
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8002,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.014779732453729153,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9872299199088865
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014727750290147211,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.987700092008599
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-rural-cold-storage-building/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8002,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.014779732453729153,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.9872299199088865
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.014727750290147211,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.987700092008599
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-rural-cold-storage-building/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

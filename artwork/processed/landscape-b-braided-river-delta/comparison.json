@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 271,
+    "height": 155,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.016045708844185217,
+    "translucentFraction": 0.9834067372931794,
+    "opaqueFraction": 0.0005475538626354005,
+    "visibleBoundingBox": [
+      0,
+      0,
+      271,
+      155
+    ],
+    "sha256": "39bbdab48485b00260de99452c293113c6a93d7cbbdc587bdb8de0e2003c8a51",
+    "belowCleanupAlphaFraction": 0.14124508987025355
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5259,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-braided-river-delta/landscape-b-braided-river-delta.webp",
+      "bytes": 24236,
+      "transferBytes": 24236,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.011898739101243005,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.99426861839963
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012178506604800394,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9942308437136748
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007903632770937833,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9988317086337531
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.007919744642042864,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9988822808372712
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-braided-river-delta/landscape-b-braided-river-delta.avif",
+      "bytes": 20431,
+      "transferBytes": 20431,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.010226482530479952,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9968080737292675
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010530959199535068,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9966773332934837
+        },
+        "alphaIntersectionOverUnion": 0.9999434437123548
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007050818260120586,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9992992599611106
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0069854587829964,
+            "p95AbsoluteError": 0.023529411764705854,
+            "ssim": 0.9994164948106014
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-braided-river-delta/landscape-b-braided-river-delta.svg",
+      "bytes": 77720,
+      "transferBytes": 27521,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05831372393420329,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7147619188791939
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0661540292822283,
+          "p95AbsoluteError": 0.20392156862745103,
+          "ssim": 0.668273034588922
+        },
+        "alphaIntersectionOverUnion": 0.9808060355587607
+      },
+      "pathCount": 331,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.044763743223387546,
+            "p95AbsoluteError": 0.13725490196078427,
+            "ssim": 0.8515349830323277
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05041982064143487,
+            "p95AbsoluteError": 0.14509803921568631,
+            "ssim": 0.8416065149337568
+          },
+          "alphaIntersectionOverUnion": 0.979933110367893
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12104,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.019262412567366126,
+          "p95AbsoluteError": 0.05490196078431375,
+          "ssim": 0.976868344291314
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01931728012842564,
+          "p95AbsoluteError": 0.05490196078431375,
+          "ssim": 0.9773324489580243
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-braided-river-delta/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12104,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.019262412567366126,
+        "p95AbsoluteError": 0.05490196078431375,
+        "ssim": 0.976868344291314
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.01931728012842564,
+        "p95AbsoluteError": 0.05490196078431375,
+        "ssim": 0.9773324489580243
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-braided-river-delta/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

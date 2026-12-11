@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    287,
+    551,
+    828,
+    1122
+  ],
+  "gridY": [
+    0,
+    302,
+    586,
+    831,
+    1102,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "environment-diesel-fuel-drum",
+      "box": [
+        77,
+        53,
+        157,
+        237
+      ]
+    },
+    {
+      "id": "environment-natural-gas-meter-body",
+      "box": [
+        305,
+        47,
+        244,
+        244
+      ]
+    },
+    {
+      "id": "environment-empty-transparent-window-fuel-gauge-housing",
+      "box": [
+        606,
+        56,
+        194,
+        235
+      ]
+    },
+    {
+      "id": "environment-compact-water-vessel",
+      "box": [
+        886,
+        40,
+        158,
+        257
+      ]
+    },
+    {
+      "id": "environment-carbon-emissions-sampling-probe",
+      "box": [
+        27,
+        361,
+        257,
+        181
+      ]
+    },
+    {
+      "id": "environment-acoustic-measurement-microphone",
+      "box": [
+        336,
+        329,
+        172,
+        246
+      ]
+    },
+    {
+      "id": "environment-sound-level-meter-without-labels",
+      "box": [
+        640,
+        322,
+        111,
+        259
+      ]
+    },
+    {
+      "id": "environment-exhaust-treatment-housing",
+      "box": [
+        833,
+        373,
+        265,
+        177
+      ]
+    },
+    {
+      "id": "environment-industrial-ventilation-silencer",
+      "box": [
+        23,
+        655,
+        261,
+        162
+      ]
+    },
+    {
+      "id": "environment-fuel-volume-measuring-tank",
+      "box": [
+        307,
+        614,
+        233,
+        212
+      ]
+    },
+    {
+      "id": "environment-single-vehicle-side-silhouette",
+      "box": [
+        569,
+        665,
+        246,
+        127
+      ]
+    },
+    {
+      "id": "environment-group-of-five-vehicle-silhouettes",
+      "box": [
+        834,
+        622,
+        266,
+        198
+      ]
+    },
+    {
+      "id": "environment-small-broadleaf-sapling",
+      "box": [
+        53,
+        871,
+        197,
+        225
+      ]
+    },
+    {
+      "id": "environment-mature-deciduous-tree",
+      "box": [
+        292,
+        862,
+        259,
+        235
+      ]
+    },
+    {
+      "id": "environment-riverbank-restoration-segment",
+      "box": [
+        554,
+        883,
+        271,
+        192
+      ]
+    },
+    {
+      "id": "environment-industrial-spill-containment-tray",
+      "box": [
+        832,
+        919,
+        264,
+        147
+      ]
+    },
+    {
+      "id": "environment-weather-instrument-tripod",
+      "box": [
+        75,
+        1130,
+        166,
+        243
+      ]
+    },
+    {
+      "id": "environment-low-emission-exhaust-vent-concept",
+      "box": [
+        312,
+        1140,
+        204,
+        227
+      ]
+    },
+    {
+      "id": "environment-fuel-cylinder-storage-rack",
+      "box": [
+        557,
+        1143,
+        260,
+        216
+      ]
+    },
+    {
+      "id": "environment-waste-heat-recovery-radiator",
+      "box": [
+        848,
+        1140,
+        244,
+        218
+      ]
+    }
+  ]
+}

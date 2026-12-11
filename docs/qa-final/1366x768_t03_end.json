@@ -1,0 +1,77 @@
+{
+  "p": 0.18749375000000001,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 852,
+      "y0": 23,
+      "x1": 920,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 950,
+      "y0": 23,
+      "x1": 992,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1022,
+      "y0": 23,
+      "x1": 1055,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1085,
+      "y0": 23,
+      "x1": 1118,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1148,
+      "y0": 23,
+      "x1": 1196,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1226,
+      "y0": 23,
+      "x1": 1305,
+      "y1": 67
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1366,
+  "viewport": [
+    1366,
+    768
+  ],
+  "activeScene": 2,
+  "loadedSVGs": 2,
+  "domElements": 882,
+  "contrastAudits": []
+}

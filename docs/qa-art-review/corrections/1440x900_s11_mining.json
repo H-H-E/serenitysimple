@@ -1,0 +1,157 @@
+{
+  "p": 0.65125,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 923,
+      "y0": 23,
+      "x1": 991,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1021,
+      "y0": 23,
+      "x1": 1063,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1093,
+      "y0": 23,
+      "x1": 1125,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1155,
+      "y0": 23,
+      "x1": 1189,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1219,
+      "y0": 23,
+      "x1": 1267,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1297,
+      "y0": 23,
+      "x1": 1375,
+      "y1": 67
+    },
+    {
+      "label": "h2: Beyond the grid.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 64.8,
+      "fontWeight": 450,
+      "x0": 94,
+      "y0": 135,
+      "x1": 583,
+      "y1": 202
+    },
+    {
+      "label": "p: Different places. A shared need for reliable local electricity.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 17.568,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 224,
+      "x1": 583,
+      "y1": 253
+    },
+    {
+      "label": "button: Remote utilities",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 278,
+      "x1": 193,
+      "y1": 322
+    },
+    {
+      "label": "button: Rental power",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 193,
+      "y0": 278,
+      "x1": 295,
+      "y1": 322
+    },
+    {
+      "label": "button: Mining",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 295,
+      "y0": 278,
+      "x1": 363,
+      "y1": 322
+    },
+    {
+      "label": "h3: Mining & industrial operations",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 18.4,
+      "fontWeight": 550,
+      "x0": 94,
+      "y0": 346,
+      "x1": 583,
+      "y1": 370
+    },
+    {
+      "label": "p: Local electricity for remote worksites and industrial loads. Site cond",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 380,
+      "x1": 583,
+      "y1": 429
+    },
+    {
+      "label": "p: All three are target markets. Illustrations show potential use cases.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 449,
+      "x1": 583,
+      "y1": 465
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1440,
+  "viewport": [
+    1440,
+    900
+  ],
+  "activeScene": 10,
+  "loadedSVGs": 2,
+  "domElements": 929,
+  "contrastAudits": []
+}

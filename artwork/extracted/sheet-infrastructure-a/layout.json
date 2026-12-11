@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    287,
+    558,
+    831,
+    1122
+  ],
+  "gridY": [
+    0,
+    294,
+    549,
+    839,
+    1126,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "infrastructure-a-gas-pressure-regulator-skid",
+      "box": [
+        33,
+        93,
+        248,
+        181
+      ]
+    },
+    {
+      "id": "infrastructure-a-horizontal-gas-separator-vessel",
+      "box": [
+        312,
+        93,
+        238,
+        176
+      ]
+    },
+    {
+      "id": "infrastructure-a-vertical-knock-out-drum",
+      "box": [
+        613,
+        42,
+        167,
+        247
+      ]
+    },
+    {
+      "id": "infrastructure-a-metering-station-shelter",
+      "box": [
+        833,
+        78,
+        260,
+        193
+      ]
+    },
+    {
+      "id": "infrastructure-a-pipeline-right-angle-manifold",
+      "box": [
+        21,
+        350,
+        262,
+        174
+      ]
+    },
+    {
+      "id": "infrastructure-a-flanged-pipe-bridge",
+      "box": [
+        299,
+        348,
+        259,
+        177
+      ]
+    },
+    {
+      "id": "infrastructure-a-buried-pipeline-marker-post",
+      "box": [
+        642,
+        327,
+        107,
+        217
+      ]
+    },
+    {
+      "id": "infrastructure-a-cathodic-protection-junction-box",
+      "box": [
+        895,
+        324,
+        151,
+        220
+      ]
+    },
+    {
+      "id": "infrastructure-a-gas-wellhead-assembly",
+      "box": [
+        50,
+        572,
+        205,
+        259
+      ]
+    },
+    {
+      "id": "infrastructure-a-compact-pumpjack",
+      "box": [
+        291,
+        598,
+        254,
+        226
+      ]
+    },
+    {
+      "id": "infrastructure-a-large-industrial-valve-wheel",
+      "box": [
+        597,
+        608,
+        201,
+        224
+      ]
+    },
+    {
+      "id": "infrastructure-a-instrumentation-mast",
+      "box": [
+        895,
+        583,
+        124,
+        251
+      ]
+    },
+    {
+      "id": "infrastructure-a-communications-antenna-tower",
+      "box": [
+        46,
+        847,
+        205,
+        274
+      ]
+    },
+    {
+      "id": "infrastructure-a-small-remote-control-building",
+      "box": [
+        295,
+        909,
+        249,
+        195
+      ]
+    },
+    {
+      "id": "infrastructure-a-double-storage-tank-platform",
+      "box": [
+        558,
+        885,
+        272,
+        202
+      ]
+    },
+    {
+      "id": "infrastructure-a-piping-support-trestle",
+      "box": [
+        839,
+        889,
+        260,
+        209
+      ]
+    },
+    {
+      "id": "infrastructure-a-industrial-access-gate",
+      "box": [
+        27,
+        1190,
+        258,
+        164
+      ]
+    },
+    {
+      "id": "infrastructure-a-safety-bollard-group",
+      "box": [
+        320,
+        1186,
+        208,
+        163
+      ]
+    },
+    {
+      "id": "infrastructure-a-field-control-cabinet",
+      "box": [
+        585,
+        1152,
+        212,
+        222
+      ]
+    },
+    {
+      "id": "infrastructure-a-pressure-gauge-instrument-stand",
+      "box": [
+        842,
+        1162,
+        241,
+        201
+      ]
+    }
+  ]
+}

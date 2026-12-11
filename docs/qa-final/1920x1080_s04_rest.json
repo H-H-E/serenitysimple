@@ -1,0 +1,312 @@
+{
+  "p": 0.21375,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1381,
+      "y0": 23,
+      "x1": 1449,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1479,
+      "y0": 23,
+      "x1": 1521,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1551,
+      "y0": 23,
+      "x1": 1584,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1614,
+      "y0": 23,
+      "x1": 1647,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 23,
+      "x1": 1725,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1755,
+      "y0": 23,
+      "x1": 1834,
+      "y1": 67
+    },
+    {
+      "label": "h2: One system. Many disciplines.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 77.76,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 162,
+      "x1": 749,
+      "y1": 322
+    },
+    {
+      "label": "p: A fuel-cell stack is one part of an integrated power system. Fuel cond",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 19,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 344,
+      "x1": 749,
+      "y1": 438
+    },
+    {
+      "label": "button: Fuel",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 463,
+      "x1": 172,
+      "y1": 507
+    },
+    {
+      "label": "button: Air",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 172,
+      "y0": 463,
+      "x1": 218,
+      "y1": 507
+    },
+    {
+      "label": "button: Heat",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 218,
+      "y0": 463,
+      "x1": 274,
+      "y1": 507
+    },
+    {
+      "label": "button: Power",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 274,
+      "y0": 463,
+      "x1": 340,
+      "y1": 507
+    },
+    {
+      "label": "p: Fuel conditioning prepares a suitable feed for the stack. Requirements",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 19,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 523,
+      "x1": 749,
+      "y1": 593
+    },
+    {
+      "label": "p: Conceptual exploded view. Component arrangement is illustrative, not a",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 613,
+      "x1": 704,
+      "y1": 632
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1920,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "activeScene": 3,
+  "loadedSVGs": 1,
+  "domElements": 793,
+  "contrastAudits": [
+    {
+      "label": "a: Technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Impact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Team",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: News",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Contact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h2: One system. Many disciplines.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: A fuel-cell stack is one part of an integrated power system. Fuel cond",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Fuel",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.145,
+      "reasons": []
+    },
+    {
+      "label": "button: Air",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.054,
+      "reasons": []
+    },
+    {
+      "label": "button: Heat",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.054,
+      "reasons": []
+    },
+    {
+      "label": "button: Power",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.054,
+      "reasons": []
+    },
+    {
+      "label": "p: Fuel conditioning prepares a suitable feed for the stack. Requirements",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: Conceptual exploded view. Component arrangement is illustrative, not a",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    }
+  ]
+}

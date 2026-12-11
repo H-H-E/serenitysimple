@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    289,
+    560,
+    828,
+    1122
+  ],
+  "gridY": [
+    0,
+    286,
+    556,
+    821,
+    1088,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "applications-b-remote-community-cluster-of-houses",
+      "box": [
+        13,
+        87,
+        276,
+        183
+      ]
+    },
+    {
+      "id": "applications-b-small-community-utility-building",
+      "box": [
+        303,
+        111,
+        251,
+        157
+      ]
+    },
+    {
+      "id": "applications-b-village-distribution-pole",
+      "box": [
+        580,
+        46,
+        235,
+        235
+      ]
+    },
+    {
+      "id": "applications-b-microgrid-energy-control-kiosk",
+      "box": [
+        843,
+        69,
+        254,
+        206
+      ]
+    },
+    {
+      "id": "applications-b-rental-generator-trailer",
+      "box": [
+        15,
+        387,
+        262,
+        148
+      ]
+    },
+    {
+      "id": "applications-b-towable-industrial-lighting-mast",
+      "box": [
+        328,
+        320,
+        201,
+        231
+      ]
+    },
+    {
+      "id": "applications-b-portable-site-power-distribution-board",
+      "box": [
+        599,
+        348,
+        196,
+        199
+      ]
+    },
+    {
+      "id": "applications-b-construction-site-office-container",
+      "box": [
+        838,
+        361,
+        271,
+        170
+      ]
+    },
+    {
+      "id": "applications-b-open-pit-mine-terrace",
+      "box": [
+        14,
+        608,
+        275,
+        208
+      ]
+    },
+    {
+      "id": "applications-b-mine-conveyor-transfer-tower",
+      "box": [
+        294,
+        611,
+        255,
+        195
+      ]
+    },
+    {
+      "id": "applications-b-mining-haul-truck",
+      "box": [
+        576,
+        631,
+        245,
+        172
+      ]
+    },
+    {
+      "id": "applications-b-crushing-plant-hopper",
+      "box": [
+        843,
+        610,
+        263,
+        197
+      ]
+    },
+    {
+      "id": "applications-b-mine-ventilation-headframe",
+      "box": [
+        24,
+        889,
+        251,
+        183
+      ]
+    },
+    {
+      "id": "applications-b-exploration-camp-cabins",
+      "box": [
+        289,
+        890,
+        271,
+        163
+      ]
+    },
+    {
+      "id": "applications-b-industrial-water-pump-station",
+      "box": [
+        572,
+        898,
+        253,
+        155
+      ]
+    },
+    {
+      "id": "applications-b-remote-weather-monitoring-station",
+      "box": [
+        870,
+        866,
+        201,
+        215
+      ]
+    },
+    {
+      "id": "applications-b-rural-cold-storage-building",
+      "box": [
+        14,
+        1183,
+        272,
+        146
+      ]
+    },
+    {
+      "id": "applications-b-railside-signal-hut",
+      "box": [
+        298,
+        1143,
+        246,
+        225
+      ]
+    },
+    {
+      "id": "applications-b-small-river-crossing-utility-bridge",
+      "box": [
+        562,
+        1212,
+        263,
+        138
+      ]
+    },
+    {
+      "id": "applications-b-coastal-research-field-station",
+      "box": [
+        831,
+        1136,
+        280,
+        217
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-a-flexible-thermal-expansion-coupling",
+      "name": "Flexible thermal expansion coupling",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Conceptual integrated fuel-cell enclosure; Conceptual planar ceramic stack; Lifted enclosure roof panel; Ventilated enclosure side panel.\nRow2: Bolted base frame; Air inlet filter housing; Centrifugal air blower; Tubular heat recuperator.\nRow3: Insulated hotbox shell; Fuel conditioning cartridge; Compact reformer vessel; Anode exhaust manifold.\nRow4: Cathode air manifold; DC busbar assembly; Power electronics module; Inverter housing with fins.\nRow5: Electronic control unit; Flexible thermal expansion coupling; High-temperature insulation block; Stack compression endplate.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-a.png",
+      "sourceSheetBox": [
+        301,
+        1159,
+        248,
+        187
+      ],
+      "sourceSheetSha256": "7fdf2dd4fc5416a7a0fad15256ecc0bb3f995d9624c59d7967a2670d73c08323",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-a-flexible-thermal-expansion-coupling-c5f67ecfb4b4.png",
+      "sourceSha256": "c5f67ecfb4b43fbb7e8e0881f24a1379ae554997f4027a3f747dee7cd8cb51e0",
+      "viewBox": [
+        0,
+        0,
+        248,
+        187
+      ],
+      "anchors": {
+        "center": [
+          124.0,
+          93.5
+        ],
+        "ground": [
+          124.0,
+          183
+        ]
+      },
+      "palette": [
+        "#edece5",
+        "#283c45",
+        "#6f8083",
+        "#c0c4c0",
+        "#9ba4a3",
+        "#95a19b",
+        "#91a3a4"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        244,
+        183
+      ],
+      "file": "assets/universe/svg/machinery-a-flexible-thermal-expansion-coupling.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 12704,
+      "compressedTransferBytes": 12704,
+      "svgPathCount": 0,
+      "sha256": "3a2427c38de320224bd2b94eec2d3b46fcb3d78196a133e79d27ff509a077c63",
+      "processing": {
+        "validation": {
+          "width": 248,
+          "height": 187,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.16141969984474727,
+          "translucentFraction": 0.8373512161462826,
+          "opaqueFraction": 0.001229084008970157,
+          "visibleBoundingBox": [
+            0,
+            0,
+            248,
+            187
+          ],
+          "sha256": "c5f67ecfb4b43fbb7e8e0881f24a1379ae554997f4027a3f747dee7cd8cb51e0",
+          "belowCleanupAlphaFraction": 0.28467310677936863
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5716,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005784333005571943,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9993904815737494
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0057618138700908095,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9993624123076686
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/machinery-a-flexible-thermal-expansion-coupling.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.014047006882223087,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9927037247674103
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014005626974851752,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9923554086856545
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        151
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

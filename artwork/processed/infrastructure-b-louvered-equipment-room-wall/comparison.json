@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 246,
+    "height": 230,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.03510074231177095,
+    "translucentFraction": 0.9644750795334041,
+    "opaqueFraction": 0.0004241781548250265,
+    "visibleBoundingBox": [
+      0,
+      0,
+      246,
+      230
+    ],
+    "sha256": "bddd3e68cd4a44ee566636456316460a30f492f70086f7e544e713a75448ee1c",
+    "belowCleanupAlphaFraction": 0.2066631318487098
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9707,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/infrastructure-b-louvered-equipment-room-wall.webp",
+      "bytes": 19476,
+      "transferBytes": 19476,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008544070862703512,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9954543747055683
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009157465743455388,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9947541732986415
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006157298474945533,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989056448424091
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006162589480236539,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989738719186888
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/infrastructure-b-louvered-equipment-room-wall.avif",
+      "bytes": 14564,
+      "transferBytes": 14564,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0072336930530430615,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9973248827438559
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00783190900962718,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9966215628443303
+        },
+        "alphaIntersectionOverUnion": 0.9999320575246291
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005485776532835357,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9992749869866471
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005408154372860255,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9993826010578831
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/infrastructure-b-louvered-equipment-room-wall.svg",
+      "bytes": 48704,
+      "transferBytes": 18359,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0523809886862722,
+          "p95AbsoluteError": 0.19215686274509813,
+          "ssim": 0.8557192995296662
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04843915838987887,
+          "p95AbsoluteError": 0.17254901960784308,
+          "ssim": 0.8733110000455481
+        },
+        "alphaIntersectionOverUnion": 0.983451010089761
+      },
+      "pathCount": 132,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04289050731403672,
+            "p95AbsoluteError": 0.14901960784313728,
+            "ssim": 0.9065028902928898
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.039843635231870525,
+            "p95AbsoluteError": 0.13333333333333336,
+            "ssim": 0.921234089617092
+          },
+          "alphaIntersectionOverUnion": 0.9832375478927203
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12238,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.013110167418125896,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.99067809457242
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013100590681905562,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9908815702495367
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12238,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.013110167418125896,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.99067809457242
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.013100590681905562,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9908815702495367
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

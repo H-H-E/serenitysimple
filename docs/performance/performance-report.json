@@ -1,0 +1,859 @@
+{
+  "measuredAt": "2026-12-11T17:38:07.895Z",
+  "url": "http://127.0.0.1:8135",
+  "environment": "Chromium lab. The included static server uses Brotli/gzip responses. Lighthouse mobile uses simulated slow-4G and 4× CPU throttling.",
+  "budgetsAreTargets": true,
+  "static": {
+    "publicFiles": 403,
+    "allBuildRawBytes": 4916251,
+    "applicationJavaScript": {
+      "files": [
+        {
+          "file": "assets/cache/b9bab9669e2d-documents.v1.js",
+          "bytes": 1321,
+          "gzipBytes": 685,
+          "brotliBytes": 543
+        },
+        {
+          "file": "assets/cache/bc6c0c8a540c-universe.v1.js",
+          "bytes": 19522,
+          "gzipBytes": 6722,
+          "brotliBytes": 5829
+        },
+        {
+          "file": "assets/cache/cd5916e459b7-boot.v1.js",
+          "bytes": 718,
+          "gzipBytes": 450,
+          "brotliBytes": 354
+        }
+      ],
+      "rawBytes": 21561,
+      "gzipBytes": 7857,
+      "brotliBytes": 6726,
+      "targetCompressedBytes": 50000,
+      "passes": true
+    },
+    "publicAssetLibrary": {
+      "files": 385,
+      "rawBytes": 4733327,
+      "targetRawBytes": 5000000,
+      "passes": true
+    },
+    "largestFiles": [
+      {
+        "file": "assets/cache/8e5f66b54d39-hero-base.v1.webp",
+        "bytes": 73330,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/2b292856b020-applications-b-remote-community-cluster-of-houses.webp",
+        "bytes": 71270,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/7bcb1f936352-applications-a-open-data-center-structural-section.webp",
+        "bytes": 68660,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/904e05d4120e-applications-b-open-pit-mine-terrace.webp",
+        "bytes": 67476,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/7d86299b78fb-applications-a-remote-gas-processing-site.webp",
+        "bytes": 64510,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/fc9d78048f05-machinery-a-conceptual-planar-ceramic-stack.webp",
+        "bytes": 61936,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/ec5b8462e4df-machinery-a-conceptual-integrated-fuel-cell-enclosure.webp",
+        "bytes": 60894,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/07b152ceae81-machinery-a-ventilated-enclosure-side-panel.webp",
+        "bytes": 59686,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/88336f414899-editorial-architectural-laboratory-workbench.webp",
+        "bytes": 45302,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/551ff4c003db-pre-seed-funding-round.v1.webp",
+        "bytes": 44514,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/7456649421b0-machinery-a-bolted-base-frame.webp",
+        "bytes": 43068,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "index.html",
+        "bytes": 38867,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/70a1a5028db5-aleisha.webp",
+        "bytes": 37216,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/e3d539b92688-commissioner-latin.woff2",
+        "bytes": 36700,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/139d4e394349-machinery-a-lifted-enclosure-roof-panel.webp",
+        "bytes": 34568,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/5c29c1a17d39-universe.v1.css",
+        "bytes": 31554,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/7ef88b49b981-michael-pastula-cto.v1.webp",
+        "bytes": 30492,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/85632cc40876-dair-aviation-funding.v1.webp",
+        "bytes": 29748,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/9b3184110e1b-ngif-accelerator-grant.v1.webp",
+        "bytes": 27404,
+        "gzipBytes": null,
+        "brotliBytes": null
+      },
+      {
+        "file": "assets/cache/ea5ec681f539-alberta-innovates-grant.v1.webp",
+        "bytes": 27198,
+        "gzipBytes": null,
+        "brotliBytes": null
+      }
+    ]
+  },
+  "lighthouse": [
+    {
+      "mode": "mobile",
+      "lighthouseVersion": "13.8.0",
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.7922.34 Safari/537.36",
+      "finalUrl": "http://127.0.0.1:8135/",
+      "viewport": [
+        390,
+        844
+      ],
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performanceScore": 100,
+      "accessibilityScore": 100,
+      "bestPracticesScore": 100,
+      "seoScore": 66,
+      "lcp": {
+        "value": 1582.725,
+        "display": "1.6 s"
+      },
+      "cls": {
+        "value": 0,
+        "display": "0"
+      },
+      "fcp": {
+        "value": 959.7249999999999,
+        "display": "1.0 s"
+      },
+      "tbt": {
+        "value": 13,
+        "display": "10 ms"
+      },
+      "speedIndex": {
+        "value": 959.7249999999999,
+        "display": "1.0 s"
+      },
+      "initialNetworkTransferBytes": 343530,
+      "initialRequestCount": 28,
+      "transferBudgetBytes": 500000,
+      "passesTransferBudget": true,
+      "requests": [
+        {
+          "url": "http://127.0.0.1:8135/",
+          "resourceType": "Document",
+          "transferSize": 9181,
+          "resourceSize": 38867,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/e3d539b92688-commissioner-latin.woff2",
+          "resourceType": "Font",
+          "transferSize": 37008,
+          "resourceSize": 36700,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/cd5916e459b7-boot.v1.js",
+          "resourceType": "Script",
+          "transferSize": 742,
+          "resourceSize": 718,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/5c29c1a17d39-universe.v1.css",
+          "resourceType": "Stylesheet",
+          "transferSize": 7363,
+          "resourceSize": 31554,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bc6c0c8a540c-universe.v1.js",
+          "resourceType": "Script",
+          "transferSize": 6721,
+          "resourceSize": 19522,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/73d1d5e7fb3d-serenity-logo.v1.webp",
+          "resourceType": "Image",
+          "transferSize": 5353,
+          "resourceSize": 5046,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/9990f0909e0f-hero-base-mobile.v1.webp",
+          "resourceType": "Image",
+          "transferSize": 23212,
+          "resourceSize": 22904,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/scenes/edge.mobile.svg",
+          "resourceType": "Fetch",
+          "transferSize": 960,
+          "resourceSize": 1666,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/70a1a5028db5-aleisha.webp",
+          "resourceType": "Image",
+          "transferSize": 37524,
+          "resourceSize": 37216,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/13f1d8039a37-yvonne.webp",
+          "resourceType": "Image",
+          "transferSize": 15782,
+          "resourceSize": 15474,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/8b7179023e08-michael.webp",
+          "resourceType": "Image",
+          "transferSize": 22540,
+          "resourceSize": 22232,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/0504844feb6c-yifei.webp",
+          "resourceType": "Image",
+          "transferSize": 20890,
+          "resourceSize": 20582,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bdaa323523f8-landscape-foreground-crag-left.svg",
+          "resourceType": "Image",
+          "transferSize": 5149,
+          "resourceSize": 11863,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bca9b3000b01-landscape-foreground-crag-right.svg",
+          "resourceType": "Image",
+          "transferSize": 3004,
+          "resourceSize": 6200,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/scenes/fuel.mobile.svg",
+          "resourceType": "Fetch",
+          "transferSize": 1514,
+          "resourceSize": 6959,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/2beb5aac27c1-landscape-b-wide-asymmetric-mountain-ridge.webp",
+          "resourceType": "Image",
+          "transferSize": 10440,
+          "resourceSize": 10132,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/d76e776f3c74-infrastructure-a-metering-station-shelter.webp",
+          "resourceType": "Image",
+          "transferSize": 17648,
+          "resourceSize": 17340,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/42cb2abf1fde-infrastructure-a-instrumentation-mast.webp",
+          "resourceType": "Image",
+          "transferSize": 9099,
+          "resourceSize": 8792,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/b7248b5c9d1e-infrastructure-a-horizontal-gas-separator-vessel.webp",
+          "resourceType": "Image",
+          "transferSize": 17822,
+          "resourceSize": 17514,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/a1e8126af172-infrastructure-a-gas-pressure-regulator-skid.webp",
+          "resourceType": "Image",
+          "transferSize": 20898,
+          "resourceSize": 20590,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/78034c3724b3-infrastructure-a-pipeline-right-angle-manifold.webp",
+          "resourceType": "Image",
+          "transferSize": 15976,
+          "resourceSize": 15668,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/c6c6c5f1248b-foreground-a-close-pipeline-bend-framing-right.webp",
+          "resourceType": "Image",
+          "transferSize": 13756,
+          "resourceSize": 13448,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/1a064a572bfa-landscape-shale-foothill.svg",
+          "resourceType": "Image",
+          "transferSize": 4663,
+          "resourceSize": 10509,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/6d703f354c2f-landscape-forested-terrain.webp",
+          "resourceType": "Image",
+          "transferSize": 8351,
+          "resourceSize": 8044,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/5757b80af870-landscape-river-bend.webp",
+          "resourceType": "Image",
+          "transferSize": 8307,
+          "resourceSize": 8000,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/1988a63d2a38-landscape-snow-peaks.svg",
+          "resourceType": "Image",
+          "transferSize": 3743,
+          "resourceSize": 7962,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/9972e5cb44ac-landscape-grassy-hillside.svg",
+          "resourceType": "Image",
+          "transferSize": 7399,
+          "resourceSize": 17966,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bd372e5519ee-landscape-b-snow-lined-triangular-summit.webp",
+          "resourceType": "Image",
+          "transferSize": 8485,
+          "resourceSize": 8178,
+          "statusCode": 200
+        }
+      ],
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.6 s",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.99,
+          "displayValue": "80 ms",
+          "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/)."
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "description": "Search engines are unable to include your pages in search results if they don't have permission to crawl them. [Learn more about crawler directives](https://developer.chrome.com/docs/lighthouse/seo/is-crawlable/)."
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 5 KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "description": "[Optimize LCP](https://developer.chrome.com/docs/performance/insights/lcp-discovery) by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loading"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 300 ms",
+          "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        }
+      ],
+      "runtimeError": null
+    },
+    {
+      "mode": "desktop",
+      "lighthouseVersion": "13.8.0",
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.7922.34 Safari/537.36",
+      "finalUrl": "http://127.0.0.1:8135/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "throttling": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "performanceScore": 100,
+      "accessibilityScore": 100,
+      "bestPracticesScore": 100,
+      "seoScore": 66,
+      "lcp": {
+        "value": 505.6600000000002,
+        "display": "0.5 s"
+      },
+      "cls": {
+        "value": 0,
+        "display": "0"
+      },
+      "fcp": {
+        "value": 289.66,
+        "display": "0.3 s"
+      },
+      "tbt": {
+        "value": 0,
+        "display": "0 ms"
+      },
+      "speedIndex": {
+        "value": 289.66,
+        "display": "0.3 s"
+      },
+      "initialNetworkTransferBytes": 590518,
+      "initialRequestCount": 44,
+      "transferBudgetBytes": 800000,
+      "passesTransferBudget": true,
+      "requests": [
+        {
+          "url": "http://127.0.0.1:8135/",
+          "resourceType": "Document",
+          "transferSize": 9181,
+          "resourceSize": 38867,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/e3d539b92688-commissioner-latin.woff2",
+          "resourceType": "Font",
+          "transferSize": 37008,
+          "resourceSize": 36700,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/cd5916e459b7-boot.v1.js",
+          "resourceType": "Script",
+          "transferSize": 742,
+          "resourceSize": 718,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/5c29c1a17d39-universe.v1.css",
+          "resourceType": "Stylesheet",
+          "transferSize": 7363,
+          "resourceSize": 31554,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bc6c0c8a540c-universe.v1.js",
+          "resourceType": "Script",
+          "transferSize": 6721,
+          "resourceSize": 19522,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/73d1d5e7fb3d-serenity-logo.v1.webp",
+          "resourceType": "Image",
+          "transferSize": 5353,
+          "resourceSize": 5046,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/8e5f66b54d39-hero-base.v1.webp",
+          "resourceType": "Image",
+          "transferSize": 73638,
+          "resourceSize": 73330,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/scenes/edge.desktop.svg",
+          "resourceType": "Fetch",
+          "transferSize": 959,
+          "resourceSize": 1647,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/70a1a5028db5-aleisha.webp",
+          "resourceType": "Image",
+          "transferSize": 37524,
+          "resourceSize": 37216,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/13f1d8039a37-yvonne.webp",
+          "resourceType": "Image",
+          "transferSize": 15782,
+          "resourceSize": 15474,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/8b7179023e08-michael.webp",
+          "resourceType": "Image",
+          "transferSize": 22540,
+          "resourceSize": 22232,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/0504844feb6c-yifei.webp",
+          "resourceType": "Image",
+          "transferSize": 20890,
+          "resourceSize": 20582,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bdaa323523f8-landscape-foreground-crag-left.svg",
+          "resourceType": "Image",
+          "transferSize": 5149,
+          "resourceSize": 11863,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bca9b3000b01-landscape-foreground-crag-right.svg",
+          "resourceType": "Image",
+          "transferSize": 3004,
+          "resourceSize": 6200,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/scenes/fuel.desktop.svg",
+          "resourceType": "Fetch",
+          "transferSize": 2140,
+          "resourceSize": 12263,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/2beb5aac27c1-landscape-b-wide-asymmetric-mountain-ridge.webp",
+          "resourceType": "Image",
+          "transferSize": 10440,
+          "resourceSize": 10132,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/d76e776f3c74-infrastructure-a-metering-station-shelter.webp",
+          "resourceType": "Image",
+          "transferSize": 17648,
+          "resourceSize": 17340,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/42cb2abf1fde-infrastructure-a-instrumentation-mast.webp",
+          "resourceType": "Image",
+          "transferSize": 9099,
+          "resourceSize": 8792,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/b7248b5c9d1e-infrastructure-a-horizontal-gas-separator-vessel.webp",
+          "resourceType": "Image",
+          "transferSize": 17822,
+          "resourceSize": 17514,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/a1e8126af172-infrastructure-a-gas-pressure-regulator-skid.webp",
+          "resourceType": "Image",
+          "transferSize": 20898,
+          "resourceSize": 20590,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/78034c3724b3-infrastructure-a-pipeline-right-angle-manifold.webp",
+          "resourceType": "Image",
+          "transferSize": 15976,
+          "resourceSize": 15668,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/c6c6c5f1248b-foreground-a-close-pipeline-bend-framing-right.webp",
+          "resourceType": "Image",
+          "transferSize": 13756,
+          "resourceSize": 13448,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/1a064a572bfa-landscape-shale-foothill.svg",
+          "resourceType": "Image",
+          "transferSize": 4663,
+          "resourceSize": 10509,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/6d703f354c2f-landscape-forested-terrain.webp",
+          "resourceType": "Image",
+          "transferSize": 8351,
+          "resourceSize": 8044,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/5757b80af870-landscape-river-bend.webp",
+          "resourceType": "Image",
+          "transferSize": 8307,
+          "resourceSize": 8000,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/1988a63d2a38-landscape-snow-peaks.svg",
+          "resourceType": "Image",
+          "transferSize": 3743,
+          "resourceSize": 7962,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/9972e5cb44ac-landscape-grassy-hillside.svg",
+          "resourceType": "Image",
+          "transferSize": 7399,
+          "resourceSize": 17966,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/bd372e5519ee-landscape-b-snow-lined-triangular-summit.webp",
+          "resourceType": "Image",
+          "transferSize": 8485,
+          "resourceSize": 8178,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/a3854b7b202b-landscape-b-coastal-promontory.webp",
+          "resourceType": "Image",
+          "transferSize": 10241,
+          "resourceSize": 9934,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/b71e030083a9-landscape-b-ridge-of-spruce-silhouettes.webp",
+          "resourceType": "Image",
+          "transferSize": 10299,
+          "resourceSize": 9992,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/ebeba5fae3a0-landscape-b-braided-river-delta.webp",
+          "resourceType": "Image",
+          "transferSize": 12412,
+          "resourceSize": 12104,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/1a40cdcaa6c1-landscape-b-isolated-flat-topped-mesa.webp",
+          "resourceType": "Image",
+          "transferSize": 10113,
+          "resourceSize": 9806,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/4278e952ed64-landscape-b-broken-basalt-escarpment.webp",
+          "resourceType": "Image",
+          "transferSize": 10121,
+          "resourceSize": 9814,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/933eedfa7eee-infrastructure-a-vertical-knock-out-drum.webp",
+          "resourceType": "Image",
+          "transferSize": 12006,
+          "resourceSize": 11698,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/3e5fb393e517-infrastructure-a-cathodic-protection-junction-box.webp",
+          "resourceType": "Image",
+          "transferSize": 9645,
+          "resourceSize": 9338,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/d4a53227c282-infrastructure-a-small-remote-control-building.webp",
+          "resourceType": "Image",
+          "transferSize": 10316,
+          "resourceSize": 10008,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/cb9cfcb89864-infrastructure-a-industrial-access-gate.webp",
+          "resourceType": "Image",
+          "transferSize": 16802,
+          "resourceSize": 16494,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/e80fc33e1458-infrastructure-a-pressure-gauge-instrument-stand.webp",
+          "resourceType": "Image",
+          "transferSize": 14880,
+          "resourceSize": 14572,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/2b047e2fb415-infrastructure-b-two-pole-distribution-structure.webp",
+          "resourceType": "Image",
+          "transferSize": 13350,
+          "resourceSize": 13042,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/640a4e80f36c-infrastructure-b-cable-tray-bridge.webp",
+          "resourceType": "Image",
+          "transferSize": 15888,
+          "resourceSize": 15580,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/73d9d70f4dc2-infrastructure-b-industrial-vent-stack.webp",
+          "resourceType": "Image",
+          "transferSize": 9579,
+          "resourceSize": 9272,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/aac7e7643458-infrastructure-b-steel-maintenance-stairs.webp",
+          "resourceType": "Image",
+          "transferSize": 18658,
+          "resourceSize": 18350,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/25dfe6070845-infrastructure-b-modular-utility-enclosure.webp",
+          "resourceType": "Image",
+          "transferSize": 8671,
+          "resourceSize": 8364,
+          "statusCode": 200
+        },
+        {
+          "url": "http://127.0.0.1:8135/assets/cache/0945c29acdec-infrastructure-b-air-handling-rooftop-assembly.webp",
+          "resourceType": "Image",
+          "transferSize": 12956,
+          "resourceSize": 12648,
+          "statusCode": 200
+        }
+      ],
+      "failedAudits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "description": "Search engines are unable to include your pages in search results if they don't have permission to crawl them. [Learn more about crawler directives](https://developer.chrome.com/docs/lighthouse/seo/is-crawlable/)."
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 5 KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "description": "[Optimize LCP](https://developer.chrome.com/docs/performance/insights/lcp-discovery) by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loading"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 40 ms",
+          "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        }
+      ],
+      "runtimeError": null
+    }
+  ],
+  "inp": {
+    "measured": false,
+    "reason": "Navigation-only Lighthouse runs do not establish field INP. Interaction response checks, if present elsewhere, are lab samples and not a 75th-percentile field INP claim."
+  },
+  "actualIOSDevice": {
+    "measured": false,
+    "reason": "No physical iPhone connected to this environment. WebKit emulation is separate from a real-device test."
+  }
+}

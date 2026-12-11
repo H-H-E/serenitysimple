@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 250,
+    "height": 187,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.10695187165775401,
+    "translucentFraction": 0.889903743315508,
+    "opaqueFraction": 0.0031443850267379677,
+    "visibleBoundingBox": [
+      0,
+      0,
+      250,
+      187
+    ],
+    "sha256": "daf702831dd2b23f2455f05051a053bf1e2856731ceaa7aecf45bb51644eaf41",
+    "belowCleanupAlphaFraction": 0.2464812834224599
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6523,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/editorial-contract-folder-without-text/editorial-contract-folder-without-text.webp",
+      "bytes": 11910,
+      "transferBytes": 11910,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0063751144664639485,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9821124117684527
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006022550767187448,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9827679540093703
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004278789293495179,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9924811914187112
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004198568316215376,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9931836605329829
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/editorial-contract-folder-without-text/editorial-contract-folder-without-text.avif",
+      "bytes": 10671,
+      "transferBytes": 10671,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005480325748837861,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9900529538342473
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005123036594316874,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9902473349902984
+        },
+        "alphaIntersectionOverUnion": 0.9997985901309164
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0039927637721755395,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.994750316649893
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003818082788671024,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.996154213596365
+          },
+          "alphaIntersectionOverUnion": 0.9999199295379935
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/editorial-contract-folder-without-text/editorial-contract-folder-without-text.svg",
+      "bytes": 18827,
+      "transferBytes": 7341,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03843623781063227,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.8481534774684049
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03297749816504142,
+          "p95AbsoluteError": 0.16470588235294115,
+          "ssim": 0.8481415496105611
+        },
+        "alphaIntersectionOverUnion": 0.9848381794479397
+      },
+      "pathCount": 47,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03181707127295363,
+            "p95AbsoluteError": 0.14901960784313728,
+            "ssim": 0.8928731212506629
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.028125583566760037,
+            "p95AbsoluteError": 0.1372549019607843,
+            "ssim": 0.8809410665972354
+          },
+          "alphaIntersectionOverUnion": 0.9847803800962069
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 7566,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008773115468409589,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9737963994124568
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008638213507625272,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9748936715763327
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/editorial-contract-folder-without-text/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 7566,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008773115468409589,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9737963994124568
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008638213507625272,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9748936715763327
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/editorial-contract-folder-without-text/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

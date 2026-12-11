@@ -1,0 +1,37 @@
+{
+  "p": 0.68749375,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 565,
+      "y0": 23,
+      "x1": 644,
+      "y1": 67
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 669,
+      "y0": 23,
+      "x1": 730,
+      "y1": 67
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 768,
+  "viewport": [
+    768,
+    1024
+  ],
+  "activeScene": 10,
+  "loadedSVGs": 2,
+  "domElements": 831,
+  "contrastAudits": []
+}

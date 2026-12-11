@@ -1,0 +1,64 @@
+{
+  "id": "applications-a-open-data-center-structural-section",
+  "name": "Open data-center structural section",
+  "category": "industrial-applications",
+  "intendedScenes": [
+    "oil-gas",
+    "data-centres",
+    "distributed",
+    "future"
+  ],
+  "depthPlane": "central-subject",
+  "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+  "animationCapabilities": [
+    "translate",
+    "scale",
+    "parent-depth-transform"
+  ],
+  "reuseOpportunities": [
+    "oil-gas",
+    "data-centres",
+    "distributed",
+    "future"
+  ],
+  "dependencies": [],
+  "generationHistory": [
+    {
+      "sourceImage": "artwork/sources/sheet-applications-a.png",
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3\u20137 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote gas processing site; Small pipeline compressor facility; Single gas gathering wellpad; Modular data-center exterior.\nRow2: Open data-center structural section; Server rack front view; Server rack rear view; Rack power distribution unit.\nRow3: Data-center coolant manifold; Computer-room cooling unit; Fiber-optic network distribution cabinet; Battery backup cabinet.\nRow4: Raised server-room floor bay; Data-center overhead cable basket; Remote telecommunications station; Small edge compute shelter.\nRow5: Airport ground-support charging unit; Electric airport service cart; Remote runway communications mast; Portable emergency communications shelter.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImages": [
+        "artwork/reference/master-composition.png"
+      ],
+      "status": "retained original; superseded for large scene display"
+    },
+    {
+      "sourceImage": "artwork/sources/highres-applications.png",
+      "generationPrompt": "Create a high-resolution production asset sheet with EXACTLY FOUR independent industrial architectural illustrations in a regular 2-column by2-row invisible grid, square canvas, each object large and beautifully detailed but vector-ready. Transparent RGBA everywhere outside objects, generous wide transparent gutters, no grid lines, no border, no lettering, no labels, no shadowsoutsideobjects. Use the attached illustrations as style and object-design references. Top-left: open architectural cross-section of a modest modular data center, steel gabled portal frame, several precise server-rack aisles and overhead cables visible inside, copper power routes, not a gigantic hyperscale campus. Top-right: remote gas processing installation on a solid platform with horizontal separator vessel, small equipment shelter, double slim process towers, accurate industrial pipes and safety handrails. Bottom-left: a small northern remote community, seven modest houses on rocky Canadian ground with three sparse conifers, no people. Bottom-right: open-pit mine geological terrace with four stepped levels and winding access road, no vehicles. All4 fully isolated, no overlap, fill85% of eachcell. Contemporary Swiss/Japanese architectural engraving, crisp clean closed flat shapes, 5\u20137 solid colours: graphite #1d3034 outlines, ivory #f4f1e9 planes, mineral white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d. Sparse restrained fine hatching only. Common orthographic3quarter perspective, upperleft light. NO gradients, glow, grain, photographic textures, watermarks. Every object conceptual. Render at largest allowed resolution for 500\u2013700px desktop display.",
+      "referenceImages": [
+        "artwork/sources/sheet-applications-a.png",
+        "artwork/sources/sheet-applications-b.png"
+      ],
+      "status": "preferred higher resolution source"
+    }
+  ],
+  "productionRole": "large core scene illustration",
+  "referenceImages": [
+    "artwork/sources/sheet-applications-a.png",
+    "artwork/sources/sheet-applications-b.png"
+  ],
+  "generationPrompt": "Create a high-resolution production asset sheet with EXACTLY FOUR independent industrial architectural illustrations in a regular 2-column by2-row invisible grid, square canvas, each object large and beautifully detailed but vector-ready. Transparent RGBA everywhere outside objects, generous wide transparent gutters, no grid lines, no border, no lettering, no labels, no shadowsoutsideobjects. Use the attached illustrations as style and object-design references. Top-left: open architectural cross-section of a modest modular data center, steel gabled portal frame, several precise server-rack aisles and overhead cables visible inside, copper power routes, not a gigantic hyperscale campus. Top-right: remote gas processing installation on a solid platform with horizontal separator vessel, small equipment shelter, double slim process towers, accurate industrial pipes and safety handrails. Bottom-left: a small northern remote community, seven modest houses on rocky Canadian ground with three sparse conifers, no people. Bottom-right: open-pit mine geological terrace with four stepped levels and winding access road, no vehicles. All4 fully isolated, no overlap, fill85% of eachcell. Contemporary Swiss/Japanese architectural engraving, crisp clean closed flat shapes, 5\u20137 solid colours: graphite #1d3034 outlines, ivory #f4f1e9 planes, mineral white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d. Sparse restrained fine hatching only. Common orthographic3quarter perspective, upperleft light. NO gradients, glow, grain, photographic textures, watermarks. Every object conceptual. Render at largest allowed resolution for 500\u2013700px desktop display.",
+  "referenceImage": "artwork/sources/sheet-applications-a.png",
+  "sourceSheet": "artwork/sources/highres-applications.png",
+  "sourceSheetBox": [
+    26,
+    107,
+    584,
+    489
+  ],
+  "sourceSheetSha256": "eea788bee0c75df796f6fd73f3fa235443e4c4feea0b841c2b4c8f71cdebca4b",
+  "provenance": {
+    "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+    "provider": "OpenAI built-in image generation",
+    "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+  }
+}

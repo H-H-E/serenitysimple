@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 269,
+    "height": 132,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.15309226089895234,
+    "translucentFraction": 0.8463444857496902,
+    "opaqueFraction": 0.0005632533513574405,
+    "visibleBoundingBox": [
+      0,
+      0,
+      269,
+      132
+    ],
+    "sha256": "e17acbec8bf18a8b14a68d1673fb68644b211e6778553edac15a67e6a1f5b870",
+    "belowCleanupAlphaFraction": 0.3766193533851526
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7937,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-b-site-service-pickup-truck/infrastructure-b-site-service-pickup-truck.webp",
+      "bytes": 13458,
+      "transferBytes": 13458,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007669191366982749,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9942194811809619
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007626781702880545,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9929130370289106
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004854501560383914,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9991023107757379
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004844962609668492,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9989154716302145
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-b-site-service-pickup-truck/infrastructure-b-site-service-pickup-truck.avif",
+      "bytes": 11607,
+      "transferBytes": 11607,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006349264199690615,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9967315825473703
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00630000714190524,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9957597553603714
+        },
+        "alphaIntersectionOverUnion": 0.9998147547816422
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004187128304775364,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994711401065948
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004094329623741387,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994338170600994
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-b-site-service-pickup-truck/infrastructure-b-site-service-pickup-truck.svg",
+      "bytes": 21923,
+      "transferBytes": 9066,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06267257456848535,
+          "p95AbsoluteError": 0.196078431372549,
+          "ssim": 0.7368684033328957
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.058427816321977695,
+          "p95AbsoluteError": 0.18039215686274512,
+          "ssim": 0.7597426426681794
+        },
+        "alphaIntersectionOverUnion": 0.9741472658364916
+      },
+      "pathCount": 51,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05338856503562386,
+            "p95AbsoluteError": 0.18039215686274512,
+            "ssim": 0.8295365357884575
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05112065006182653,
+            "p95AbsoluteError": 0.16862745098039217,
+            "ssim": 0.8300036806190055
+          },
+          "alphaIntersectionOverUnion": 0.9718939175554915
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8024,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.011900893690809657,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9849118499313865
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01186501267173536,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9822444326015529
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-b-site-service-pickup-truck/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8024,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.011900893690809657,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9849118499313865
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.01186501267173536,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9822444326015529
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-b-site-service-pickup-truck/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

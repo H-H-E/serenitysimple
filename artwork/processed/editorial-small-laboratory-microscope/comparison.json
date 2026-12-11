@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 180,
+    "height": 262,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.22572094995759118,
+    "translucentFraction": 0.7721798134011875,
+    "opaqueFraction": 0.002099236641221374,
+    "visibleBoundingBox": [
+      0,
+      0,
+      180,
+      262
+    ],
+    "sha256": "7d4570681c6981fcdfcd3f0d9fdea7c5151ffc8ec2aecdb4c517d7e9104d3d9a",
+    "belowCleanupAlphaFraction": 0.4227523324851569
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9293,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/editorial-small-laboratory-microscope/editorial-small-laboratory-microscope.webp",
+      "bytes": 18088,
+      "transferBytes": 18088,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006855704679383769,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9924436147599913
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006891045363579416,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9907720970905525
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004195697696554351,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.998686740952055
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004173530469361423,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9986161718533831
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/editorial-small-laboratory-microscope/editorial-small-laboratory-microscope.avif",
+      "bytes": 15401,
+      "transferBytes": 15401,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005653650207609195,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9954492536048045
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0056760465000249465,
+          "p95AbsoluteError": 0.019607843137254916,
+          "ssim": 0.9939698384255299
+        },
+        "alphaIntersectionOverUnion": 0.999695713361987
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0036139348943460877,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9991487110528996
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0035063984601391793,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9992208423859524
+          },
+          "alphaIntersectionOverUnion": 0.9997677928712412
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/editorial-small-laboratory-microscope/editorial-small-laboratory-microscope.svg",
+      "bytes": 21682,
+      "transferBytes": 9006,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.054923220631198484,
+          "p95AbsoluteError": 0.2,
+          "ssim": 0.7818526039600545
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05003722552068608,
+          "p95AbsoluteError": 0.17647058823529416,
+          "ssim": 0.7727861350063198
+        },
+        "alphaIntersectionOverUnion": 0.9655121754141109
+      },
+      "pathCount": 35,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0454557607293187,
+            "p95AbsoluteError": 0.1568627450980392,
+            "ssim": 0.8609147646975558
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.042421896482433316,
+            "p95AbsoluteError": 0.14509803921568626,
+            "ssim": 0.8414926719201787
+          },
+          "alphaIntersectionOverUnion": 0.9672057502246182
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 15550,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007721897919473133,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9881821160294072
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0076889964354415795,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9877281095410072
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/editorial-small-laboratory-microscope/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 15550,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007721897919473133,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9881821160294072
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.0076889964354415795,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9877281095410072
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/editorial-small-laboratory-microscope/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

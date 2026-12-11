@@ -1,0 +1,97 @@
+{
+  "p": 0.36,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 565,
+      "y0": 23,
+      "x1": 644,
+      "y1": 67
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 669,
+      "y0": 23,
+      "x1": 730,
+      "y1": 67
+    },
+    {
+      "label": "h2: A smaller physical footprint.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 54,
+      "fontWeight": 450,
+      "x0": 54,
+      "y0": 140,
+      "x1": 668,
+      "y1": 251
+    },
+    {
+      "label": "p: Serenity\u2019s long-term design objective is a 300 kW system in a 1 m\u00b3 vol",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 17,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 273,
+      "x1": 664,
+      "y1": 329
+    },
+    {
+      "label": "strong: 1 m\u00b3",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 70,
+      "fontWeight": 430,
+      "x0": 54,
+      "y0": 357,
+      "x1": 244,
+      "y1": 427
+    },
+    {
+      "label": "span: 300 kW system volume target",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 435,
+      "x1": 204,
+      "y1": 451
+    },
+    {
+      "label": "p: The comparison uses 15 m\u00b3 for diesel and 20 m\u00b3 for conventional SOFC s",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 479,
+      "x1": 634,
+      "y1": 525
+    },
+    {
+      "label": "p: Development objective. This is distinct from the reported 100 W genera",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 545,
+      "x1": 634,
+      "y1": 563
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 768,
+  "viewport": [
+    768,
+    1024
+  ],
+  "activeScene": 5,
+  "loadedSVGs": 2,
+  "domElements": 744,
+  "contrastAudits": []
+}

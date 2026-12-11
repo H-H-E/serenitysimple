@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/google-gemini/demolab",
+  "directory": "skills/nano-banana-parallax",
+  "commit": "482f4ef68d6faf4daca4443aca7a63d073f8f21d",
+  "retrieved": "2026-12-11",
+  "license": "Apache-2.0",
+  "original_files_modified": false,
+  "adaptations": "../../../tools/assets and documentation at ../../../docs/asset-pipeline.md",
+  "native_generation_credentials_available_during_build": false
+}

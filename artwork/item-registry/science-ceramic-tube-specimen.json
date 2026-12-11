@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-ceramic-tube-specimen",
+      "name": "Ceramic tube specimen",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3\u20137 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        301,
+        632,
+        255,
+        201
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-ceramic-tube-specimen-57d4bfbc0771.png",
+      "sourceSha256": "57d4bfbc07714a7cc9d9c6f5b838ee97d044e0cadbb49671a20c32820708d27f",
+      "viewBox": [
+        0,
+        0,
+        255,
+        201
+      ],
+      "anchors": {
+        "center": [
+          127.5,
+          100.5
+        ],
+        "ground": [
+          127.5,
+          197
+        ]
+      },
+      "palette": [
+        "#efebe3",
+        "#809092",
+        "#dbd9d3",
+        "#bbc2bb",
+        "#b9c2bf",
+        "#bec2be",
+        "#bbc2bf"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        251,
+        197
+      ],
+      "file": "assets/universe/svg/science-ceramic-tube-specimen.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 11427,
+      "compressedTransferBytes": 4292,
+      "svgPathCount": 5,
+      "sha256": "5138783ef194ad1606d40c1d439d56013d849ff6ff6c97429dfc7a17818aec35",
+      "processing": {
+        "validation": {
+          "width": 255,
+          "height": 201,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2690274119598088,
+          "translucentFraction": 0.7297629499561018,
+          "opaqueFraction": 0.001209638084089357,
+          "visibleBoundingBox": [
+            0,
+            0,
+            255,
+            201
+          ],
+          "sha256": "57d4bfbc07714a7cc9d9c6f5b838ee97d044e0cadbb49671a20c32820708d27f",
+          "belowCleanupAlphaFraction": 0.447312457321237
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 9138,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-ceramic-tube-specimen/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.028768656991987,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.8757576081517724
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03282722203759093,
+            "p95AbsoluteError": 0.14509803921568626,
+            "ssim": 0.8684414131208212
+          },
+          "alphaIntersectionOverUnion": 0.9851692748286796
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-ceramic-tube-specimen/science-ceramic-tube-specimen.svg"
+    }
+  ],
+  "updatedAt": "2026-12-11T17:06:18.236667+00:00"
+}

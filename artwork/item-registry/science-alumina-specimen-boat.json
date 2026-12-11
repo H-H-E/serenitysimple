@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-alumina-specimen-boat",
+      "name": "Alumina specimen boat",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        836,
+        641,
+        274,
+        181
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-alumina-specimen-boat-7079a44d94f1.png",
+      "sourceSha256": "7079a44d94f13f03d5986e90bc47979f6707f73a4fe74aed7770e78175a88df7",
+      "viewBox": [
+        0,
+        0,
+        274,
+        181
+      ],
+      "anchors": {
+        "center": [
+          137.0,
+          90.5
+        ],
+        "ground": [
+          137.0,
+          177
+        ]
+      },
+      "palette": [
+        "#aab3b2",
+        "#e0dfd8",
+        "#5e6d72",
+        "#919c9d",
+        "#989c9c",
+        "#989c9a",
+        "#999c9a"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        270,
+        177
+      ],
+      "file": "assets/universe/svg/science-alumina-specimen-boat.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 7198,
+      "compressedTransferBytes": 7198,
+      "svgPathCount": 0,
+      "sha256": "677817b30a0600ac23ce5119fc588fafed59e40843836a5bd8a902fde5b3425f",
+      "processing": {
+        "validation": {
+          "width": 274,
+          "height": 181,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.22607573496793967,
+          "translucentFraction": 0.7722910029439045,
+          "opaqueFraction": 0.0016332620881558252,
+          "visibleBoundingBox": [
+            0,
+            0,
+            274,
+            181
+          ],
+          "sha256": "7079a44d94f13f03d5986e90bc47979f6707f73a4fe74aed7770e78175a88df7",
+          "belowCleanupAlphaFraction": 0.4911077952978183
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 13144,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-alumina-specimen-boat/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003259699390418344,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9966152848172158
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0032374287537686236,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.996684793446141
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-alumina-specimen-boat/science-alumina-specimen-boat.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008099178055060408,
+          "p95AbsoluteError": 0.03529411764705892,
+          "ssim": 0.9741789404997209
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008048425430778373,
+          "p95AbsoluteError": 0.035294117647058865,
+          "ssim": 0.9746858980904958
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        132
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

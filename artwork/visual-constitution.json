@@ -1,0 +1,27 @@
+{
+  "palette": {
+    "ivory": "#f4f1e9",
+    "mineral": "#e2e5df",
+    "graphite": "#1d3034",
+    "midnight": "#102b35",
+    "blue": "#587078",
+    "copper": "#af633d",
+    "amber": "#b97a38"
+  },
+  "lineWeights": [
+    0.8,
+    1.2,
+    2.0
+  ],
+  "lighting": "upper left; no cast shadows baked into transparent objects",
+  "perspective": "architectural three-quarter orthographic, 30-degree axes; terrain horizons level",
+  "geometry": "closed clean contours, 3\u20137 flat color regions, simplify below 1 CSS px",
+  "materials": "ceramics ivory, metal graphite blue; copper restrained to energy connections",
+  "depth": "distant terrain muted blue, center graphite, foreground midnight; no atmospheric bitmap fog",
+  "texture": "fine sparse parallel engravings only; no grain, gradients, glows, typography",
+  "scientific": "illustrative machinery conceptual; gas, oxide-ion, electron flows separated; charts generated with exact geometry",
+  "scale": "scene manifest separates physical scale and conceptual exploded scale; volume targets use cube-root linear scaling",
+  "vectorConstraints": "transparent RGBA sheets, generous gutters, no overlapping items, 20 individually named assets per sheet; optimized SVG or measured raster fallback",
+  "mobile": "portrait regrouping; stable upper copy pocket; scenery restricted below text during rest windows",
+  "provider": "built-in image generation; requested Nano Banana CLI installed but no GEMINI_API_KEY/GOOGLE_API_KEY available"
+}

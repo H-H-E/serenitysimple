@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 125,
+    "height": 246,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.31782113821138214,
+    "translucentFraction": 0.6819837398373984,
+    "opaqueFraction": 0.0001951219512195122,
+    "visibleBoundingBox": [
+      0,
+      0,
+      125,
+      246
+    ],
+    "sha256": "644f2730a4327d0077f2402dc678d27a125c8e60e1a6d6ce5c0eb275ad54f79e",
+    "belowCleanupAlphaFraction": 0.7050406504065041
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 11907,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-remote-runway-communications-mast/applications-a-remote-runway-communications-mast.webp",
+      "bytes": 9996,
+      "transferBytes": 9996,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006152420426165043,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9966838541380814
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0049733992241883206,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9950348201561298
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0026042884990253416,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9997528658544159
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002608645797500287,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.999684811486311
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-remote-runway-communications-mast/applications-a-remote-runway-communications-mast.avif",
+      "bytes": 8419,
+      "transferBytes": 8419,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0056633402412455455,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9973513271561042
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004487634837132685,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9957997971722736
+        },
+        "alphaIntersectionOverUnion": 0.99925
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0024922600619195043,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9998167113448293
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002393418185987845,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9998143085518147
+          },
+          "alphaIntersectionOverUnion": 0.9982975825672454
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-remote-runway-communications-mast/applications-a-remote-runway-communications-mast.svg",
+      "bytes": 13673,
+      "transferBytes": 5522,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04379055210159945,
+          "p95AbsoluteError": 0.24313725490196075,
+          "ssim": 0.8700823692698294
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.02938256017854296,
+          "p95AbsoluteError": 0.15294117647058825,
+          "ssim": 0.8854058558493476
+        },
+        "alphaIntersectionOverUnion": 0.8857744294261024
+      },
+      "pathCount": 73,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.037142644192179795,
+            "p95AbsoluteError": 0.19607843137254904,
+            "ssim": 0.9175926772219706
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.024744754041967663,
+            "p95AbsoluteError": 0.1294117647058824,
+            "ssim": 0.9310211533731809
+          },
+          "alphaIntersectionOverUnion": 0.8919987830848798
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 7584,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.005740676662821991,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9966503957623768
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005753812636165577,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9956910645720726
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-remote-runway-communications-mast/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 7584,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.005740676662821991,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9966503957623768
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.005753812636165577,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9956910645720726
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-remote-runway-communications-mast/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

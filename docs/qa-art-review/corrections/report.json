@@ -1,0 +1,332 @@
+{
+  "captures": [
+    {
+      "tag": "1440x900_s04_refined_panels",
+      "p": 0.21375,
+      "path": "docs/qa-art-review/corrections/1440x900_s04_refined_panels.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 3,
+      "loadedSVGs": 2,
+      "domElements": 1038,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s11_utilities",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/corrections/1440x900_s11_utilities.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 929,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s11_rental",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/corrections/1440x900_s11_rental.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 929,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s11_mining",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/corrections/1440x900_s11_mining.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 929,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s04_refined_panels",
+      "p": 0.21375,
+      "path": "docs/qa-art-review/corrections/390x844_s04_refined_panels.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 3,
+      "loadedSVGs": 2,
+      "domElements": 955,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s11_utilities",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/corrections/390x844_s11_utilities.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 831,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s11_rental",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/corrections/390x844_s11_rental.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 831,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s11_mining",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/corrections/390x844_s11_mining.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 831,
+      "contrastAudits": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "1440-application-art-utilities",
+      "passed": true,
+      "visibility": [
+        {
+          "application": "utilities",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "rental",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "utilities",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        }
+      ]
+    },
+    {
+      "name": "1440-application-art-rental",
+      "passed": true,
+      "visibility": [
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "rental",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        }
+      ]
+    },
+    {
+      "name": "1440-application-art-mining",
+      "passed": true,
+      "visibility": [
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "rental",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": false,
+          "display": "inline"
+        }
+      ]
+    },
+    {
+      "name": "390-application-art-utilities",
+      "passed": true,
+      "visibility": [
+        {
+          "application": "utilities",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "rental",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "utilities",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        }
+      ]
+    },
+    {
+      "name": "390-application-art-rental",
+      "passed": true,
+      "visibility": [
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "rental",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": true,
+          "display": "none"
+        }
+      ]
+    },
+    {
+      "name": "390-application-art-mining",
+      "passed": true,
+      "visibility": [
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "rental",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": false,
+          "display": "inline"
+        },
+        {
+          "application": "utilities",
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "application": "mining",
+          "hidden": false,
+          "display": "inline"
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "runtimeErrors": [],
+  "reviewTarget": "dist",
+  "indexSHA256": "a38965ae4f5615f229d007d4ec7bbdc7977067363da574acfadb33e8b4105127"
+}

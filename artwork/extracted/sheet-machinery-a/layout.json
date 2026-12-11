@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    291,
+    558,
+    831,
+    1122
+  ],
+  "gridY": [
+    0,
+    299,
+    559,
+    837,
+    1088,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+      "box": [
+        32,
+        62,
+        256,
+        232
+      ]
+    },
+    {
+      "id": "machinery-a-conceptual-planar-ceramic-stack",
+      "box": [
+        315,
+        61,
+        237,
+        219
+      ]
+    },
+    {
+      "id": "machinery-a-lifted-enclosure-roof-panel",
+      "box": [
+        572,
+        96,
+        259,
+        125
+      ]
+    },
+    {
+      "id": "machinery-a-ventilated-enclosure-side-panel",
+      "box": [
+        877,
+        62,
+        200,
+        232
+      ]
+    },
+    {
+      "id": "machinery-a-bolted-base-frame",
+      "box": [
+        14,
+        358,
+        274,
+        174
+      ]
+    },
+    {
+      "id": "machinery-a-air-inlet-filter-housing",
+      "box": [
+        308,
+        341,
+        247,
+        213
+      ]
+    },
+    {
+      "id": "machinery-a-centrifugal-air-blower",
+      "box": [
+        581,
+        344,
+        240,
+        209
+      ]
+    },
+    {
+      "id": "machinery-a-tubular-heat-recuperator",
+      "box": [
+        840,
+        354,
+        272,
+        192
+      ]
+    },
+    {
+      "id": "machinery-a-insulated-hotbox-shell",
+      "box": [
+        22,
+        594,
+        264,
+        230
+      ]
+    },
+    {
+      "id": "machinery-a-fuel-conditioning-cartridge",
+      "box": [
+        359,
+        592,
+        148,
+        240
+      ]
+    },
+    {
+      "id": "machinery-a-compact-reformer-vessel",
+      "box": [
+        563,
+        606,
+        256,
+        216
+      ]
+    },
+    {
+      "id": "machinery-a-anode-exhaust-manifold",
+      "box": [
+        831,
+        613,
+        278,
+        196
+      ]
+    },
+    {
+      "id": "machinery-a-cathode-air-manifold",
+      "box": [
+        14,
+        878,
+        274,
+        200
+      ]
+    },
+    {
+      "id": "machinery-a-dc-busbar-assembly",
+      "box": [
+        301,
+        866,
+        249,
+        214
+      ]
+    },
+    {
+      "id": "machinery-a-power-electronics-module",
+      "box": [
+        570,
+        865,
+        251,
+        218
+      ]
+    },
+    {
+      "id": "machinery-a-inverter-housing-with-fins",
+      "box": [
+        833,
+        867,
+        285,
+        216
+      ]
+    },
+    {
+      "id": "machinery-a-electronic-control-unit",
+      "box": [
+        13,
+        1159,
+        275,
+        195
+      ]
+    },
+    {
+      "id": "machinery-a-flexible-thermal-expansion-coupling",
+      "box": [
+        301,
+        1159,
+        248,
+        187
+      ]
+    },
+    {
+      "id": "machinery-a-high-temperature-insulation-block",
+      "box": [
+        568,
+        1141,
+        258,
+        234
+      ]
+    },
+    {
+      "id": "machinery-a-stack-compression-endplate",
+      "box": [
+        862,
+        1137,
+        232,
+        233
+      ]
+    }
+  ]
+}

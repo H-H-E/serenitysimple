@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 241,
+    "height": 238,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.41132884689145366,
+    "translucentFraction": 0.5884619407929147,
+    "opaqueFraction": 0.00020921231563164684,
+    "visibleBoundingBox": [
+      0,
+      0,
+      241,
+      238
+    ],
+    "sha256": "01f882fe46d6f8e3013c34c41c122d7a425f092b7e9e008512bdc2e6f6161b84",
+    "belowCleanupAlphaFraction": 0.6200878691725653
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 11976,
+    "removedComponents": 2
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-remote-telecommunications-station/applications-a-remote-telecommunications-station.webp",
+      "bytes": 20986,
+      "transferBytes": 20986,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004271007890586059,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9969617068803625
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.003766505381747524,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9959159471051909
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002189483601248307,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9995359502796202
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002190366837425661,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9991315158564822
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-remote-telecommunications-station/applications-a-remote-telecommunications-station.avif",
+      "bytes": 16677,
+      "transferBytes": 16677,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0038225688127337815,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9974771402816094
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0032214366504880365,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9971141737498846
+        },
+        "alphaIntersectionOverUnion": 0.996858195879403
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0021361361361361365,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.999582254236777
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.001989577813107225,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9994930634027784
+          },
+          "alphaIntersectionOverUnion": 0.9975003905639743
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-remote-telecommunications-station/applications-a-remote-telecommunications-station.svg",
+      "bytes": 26938,
+      "transferBytes": 10758,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06304975492759954,
+          "p95AbsoluteError": 0.3607843137254902,
+          "ssim": 0.8150405996979972
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03284701725454644,
+          "p95AbsoluteError": 0.15294117647058825,
+          "ssim": 0.8611193221052512
+        },
+        "alphaIntersectionOverUnion": 0.7595512849983909
+      },
+      "pathCount": 87,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05766372254607549,
+            "p95AbsoluteError": 0.34117647058823525,
+            "ssim": 0.8449248455648269
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.02901283636577754,
+            "p95AbsoluteError": 0.14117647058823524,
+            "ssim": 0.8898154733663696
+          },
+          "alphaIntersectionOverUnion": 0.7597765363128491
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 14310,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.005509209744503862,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.995492833618308
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00551056314781805,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9916206810883655
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-remote-telecommunications-station/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 14310,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.005509209744503862,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.995492833618308
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.00551056314781805,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9916206810883655
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-remote-telecommunications-station/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

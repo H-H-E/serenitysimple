@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 261,
+    "height": 145,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.05665213370326331,
+    "translucentFraction": 0.9431364777381425,
+    "opaqueFraction": 0.00021138855859426607,
+    "visibleBoundingBox": [
+      0,
+      0,
+      261,
+      145
+    ],
+    "sha256": "0deddd6769a6df3077567377db820bbd4f1d16aa971f3740c7bc471c18e91103",
+    "belowCleanupAlphaFraction": 0.2702074250231206
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 8082,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-gravel-service-road-junction/landscape-b-gravel-service-road-junction.webp",
+      "bytes": 18920,
+      "transferBytes": 18920,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.010451022704409195,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9879798741587786
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011003741612027731,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9878671169761346
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006726723889020133,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9975558454906484
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006712549544583563,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9977886852109565
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-gravel-service-road-junction/landscape-b-gravel-service-road-junction.avif",
+      "bytes": 16355,
+      "transferBytes": 16355,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00858247910076965,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9943287710260984
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009219269863227802,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9936397972641124
+        },
+        "alphaIntersectionOverUnion": 0.9995887081697513
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00579111216106255,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9986020584172056
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0057144657059611,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.998897620224659
+          },
+          "alphaIntersectionOverUnion": 0.9998863894569416
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-gravel-service-road-junction/landscape-b-gravel-service-road-junction.svg",
+      "bytes": 38773,
+      "transferBytes": 14970,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04521128061917505,
+          "p95AbsoluteError": 0.18039215686274512,
+          "ssim": 0.7355668664647571
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04941197194956725,
+          "p95AbsoluteError": 0.18823529411764706,
+          "ssim": 0.7269818683688123
+        },
+        "alphaIntersectionOverUnion": 0.9697530192579698
+      },
+      "pathCount": 103,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03833509200199491,
+            "p95AbsoluteError": 0.14509803921568631,
+            "ssim": 0.8343514793934577
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04101866288684148,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.8388464742330174
+          },
+          "alphaIntersectionOverUnion": 0.970666078517865
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11168,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.015293646587764234,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9684401802730151
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.015255314137667078,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9703929617380823
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-gravel-service-road-junction/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11168,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.015293646587764234,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9684401802730151
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.015255314137667078,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9703929617380823
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-gravel-service-road-junction/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

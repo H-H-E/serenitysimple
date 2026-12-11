@@ -1,0 +1,166 @@
+{
+  "captures": [
+    {
+      "route": "/news/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "path": "docs/qa-documents-final/1440x900_news-archive.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/news/dair-aviation-funding/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "path": "docs/qa-documents-final/1440x900_dair-release.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/careers/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "path": "docs/qa-documents-final/1440x900_careers.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/careers/lab-technician/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "path": "docs/qa-documents-final/1440x900_laboratory-role.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/it/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "path": "docs/qa-documents-final/1440x900_italian.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/news/",
+      "viewport": [
+        390,
+        844
+      ],
+      "path": "docs/qa-documents-final/390x844_news-archive.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/news/dair-aviation-funding/",
+      "viewport": [
+        390,
+        844
+      ],
+      "path": "docs/qa-documents-final/390x844_dair-release.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/careers/",
+      "viewport": [
+        390,
+        844
+      ],
+      "path": "docs/qa-documents-final/390x844_careers.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/careers/lab-technician/",
+      "viewport": [
+        390,
+        844
+      ],
+      "path": "docs/qa-documents-final/390x844_laboratory-role.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    },
+    {
+      "route": "/it/",
+      "viewport": [
+        390,
+        844
+      ],
+      "path": "docs/qa-documents-final/390x844_italian.webp",
+      "overflow": false,
+      "missingAlt": 0,
+      "broken": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "1440-news-archive",
+      "passed": true
+    },
+    {
+      "name": "1440-dair-release",
+      "passed": true
+    },
+    {
+      "name": "1440-careers",
+      "passed": true
+    },
+    {
+      "name": "1440-laboratory-role",
+      "passed": true
+    },
+    {
+      "name": "1440-italian",
+      "passed": true
+    },
+    {
+      "name": "1440-italian-inquiry-draft-only",
+      "passed": true
+    },
+    {
+      "name": "390-news-archive",
+      "passed": true
+    },
+    {
+      "name": "390-dair-release",
+      "passed": true
+    },
+    {
+      "name": "390-careers",
+      "passed": true
+    },
+    {
+      "name": "390-laboratory-role",
+      "passed": true
+    },
+    {
+      "name": "390-italian",
+      "passed": true
+    },
+    {
+      "name": "390-italian-inquiry-draft-only",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "cspErrors": []
+}

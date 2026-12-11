@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 222,
+    "height": 273,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2794937794937795,
+    "translucentFraction": 0.7192852192852193,
+    "opaqueFraction": 0.001221001221001221,
+    "visibleBoundingBox": [
+      0,
+      0,
+      222,
+      273
+    ],
+    "sha256": "ffc313083cd5fc58bdd790f5c4c0adbbdb9b717fd3ad789a85d746f9e0572ecf",
+    "belowCleanupAlphaFraction": 0.3681978681978682
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5376,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/technical-analog-pressure-gauge-without-text/technical-analog-pressure-gauge-without-text.webp",
+      "bytes": 18068,
+      "transferBytes": 18068,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006730194965489082,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.995316100116591
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00656961637353794,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9946852929248278
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004762741526483087,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.998810057313338
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004695810564663023,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9987980052353768
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/technical-analog-pressure-gauge-without-text/technical-analog-pressure-gauge-without-text.avif",
+      "bytes": 16179,
+      "transferBytes": 16179,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005774984206356753,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9971355439238513
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005615786007942869,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9966653641109888
+        },
+        "alphaIntersectionOverUnion": 0.9998941994868675
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004368513161184326,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9990799734025515
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004262937962070075,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992005031669332
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/technical-analog-pressure-gauge-without-text/technical-analog-pressure-gauge-without-text.svg",
+      "bytes": 30423,
+      "transferBytes": 12130,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.052209093385563975,
+          "p95AbsoluteError": 0.2549019607843137,
+          "ssim": 0.8171591581794188
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04929808067062969,
+          "p95AbsoluteError": 0.24705882352941178,
+          "ssim": 0.8058312870192923
+        },
+        "alphaIntersectionOverUnion": 0.98730838534458
+      },
+      "pathCount": 41,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04437894210507519,
+            "p95AbsoluteError": 0.21568627450980393,
+            "ssim": 0.8636493490360295
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04270909675345549,
+            "p95AbsoluteError": 0.20392156862745098,
+            "ssim": 0.8448600864603895
+          },
+          "alphaIntersectionOverUnion": 0.9855661192739844
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 14860,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.00828596318792397,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9923345740905554
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008165437577202282,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9919689458078621
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/technical-analog-pressure-gauge-without-text/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 14860,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.00828596318792397,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9923345740905554
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008165437577202282,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9919689458078621
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/technical-analog-pressure-gauge-without-text/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

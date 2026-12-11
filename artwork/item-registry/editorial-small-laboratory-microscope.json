@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "editorial-small-laboratory-microscope",
+      "name": "Small laboratory microscope",
+      "category": "editorial-milestones",
+      "intendedScenes": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Closed engineering field notebook; Unrolled technical drawing without text; Vernier caliper instrument; Precision micrometer.\nRow2: Small laboratory microscope; Analytical balance; Programmable laboratory furnace; Electrochemical testing workstation.\nRow3: Ceramic research sample display; Architectural laboratory workbench; Aviation terminal silhouette; Airport service vehicle silhouette.\nRow4: Small grant-document folio without text; Contract folder without text; Three stacked research journals; Engineering award pedestal.\nRow5: Simple podium microphone; Laboratory sample shipping crate; Interlocking structural collaboration joint; Graduated test-tube rack.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-editorial.png",
+      "sourceSheetBox": [
+        66,
+        331,
+        180,
+        262
+      ],
+      "sourceSheetSha256": "acfa8e0198b39d0af06d426d68407e6559ea9176ee6415b2797b2f1a070986f0",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/editorial-small-laboratory-microscope-7d4570681c69.png",
+      "sourceSha256": "7d4570681c6981fcdfcd3f0d9fdea7c5151ffc8ec2aecdb4c517d7e9104d3d9a",
+      "viewBox": [
+        0,
+        0,
+        180,
+        262
+      ],
+      "anchors": {
+        "center": [
+          90.0,
+          131.0
+        ],
+        "ground": [
+          90.0,
+          262
+        ]
+      },
+      "palette": [
+        "#42575b",
+        "#d3d1ca",
+        "#848988",
+        "#76898b",
+        "#7c8987",
+        "#7c898b",
+        "#7c8989"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        176,
+        262
+      ],
+      "file": "assets/universe/svg/editorial-small-laboratory-microscope.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 15550,
+      "compressedTransferBytes": 15550,
+      "svgPathCount": 0,
+      "sha256": "cbc8b1b652e4a61828c57024cee3698fc354bda5c512acbaab8145c3852550c2",
+      "processing": {
+        "validation": {
+          "width": 180,
+          "height": 262,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.22572094995759118,
+          "translucentFraction": 0.7721798134011875,
+          "opaqueFraction": 0.002099236641221374,
+          "visibleBoundingBox": [
+            0,
+            0,
+            180,
+            262
+          ],
+          "sha256": "7d4570681c6981fcdfcd3f0d9fdea7c5151ffc8ec2aecdb4c517d7e9104d3d9a",
+          "belowCleanupAlphaFraction": 0.4227523324851569
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 9293,
+          "removedComponents": 1
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/editorial-small-laboratory-microscope/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004195697696554351,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.998686740952055
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004173530469361423,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9986161718533831
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/editorial-small-laboratory-microscope/editorial-small-laboratory-microscope.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.007721897919473133,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9881821160294072
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0076889964354415795,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9877281095410072
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        180,
+        262
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

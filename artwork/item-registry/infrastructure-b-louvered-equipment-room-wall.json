@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "infrastructure-b-louvered-equipment-room-wall",
+      "name": "Louvered equipment-room wall",
+      "category": "industrial-infrastructure",
+      "intendedScenes": [
+        "fuel",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "primary-environment",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "fuel",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Electrical substation bay; Lattice transmission pylon; Two-pole distribution structure; Pad-mounted transformer.\nRow2: Medium-voltage switchgear cabinet; Cable-tray bridge; Underground cable access chamber; Compact power conversion shelter.\nRow3: Industrial vent stack; Louvered equipment-room wall; Open steel service gantry; Steel maintenance stairs.\nRow4: Raised service walkway; Concrete machinery foundation; Modular utility enclosure; Site service pickup truck.\nRow5: Fuel storage bund platform; Air-handling rooftop assembly; Corrugated workshop building; Low-profile railway service shed.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-infrastructure-b.png",
+      "sourceSheetBox": [
+        298,
+        638,
+        246,
+        230
+      ],
+      "sourceSheetSha256": "c0bc2c61ff81cd99d156975d107a4e59e146a42f215bbfacaaab5cbdfb58d2b6",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/infrastructure-b-louvered-equipment-room-wall-bddd3e68cd4a.png",
+      "sourceSha256": "bddd3e68cd4a44ee566636456316460a30f492f70086f7e544e713a75448ee1c",
+      "viewBox": [
+        0,
+        0,
+        246,
+        230
+      ],
+      "anchors": {
+        "center": [
+          123.0,
+          115.0
+        ],
+        "ground": [
+          123.0,
+          226
+        ]
+      },
+      "palette": [
+        "#41565c",
+        "#d3d1cb",
+        "#dfdcd5",
+        "#828e8e",
+        "#bbbeba",
+        "#a1aea7",
+        "#a7aeab"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        242,
+        226
+      ],
+      "file": "assets/universe/svg/infrastructure-b-louvered-equipment-room-wall.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 12238,
+      "compressedTransferBytes": 12238,
+      "svgPathCount": 0,
+      "sha256": "fbed48d7e6d4aa97c60838251f3f64ffe15265e6e809b7924fd0570f26feac51",
+      "processing": {
+        "validation": {
+          "width": 246,
+          "height": 230,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.03510074231177095,
+          "translucentFraction": 0.9644750795334041,
+          "opaqueFraction": 0.0004241781548250265,
+          "visibleBoundingBox": [
+            0,
+            0,
+            246,
+            230
+          ],
+          "sha256": "bddd3e68cd4a44ee566636456316460a30f492f70086f7e544e713a75448ee1c",
+          "belowCleanupAlphaFraction": 0.2066631318487098
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 9707,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006157298474945533,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989056448424091
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006162589480236539,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989738719186888
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/infrastructure-b-louvered-equipment-room-wall.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.013110167418125896,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.99067809457242
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013100590681905562,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9908815702495367
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        187
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 246,
+    "height": 218,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.15240173043932273,
+    "translucentFraction": 0.8446706944133662,
+    "opaqueFraction": 0.002927575147311106,
+    "visibleBoundingBox": [
+      0,
+      0,
+      246,
+      218
+    ],
+    "sha256": "0fbdf4fbd0616a6d346714aa929238f4a4334ea591663b2bb76f32a3f486aa0d",
+    "belowCleanupAlphaFraction": 0.29971283657790704
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7900,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/science-stack-of-ceramic-coupons/science-stack-of-ceramic-coupons.webp",
+      "bytes": 18370,
+      "transferBytes": 18370,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0072084088353026,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9842049588202358
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007716800949265114,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9837810835206031
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004865759169164741,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9961464447959727
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004822775893983324,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9965060799746487
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/science-stack-of-ceramic-coupons/science-stack-of-ceramic-coupons.avif",
+      "bytes": 16383,
+      "transferBytes": 16383,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005579686935563365,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9929257420620416
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0061219361069307756,
+          "p95AbsoluteError": 0.019607843137254916,
+          "ssim": 0.9919979592466127
+        },
+        "alphaIntersectionOverUnion": 0.9999460334592553
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004037020656215702,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9978796089357215
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003984864121087031,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9980734486384827
+          },
+          "alphaIntersectionOverUnion": 0.9999274468548212
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/science-stack-of-ceramic-coupons/science-stack-of-ceramic-coupons.svg",
+      "bytes": 37315,
+      "transferBytes": 12120,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0471901323618381,
+          "p95AbsoluteError": 0.21568627450980388,
+          "ssim": 0.7332981718274979
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05026720018954102,
+          "p95AbsoluteError": 0.22352941176470587,
+          "ssim": 0.7092883963673008
+        },
+        "alphaIntersectionOverUnion": 0.986976323008496
+      },
+      "pathCount": 35,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.041692925123265674,
+            "p95AbsoluteError": 0.18431372549019598,
+            "ssim": 0.7901029472393531
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04515026127410028,
+            "p95AbsoluteError": 0.19215686274509802,
+            "ssim": 0.7727927835265016
+          },
+          "alphaIntersectionOverUnion": 0.9863307807915265
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10798,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01212034267567667,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9526531352456377
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012003175658210553,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.955176220742757
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/science-stack-of-ceramic-coupons/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10798,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01212034267567667,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9526531352456377
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012003175658210553,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.955176220742757
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/science-stack-of-ceramic-coupons/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

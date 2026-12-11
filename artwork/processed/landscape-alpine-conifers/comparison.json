@@ -1,0 +1,148 @@
+{
+  "input": {
+    "width": 308,
+    "height": 164,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2726084890719037,
+    "translucentFraction": 0.7263026607538803,
+    "opaqueFraction": 0.0010888501742160278,
+    "visibleBoundingBox": [
+      0,
+      0,
+      308,
+      164
+    ],
+    "sha256": "39aca4f944a96a69c89107ea7e1df28cdf0d2bb9df55e0e76fbf3a7c608f8955",
+    "belowCleanupAlphaFraction": 0.6297117516629712
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 18048,
+    "removedComponents": 8,
+    "sourceCropBox": [
+      4,
+      4,
+      304,
+      160
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-alpine-conifers/landscape-alpine-conifers.webp",
+      "bytes": 22148,
+      "transferBytes": 22148,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006909446399642476,
+          "p95AbsoluteError": 0.02745098039215682,
+          "ssim": 0.9932021013367622
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004078794480755266,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.989992088187094
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-alpine-conifers/landscape-alpine-conifers.avif",
+      "bytes": 19542,
+      "transferBytes": 19542,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006278895033796993,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.994794549177676
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0033435841573096477,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9949802628376625
+        },
+        "alphaIntersectionOverUnion": 0.9978345035763502
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-alpine-conifers/landscape-alpine-conifers.svg",
+      "bytes": 7135,
+      "transferBytes": 3068,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.08360376515278475,
+          "p95AbsoluteError": 0.4156862745098039,
+          "ssim": 0.6910814692786295
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.028911485391877552,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.8266855460444282
+        },
+        "alphaIntersectionOverUnion": 0.8126868859461769
+      },
+      "pathCount": 9,
+      "tracer": "vtracer",
+      "qualityEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "Original-detail WebP for older Safari compatibility; AVIF retained as measured alternate.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11424,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.0057236676721970844,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9927235718456282
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0057241075917546505,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9777358572808424
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-alpine-conifers/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11424,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.0057236676721970844,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9927235718456282
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.0057241075917546505,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9777358572808424
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-alpine-conifers/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 323,
+    "height": 106,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.018459022139143643,
+    "translucentFraction": 0.9805187218879607,
+    "opaqueFraction": 0.0010222559728956132,
+    "visibleBoundingBox": [
+      0,
+      0,
+      323,
+      106
+    ],
+    "sha256": "3ac258ee317966f0399e29269056dec1215a4c71f061a3378e90ee44a54d74d9"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 9939,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      319,
+      102
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-snow-peaks/landscape-snow-peaks.webp",
+      "bytes": 9712,
+      "transferBytes": 9712,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.022915324860102775,
+          "p95AbsoluteError": 0.07058823529411762,
+          "ssim": 0.9483331070355779
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.023409236710557235,
+          "p95AbsoluteError": 0.07058823529411762,
+          "ssim": 0.9472857519796923
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-snow-peaks/landscape-snow-peaks.avif",
+      "bytes": 4718,
+      "transferBytes": 4718,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.022653421156822517,
+          "p95AbsoluteError": 0.06666666666666665,
+          "ssim": 0.9501381924994988
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.023210257648032754,
+          "p95AbsoluteError": 0.06666666666666665,
+          "ssim": 0.948946582452076
+        },
+        "alphaIntersectionOverUnion": 0.9997400459252199
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-snow-peaks/landscape-snow-peaks.svg",
+      "bytes": 7962,
+      "transferBytes": 3464,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.035190880585038255,
+          "p95AbsoluteError": 0.1215686274509804,
+          "ssim": 0.8074239797150607
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.038657706468830925,
+          "p95AbsoluteError": 0.15294117647058814,
+          "ssim": 0.798924680026674
+        },
+        "alphaIntersectionOverUnion": 0.9753180338954398
+      },
+      "pathCount": 15,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

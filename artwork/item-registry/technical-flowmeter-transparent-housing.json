@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-flowmeter-transparent-housing",
+      "name": "Flowmeter transparent housing",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        645,
+        13,
+        140,
+        283
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-flowmeter-transparent-housing-ae1540727c31.png",
+      "sourceSha256": "ae1540727c318bb8eae5c4c6d0ca268ef52a58f9910377bcc28e831ecb4c4251",
+      "viewBox": [
+        0,
+        0,
+        140,
+        283
+      ],
+      "anchors": {
+        "center": [
+          70.0,
+          141.5
+        ],
+        "ground": [
+          70.0,
+          279
+        ]
+      },
+      "palette": [
+        "#536468",
+        "#f0ece5",
+        "#c4c7c4",
+        "#8b9b9d",
+        "#9a9d9b",
+        "#919c9c",
+        "#9199a0"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        136,
+        279
+      ],
+      "file": "assets/universe/svg/technical-flowmeter-transparent-housing.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 6560,
+      "compressedTransferBytes": 6560,
+      "svgPathCount": 0,
+      "sha256": "e722a898f9f407e675f62258b2b71a5b7f301422d295f83e1981cc3ab7194691",
+      "processing": {
+        "validation": {
+          "width": 140,
+          "height": 283,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.22592125189298334,
+          "translucentFraction": 0.7720343260979303,
+          "opaqueFraction": 0.00204442200908632,
+          "visibleBoundingBox": [
+            0,
+            1,
+            140,
+            283
+          ],
+          "sha256": "ae1540727c318bb8eae5c4c6d0ca268ef52a58f9910377bcc28e831ecb4c4251",
+          "belowCleanupAlphaFraction": 0.32521453811206463
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 3934,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-flowmeter-transparent-housing/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00415639168580345,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993503502197116
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004135782841665195,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993089979671997
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-flowmeter-transparent-housing/technical-flowmeter-transparent-housing.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01118062982768865,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.992095212388093
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011155146233577606,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.991564969137629
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        99,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

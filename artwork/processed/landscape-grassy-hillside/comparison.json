@@ -1,0 +1,106 @@
+{
+  "input": {
+    "width": 322,
+    "height": 123,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.11664899257688228,
+    "translucentFraction": 0.8828712821289704,
+    "opaqueFraction": 0.0004797252941473514,
+    "visibleBoundingBox": [
+      0,
+      0,
+      322,
+      123
+    ],
+    "sha256": "a5920a049c61c7715fb203d779c1e15bc1b5275369b7390cd2e2e4c6273c3cb1",
+    "belowCleanupAlphaFraction": 0.3230318638590113
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 8174,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      318,
+      119
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-grassy-hillside/landscape-grassy-hillside.webp",
+      "bytes": 14360,
+      "transferBytes": 14360,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.025354590095984855,
+          "p95AbsoluteError": 0.0980392156862745,
+          "ssim": 0.8934410836315424
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.02579431403319197,
+          "p95AbsoluteError": 0.0980392156862745,
+          "ssim": 0.890114060171913
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-grassy-hillside/landscape-grassy-hillside.avif",
+      "bytes": 6679,
+      "transferBytes": 6679,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.02530738502361159,
+          "p95AbsoluteError": 0.0980392156862745,
+          "ssim": 0.8964052797980514
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.025835220269220957,
+          "p95AbsoluteError": 0.0980392156862745,
+          "ssim": 0.8926527948209201
+        },
+        "alphaIntersectionOverUnion": 0.9998863722445269
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-grassy-hillside/landscape-grassy-hillside.svg",
+      "bytes": 17966,
+      "transferBytes": 7188,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04207897799570303,
+          "p95AbsoluteError": 0.1686274509803921,
+          "ssim": 0.7248507463825135
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04076614122063484,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7160436783428075
+        },
+        "alphaIntersectionOverUnion": 0.9833116036505867
+      },
+      "pathCount": 31,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among requested formats passing recorded SSIM and alpha IoU thresholds. An explicit format request may prefer vector scalability over absolute smallest transfer.",
+  "status": "passed"
+}

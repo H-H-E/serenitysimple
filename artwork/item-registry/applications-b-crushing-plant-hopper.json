@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-b-crushing-plant-hopper",
+      "name": "Crushing plant hopper",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote community cluster of houses; Small community utility building; Village distribution pole; Microgrid energy control kiosk.\nRow2: Rental generator trailer; Towable industrial lighting mast; Portable site power distribution board; Construction-site office container.\nRow3: Open-pit mine terrace; Mine conveyor transfer tower; Mining haul truck; Crushing plant hopper.\nRow4: Mine ventilation headframe; Exploration camp cabins; Industrial water pump station; Remote weather monitoring station.\nRow5: Rural cold-storage building; Railside signal hut; Small river-crossing utility bridge; Coastal research field station.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-b.png",
+      "sourceSheetBox": [
+        843,
+        610,
+        263,
+        197
+      ],
+      "sourceSheetSha256": "59186e79ee19c3ed31a10aa930347800543378857794ab73a66283bb2067348c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-b-crushing-plant-hopper-9e140af13104.png",
+      "sourceSha256": "9e140af131041cfa6523b3407f3667b471c758276fcf18b1a9e92a9826366994",
+      "viewBox": [
+        0,
+        0,
+        263,
+        197
+      ],
+      "anchors": {
+        "center": [
+          131.5,
+          98.5
+        ],
+        "ground": [
+          131.5,
+          193
+        ]
+      },
+      "palette": [
+        "#5d6463",
+        "#a7afad",
+        "#324952",
+        "#253b44",
+        "#62493d",
+        "#4e4948",
+        "#4e4747"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        259,
+        193
+      ],
+      "file": "assets/universe/svg/applications-b-crushing-plant-hopper.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 16910,
+      "compressedTransferBytes": 16910,
+      "svgPathCount": 0,
+      "sha256": "40ee19d78d3d8ce943c57aa0f512454c3178eaa4585fc8e59789284be05c572d",
+      "processing": {
+        "validation": {
+          "width": 263,
+          "height": 197,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2209376387253672,
+          "translucentFraction": 0.7772866765744726,
+          "opaqueFraction": 0.0017756847001601976,
+          "visibleBoundingBox": [
+            0,
+            0,
+            263,
+            197
+          ],
+          "sha256": "9e140af131041cfa6523b3407f3667b471c758276fcf18b1a9e92a9826366994",
+          "belowCleanupAlphaFraction": 0.4505992935863041
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 11899,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-b-crushing-plant-hopper/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004099673202614379,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.999411849532992
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0040953937130407715,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992530364866321
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-b-crushing-plant-hopper/applications-b-crushing-plant-hopper.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.009943311546840958,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9918688918654276
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00994875816993464,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9897603052692769
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        150
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

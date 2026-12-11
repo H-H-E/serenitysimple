@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 603,
+    "height": 474,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.27704305476835234,
+    "translucentFraction": 0.722299193204162,
+    "opaqueFraction": 0.000657752027485638,
+    "visibleBoundingBox": [
+      0,
+      0,
+      603,
+      474
+    ],
+    "sha256": "6903fb34e489ecb484b72c3ab09f0b8f1531a301d50f3e828f95e7155ceff332",
+    "belowCleanupAlphaFraction": 0.37956140535018296
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 29304,
+    "removedComponents": 2
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-remote-community-cluster-of-houses/applications-b-remote-community-cluster-of-houses.webp",
+      "bytes": 88068,
+      "transferBytes": 88068,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008706360185870057,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9926364966718417
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008176883981405677,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9922185435088094
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00766129389608951,
+            "p95AbsoluteError": 0.03137254901960784,
+            "ssim": 0.9943955007846079
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0076408690594882015,
+            "p95AbsoluteError": 0.03137254901960784,
+            "ssim": 0.993935515655067
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-remote-community-cluster-of-houses/applications-b-remote-community-cluster-of-houses.avif",
+      "bytes": 81594,
+      "transferBytes": 81594,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00753916819110829,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9960045710662633
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0069828916328609466,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9960235572345094
+        },
+        "alphaIntersectionOverUnion": 0.9998625547633365
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006708513348842362,
+            "p95AbsoluteError": 0.02745098039215682,
+            "ssim": 0.9969961967792235
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006628198737121967,
+            "p95AbsoluteError": 0.027450980392156765,
+            "ssim": 0.9969543676782813
+          },
+          "alphaIntersectionOverUnion": 0.9998612484173648
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-remote-community-cluster-of-houses/applications-b-remote-community-cluster-of-houses.svg",
+      "bytes": 171369,
+      "transferBytes": 62624,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.057756834170249835,
+          "p95AbsoluteError": 0.2196078431372549,
+          "ssim": 0.7822627737396181
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04911983019003143,
+          "p95AbsoluteError": 0.196078431372549,
+          "ssim": 0.8208099563386769
+        },
+        "alphaIntersectionOverUnion": 0.985109828416022
+      },
+      "pathCount": 327,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0553275774528267,
+            "p95AbsoluteError": 0.21568627450980393,
+            "ssim": 0.7943516008158227
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04772737805103209,
+            "p95AbsoluteError": 0.19215686274509802,
+            "ssim": 0.8258823717089859
+          },
+          "alphaIntersectionOverUnion": 0.9855090632461294
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 71270,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.010279490645098694,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9864247326590031
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010242797942299936,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9852974034454234
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-remote-community-cluster-of-houses/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 71270,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.010279490645098694,
+        "p95AbsoluteError": 0.03921568627450983,
+        "ssim": 0.9864247326590031
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010242797942299936,
+        "p95AbsoluteError": 0.03921568627450983,
+        "ssim": 0.9852974034454234
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-remote-community-cluster-of-houses/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

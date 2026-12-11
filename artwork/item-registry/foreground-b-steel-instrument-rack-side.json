@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-b-steel-instrument-rack-side",
+      "name": "Steel instrument rack side",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "depthPlane": "near-camera-transition",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Enclosure sliding panel left; Enclosure sliding panel right; Open louver panel edge; Ceramic plate closeup left edge.\nRow2: Ceramic plate closeup right edge; Copper busbar corner frame; Insulated pipe cross-section ring; Rectangular service hatch surround.\nRow3: Laboratory partition left column; Laboratory partition right column; Workbench front lip; Steel instrument rack side.\nRow4: Glass-free observation window frame; Drafting desk corner; Layered geological section border; Engraved architectural cornice.\nRow5: Flat laboratory ceiling beam; Diagonal structural brace; Portrait plinth left support; Portrait plinth right support.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-b.png",
+      "sourceSheetBox": [
+        880,
+        589,
+        204,
+        247
+      ],
+      "sourceSheetSha256": "8c5c1a56736f60691726c33830f4d386a32ffd7286331bf356508cb791dae81c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-b-steel-instrument-rack-side-f34628ff0ff3.png",
+      "sourceSha256": "f34628ff0ff3c38c4b4579e4785d16796d05aff734009d50b765bbea488453c5",
+      "viewBox": [
+        0,
+        0,
+        204,
+        247
+      ],
+      "anchors": {
+        "center": [
+          102.0,
+          123.5
+        ],
+        "ground": [
+          102.0,
+          243
+        ]
+      },
+      "palette": [
+        "#4f6268",
+        "#c9cbc8",
+        "#929898",
+        "#86989c",
+        "#8d989b",
+        "#8d9897",
+        "#8d9898"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        200,
+        243
+      ],
+      "file": "assets/universe/svg/foreground-b-steel-instrument-rack-side.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 16334,
+      "compressedTransferBytes": 16334,
+      "svgPathCount": 0,
+      "sha256": "735cbcede7e7b81d5961b81311994fe8ad1b0e4e3f3e325bd2aa2c124173f039",
+      "processing": {
+        "validation": {
+          "width": 204,
+          "height": 247,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.12010796221322537,
+          "translucentFraction": 0.874077161228864,
+          "opaqueFraction": 0.005814876557910614,
+          "visibleBoundingBox": [
+            0,
+            0,
+            204,
+            247
+          ],
+          "sha256": "f34628ff0ff3c38c4b4579e4785d16796d05aff734009d50b765bbea488453c5",
+          "belowCleanupAlphaFraction": 0.38362308486147495
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 13278,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-b-steel-instrument-rack-side/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004407337128399747,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9994784971153589
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004399044205495819,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9994054434108768
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-b-steel-instrument-rack-side/foreground-b-steel-instrument-rack-side.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.0111664091899386,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9931192202469363
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011141810259457319,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.992192098695715
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        165,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

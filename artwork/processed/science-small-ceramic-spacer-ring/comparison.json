@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 208,
+    "height": 169,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.12761720527992718,
+    "translucentFraction": 0.8678595812471552,
+    "opaqueFraction": 0.004523213472917615,
+    "visibleBoundingBox": [
+      0,
+      0,
+      208,
+      169
+    ],
+    "sha256": "d773773eb573d6d5a88b5e8be7aeefa27775ba8220db8079dc75b1c626a29672",
+    "belowCleanupAlphaFraction": 0.2933261265361857
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5825,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/science-small-ceramic-spacer-ring/science-small-ceramic-spacer-ring.webp",
+      "bytes": 11702,
+      "transferBytes": 11702,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005830403015401273,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9835529836874577
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006470015558946989,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9829575853921318
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004463159398549946,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9912303504286506
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004405371620415015,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9917399140429528
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/science-small-ceramic-spacer-ring/science-small-ceramic-spacer-ring.avif",
+      "bytes": 9911,
+      "transferBytes": 9911,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004920814479638007,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9917712212401045
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005593300132979909,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9906201237661123
+        },
+        "alphaIntersectionOverUnion": 0.9997122065534679
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004019500696453443,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9955493721424947
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003908782456516304,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9959445252319528
+          },
+          "alphaIntersectionOverUnion": 0.9996836944488375
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/science-small-ceramic-spacer-ring/science-small-ceramic-spacer-ring.svg",
+      "bytes": 16528,
+      "transferBytes": 6929,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.034136493316792645,
+          "p95AbsoluteError": 0.14509803921568631,
+          "ssim": 0.8199453327979098
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0351783552140322,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.8236891748618772
+        },
+        "alphaIntersectionOverUnion": 0.9787122736418511
+      },
+      "pathCount": 19,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03143790849673202,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.8523094175485201
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03379820707882424,
+            "p95AbsoluteError": 0.13333333333333336,
+            "ssim": 0.8494495875964752
+          },
+          "alphaIntersectionOverUnion": 0.9791698931392288
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10108,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008719355226753276,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9645423394179838
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00862957616584466,
+          "p95AbsoluteError": 0.0313725490196079,
+          "ssim": 0.9653294163047405
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/science-small-ceramic-spacer-ring/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10108,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008719355226753276,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9645423394179838
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.00862957616584466,
+        "p95AbsoluteError": 0.0313725490196079,
+        "ssim": 0.9653294163047405
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/science-small-ceramic-spacer-ring/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

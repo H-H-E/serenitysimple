@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 208,
+    "height": 163,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.0035394053798961773,
+    "translucentFraction": 0.9961361491269467,
+    "opaqueFraction": 0.0003244454931571496,
+    "visibleBoundingBox": [
+      0,
+      0,
+      208,
+      163
+    ],
+    "sha256": "0dfc725f1d6a94558f4dbbd8aa0b164bf46def5f09f8d528d412d57f8e0ce6e4",
+    "belowCleanupAlphaFraction": 0.5150424728645587
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 17342,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-a-safety-bollard-group/infrastructure-a-safety-bollard-group.webp",
+      "bytes": 10840,
+      "transferBytes": 10840,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0075600233801244214,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9953564019104751
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009113814630776016,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9902377704041578
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004006499021454156,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9988075033302273
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003990473025368339,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9988322239376122
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-a-safety-bollard-group/infrastructure-a-safety-bollard-group.avif",
+      "bytes": 8440,
+      "transferBytes": 8440,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007012225214137877,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9968310743673402
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008593815062598894,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.991661445763192
+        },
+        "alphaIntersectionOverUnion": 0.9997407647440052
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0038351611831173153,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992036300567699
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003764336619770319,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992387321364158
+          },
+          "alphaIntersectionOverUnion": 0.9996249531191399
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-a-safety-bollard-group/infrastructure-a-safety-bollard-group.svg",
+      "bytes": 12842,
+      "transferBytes": 5400,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04219306646679436,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.8622279892551822
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04430583701153892,
+          "p95AbsoluteError": 0.207843137254902,
+          "ssim": 0.8270980676283697
+        },
+        "alphaIntersectionOverUnion": 0.9397502284495888
+      },
+      "pathCount": 35,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03570606698423249,
+            "p95AbsoluteError": 0.16862745098039222,
+            "ssim": 0.9013885002436492
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.038781285772312685,
+            "p95AbsoluteError": 0.19607843137254904,
+            "ssim": 0.8564975391136547
+          },
+          "alphaIntersectionOverUnion": 0.9284802043422733
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10104,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007482744265434413,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9919112041285718
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0074486907289455055,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9917197710647009
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-a-safety-bollard-group/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10104,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007482744265434413,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9919112041285718
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.0074486907289455055,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9917197710647009
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-a-safety-bollard-group/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

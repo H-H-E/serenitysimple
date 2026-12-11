@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 274,
+    "height": 200,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.24571167883211678,
+    "translucentFraction": 0.7535218978102189,
+    "opaqueFraction": 0.0007664233576642335,
+    "visibleBoundingBox": [
+      0,
+      0,
+      274,
+      200
+    ],
+    "sha256": "e11ee1d0f5cee2017eca48d1ca08e21a6d900c3eaa6dc93a19ea19b6d88df18f",
+    "belowCleanupAlphaFraction": 0.5300182481751825
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 15580,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-cathode-air-manifold/machinery-a-cathode-air-manifold.webp",
+      "bytes": 19528,
+      "transferBytes": 19528,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005835003100997089,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9961566502002667
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006686680024807976,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9935935674809309
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003481921208850513,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994445258927523
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00347152765285523,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994401842212323
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-cathode-air-manifold/machinery-a-cathode-air-manifold.avif",
+      "bytes": 16683,
+      "transferBytes": 16683,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004937025905252611,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9976757668429371
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005814846619913172,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9950986482773836
+        },
+        "alphaIntersectionOverUnion": 0.9997177077872323
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0031430113329735557,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9996890834649483
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0030928824129039995,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9997060579848658
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-cathode-air-manifold/machinery-a-cathode-air-manifold.svg",
+      "bytes": 38068,
+      "transferBytes": 14581,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04311974619531511,
+          "p95AbsoluteError": 0.21960784313725493,
+          "ssim": 0.8491453894716586
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03768851676923811,
+          "p95AbsoluteError": 0.18039215686274507,
+          "ssim": 0.8643023921946758
+        },
+        "alphaIntersectionOverUnion": 0.9622729389846297
+      },
+      "pathCount": 117,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.034801063340728744,
+            "p95AbsoluteError": 0.17254901960784308,
+            "ssim": 0.8992677848033552
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.029443664927744796,
+            "p95AbsoluteError": 0.13725490196078433,
+            "ssim": 0.9185943256345787
+          },
+          "alphaIntersectionOverUnion": 0.9596208776941054
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11520,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009400707314889426,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9919492026415682
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009374608290804907,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9916797441396146
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-cathode-air-manifold/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11520,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009400707314889426,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9919492026415682
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009374608290804907,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9916797441396146
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-cathode-air-manifold/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

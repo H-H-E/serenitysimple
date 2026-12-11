@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 264,
+    "height": 116,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2566940961337513,
+    "translucentFraction": 0.7432405956112853,
+    "opaqueFraction": 6.530825496342738e-05,
+    "visibleBoundingBox": [
+      0,
+      0,
+      264,
+      116
+    ],
+    "sha256": "cac27ba4c8fa3b68a229cf7f9eab26f45abe0409001f05623bb2dc2f431c130a",
+    "belowCleanupAlphaFraction": 0.4753461337513062
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6697,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-a-low-creeping-shrub-border/foreground-a-low-creeping-shrub-border.webp",
+      "bytes": 17626,
+      "transferBytes": 17626,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007919842440633514,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9941880633374782
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0063994406540045495,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9930037220429725
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0037621971347461544,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993896339851605
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0037680068660460816,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9990264468021598
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-a-low-creeping-shrub-border/foreground-a-low-creeping-shrub-border.avif",
+      "bytes": 15385,
+      "transferBytes": 15385,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006686583550173812,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9960476488644855
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005068347436501594,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9956936311021132
+        },
+        "alphaIntersectionOverUnion": 0.998390032199356
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003269426289034132,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9996589107638812
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003108734402852049,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9995641207979102
+          },
+          "alphaIntersectionOverUnion": 0.9984652488489366
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-a-low-creeping-shrub-border/foreground-a-low-creeping-shrub-border.svg",
+      "bytes": 26627,
+      "transferBytes": 10419,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.07325921486671993,
+          "p95AbsoluteError": 0.3254901960784313,
+          "ssim": 0.7242463425050227
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.038207207299499384,
+          "p95AbsoluteError": 0.14901960784313725,
+          "ssim": 0.7884730930251567
+        },
+        "alphaIntersectionOverUnion": 0.888363410080896
+      },
+      "pathCount": 66,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0632409057899254,
+            "p95AbsoluteError": 0.28627450980392155,
+            "ssim": 0.8043106554666776
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03226302238066944,
+            "p95AbsoluteError": 0.12941176470588234,
+            "ssim": 0.8608448588967735
+          },
+          "alphaIntersectionOverUnion": 0.8712700841622035
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10418,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009782234105763517,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9889204686247447
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009804070112893644,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9841070671085985
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-a-low-creeping-shrub-border/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10418,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009782234105763517,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9889204686247447
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009804070112893644,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9841070671085985
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-a-low-creeping-shrub-border/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

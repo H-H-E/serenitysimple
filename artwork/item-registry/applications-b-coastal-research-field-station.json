@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-b-coastal-research-field-station",
+      "name": "Coastal research field station",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote community cluster of houses; Small community utility building; Village distribution pole; Microgrid energy control kiosk.\nRow2: Rental generator trailer; Towable industrial lighting mast; Portable site power distribution board; Construction-site office container.\nRow3: Open-pit mine terrace; Mine conveyor transfer tower; Mining haul truck; Crushing plant hopper.\nRow4: Mine ventilation headframe; Exploration camp cabins; Industrial water pump station; Remote weather monitoring station.\nRow5: Rural cold-storage building; Railside signal hut; Small river-crossing utility bridge; Coastal research field station.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-b.png",
+      "sourceSheetBox": [
+        831,
+        1136,
+        280,
+        217
+      ],
+      "sourceSheetSha256": "59186e79ee19c3ed31a10aa930347800543378857794ab73a66283bb2067348c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-b-coastal-research-field-station-85c78fff8c65.png",
+      "sourceSha256": "85c78fff8c65e00f4b08b5ec63f2b3794cd4ef32c8317f74dfa0833eaa070d92",
+      "viewBox": [
+        0,
+        0,
+        280,
+        217
+      ],
+      "anchors": {
+        "center": [
+          140.0,
+          108.5
+        ],
+        "ground": [
+          140.0,
+          213
+        ]
+      },
+      "palette": [
+        "#94a1a2",
+        "#4e5b62",
+        "#2f464f",
+        "#425b63",
+        "#6c5b50",
+        "#4e5b5c",
+        "#4e5b61"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        276,
+        213
+      ],
+      "file": "assets/universe/svg/applications-b-coastal-research-field-station.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 13500,
+      "compressedTransferBytes": 13500,
+      "svgPathCount": 0,
+      "sha256": "af9b88cffcc056f906f1d683da06339a793c6c8b8a61ec8bdff5867672d08f4e",
+      "processing": {
+        "validation": {
+          "width": 280,
+          "height": 217,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.26326530612244897,
+          "translucentFraction": 0.7361586570111915,
+          "opaqueFraction": 0.000576036866359447,
+          "visibleBoundingBox": [
+            0,
+            0,
+            280,
+            217
+          ],
+          "sha256": "85c78fff8c65e00f4b08b5ec63f2b3794cd4ef32c8317f74dfa0833eaa070d92",
+          "belowCleanupAlphaFraction": 0.5171823568136932
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 15430,
+          "removedComponents": 2
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-b-coastal-research-field-station/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003561340244910224,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994965545668281
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0035537525354969574,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993272589585365
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-b-coastal-research-field-station/applications-b-coastal-research-field-station.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.009341007800969848,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9906262169693197
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009333586337760911,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9885231380296436
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        155
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

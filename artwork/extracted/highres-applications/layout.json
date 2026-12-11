@@ -1,0 +1,54 @@
+{
+  "sheetSize": [
+    1254,
+    1254
+  ],
+  "gridX": [
+    0,
+    619,
+    1254
+  ],
+  "gridY": [
+    0,
+    600,
+    1254
+  ],
+  "assets": [
+    {
+      "id": "applications-a-open-data-center-structural-section",
+      "box": [
+        26,
+        107,
+        584,
+        489
+      ]
+    },
+    {
+      "id": "applications-a-remote-gas-processing-site",
+      "box": [
+        634,
+        70,
+        607,
+        495
+      ]
+    },
+    {
+      "id": "applications-b-remote-community-cluster-of-houses",
+      "box": [
+        12,
+        720,
+        603,
+        474
+      ]
+    },
+    {
+      "id": "applications-b-open-pit-mine-terrace",
+      "box": [
+        636,
+        713,
+        599,
+        465
+      ]
+    }
+  ]
+}

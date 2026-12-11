@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-b-braided-electrical-grounding-strap",
+      "name": "Braided electrical grounding strap",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel generator enclosure; Diesel engine cylinder block; Diesel alternator assembly; Exhaust muffler assembly.\nRow2: Liquid cooling radiator; Fuel injection pump; Mechanical flywheel; Engine piston and rod.\nRow3: Fuel-cell ceramic interconnect plate; Gasket sealing frame; Ceramic flow-field plate; Fuel distribution header.\nRow4: Air distribution header; High-temperature sensor probe; Terminal connector pair; Braided electrical grounding strap.\nRow5: Air duct elbow; Check-valve assembly; Inline particulate filter; Water condensate drain trap.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-b.png",
+      "sourceSheetBox": [
+        831,
+        898,
+        273,
+        169
+      ],
+      "sourceSheetSha256": "d2ff14de5e440638de64b718d60145e0baab68add3029b6974ecd6b0b61c15fb",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-b-braided-electrical-grounding-strap-749cc053a99d.png",
+      "sourceSha256": "749cc053a99d6f6a72bcf8a23afcee311c1c7aa4ad9047eda2ab160c222ae529",
+      "viewBox": [
+        0,
+        0,
+        273,
+        169
+      ],
+      "anchors": {
+        "center": [
+          136.5,
+          84.5
+        ],
+        "ground": [
+          136.5,
+          165
+        ]
+      },
+      "palette": [
+        "#c4beb3",
+        "#4e5454",
+        "#7f7b74",
+        "#707b74",
+        "#707b7d",
+        "#687b7f",
+        "#707b7b"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        269,
+        165
+      ],
+      "file": "assets/universe/svg/machinery-b-braided-electrical-grounding-strap.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 7330,
+      "compressedTransferBytes": 7330,
+      "svgPathCount": 0,
+      "sha256": "6f0487b14fa0da604d55ff35838415a7236edd628bb4050a67b92c2ac2945814",
+      "processing": {
+        "validation": {
+          "width": 273,
+          "height": 169,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.24936601859678784,
+          "translucentFraction": 0.7501137915339099,
+          "opaqueFraction": 0.0005201898693022953,
+          "visibleBoundingBox": [
+            0,
+            0,
+            273,
+            169
+          ],
+          "sha256": "749cc053a99d6f6a72bcf8a23afcee311c1c7aa4ad9047eda2ab160c222ae529",
+          "belowCleanupAlphaFraction": 0.7167349415870126
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 21563,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-b-braided-electrical-grounding-strap/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00275371893082203,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.999791162847251
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0027434113430318363,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9997673467903018
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-b-braided-electrical-grounding-strap/machinery-b-braided-electrical-grounding-strap.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.006996679316888045,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9962115772612608
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0069873497786211245,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9957131419888565
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        124
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

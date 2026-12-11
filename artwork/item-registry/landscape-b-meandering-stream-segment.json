@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-b-meandering-stream-segment",
+      "name": "Meandering stream segment",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Snow-lined triangular summit; Layered shale bluff; Wide asymmetric mountain ridge; U-shaped glacial valley.\nRow2: Eroded river canyon; Coastal promontory; Birch tree cluster; Low alpine shrub group.\nRow3: Ridge of spruce silhouettes; Sparse larch stand; Meandering stream segment; Braided river delta.\nRow4: Gravel service road junction; Road bridge approach; Isolated flat-topped mesa; Rough sloped scree field.\nRow5: Parallel geological contour island; Broken basalt escarpment; Winding upland footpath; Long foreground stone bank.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-b.png",
+      "sourceSheetBox": [
+        573,
+        638,
+        256,
+        170
+      ],
+      "sourceSheetSha256": "88a687e7809e59725071765cc74503fb62a76a9840522dcf5a4b9670709f2029",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-b-meandering-stream-segment-a576093bc9ac.png",
+      "sourceSha256": "a576093bc9ace33d83fa4113ca51bcce81e2931cb7a42df668b72a4ff2fdbddf",
+      "viewBox": [
+        0,
+        0,
+        256,
+        170
+      ],
+      "anchors": {
+        "center": [
+          128.0,
+          85.0
+        ],
+        "ground": [
+          128.0,
+          166
+        ]
+      },
+      "palette": [
+        "#62787b",
+        "#aeb6b0",
+        "#e5e4dd",
+        "#c1c8c3",
+        "#8e9c9a",
+        "#4a6166",
+        "#365057"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        252,
+        166
+      ],
+      "file": "assets/universe/svg/landscape-b-meandering-stream-segment.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 14640,
+      "compressedTransferBytes": 14640,
+      "svgPathCount": 0,
+      "sha256": "c4f72174334f82fbc28b6391dbe7adf7849d731f34f1ff72e5821b92c1dcb5b8",
+      "processing": {
+        "validation": {
+          "width": 256,
+          "height": 170,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.03768382352941176,
+          "translucentFraction": 0.9621323529411765,
+          "opaqueFraction": 0.0001838235294117647,
+          "visibleBoundingBox": [
+            0,
+            0,
+            256,
+            170
+          ],
+          "sha256": "a576093bc9ace33d83fa4113ca51bcce81e2931cb7a42df668b72a4ff2fdbddf",
+          "belowCleanupAlphaFraction": 0.18127297794117647
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 6249,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-b-meandering-stream-segment/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007085490196078432,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9987947491501642
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00707764705882353,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9987819263643616
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/landscape-b-meandering-stream-segment/landscape-b-meandering-stream-segment.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01726910413288122,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9786269010136253
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.017260209346896652,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9785233082660598
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        133
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

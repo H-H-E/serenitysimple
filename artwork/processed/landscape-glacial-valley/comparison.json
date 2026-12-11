@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 317,
+    "height": 123,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.01833756507912082,
+    "translucentFraction": 0.977994921905055,
+    "opaqueFraction": 0.0036675130158241647,
+    "visibleBoundingBox": [
+      0,
+      0,
+      317,
+      123
+    ],
+    "sha256": "5d266cd94ee1446cde4311737d3f877b883f70f53349f49d3a5d5b80ede91b15"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 7697,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      313,
+      119
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-glacial-valley/landscape-glacial-valley.webp",
+      "bytes": 14838,
+      "transferBytes": 14838,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03246685813765495,
+          "p95AbsoluteError": 0.1098039215686274,
+          "ssim": 0.8943189061598755
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03292940495930092,
+          "p95AbsoluteError": 0.10588235294117654,
+          "ssim": 0.8887596508504121
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-glacial-valley/landscape-glacial-valley.avif",
+      "bytes": 6589,
+      "transferBytes": 6589,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.032744297944307874,
+          "p95AbsoluteError": 0.10588235294117654,
+          "ssim": 0.895630166302864
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0331822349501688,
+          "p95AbsoluteError": 0.10588235294117648,
+          "ssim": 0.8902739936246906
+        },
+        "alphaIntersectionOverUnion": 0.9997993780720232
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-glacial-valley/landscape-glacial-valley.svg",
+      "bytes": 17049,
+      "transferBytes": 6912,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.047288404785487195,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.7326030153969153
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04754833446910024,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.7433671451302845
+        },
+        "alphaIntersectionOverUnion": 0.978342657113881
+      },
+      "pathCount": 28,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

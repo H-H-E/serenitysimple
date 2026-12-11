@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-b-gravel-service-road-junction",
+      "name": "Gravel service road junction",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Snow-lined triangular summit; Layered shale bluff; Wide asymmetric mountain ridge; U-shaped glacial valley.\nRow2: Eroded river canyon; Coastal promontory; Birch tree cluster; Low alpine shrub group.\nRow3: Ridge of spruce silhouettes; Sparse larch stand; Meandering stream segment; Braided river delta.\nRow4: Gravel service road junction; Road bridge approach; Isolated flat-topped mesa; Rough sloped scree field.\nRow5: Parallel geological contour island; Broken basalt escarpment; Winding upland footpath; Long foreground stone bank.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-b.png",
+      "sourceSheetBox": [
+        15,
+        918,
+        261,
+        145
+      ],
+      "sourceSheetSha256": "88a687e7809e59725071765cc74503fb62a76a9840522dcf5a4b9670709f2029",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-b-gravel-service-road-junction-0deddd6769a6.png",
+      "sourceSha256": "0deddd6769a6df3077567377db820bbd4f1d16aa971f3740c7bc471c18e91103",
+      "viewBox": [
+        0,
+        0,
+        261,
+        145
+      ],
+      "anchors": {
+        "center": [
+          130.5,
+          72.5
+        ],
+        "ground": [
+          130.5,
+          141
+        ]
+      },
+      "palette": [
+        "#e7e5df",
+        "#b8b7ae",
+        "#8f928c",
+        "#4c6266",
+        "#687f81",
+        "#718282",
+        "#717975"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        257,
+        141
+      ],
+      "file": "assets/universe/svg/landscape-b-gravel-service-road-junction.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 11168,
+      "compressedTransferBytes": 11168,
+      "svgPathCount": 0,
+      "sha256": "f4b99f910d2407fed3e7e6547fbd6f9f3b59ed99b3b63e8595111279007d9f50",
+      "processing": {
+        "validation": {
+          "width": 261,
+          "height": 145,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.05665213370326331,
+          "translucentFraction": 0.9431364777381425,
+          "opaqueFraction": 0.00021138855859426607,
+          "visibleBoundingBox": [
+            0,
+            0,
+            261,
+            145
+          ],
+          "sha256": "0deddd6769a6df3077567377db820bbd4f1d16aa971f3740c7bc471c18e91103",
+          "belowCleanupAlphaFraction": 0.2702074250231206
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 8082,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-b-gravel-service-road-junction/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006726723889020133,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9975558454906484
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006712549544583563,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9977886852109565
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/landscape-b-gravel-service-road-junction/landscape-b-gravel-service-road-junction.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.015293646587764234,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9684401802730151
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.015255314137667078,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9703929617380823
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        111
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

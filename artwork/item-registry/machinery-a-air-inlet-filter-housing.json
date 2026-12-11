@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-a-air-inlet-filter-housing",
+      "name": "Air inlet filter housing",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Conceptual integrated fuel-cell enclosure; Conceptual planar ceramic stack; Lifted enclosure roof panel; Ventilated enclosure side panel.\nRow2: Bolted base frame; Air inlet filter housing; Centrifugal air blower; Tubular heat recuperator.\nRow3: Insulated hotbox shell; Fuel conditioning cartridge; Compact reformer vessel; Anode exhaust manifold.\nRow4: Cathode air manifold; DC busbar assembly; Power electronics module; Inverter housing with fins.\nRow5: Electronic control unit; Flexible thermal expansion coupling; High-temperature insulation block; Stack compression endplate.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-a.png",
+      "sourceSheetBox": [
+        308,
+        341,
+        247,
+        213
+      ],
+      "sourceSheetSha256": "7fdf2dd4fc5416a7a0fad15256ecc0bb3f995d9624c59d7967a2670d73c08323",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-a-air-inlet-filter-housing-9858d16412a0.png",
+      "sourceSha256": "9858d16412a02ad4f1ea347724670f6b91710b3d633ff105f783e39b7991d52f",
+      "viewBox": [
+        0,
+        0,
+        247,
+        213
+      ],
+      "anchors": {
+        "center": [
+          123.5,
+          106.5
+        ],
+        "ground": [
+          123.5,
+          209
+        ]
+      },
+      "palette": [
+        "#d9d7cf",
+        "#4d5d63",
+        "#efece4",
+        "#c4c6c0",
+        "#e5e1d9",
+        "#dee1dd",
+        "#e1e1e1"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        243,
+        209
+      ],
+      "file": "assets/universe/svg/machinery-a-air-inlet-filter-housing.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 12870,
+      "compressedTransferBytes": 12870,
+      "svgPathCount": 0,
+      "sha256": "4de852f0821eec217afb58c2734751b852f82cbfc3b10830227639e703352c7d",
+      "processing": {
+        "validation": {
+          "width": 247,
+          "height": 213,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1156412157153447,
+          "translucentFraction": 0.8834274201212674,
+          "opaqueFraction": 0.0009313641633878847,
+          "visibleBoundingBox": [
+            0,
+            0,
+            247,
+            213
+          ],
+          "sha256": "9858d16412a02ad4f1ea347724670f6b91710b3d633ff105f783e39b7991d52f",
+          "belowCleanupAlphaFraction": 0.25179145045712875
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 7163,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-a-air-inlet-filter-housing/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005128438972488221,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9987414448575475
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005096958335444428,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9987444936738997
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-a-air-inlet-filter-housing/machinery-a-air-inlet-filter-housing.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008719193518391182,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9951387145338888
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0086715382838873,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9951434659054174
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        247,
+        213
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

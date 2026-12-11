@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-b-laboratory-partition-right-column",
+      "name": "Laboratory partition right column",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "depthPlane": "near-camera-transition",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Enclosure sliding panel left; Enclosure sliding panel right; Open louver panel edge; Ceramic plate closeup left edge.\nRow2: Ceramic plate closeup right edge; Copper busbar corner frame; Insulated pipe cross-section ring; Rectangular service hatch surround.\nRow3: Laboratory partition left column; Laboratory partition right column; Workbench front lip; Steel instrument rack side.\nRow4: Glass-free observation window frame; Drafting desk corner; Layered geological section border; Engraved architectural cornice.\nRow5: Flat laboratory ceiling beam; Diagonal structural brace; Portrait plinth left support; Portrait plinth right support.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-b.png",
+      "sourceSheetBox": [
+        307,
+        594,
+        220,
+        235
+      ],
+      "sourceSheetSha256": "8c5c1a56736f60691726c33830f4d386a32ffd7286331bf356508cb791dae81c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-b-laboratory-partition-right-column-b2aa8d09d602.png",
+      "sourceSha256": "b2aa8d09d602014b0f6bbf9c8d27f35611d8ab72384e509cfa5487c8147f9cb5",
+      "viewBox": [
+        0,
+        0,
+        220,
+        235
+      ],
+      "anchors": {
+        "center": [
+          110.0,
+          117.5
+        ],
+        "ground": [
+          110.0,
+          231
+        ]
+      },
+      "palette": [
+        "#efebe3",
+        "#8a9699",
+        "#47555b",
+        "#e2ded7",
+        "#c3cac3",
+        "#c8cac6",
+        "#c1cac8"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        216,
+        231
+      ],
+      "file": "assets/universe/svg/foreground-b-laboratory-partition-right-column.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 11246,
+      "compressedTransferBytes": 11246,
+      "svgPathCount": 0,
+      "sha256": "a4975e7a3610944d143023b947f6e9913945ee460c04baf7500348c636dc15e9",
+      "processing": {
+        "validation": {
+          "width": 220,
+          "height": 235,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.20932301740812378,
+          "translucentFraction": 0.7870212765957447,
+          "opaqueFraction": 0.003655705996131528,
+          "visibleBoundingBox": [
+            0,
+            0,
+            220,
+            235
+          ],
+          "sha256": "b2aa8d09d602014b0f6bbf9c8d27f35611d8ab72384e509cfa5487c8147f9cb5",
+          "belowCleanupAlphaFraction": 0.38019342359767894
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 8834,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-b-laboratory-partition-right-column/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0037879240585122946,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9987816827110209
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003766884531590414,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9987754399139849
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-b-laboratory-partition-right-column/foreground-b-laboratory-partition-right-column.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.006238505202209832,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9969096003642502
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006215319654618779,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9968491629554304
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        220,
+        235
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

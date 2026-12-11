@@ -1,0 +1,157 @@
+{
+  "input": {
+    "width": 270,
+    "height": 189,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.23543013913384284,
+    "translucentFraction": 0.7626690182245738,
+    "opaqueFraction": 0.0019008426415833824,
+    "visibleBoundingBox": [
+      0,
+      0,
+      270,
+      189
+    ],
+    "sha256": "d6aaa50e527012243a65c1568e55265bf44e2658d833efda8421cf0db98fc35d",
+    "belowCleanupAlphaFraction": 0.413188320595728
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9071,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/science-coated-ceramic-test-coupon/science-coated-ceramic-test-coupon.webp",
+      "bytes": 12856,
+      "transferBytes": 12856,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0053117030991637615,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9797394170444642
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006031028780968263,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9789384281060662
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0034733893557422958,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9947989377120379
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003442763772175537,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9950936191788278
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/science-coated-ceramic-test-coupon/science-coated-ceramic-test-coupon.avif",
+      "bytes": 11806,
+      "transferBytes": 11806,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0037907472088057896,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9923445427552401
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004545704884605877,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.991301551718011
+        },
+        "alphaIntersectionOverUnion": 0.999932242436562
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002806598194833488,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9974088734371962
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002709409689801847,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9979235054176838
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/science-coated-ceramic-test-coupon/science-coated-ceramic-test-coupon.svg",
+      "bytes": 14889,
+      "transferBytes": 5182,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.029235858952634548,
+          "p95AbsoluteError": 0.13725490196078427,
+          "ssim": 0.8391683684035163
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.027773000375275855,
+          "p95AbsoluteError": 0.1333333333333333,
+          "ssim": 0.8564695739892091
+        },
+        "alphaIntersectionOverUnion": 0.9862661231036557
+      },
+      "pathCount": 24,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.025056541134972504,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.8968353227253452
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.024705882352941178,
+            "p95AbsoluteError": 0.1215686274509804,
+            "ssim": 0.9195397969257777
+          },
+          "alphaIntersectionOverUnion": 0.9874227474791283
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed"
+}

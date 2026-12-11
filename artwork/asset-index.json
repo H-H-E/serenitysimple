@@ -1,0 +1,3322 @@
+[
+  {
+    "id": "landscape-alpine-ridgeline",
+    "name": "Alpine Ridgeline",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-twin-summit",
+    "name": "Twin Summit",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-limestone-ridge",
+    "name": "Limestone Ridge",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-shale-foothill",
+    "name": "Shale Foothill",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-glacial-valley",
+    "name": "Glacial Valley",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-rocky-plateau",
+    "name": "Rocky Plateau",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-forested-terrain",
+    "name": "Forested Terrain",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-riverbank",
+    "name": "Riverbank",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-terraced-escarpment",
+    "name": "Terraced Escarpment",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-river-bend",
+    "name": "River Bend",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-folded-mountain",
+    "name": "Folded Mountain",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-access-embankment",
+    "name": "Access Embankment",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-snow-peaks",
+    "name": "Snow Peaks",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-conifer-ridge",
+    "name": "Conifer Ridge",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-granite-outcrop",
+    "name": "Granite Outcrop",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-grassy-hillside",
+    "name": "Grassy Hillside",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-foreground-crag-left",
+    "name": "Foreground Crag Left",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-foreground-crag-right",
+    "name": "Foreground Crag Right",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-mountain-saddle",
+    "name": "Mountain Saddle",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-alpine-conifers",
+    "name": "Alpine Conifers",
+    "sheet": "sheet-landscape-a",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "landscape-b-snow-lined-triangular-summit",
+    "name": "Snow-lined triangular summit",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-layered-shale-bluff",
+    "name": "Layered shale bluff",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-wide-asymmetric-mountain-ridge",
+    "name": "Wide asymmetric mountain ridge",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-u-shaped-glacial-valley",
+    "name": "U-shaped glacial valley",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-eroded-river-canyon",
+    "name": "Eroded river canyon",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-coastal-promontory",
+    "name": "Coastal promontory",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-birch-tree-cluster",
+    "name": "Birch tree cluster",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-low-alpine-shrub-group",
+    "name": "Low alpine shrub group",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-ridge-of-spruce-silhouettes",
+    "name": "Ridge of spruce silhouettes",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-sparse-larch-stand",
+    "name": "Sparse larch stand",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-meandering-stream-segment",
+    "name": "Meandering stream segment",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-braided-river-delta",
+    "name": "Braided river delta",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-gravel-service-road-junction",
+    "name": "Gravel service road junction",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-road-bridge-approach",
+    "name": "Road bridge approach",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-isolated-flat-topped-mesa",
+    "name": "Isolated flat-topped mesa",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-rough-sloped-scree-field",
+    "name": "Rough sloped scree field",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-parallel-geological-contour-island",
+    "name": "Parallel geological contour island",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-broken-basalt-escarpment",
+    "name": "Broken basalt escarpment",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-winding-upland-footpath",
+    "name": "Winding upland footpath",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "landscape-b-long-foreground-stone-bank",
+    "name": "Long foreground stone bank",
+    "sheet": "sheet-landscape-b",
+    "category": "landscape",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-gas-pressure-regulator-skid",
+    "name": "Gas pressure regulator skid",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-horizontal-gas-separator-vessel",
+    "name": "Horizontal gas separator vessel",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-vertical-knock-out-drum",
+    "name": "Vertical knock-out drum",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-metering-station-shelter",
+    "name": "Metering station shelter",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-pipeline-right-angle-manifold",
+    "name": "Pipeline right-angle manifold",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-flanged-pipe-bridge",
+    "name": "Flanged pipe bridge",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-buried-pipeline-marker-post",
+    "name": "Buried-pipeline marker post",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-cathodic-protection-junction-box",
+    "name": "Cathodic protection junction box",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-gas-wellhead-assembly",
+    "name": "Gas wellhead assembly",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-compact-pumpjack",
+    "name": "Compact pumpjack",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-large-industrial-valve-wheel",
+    "name": "Large industrial valve wheel",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-instrumentation-mast",
+    "name": "Instrumentation mast",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-communications-antenna-tower",
+    "name": "Communications antenna tower",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-small-remote-control-building",
+    "name": "Small remote control building",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-double-storage-tank-platform",
+    "name": "Double storage tank platform",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-piping-support-trestle",
+    "name": "Piping support trestle",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-industrial-access-gate",
+    "name": "Industrial access gate",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-safety-bollard-group",
+    "name": "Safety bollard group",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-field-control-cabinet",
+    "name": "Field control cabinet",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-a-pressure-gauge-instrument-stand",
+    "name": "Pressure-gauge instrument stand",
+    "sheet": "sheet-infrastructure-a",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "oil-gas",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-electrical-substation-bay",
+    "name": "Electrical substation bay",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-lattice-transmission-pylon",
+    "name": "Lattice transmission pylon",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-two-pole-distribution-structure",
+    "name": "Two-pole distribution structure",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-pad-mounted-transformer",
+    "name": "Pad-mounted transformer",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-medium-voltage-switchgear-cabinet",
+    "name": "Medium-voltage switchgear cabinet",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-cable-tray-bridge",
+    "name": "Cable-tray bridge",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-underground-cable-access-chamber",
+    "name": "Underground cable access chamber",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-compact-power-conversion-shelter",
+    "name": "Compact power conversion shelter",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-industrial-vent-stack",
+    "name": "Industrial vent stack",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-louvered-equipment-room-wall",
+    "name": "Louvered equipment-room wall",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-open-steel-service-gantry",
+    "name": "Open steel service gantry",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-steel-maintenance-stairs",
+    "name": "Steel maintenance stairs",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-raised-service-walkway",
+    "name": "Raised service walkway",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-concrete-machinery-foundation",
+    "name": "Concrete machinery foundation",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-modular-utility-enclosure",
+    "name": "Modular utility enclosure",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-site-service-pickup-truck",
+    "name": "Site service pickup truck",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-fuel-storage-bund-platform",
+    "name": "Fuel storage bund platform",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-air-handling-rooftop-assembly",
+    "name": "Air-handling rooftop assembly",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-corrugated-workshop-building",
+    "name": "Corrugated workshop building",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "infrastructure-b-low-profile-railway-service-shed",
+    "name": "Low-profile railway service shed",
+    "sheet": "sheet-infrastructure-b",
+    "category": "industrial-infrastructure",
+    "scenes": [
+      "fuel",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+    "name": "Conceptual integrated fuel-cell enclosure",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-conceptual-planar-ceramic-stack",
+    "name": "Conceptual planar ceramic stack",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-lifted-enclosure-roof-panel",
+    "name": "Lifted enclosure roof panel",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-ventilated-enclosure-side-panel",
+    "name": "Ventilated enclosure side panel",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-bolted-base-frame",
+    "name": "Bolted base frame",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-air-inlet-filter-housing",
+    "name": "Air inlet filter housing",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-centrifugal-air-blower",
+    "name": "Centrifugal air blower",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-tubular-heat-recuperator",
+    "name": "Tubular heat recuperator",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-insulated-hotbox-shell",
+    "name": "Insulated hotbox shell",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-fuel-conditioning-cartridge",
+    "name": "Fuel conditioning cartridge",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-compact-reformer-vessel",
+    "name": "Compact reformer vessel",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-anode-exhaust-manifold",
+    "name": "Anode exhaust manifold",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-cathode-air-manifold",
+    "name": "Cathode air manifold",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-dc-busbar-assembly",
+    "name": "DC busbar assembly",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-power-electronics-module",
+    "name": "Power electronics module",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-inverter-housing-with-fins",
+    "name": "Inverter housing with fins",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-electronic-control-unit",
+    "name": "Electronic control unit",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-flexible-thermal-expansion-coupling",
+    "name": "Flexible thermal expansion coupling",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-high-temperature-insulation-block",
+    "name": "High-temperature insulation block",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-a-stack-compression-endplate",
+    "name": "Stack compression endplate",
+    "sheet": "sheet-machinery-a",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-diesel-generator-enclosure",
+    "name": "Diesel generator enclosure",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-diesel-engine-cylinder-block",
+    "name": "Diesel engine cylinder block",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-diesel-alternator-assembly",
+    "name": "Diesel alternator assembly",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-exhaust-muffler-assembly",
+    "name": "Exhaust muffler assembly",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-liquid-cooling-radiator",
+    "name": "Liquid cooling radiator",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-fuel-injection-pump",
+    "name": "Fuel injection pump",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-mechanical-flywheel",
+    "name": "Mechanical flywheel",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-engine-piston-and-rod",
+    "name": "Engine piston and rod",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-fuel-cell-ceramic-interconnect-plate",
+    "name": "Fuel-cell ceramic interconnect plate",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-gasket-sealing-frame",
+    "name": "Gasket sealing frame",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-ceramic-flow-field-plate",
+    "name": "Ceramic flow-field plate",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-fuel-distribution-header",
+    "name": "Fuel distribution header",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-air-distribution-header",
+    "name": "Air distribution header",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-high-temperature-sensor-probe",
+    "name": "High-temperature sensor probe",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-terminal-connector-pair",
+    "name": "Terminal connector pair",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-braided-electrical-grounding-strap",
+    "name": "Braided electrical grounding strap",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-air-duct-elbow",
+    "name": "Air duct elbow",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-check-valve-assembly",
+    "name": "Check-valve assembly",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-inline-particulate-filter",
+    "name": "Inline particulate filter",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "machinery-b-water-condensate-drain-trap",
+    "name": "Water condensate drain trap",
+    "sheet": "sheet-machinery-b",
+    "category": "fuel-cell-machinery",
+    "scenes": [
+      "conversion",
+      "system",
+      "research"
+    ]
+  },
+  {
+    "id": "science-porous-ceramic-electrode-tile",
+    "name": "Porous ceramic electrode tile",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-dense-ceramic-electrolyte-tile",
+    "name": "Dense ceramic electrolyte tile",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-layered-ceramic-cross-section-specimen",
+    "name": "Layered ceramic cross-section specimen",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-honeycomb-support-specimen",
+    "name": "Honeycomb support specimen",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-granular-ceramic-powder-mound",
+    "name": "Granular ceramic powder mound",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-pressed-circular-button-cell",
+    "name": "Pressed circular button cell",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-microstructure-ceramic-grain-cluster",
+    "name": "Microstructure ceramic grain cluster",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-electrode-mesh-square",
+    "name": "Electrode mesh square",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-coated-ceramic-test-coupon",
+    "name": "Coated ceramic test coupon",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-ceramic-tube-specimen",
+    "name": "Ceramic tube specimen",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-sintering-crucible",
+    "name": "Sintering crucible",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-alumina-specimen-boat",
+    "name": "Alumina specimen boat",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-small-ceramic-spacer-ring",
+    "name": "Small ceramic spacer ring",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-cross-section-microscope-sample-mount",
+    "name": "Cross-section microscope sample mount",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-fine-mesh-current-collector",
+    "name": "Fine-mesh current collector",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-stack-of-ceramic-coupons",
+    "name": "Stack of ceramic coupons",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-porous-scaffold-cutaway",
+    "name": "Porous scaffold cutaway",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-material-sample-tray",
+    "name": "Material sample tray",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-screen-printing-stencil-frame",
+    "name": "Screen-printing stencil frame",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "science-lab-specimen-holder-with-contacts",
+    "name": "Lab specimen holder with contacts",
+    "sheet": "sheet-science",
+    "category": "scientific-materials",
+    "scenes": [
+      "electrochemistry",
+      "research",
+      "system"
+    ]
+  },
+  {
+    "id": "applications-a-remote-gas-processing-site",
+    "name": "Remote gas processing site",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-small-pipeline-compressor-facility",
+    "name": "Small pipeline compressor facility",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-single-gas-gathering-wellpad",
+    "name": "Single gas gathering wellpad",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-modular-data-center-exterior",
+    "name": "Modular data-center exterior",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-open-data-center-structural-section",
+    "name": "Open data-center structural section",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-server-rack-front-view",
+    "name": "Server rack front view",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-server-rack-rear-view",
+    "name": "Server rack rear view",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-rack-power-distribution-unit",
+    "name": "Rack power distribution unit",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-data-center-coolant-manifold",
+    "name": "Data-center coolant manifold",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-computer-room-cooling-unit",
+    "name": "Computer-room cooling unit",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-fiber-optic-network-distribution-cabinet",
+    "name": "Fiber-optic network distribution cabinet",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-battery-backup-cabinet",
+    "name": "Battery backup cabinet",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-raised-server-room-floor-bay",
+    "name": "Raised server-room floor bay",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-data-center-overhead-cable-basket",
+    "name": "Data-center overhead cable basket",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-remote-telecommunications-station",
+    "name": "Remote telecommunications station",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-small-edge-compute-shelter",
+    "name": "Small edge compute shelter",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-airport-ground-support-charging-unit",
+    "name": "Airport ground-support charging unit",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-electric-airport-service-cart",
+    "name": "Electric airport service cart",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-remote-runway-communications-mast",
+    "name": "Remote runway communications mast",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-a-portable-emergency-communications-shelter",
+    "name": "Portable emergency communications shelter",
+    "sheet": "sheet-applications-a",
+    "category": "industrial-applications",
+    "scenes": [
+      "oil-gas",
+      "data-centres",
+      "distributed",
+      "future"
+    ]
+  },
+  {
+    "id": "applications-b-remote-community-cluster-of-houses",
+    "name": "Remote community cluster of houses",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-small-community-utility-building",
+    "name": "Small community utility building",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-village-distribution-pole",
+    "name": "Village distribution pole",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-microgrid-energy-control-kiosk",
+    "name": "Microgrid energy control kiosk",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-rental-generator-trailer",
+    "name": "Rental generator trailer",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-towable-industrial-lighting-mast",
+    "name": "Towable industrial lighting mast",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-portable-site-power-distribution-board",
+    "name": "Portable site power distribution board",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-construction-site-office-container",
+    "name": "Construction-site office container",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-open-pit-mine-terrace",
+    "name": "Open-pit mine terrace",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-mine-conveyor-transfer-tower",
+    "name": "Mine conveyor transfer tower",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-mining-haul-truck",
+    "name": "Mining haul truck",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-crushing-plant-hopper",
+    "name": "Crushing plant hopper",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-mine-ventilation-headframe",
+    "name": "Mine ventilation headframe",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-exploration-camp-cabins",
+    "name": "Exploration camp cabins",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-industrial-water-pump-station",
+    "name": "Industrial water pump station",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-remote-weather-monitoring-station",
+    "name": "Remote weather monitoring station",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-rural-cold-storage-building",
+    "name": "Rural cold-storage building",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-railside-signal-hut",
+    "name": "Railside signal hut",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-small-river-crossing-utility-bridge",
+    "name": "Small river-crossing utility bridge",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "applications-b-coastal-research-field-station",
+    "name": "Coastal research field station",
+    "sheet": "sheet-applications-b",
+    "category": "industrial-applications",
+    "scenes": [
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-left-edge-rocky-foreground-ledge",
+    "name": "Left-edge rocky foreground ledge",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-right-edge-rocky-foreground-ledge",
+    "name": "Right-edge rocky foreground ledge",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-low-full-width-stone-shelf",
+    "name": "Low full-width stone shelf",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-slender-left-edge-spruce-frame",
+    "name": "Slender left-edge spruce frame",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-slender-right-edge-spruce-frame",
+    "name": "Slender right-edge spruce frame",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-overhanging-pine-branch",
+    "name": "Overhanging pine branch",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-angular-granite-foreground-spur",
+    "name": "Angular granite foreground spur",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-low-creeping-shrub-border",
+    "name": "Low creeping shrub border",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-steel-flange-aperture-left-half",
+    "name": "Steel flange aperture left half",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-steel-flange-aperture-right-half",
+    "name": "Steel flange aperture right half",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-close-pipeline-bend-framing-left",
+    "name": "Close pipeline bend framing left",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-close-pipeline-bend-framing-right",
+    "name": "Close pipeline bend framing right",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-large-flange-aperture-ring",
+    "name": "Large flange aperture ring",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-vertical-engraved-steel-column",
+    "name": "Vertical engraved steel column",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-horizontal-industrial-crossbeam",
+    "name": "Horizontal industrial crossbeam",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-steel-i-beam-corner-bracket",
+    "name": "Steel I-beam corner bracket",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-cable-tray-perspective-foreground",
+    "name": "Cable-tray perspective foreground",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-handrail-perspective-edge",
+    "name": "Handrail perspective edge",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-industrial-doorway-left-jamb",
+    "name": "Industrial doorway left jamb",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-a-industrial-doorway-right-jamb",
+    "name": "Industrial doorway right jamb",
+    "sheet": "sheet-foreground-a",
+    "category": "foreground-framing",
+    "scenes": [
+      "edge",
+      "fuel",
+      "oil-gas",
+      "distributed",
+      "future",
+      "contact"
+    ]
+  },
+  {
+    "id": "foreground-b-enclosure-sliding-panel-left",
+    "name": "Enclosure sliding panel left",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-enclosure-sliding-panel-right",
+    "name": "Enclosure sliding panel right",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-open-louver-panel-edge",
+    "name": "Open louver panel edge",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-ceramic-plate-closeup-left-edge",
+    "name": "Ceramic plate closeup left edge",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-ceramic-plate-closeup-right-edge",
+    "name": "Ceramic plate closeup right edge",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-copper-busbar-corner-frame",
+    "name": "Copper busbar corner frame",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-insulated-pipe-cross-section-ring",
+    "name": "Insulated pipe cross-section ring",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-rectangular-service-hatch-surround",
+    "name": "Rectangular service hatch surround",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-laboratory-partition-left-column",
+    "name": "Laboratory partition left column",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-laboratory-partition-right-column",
+    "name": "Laboratory partition right column",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-workbench-front-lip",
+    "name": "Workbench front lip",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-steel-instrument-rack-side",
+    "name": "Steel instrument rack side",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-glass-free-observation-window-frame",
+    "name": "Glass-free observation window frame",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-drafting-desk-corner",
+    "name": "Drafting desk corner",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-layered-geological-section-border",
+    "name": "Layered geological section border",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-engraved-architectural-cornice",
+    "name": "Engraved architectural cornice",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-flat-laboratory-ceiling-beam",
+    "name": "Flat laboratory ceiling beam",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-diagonal-structural-brace",
+    "name": "Diagonal structural brace",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-portrait-plinth-left-support",
+    "name": "Portrait plinth left support",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "foreground-b-portrait-plinth-right-support",
+    "name": "Portrait plinth right support",
+    "sheet": "sheet-foreground-b",
+    "category": "foreground-framing",
+    "scenes": [
+      "system",
+      "electrochemistry",
+      "research",
+      "team",
+      "momentum"
+    ]
+  },
+  {
+    "id": "editorial-closed-engineering-field-notebook",
+    "name": "Closed engineering field notebook",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-unrolled-technical-drawing-without-text",
+    "name": "Unrolled technical drawing without text",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-vernier-caliper-instrument",
+    "name": "Vernier caliper instrument",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-precision-micrometer",
+    "name": "Precision micrometer",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-small-laboratory-microscope",
+    "name": "Small laboratory microscope",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-analytical-balance",
+    "name": "Analytical balance",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-programmable-laboratory-furnace",
+    "name": "Programmable laboratory furnace",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-electrochemical-testing-workstation",
+    "name": "Electrochemical testing workstation",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-ceramic-research-sample-display",
+    "name": "Ceramic research sample display",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-architectural-laboratory-workbench",
+    "name": "Architectural laboratory workbench",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-aviation-terminal-silhouette",
+    "name": "Aviation terminal silhouette",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-airport-service-vehicle-silhouette",
+    "name": "Airport service vehicle silhouette",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-small-grant-document-folio-without-text",
+    "name": "Small grant-document folio without text",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-contract-folder-without-text",
+    "name": "Contract folder without text",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-three-stacked-research-journals",
+    "name": "Three stacked research journals",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-engineering-award-pedestal",
+    "name": "Engineering award pedestal",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-simple-podium-microphone",
+    "name": "Simple podium microphone",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-laboratory-sample-shipping-crate",
+    "name": "Laboratory sample shipping crate",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-interlocking-structural-collaboration-joint",
+    "name": "Interlocking structural collaboration joint",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "editorial-graduated-test-tube-rack",
+    "name": "Graduated test-tube rack",
+    "sheet": "sheet-editorial",
+    "category": "editorial-milestones",
+    "scenes": [
+      "research",
+      "team",
+      "momentum",
+      "contact"
+    ]
+  },
+  {
+    "id": "environment-diesel-fuel-drum",
+    "name": "Diesel fuel drum",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-natural-gas-meter-body",
+    "name": "Natural gas meter body",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-empty-transparent-window-fuel-gauge-housing",
+    "name": "Empty transparent-window fuel gauge housing",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-compact-water-vessel",
+    "name": "Compact water vessel",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-carbon-emissions-sampling-probe",
+    "name": "Carbon-emissions sampling probe",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-acoustic-measurement-microphone",
+    "name": "Acoustic measurement microphone",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-sound-level-meter-without-labels",
+    "name": "Sound-level meter without labels",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-exhaust-treatment-housing",
+    "name": "Exhaust treatment housing",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-industrial-ventilation-silencer",
+    "name": "Industrial ventilation silencer",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-fuel-volume-measuring-tank",
+    "name": "Fuel volume measuring tank",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-single-vehicle-side-silhouette",
+    "name": "Single vehicle side silhouette",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-group-of-five-vehicle-silhouettes",
+    "name": "Group of five vehicle silhouettes",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-small-broadleaf-sapling",
+    "name": "Small broadleaf sapling",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-mature-deciduous-tree",
+    "name": "Mature deciduous tree",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-riverbank-restoration-segment",
+    "name": "Riverbank restoration segment",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-industrial-spill-containment-tray",
+    "name": "Industrial spill containment tray",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-weather-instrument-tripod",
+    "name": "Weather instrument tripod",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-low-emission-exhaust-vent-concept",
+    "name": "Low-emission exhaust vent concept",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-fuel-cylinder-storage-rack",
+    "name": "Fuel-cylinder storage rack",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "environment-waste-heat-recovery-radiator",
+    "name": "Waste-heat recovery radiator",
+    "sheet": "sheet-environment",
+    "category": "environmental-comparison",
+    "scenes": [
+      "impact",
+      "performance",
+      "footprint",
+      "future"
+    ]
+  },
+  {
+    "id": "technical-analog-pressure-gauge-without-text",
+    "name": "Analog pressure gauge without text",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-analog-temperature-dial-without-text",
+    "name": "Analog temperature dial without text",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-flowmeter-transparent-housing",
+    "name": "Flowmeter transparent housing",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-industrial-toggle-switch",
+    "name": "Industrial toggle switch",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-emergency-stop-button",
+    "name": "Emergency stop button",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-multi-pin-electrical-connector",
+    "name": "Multi-pin electrical connector",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-coaxial-test-cable-loop",
+    "name": "Coaxial test cable loop",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-ceramic-terminal-insulator",
+    "name": "Ceramic terminal insulator",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-industrial-circuit-breaker",
+    "name": "Industrial circuit breaker",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-fuse-holder-assembly",
+    "name": "Fuse holder assembly",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-valve-position-indicator",
+    "name": "Valve position indicator",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-small-instrument-calibration-weight",
+    "name": "Small instrument calibration weight",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-single-laboratory-beaker",
+    "name": "Single laboratory beaker",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-graduated-cylinder-without-markings",
+    "name": "Graduated cylinder without markings",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-insulated-lab-forceps",
+    "name": "Insulated lab forceps",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-safety-goggles-side-view",
+    "name": "Safety goggles side view",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-lab-sample-vial",
+    "name": "Lab sample vial",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-perforated-mounting-rail",
+    "name": "Perforated mounting rail",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-cable-gland-assembly",
+    "name": "Cable gland assembly",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  },
+  {
+    "id": "technical-electrical-connection-terminal-block",
+    "name": "Electrical connection terminal block",
+    "sheet": "sheet-technical",
+    "category": "technical-symbols",
+    "scenes": [
+      "system",
+      "performance",
+      "research",
+      "data-centres"
+    ]
+  }
+]

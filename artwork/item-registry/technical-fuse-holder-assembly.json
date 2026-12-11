@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-fuse-holder-assembly",
+      "name": "Fuse holder assembly",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        284,
+        658,
+        260,
+        153
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-fuse-holder-assembly-5d0bc802d22b.png",
+      "sourceSha256": "5d0bc802d22b2fcfad93e926513c58291756248e27f96ec3f5aaff674c2a7e0b",
+      "viewBox": [
+        0,
+        0,
+        260,
+        153
+      ],
+      "anchors": {
+        "center": [
+          130.0,
+          76.5
+        ],
+        "ground": [
+          130.0,
+          149
+        ]
+      },
+      "palette": [
+        "#c6c6c0",
+        "#47585c",
+        "#e5e4dd",
+        "#919999",
+        "#9fa6a3",
+        "#8d9c9b",
+        "#959996"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        256,
+        149
+      ],
+      "file": "assets/universe/svg/technical-fuse-holder-assembly.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8492,
+      "compressedTransferBytes": 8492,
+      "svgPathCount": 0,
+      "sha256": "b45b3ff38403dc29111ca468172b2d3be84073a9da791817815a05bb9b4c8ad5",
+      "processing": {
+        "validation": {
+          "width": 260,
+          "height": 153,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2150326797385621,
+          "translucentFraction": 0.7832076420311714,
+          "opaqueFraction": 0.0017596782302664656,
+          "visibleBoundingBox": [
+            0,
+            0,
+            260,
+            153
+          ],
+          "sha256": "5d0bc802d22b2fcfad93e926513c58291756248e27f96ec3f5aaff674c2a7e0b",
+          "belowCleanupAlphaFraction": 0.3296882855706385
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4561,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-fuse-holder-assembly/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004691325014854426,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9986163332755637
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004693008516537927,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9985448571244137
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-fuse-holder-assembly/technical-fuse-holder-assembly.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01184186329899191,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9887616856467459
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011841475573280158,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9883275815139975
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        118
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

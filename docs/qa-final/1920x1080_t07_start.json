@@ -1,0 +1,257 @@
+{
+  "p": 0.4225,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1381,
+      "y0": 23,
+      "x1": 1449,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1479,
+      "y0": 23,
+      "x1": 1521,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1551,
+      "y0": 23,
+      "x1": 1584,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1614,
+      "y0": 23,
+      "x1": 1647,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 23,
+      "x1": 1725,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1755,
+      "y0": 23,
+      "x1": 1834,
+      "y1": 67
+    },
+    {
+      "label": "h2: The engineering ambition.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 77.76,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 151,
+      "x1": 1054,
+      "y1": 231
+    },
+    {
+      "label": "p: Clear targets. A comparison you can inspect.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 19,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 253,
+      "x1": 934,
+      "y1": 285
+    },
+    {
+      "label": "button: Efficiency",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 307,
+      "x1": 202,
+      "y1": 351
+    },
+    {
+      "label": "button: Start-up",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 202,
+      "y0": 307,
+      "x1": 279,
+      "y1": 351
+    },
+    {
+      "label": "button: Volume",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 279,
+      "y0": 307,
+      "x1": 349,
+      "y1": 351
+    },
+    {
+      "label": "button: Fuel",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 349,
+      "y0": 307,
+      "x1": 402,
+      "y1": 351
+    },
+    {
+      "label": "button: Emissions",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 402,
+      "y0": 307,
+      "x1": 484,
+      "y1": 351
+    },
+    {
+      "label": "span: Diesel",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 412,
+      "x1": 314,
+      "y1": 428
+    },
+    {
+      "label": "b: 20\u201330%",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 18,
+      "fontWeight": 500,
+      "x0": 864,
+      "y0": 409,
+      "x1": 1014,
+      "y1": 431
+    },
+    {
+      "label": "span: Conventional SOFC",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 454,
+      "x1": 314,
+      "y1": 470
+    },
+    {
+      "label": "b: >60%",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 18,
+      "fontWeight": 500,
+      "x0": 864,
+      "y0": 451,
+      "x1": 1014,
+      "y1": 473
+    },
+    {
+      "label": "span: Serenity SOFC",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "x0": 134,
+      "y0": 496,
+      "x1": 314,
+      "y1": 512
+    },
+    {
+      "label": "b: >60% target",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 18,
+      "fontWeight": 500,
+      "x0": 864,
+      "y0": 493,
+      "x1": 1014,
+      "y1": 515
+    },
+    {
+      "label": "p: Electrical efficiency. Threshold bars end at 60%; \u201cgreater than\u201d value",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 549,
+      "x1": 934,
+      "y1": 573
+    },
+    {
+      "label": "p: Lower total cost of ownership is a design goal. No numeric TCO saving ",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 591,
+      "x1": 934,
+      "y1": 616
+    },
+    {
+      "label": "button: Read the complete comparison",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 638,
+      "x1": 351,
+      "y1": 680
+    },
+    {
+      "label": "p: Published company targets and estimates, not independent test results.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 700,
+      "x1": 704,
+      "y1": 719
+    },
+    {
+      "label": "a: Original comparison",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 514,
+      "y0": 697,
+      "x1": 616,
+      "y1": 722
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1920,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "activeScene": 6,
+  "loadedSVGs": 2,
+  "domElements": 790,
+  "contrastAudits": []
+}

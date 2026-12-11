@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 245,
+    "height": 253,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.07024280067758329,
+    "translucentFraction": 0.9289182866822618,
+    "opaqueFraction": 0.0008389126401548762,
+    "visibleBoundingBox": [
+      0,
+      0,
+      245,
+      253
+    ],
+    "sha256": "dd96a1996a51dc14f4b31cec259b25e51c307d57697f9a834425b2728c173f6b",
+    "belowCleanupAlphaFraction": 0.2591110752601436
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 11707,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-b-liquid-cooling-radiator/machinery-b-liquid-cooling-radiator.webp",
+      "bytes": 26032,
+      "transferBytes": 26032,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008470297209793008,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9972720240579719
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008712438862237912,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9962505134330942
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005365186687701901,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9993844297203903
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005362662459619863,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9993585273886888
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-b-liquid-cooling-radiator/machinery-b-liquid-cooling-radiator.avif",
+      "bytes": 21155,
+      "transferBytes": 21155,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00709882899141211,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9984156866282808
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0073263771911926834,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9974438673094167
+        },
+        "alphaIntersectionOverUnion": 0.9999336195070142
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004833476072421306,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9996570927899554
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0047591916460070615,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9996691215148465
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-b-liquid-cooling-radiator/machinery-b-liquid-cooling-radiator.svg",
+      "bytes": 82448,
+      "transferBytes": 27833,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06579059555310926,
+          "p95AbsoluteError": 0.22352941176470587,
+          "ssim": 0.7838333863807511
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.058436655294528884,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.8083204238293054
+        },
+        "alphaIntersectionOverUnion": 0.9854772236638392
+      },
+      "pathCount": 368,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05014192772894598,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.8735662252158873
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04649814439185636,
+            "p95AbsoluteError": 0.14901960784313728,
+            "ssim": 0.8730301440863102
+          },
+          "alphaIntersectionOverUnion": 0.9866807742577954
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 14872,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.0133718415201132,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9922765375353856
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013371807829661074,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9918431989156599
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-b-liquid-cooling-radiator/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 14872,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.0133718415201132,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9922765375353856
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.013371807829661074,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9918431989156599
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-b-liquid-cooling-radiator/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

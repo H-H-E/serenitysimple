@@ -1,0 +1,38 @@
+[
+  {
+    "file": "assets/universe/hero-base.v1.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 73330,
+    "quality": 78,
+    "source": "artwork/reference/master.png",
+    "provenance": "generated conceptual landscape, not a company facility photograph"
+  },
+  {
+    "file": "assets/universe/hero-base.v1.avif",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 89507,
+    "quality": 78,
+    "source": "artwork/reference/master.png",
+    "provenance": "generated conceptual landscape, not a company facility photograph"
+  },
+  {
+    "file": "assets/universe/hero-base-mobile.v1.webp",
+    "width": 768,
+    "height": 512,
+    "bytes": 22904,
+    "quality": 78,
+    "source": "artwork/reference/master.png",
+    "provenance": "generated conceptual landscape, not a company facility photograph"
+  },
+  {
+    "file": "assets/universe/hero-base-mobile.v1.avif",
+    "width": 768,
+    "height": 512,
+    "bytes": 29544,
+    "quality": 78,
+    "source": "artwork/reference/master.png",
+    "provenance": "generated conceptual landscape, not a company facility photograph"
+  }
+]

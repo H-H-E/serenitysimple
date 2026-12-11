@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-cross-section-microscope-sample-mount",
+      "name": "Cross-section microscope sample mount",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        293,
+        882,
+        252,
+        211
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-cross-section-microscope-sample-mount-93c43dd77d09.png",
+      "sourceSha256": "93c43dd77d0926c68fbf89fad689c3cb2b7563a9f3949d5af6a3668c29386062",
+      "viewBox": [
+        0,
+        0,
+        252,
+        211
+      ],
+      "anchors": {
+        "center": [
+          126.0,
+          105.5
+        ],
+        "ground": [
+          126.0,
+          207
+        ]
+      },
+      "palette": [
+        "#4a5d63",
+        "#e8e5de",
+        "#7b8a8c",
+        "#d4d3cd",
+        "#abb3ab",
+        "#b6bab7",
+        "#a8b4b3"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        248,
+        207
+      ],
+      "file": "assets/universe/svg/science-cross-section-microscope-sample-mount.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10114,
+      "compressedTransferBytes": 10114,
+      "svgPathCount": 0,
+      "sha256": "a639d17883c427263acf7d82ae93045125659097d984c563c5157815188b3f48",
+      "processing": {
+        "validation": {
+          "width": 252,
+          "height": 211,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.16286767471601596,
+          "translucentFraction": 0.8358158429248477,
+          "opaqueFraction": 0.0013164823591363876,
+          "visibleBoundingBox": [
+            0,
+            0,
+            252,
+            211
+          ],
+          "sha256": "93c43dd77d0926c68fbf89fad689c3cb2b7563a9f3949d5af6a3668c29386062",
+          "belowCleanupAlphaFraction": 0.2801286391333785
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 6235,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-cross-section-microscope-sample-mount/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005231524708648892,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9972420819669693
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005210291524017014,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9972273264372433
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-cross-section-microscope-sample-mount/science-cross-section-microscope-sample-mount.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.012486086650228953,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9728563222030903
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01242197957027122,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9726773194699676
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        167
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

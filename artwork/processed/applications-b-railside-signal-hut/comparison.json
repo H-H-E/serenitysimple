@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 246,
+    "height": 225,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2940379403794038,
+    "translucentFraction": 0.7052755194218608,
+    "opaqueFraction": 0.0006865401987353206,
+    "visibleBoundingBox": [
+      0,
+      0,
+      246,
+      225
+    ],
+    "sha256": "20707041fb910e0e9343b42dbffbd9a6ef60f945e4105c7264894face5e1291a",
+    "belowCleanupAlphaFraction": 0.4875880758807588
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 10714,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-railside-signal-hut/applications-b-railside-signal-hut.webp",
+      "bytes": 19730,
+      "transferBytes": 19730,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007285969853162582,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9959722614754969
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007070962561477467,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9956149862437963
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004607986260197509,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991376817472801
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004600671087575338,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991083446605937
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-railside-signal-hut/applications-b-railside-signal-hut.avif",
+      "bytes": 16584,
+      "transferBytes": 16584,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006227016431384356,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9975221295026087
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006009340441988298,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9972336145907807
+        },
+        "alphaIntersectionOverUnion": 0.9994121753187112
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004156481083917752,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9994600737067044
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00406806291048455,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9995092854526635
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-railside-signal-hut/applications-b-railside-signal-hut.svg",
+      "bytes": 34198,
+      "transferBytes": 13165,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06288285479804688,
+          "p95AbsoluteError": 0.25490196078431376,
+          "ssim": 0.7775181784491133
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05587974328545028,
+          "p95AbsoluteError": 0.23529411764705876,
+          "ssim": 0.8006669804501682
+        },
+        "alphaIntersectionOverUnion": 0.9599237987723136
+      },
+      "pathCount": 74,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05493707361290015,
+            "p95AbsoluteError": 0.22745098039215683,
+            "ssim": 0.8422386832957869
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0497923445128254,
+            "p95AbsoluteError": 0.21568627450980393,
+            "ssim": 0.856659873249447
+          },
+          "alphaIntersectionOverUnion": 0.9578079074618375
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 13086,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.010482552948319583,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.9913376535287025
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0104718025643773,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.9909905943725309
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-railside-signal-hut/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 13086,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.010482552948319583,
+        "p95AbsoluteError": 0.04705882352941171,
+        "ssim": 0.9913376535287025
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.0104718025643773,
+        "p95AbsoluteError": 0.04705882352941171,
+        "ssim": 0.9909905943725309
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-railside-signal-hut/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 248,
+    "height": 232,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.15164418798665183,
+    "translucentFraction": 0.8468784760845384,
+    "opaqueFraction": 0.0014773359288097886,
+    "visibleBoundingBox": [
+      0,
+      0,
+      248,
+      232
+    ],
+    "sha256": "a96d202ba74d1af9527d6153af00d4c8fb236c149b85619f72e72fe1d24f5404",
+    "belowCleanupAlphaFraction": 0.299621106785317
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 8514,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/science-porous-scaffold-cutaway/science-porous-scaffold-cutaway.webp",
+      "bytes": 20420,
+      "transferBytes": 20420,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0077010721789642815,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.987063601641574
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008255019193439333,
+          "p95AbsoluteError": 0.02745098039215682,
+          "ssim": 0.9860196057361734
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0051661998132586364,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9974877381232378
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005168876439464675,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9975846255275409
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/science-porous-scaffold-cutaway/science-porous-scaffold-cutaway.avif",
+      "bytes": 20182,
+      "transferBytes": 20182,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0056950306077195425,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9942838728937149
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006263790740619569,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9931624376532974
+        },
+        "alphaIntersectionOverUnion": 0.9998493673428399
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004012138188608776,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9987612917586257
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003975910364145658,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9988616333202343
+          },
+          "alphaIntersectionOverUnion": 0.9999311531841653
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/science-porous-scaffold-cutaway/science-porous-scaffold-cutaway.svg",
+      "bytes": 28178,
+      "transferBytes": 11427,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04515215708085236,
+          "p95AbsoluteError": 0.15294117647058825,
+          "ssim": 0.739817577995686
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04665950547812748,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7281815289142196
+        },
+        "alphaIntersectionOverUnion": 0.988803932277444
+      },
+      "pathCount": 33,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04006330532212885,
+            "p95AbsoluteError": 0.13333333333333336,
+            "ssim": 0.8419783930292187
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0404468720821662,
+            "p95AbsoluteError": 0.12941176470588234,
+            "ssim": 0.8413854281710654
+          },
+          "alphaIntersectionOverUnion": 0.9884314392650562
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12100,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.013077417776379713,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9642684544709439
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01306151480199923,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9648452172555136
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/science-porous-scaffold-cutaway/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12100,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.013077417776379713,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9642684544709439
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.01306151480199923,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9648452172555136
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/science-porous-scaffold-cutaway/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

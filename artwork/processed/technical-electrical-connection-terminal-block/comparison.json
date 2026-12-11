@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 245,
+    "height": 218,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.20155401610185358,
+    "translucentFraction": 0.7977345066466954,
+    "opaqueFraction": 0.0007114772514510391,
+    "visibleBoundingBox": [
+      0,
+      0,
+      245,
+      218
+    ],
+    "sha256": "b436faef04f60654307546fdfad729fda432067aadd09fd3a192e55ab45e10b1",
+    "belowCleanupAlphaFraction": 0.27938588279348436
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4157,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/technical-electrical-connection-terminal-block/technical-electrical-connection-terminal-block.webp",
+      "bytes": 18598,
+      "transferBytes": 18598,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007337418147687209,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9942297347481633
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007389010650131612,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9930718242496377
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00532337379396203,
+            "p95AbsoluteError": 0.0196078431372549,
+            "ssim": 0.9984741510755272
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005316362802430913,
+            "p95AbsoluteError": 0.0196078431372549,
+            "ssim": 0.9984093605889385
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/technical-electrical-connection-terminal-block/technical-electrical-connection-terminal-block.avif",
+      "bytes": 16909,
+      "transferBytes": 16909,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0061906108008952816,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9961241286641216
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0062284485659707305,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9950680658838452
+        },
+        "alphaIntersectionOverUnion": 0.9998946869569796
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004826379674676889,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.998860938773929
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00477094697528134,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9988741799928061
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/technical-electrical-connection-terminal-block/technical-electrical-connection-terminal-block.svg",
+      "bytes": 39626,
+      "transferBytes": 15564,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.057987647658451755,
+          "p95AbsoluteError": 0.22745098039215683,
+          "ssim": 0.8394579734025281
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05216173319480698,
+          "p95AbsoluteError": 0.20784313725490194,
+          "ssim": 0.8444872020124237
+        },
+        "alphaIntersectionOverUnion": 0.9866985347604698
+      },
+      "pathCount": 91,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05079561649221092,
+            "p95AbsoluteError": 0.19607843137254904,
+            "ssim": 0.8990610353481335
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04520077972709551,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.9052060733430796
+          },
+          "alphaIntersectionOverUnion": 0.9836076960477877
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11874,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012537893809209076,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9906228236382325
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012513769552764927,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.989940413374891
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/technical-electrical-connection-terminal-block/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11874,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012537893809209076,
+        "p95AbsoluteError": 0.047058823529411764,
+        "ssim": 0.9906228236382325
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012513769552764927,
+        "p95AbsoluteError": 0.047058823529411764,
+        "ssim": 0.989940413374891
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/technical-electrical-connection-terminal-block/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

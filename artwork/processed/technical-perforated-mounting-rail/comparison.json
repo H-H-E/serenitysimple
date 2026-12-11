@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 282,
+    "height": 196,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.5530286582718194,
+    "translucentFraction": 0.44574106238239974,
+    "opaqueFraction": 0.0012302793457808655,
+    "visibleBoundingBox": [
+      0,
+      0,
+      282,
+      196
+    ],
+    "sha256": "c5914a769c13b9a8865ea5cbe93a1d2647ba1cbcdbe530a3e662b158b09319f6",
+    "belowCleanupAlphaFraction": 0.6513786365610074
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5436,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/technical-perforated-mounting-rail/technical-perforated-mounting-rail.webp",
+      "bytes": 13146,
+      "transferBytes": 13146,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004035822366771766,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9972786909709592
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.003978139719244672,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9966967808638585
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0025279872632813804,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9997123491198532
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0025138260432378086,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9997022333276554
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/technical-perforated-mounting-rail/technical-perforated-mounting-rail.avif",
+      "bytes": 11730,
+      "transferBytes": 11730,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0030050081498320357,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9984623721852665
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.002945078740716145,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9978925682777563
+        },
+        "alphaIntersectionOverUnion": 0.9998404425061164
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002001173118820178,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9998560050054656
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0019670688788335847,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9998581908454758
+          },
+          "alphaIntersectionOverUnion": 0.9998119947358526
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/technical-perforated-mounting-rail/technical-perforated-mounting-rail.svg",
+      "bytes": 26576,
+      "transferBytes": 8053,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.02982762845090755,
+          "p95AbsoluteError": 0.180392156862745,
+          "ssim": 0.8992749764109323
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.026662225173757447,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.9053344924562885
+        },
+        "alphaIntersectionOverUnion": 0.9752048967735242
+      },
+      "pathCount": 32,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.02415024300318418,
+            "p95AbsoluteError": 0.14117647058823535,
+            "ssim": 0.9432724622632689
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.021530333500921737,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.947568716377117
+          },
+          "alphaIntersectionOverUnion": 0.9766801322071245
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 7612,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.0075475149292330845,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9942139372566345
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007501716274039592,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9939913514306145
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/technical-perforated-mounting-rail/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 7612,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.0075475149292330845,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9942139372566345
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.007501716274039592,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9939913514306145
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/technical-perforated-mounting-rail/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-riverbank",
+      "name": "Riverbank",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create a transparent RGBA sprite/asset sheet of exactly20 separate isolated illustrations in a perfectly regular 4-column by5-row grid, equal-size cells, generous empty transparent gutter, NO gridlines, NO text, NO labels, NO border, nothing touching any cell boundary. Each item must be a coherent standalone terrain object. Match the attached reference's fine architectural-engraving illustration and exact mineral palette: graphite #1d3034 outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, midnight #102b35, tiny copper #af633d. Flat clean closed colour regions, sparse elegant geological contour line details, no gradients, no photographic grain, no shadows outside objects. Common eye-level landscape perspective, upper-left light in flat planes. All objects fully bounded on all sides, large distinct silhouettes. Row1: (1) long jagged alpine ridgeline (2) twin mountain summit massif (3) stepped limestone ridge (4) rounded shale foothill. Row2: (5) wide glacial valley cross-section (6) rocky shelf plateau (7) forested island of terrain (8) low riverbank with meandering water. Row3: (9) terraced geological escarpment (10) narrow river bend (11) folded sedimentary mountain (12) sloping gravel access embankment. Row4: (13) snow-capped distant peaks (14) low ridge with sparse conifer grove (15) granite rock outcrop (16) curved grassy hillside. Row5: (17) near-camera dark crag framing wedge from lower left (18) complementary rock framing wedge lower right (19) distant blue mountain saddle (20) sparse alpine conifer cluster with 5 different trees. All20 discrete assets and no other imagery. Background must be fully transparent, including between objects. Highest resolution sheet.",
+      "referenceImage": "artwork/reference/master.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+      "sourceSheetBox": [
+        1038,
+        330,
+        320,
+        105
+      ],
+      "sourceSheetSha256": "ca3af4fb607266291c8469c8ebf990c9320a5d1a9d973404483e0f7f95359d7a",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-riverbank-18a803e18839.png",
+      "sourceSha256": "18a803e1883956bf6a6f6f4b50e02f9e699a6f09daf5fafa94f36a6f2f9eea9c",
+      "viewBox": [
+        0,
+        0,
+        312,
+        97
+      ],
+      "anchors": {
+        "center": [
+          156.0,
+          48.5
+        ],
+        "ground": [
+          156.0,
+          97
+        ]
+      },
+      "palette": [
+        "#dadcd7",
+        "#b3bdba",
+        "#516a6d",
+        "#969c96",
+        "#6f8383"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        312,
+        97
+      ],
+      "file": "assets/universe/svg/landscape-riverbank.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 23955,
+      "compressedTransferBytes": 9490,
+      "svgPathCount": 59,
+      "sha256": "5d74e845fbf11645dd1fe660e447d026ddebf64c0e2ccbc1156203e5bf5f4eb4",
+      "processing": {
+        "validation": {
+          "width": 320,
+          "height": 105,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.02023809523809524,
+          "translucentFraction": 0.9793452380952381,
+          "opaqueFraction": 0.0004166666666666667,
+          "visibleBoundingBox": [
+            0,
+            0,
+            320,
+            105
+          ],
+          "sha256": "18a803e1883956bf6a6f6f4b50e02f9e699a6f09daf5fafa94f36a6f2f9eea9c"
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 6,
+          "removedPixels": 5761,
+          "removedComponents": 0,
+          "sourceCropBox": [
+            4,
+            4,
+            316,
+            101
+          ]
+        },
+        "colors": 5,
+        "precision": 1,
+        "tolerance": 1.2,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-riverbank/comparison.json"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-11T16:58:27.982248+00:00"
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-b-high-temperature-sensor-probe",
+      "name": "High-temperature sensor probe",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel generator enclosure; Diesel engine cylinder block; Diesel alternator assembly; Exhaust muffler assembly.\nRow2: Liquid cooling radiator; Fuel injection pump; Mechanical flywheel; Engine piston and rod.\nRow3: Fuel-cell ceramic interconnect plate; Gasket sealing frame; Ceramic flow-field plate; Fuel distribution header.\nRow4: Air distribution header; High-temperature sensor probe; Terminal connector pair; Braided electrical grounding strap.\nRow5: Air duct elbow; Check-valve assembly; Inline particulate filter; Water condensate drain trap.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-b.png",
+      "sourceSheetBox": [
+        320,
+        872,
+        233,
+        213
+      ],
+      "sourceSheetSha256": "d2ff14de5e440638de64b718d60145e0baab68add3029b6974ecd6b0b61c15fb",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-b-high-temperature-sensor-probe-b2987c0a1b06.png",
+      "sourceSha256": "b2987c0a1b06a7ca98e7b804684497d135dd336224f7cd130be3c2f6bfa9220c",
+      "viewBox": [
+        0,
+        0,
+        233,
+        213
+      ],
+      "anchors": {
+        "center": [
+          116.5,
+          106.5
+        ],
+        "ground": [
+          116.5,
+          209
+        ]
+      },
+      "palette": [
+        "#3a4d51",
+        "#9ca6a4",
+        "#e7e4dc",
+        "#c8cec2",
+        "#cdcec9",
+        "#c4cecb",
+        "#c8cecb"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        229,
+        209
+      ],
+      "file": "assets/universe/svg/machinery-b-high-temperature-sensor-probe.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 7808,
+      "compressedTransferBytes": 7808,
+      "svgPathCount": 0,
+      "sha256": "ed683f1d0df770c83fb37b4bf82dfabb79df95f6b4ba715ae60e083159b8b252",
+      "processing": {
+        "validation": {
+          "width": 233,
+          "height": 213,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.23460073747204255,
+          "translucentFraction": 0.7652179169437224,
+          "opaqueFraction": 0.00018134558423502388,
+          "visibleBoundingBox": [
+            0,
+            0,
+            233,
+            213
+          ],
+          "sha256": "b2987c0a1b06a7ca98e7b804684497d135dd336224f7cd130be3c2f6bfa9220c",
+          "belowCleanupAlphaFraction": 0.7772270245219529
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 26930,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-b-high-temperature-sensor-probe/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0019618020768729224,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9996197564772583
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0019626926196269264,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9995561603517128
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-b-high-temperature-sensor-probe/machinery-b-high-temperature-sensor-probe.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.005040751455409122,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.994495069195996
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005044787313832637,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9937473298490503
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        183
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

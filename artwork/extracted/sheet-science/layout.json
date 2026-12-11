@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    288,
+    557,
+    830,
+    1122
+  ],
+  "gridY": [
+    0,
+    306,
+    574,
+    844,
+    1098,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "science-porous-ceramic-electrode-tile",
+      "box": [
+        25,
+        89,
+        263,
+        204
+      ]
+    },
+    {
+      "id": "science-dense-ceramic-electrolyte-tile",
+      "box": [
+        301,
+        100,
+        254,
+        192
+      ]
+    },
+    {
+      "id": "science-layered-ceramic-cross-section-specimen",
+      "box": [
+        573,
+        93,
+        249,
+        201
+      ]
+    },
+    {
+      "id": "science-honeycomb-support-specimen",
+      "box": [
+        843,
+        86,
+        256,
+        215
+      ]
+    },
+    {
+      "id": "science-granular-ceramic-powder-mound",
+      "box": [
+        16,
+        370,
+        272,
+        180
+      ]
+    },
+    {
+      "id": "science-pressed-circular-button-cell",
+      "box": [
+        316,
+        375,
+        228,
+        175
+      ]
+    },
+    {
+      "id": "science-microstructure-ceramic-grain-cluster",
+      "box": [
+        574,
+        356,
+        242,
+        204
+      ]
+    },
+    {
+      "id": "science-electrode-mesh-square",
+      "box": [
+        836,
+        360,
+        270,
+        209
+      ]
+    },
+    {
+      "id": "science-coated-ceramic-test-coupon",
+      "box": [
+        18,
+        636,
+        270,
+        189
+      ]
+    },
+    {
+      "id": "science-ceramic-tube-specimen",
+      "box": [
+        301,
+        632,
+        255,
+        201
+      ]
+    },
+    {
+      "id": "science-sintering-crucible",
+      "box": [
+        575,
+        614,
+        238,
+        225
+      ]
+    },
+    {
+      "id": "science-alumina-specimen-boat",
+      "box": [
+        836,
+        641,
+        274,
+        181
+      ]
+    },
+    {
+      "id": "science-small-ceramic-spacer-ring",
+      "box": [
+        47,
+        904,
+        208,
+        169
+      ]
+    },
+    {
+      "id": "science-cross-section-microscope-sample-mount",
+      "box": [
+        293,
+        882,
+        252,
+        211
+      ]
+    },
+    {
+      "id": "science-fine-mesh-current-collector",
+      "box": [
+        560,
+        878,
+        267,
+        211
+      ]
+    },
+    {
+      "id": "science-stack-of-ceramic-coupons",
+      "box": [
+        846,
+        875,
+        246,
+        218
+      ]
+    },
+    {
+      "id": "science-porous-scaffold-cutaway",
+      "box": [
+        29,
+        1142,
+        248,
+        232
+      ]
+    },
+    {
+      "id": "science-material-sample-tray",
+      "box": [
+        288,
+        1162,
+        262,
+        188
+      ]
+    },
+    {
+      "id": "science-screen-printing-stencil-frame",
+      "box": [
+        558,
+        1144,
+        268,
+        216
+      ]
+    },
+    {
+      "id": "science-lab-specimen-holder-with-contacts",
+      "box": [
+        834,
+        1137,
+        266,
+        233
+      ]
+    }
+  ]
+}

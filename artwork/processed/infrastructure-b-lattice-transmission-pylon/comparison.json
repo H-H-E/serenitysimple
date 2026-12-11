@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 241,
+    "height": 272,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.41714974371491337,
+    "translucentFraction": 0.5828350012204052,
+    "opaqueFraction": 1.525506468147425e-05,
+    "visibleBoundingBox": [
+      0,
+      0,
+      241,
+      272
+    ],
+    "sha256": "292d5d2e23b2a42cbc2349f9a7852f93b375fd1afc858022c766b135e6f4925a",
+    "belowCleanupAlphaFraction": 0.7154472784964608
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 19555,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-b-lattice-transmission-pylon/infrastructure-b-lattice-transmission-pylon.webp",
+      "bytes": 27736,
+      "transferBytes": 27736,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004664400541764177,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9963591512579558
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.003326999988832894,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9964221759253097
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0015918226939898767,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9997694282118988
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0015889396694350254,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.999583864859796
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-b-lattice-transmission-pylon/infrastructure-b-lattice-transmission-pylon.avif",
+      "bytes": 23299,
+      "transferBytes": 23299,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004259951885725404,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9967893049750937
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00287329641807093,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9971539875360456
+        },
+        "alphaIntersectionOverUnion": 0.9963442275352782
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0015301652824872638,
+            "p95AbsoluteError": 0.007843137254902044,
+            "ssim": 0.999814211019401
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.001409143774468852,
+            "p95AbsoluteError": 0.007843137254901988,
+            "ssim": 0.9997614865349033
+          },
+          "alphaIntersectionOverUnion": 0.997589199614272
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-b-lattice-transmission-pylon/infrastructure-b-lattice-transmission-pylon.svg",
+      "bytes": 31461,
+      "transferBytes": 12431,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.061068297223697866,
+          "p95AbsoluteError": 0.34117647058823525,
+          "ssim": 0.7769682579633227
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.030913840192329473,
+          "p95AbsoluteError": 0.17254901960784313,
+          "ssim": 0.8029302802281307
+        },
+        "alphaIntersectionOverUnion": 0.7313464837049742
+      },
+      "pathCount": 42,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05636430946647666,
+            "p95AbsoluteError": 0.2941176470588236,
+            "ssim": 0.8192580992545557
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.027215424181368457,
+            "p95AbsoluteError": 0.14901960784313728,
+            "ssim": 0.825346413300979
+          },
+          "alphaIntersectionOverUnion": 0.7288404011965511
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 17408,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.0042957054761641,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9965342740269274
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004294745393449282,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.993746632137103
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-b-lattice-transmission-pylon/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 17408,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.0042957054761641,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9965342740269274
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.004294745393449282,
+        "p95AbsoluteError": 0.02745098039215685,
+        "ssim": 0.993746632137103
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-b-lattice-transmission-pylon/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

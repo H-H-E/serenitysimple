@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-forested-terrain",
+      "name": "Forested Terrain",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create a transparent RGBA sprite/asset sheet of exactly20 separate isolated illustrations in a perfectly regular 4-column by5-row grid, equal-size cells, generous empty transparent gutter, NO gridlines, NO text, NO labels, NO border, nothing touching any cell boundary. Each item must be a coherent standalone terrain object. Match the attached reference's fine architectural-engraving illustration and exact mineral palette: graphite #1d3034 outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, midnight #102b35, tiny copper #af633d. Flat clean closed colour regions, sparse elegant geological contour line details, no gradients, no photographic grain, no shadows outside objects. Common eye-level landscape perspective, upper-left light in flat planes. All objects fully bounded on all sides, large distinct silhouettes. Row1: (1) long jagged alpine ridgeline (2) twin mountain summit massif (3) stepped limestone ridge (4) rounded shale foothill. Row2: (5) wide glacial valley cross-section (6) rocky shelf plateau (7) forested island of terrain (8) low riverbank with meandering water. Row3: (9) terraced geological escarpment (10) narrow river bend (11) folded sedimentary mountain (12) sloping gravel access embankment. Row4: (13) snow-capped distant peaks (14) low ridge with sparse conifer grove (15) granite rock outcrop (16) curved grassy hillside. Row5: (17) near-camera dark crag framing wedge from lower left (18) complementary rock framing wedge lower right (19) distant blue mountain saddle (20) sparse alpine conifer cluster with 5 different trees. All20 discrete assets and no other imagery. Background must be fully transparent, including between objects. Highest resolution sheet.",
+      "referenceImage": "artwork/reference/master.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+      "sourceSheetBox": [
+        699,
+        277,
+        320,
+        157
+      ],
+      "sourceSheetSha256": "ca3af4fb607266291c8469c8ebf990c9320a5d1a9d973404483e0f7f95359d7a",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-forested-terrain-d7d798dc78d2.png",
+      "sourceSha256": "d7d798dc78d2a0a3b9f7253b998501da1c55875ef331b230aeecb0e4df3007e4",
+      "viewBox": [
+        0,
+        0,
+        312,
+        149
+      ],
+      "anchors": {
+        "center": [
+          156.0,
+          74.5
+        ],
+        "ground": [
+          156.0,
+          149
+        ]
+      },
+      "palette": [
+        "#839596",
+        "#204048",
+        "#2f4c53",
+        "#284c52",
+        "#2b4c4c"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        312,
+        149
+      ],
+      "file": "assets/universe/svg/landscape-forested-terrain.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8044,
+      "compressedTransferBytes": 8044,
+      "svgPathCount": 0,
+      "sha256": "6d703f354c2fc3a0b0b7e8e156a6f70240c41ebc97aec46287f827d9729f4f87",
+      "processing": {
+        "validation": {
+          "width": 320,
+          "height": 157,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2601512738853503,
+          "translucentFraction": 0.7397492038216561,
+          "opaqueFraction": 9.952229299363058e-05,
+          "visibleBoundingBox": [
+            0,
+            0,
+            320,
+            157
+          ],
+          "sha256": "d7d798dc78d2a0a3b9f7253b998501da1c55875ef331b230aeecb0e4df3007e4",
+          "belowCleanupAlphaFraction": 0.5618431528662421
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 6,
+          "removedPixels": 15159,
+          "removedComponents": 1,
+          "sourceCropBox": [
+            4,
+            4,
+            316,
+            153
+          ]
+        },
+        "colors": 5,
+        "precision": 1,
+        "tolerance": 1.2,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-forested-terrain/comparison.json"
+      },
+      "referenceImages": [
+        "artwork/reference/master.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008567946623093682,
+          "p95AbsoluteError": 0.0392156862745098,
+          "ssim": 0.982371080699404
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008579861111111111,
+          "p95AbsoluteError": 0.0392156862745098,
+          "ssim": 0.9695464063454072
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        96
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

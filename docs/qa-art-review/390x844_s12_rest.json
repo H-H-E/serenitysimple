@@ -1,0 +1,137 @@
+{
+  "p": 0.71375,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 225,
+      "y0": 18,
+      "x1": 292,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 312,
+      "y0": 18,
+      "x1": 367,
+      "y1": 62
+    },
+    {
+      "label": "h2: Built from the cell up.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 43.466,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 100,
+      "x1": 366,
+      "y1": 191
+    },
+    {
+      "label": "p: From ceramic materials to integrated controls, progress happens throug",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 207,
+      "x1": 366,
+      "y1": 274
+    },
+    {
+      "label": "p: 100 W Existing integrated generator reported in the November 2026 comp",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 291,
+      "x1": 366,
+      "y1": 365
+    },
+    {
+      "label": "strong: 100 W",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 28,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 305,
+      "x1": 104,
+      "y1": 352
+    },
+    {
+      "label": "span: Existing integrated generator reported in the November 2026 company re",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 122,
+      "y0": 311,
+      "x1": 366,
+      "y1": 346
+    },
+    {
+      "label": "p: 1 kW Class of system to be developed through the $75,000 DAIR-funded p",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 365,
+      "x1": 366,
+      "y1": 438
+    },
+    {
+      "label": "strong: 1 kW",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 28,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 379,
+      "x1": 104,
+      "y1": 425
+    },
+    {
+      "label": "span: Class of system to be developed through the $75,000 DAIR-funded projec",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 122,
+      "y0": 384,
+      "x1": 366,
+      "y1": 419
+    },
+    {
+      "label": "a: Read the development update",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 477,
+      "x1": 237,
+      "y1": 519
+    },
+    {
+      "label": "p: The laboratory is an illustration. It is not a photograph of Serenity\u2019",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 535,
+      "x1": 366,
+      "y1": 564
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 11,
+  "loadedSVGs": 2,
+  "domElements": 757,
+  "contrastAudits": []
+}

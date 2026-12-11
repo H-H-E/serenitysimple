@@ -1,0 +1,696 @@
+{
+  "version": 1,
+  "auditedAt": "2026-12-11",
+  "status": "Verified: 53 of 53 destinations, all original substantive content and preserved inquiry behavior reviewed against implemented HTML and browser QA.",
+  "items": [
+    {
+      "sourceId": "identity",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/#edge",
+      "status": "verified",
+      "acceptance": "Original logo retained; generated artwork labeled conceptual.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "navigation",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/",
+      "status": "verified",
+      "acceptance": "Direct deep links preserve quick access.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "language",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/it/",
+      "status": "verified",
+      "acceptance": "Italian reading edition retains original site translations; existing untranslated content remains in English.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "hero",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/#edge",
+      "status": "verified",
+      "acceptance": "Use development-target wording from the site’s qualifying comparison.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "technology",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "status": "verified",
+      "acceptance": "Includes startup, volume, TCO and electrochemical concept.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "comparison-1",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "status": "verified",
+      "acceptance": "All three original comparison columns; conventional accessible HTML table.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "comparison-2",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "status": "verified",
+      "acceptance": "All three original comparison columns; conventional accessible HTML table.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "comparison-3",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "status": "verified",
+      "acceptance": "All three original comparison columns; conventional accessible HTML table.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "comparison-4",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "status": "verified",
+      "acceptance": "All three original comparison columns; conventional accessible HTML table.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "comparison-5",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "status": "verified",
+      "acceptance": "All three original comparison columns; conventional accessible HTML table.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "comparison-caveat",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "destination": "/#technology",
+      "status": "verified",
+      "acceptance": "Performance figures shown as development targets and comparison estimates; project-specific results depend on fuel, load profile, and operating conditions.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "impact-co2-per-unit",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "status": "verified",
+      "acceptance": "No auditable model, rated unit size, operating hours, baseline fuel use or emissions factor is published in this impact section. Do not infer a rating or present as measured avoidance.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "impact-noise",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "status": "verified",
+      "acceptance": "Distance is given as 1 m. No test protocol, weighting, load condition or verified result is supplied.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "impact-fuel-savings",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "status": "verified",
+      "acceptance": "Site states modeled vs diesel generators. Baseline, duty cycle and calculation inputs are not published. Do not derive this figure from the efficiency table.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "impact-nox-sox",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "status": "verified",
+      "acceptance": "Qualitative lower-emission claim; not zero emissions or a measured pollution certificate.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "impact-deployment-scenario",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "status": "verified",
+      "acceptance": "A modeled deployment scenario, not installed base, commercial traction or an order book.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "impact-scenario-co2",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "status": "verified",
+      "acceptance": "Source arithmetic is 1,000 × 8. The underlying per-unit assumptions are unpublished.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "impact-scenario-cars",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "destination": "/#impact",
+      "status": "verified",
+      "acceptance": "Equivalence reported by the company. No emissions-factor citation or model year is provided; not a literal traffic reduction.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "team-aleisha-reese-cerny",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "status": "verified",
+      "acceptance": "Actual photo from https://www.serenitypower.ca/team/aleisha-reese-cerny.webp; no generated replacement face.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "team-yvonne-liu",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "status": "verified",
+      "acceptance": "Actual photo from https://www.serenitypower.ca/team/yvonne-liu.webp; no generated replacement face.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "team-michael-pastula",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "status": "verified",
+      "acceptance": "Actual photo from https://www.serenitypower.ca/team/michael-pastula.webp; no generated replacement face.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "team-yifei-yan",
+      "sourceUrl": "https://www.serenitypower.ca/#team",
+      "destination": "/#team",
+      "status": "verified",
+      "acceptance": "Actual photo from https://www.serenitypower.ca/team/yifei-yan.webp; no generated replacement face.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "release-dair-aviation-funding",
+      "sourceUrl": "https://www.serenitypower.ca/news/dair-aviation-funding",
+      "destination": "/news/dair-aviation-funding/",
+      "status": "verified",
+      "acceptance": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "release-michael-pastula-cto",
+      "sourceUrl": "https://www.serenitypower.ca/news/michael-pastula-cto",
+      "destination": "/news/michael-pastula-cto/",
+      "status": "verified",
+      "acceptance": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "download-michael-pastula-cto",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+      "status": "verified",
+      "acceptance": "Original downloadable DOCX link retained.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "release-pre-seed-funding-round",
+      "sourceUrl": "https://www.serenitypower.ca/news/pre-seed-funding-round",
+      "destination": "/news/pre-seed-funding-round/",
+      "status": "verified",
+      "acceptance": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "download-pre-seed-funding-round",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+      "status": "verified",
+      "acceptance": "Original downloadable DOCX link retained.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "release-ngif-accelerator-grant",
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant",
+      "destination": "/news/ngif-accelerator-grant/",
+      "status": "verified",
+      "acceptance": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "download-ngif-accelerator-grant",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+      "status": "verified",
+      "acceptance": "Original downloadable DOCX link retained.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "release-alberta-innovates-grant",
+      "sourceUrl": "https://www.serenitypower.ca/news/alberta-innovates-grant",
+      "destination": "/news/alberta-innovates-grant/",
+      "status": "verified",
+      "acceptance": "Full original release preserved, including publication date, summary, paragraphs and source links.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "download-alberta-innovates-grant",
+      "sourceUrl": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+      "status": "verified",
+      "acceptance": "Original downloadable DOCX link retained.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-1",
+      "sourceUrl": "https://altitudeaccelerator.ca/aleisha-cerny-of-serenity-power-a-founders-quest-for-better-answers-in-clean-energy/",
+      "destination": "/news/#external-1",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-2",
+      "sourceUrl": "https://upnext.world/why-replacing-diesel-cant-wait/",
+      "destination": "/news/#external-2",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-3",
+      "sourceUrl": "https://www.calgaryeconomicdevelopment.com/newsroom/startup-serenity-power-moves-to-calgary-to-scale-clean-energy-solutions/",
+      "destination": "/news/#external-3",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-4",
+      "sourceUrl": "https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/",
+      "destination": "/news/#external-4",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-5",
+      "sourceUrl": "https://www.blackventures.org/blackleaders/aleisha-cerny",
+      "destination": "/news/#external-5",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-6",
+      "sourceUrl": "https://news.engineering.utoronto.ca/this-u-of-t-engineering-startup-aims-to-provide-clean-distributed-power-with-compact-fuel-cells/",
+      "destination": "/news/#external-6",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-7",
+      "sourceUrl": "https://www.cbc.ca/news/canada/calgary/bakx-careers-in-energy-sidhu-oilpatch-alberta-9.7230589",
+      "destination": "/news/#external-7",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "external-8",
+      "sourceUrl": "https://betakit.com/serenity-power-announces-1-million-pre-seed-investment/",
+      "destination": "/news/#external-8",
+      "status": "verified",
+      "acceptance": "Original publication, date precision, summary and source URL retained. Full publisher article remains on original domain.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "news-pagination",
+      "sourceUrl": "https://www.serenitypower.ca/#news",
+      "destination": "/news/",
+      "status": "verified",
+      "acceptance": "Accessible archive exposes every item without requiring pagination; links replace source modals without losing content.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "career-lab-technician",
+      "sourceUrl": "https://www.serenitypower.ca/careers/lab-technician",
+      "destination": "/careers/lab-technician/",
+      "status": "verified",
+      "acceptance": "Full metadata, responsibilities, qualifications, offer and application information; original source document preserved.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "career-fabrication-materials",
+      "sourceUrl": "https://www.serenitypower.ca/careers/fabrication-materials",
+      "destination": "/careers/fabrication-materials/",
+      "status": "verified",
+      "acceptance": "Full metadata, responsibilities, qualifications, offer and application information; original source document preserved.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "career-mechanical-engineering",
+      "sourceUrl": "https://www.serenitypower.ca/careers/mechanical-engineering",
+      "destination": "/careers/mechanical-engineering/",
+      "status": "verified",
+      "acceptance": "Full metadata, responsibilities, qualifications, offer and application information; original source document preserved.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "careers-index",
+      "sourceUrl": "https://www.serenitypower.ca/careers",
+      "destination": "/careers/",
+      "status": "verified",
+      "acceptance": "All three advertised co-op roles.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "contact",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#contact",
+      "status": "verified",
+      "acceptance": "Aleisha Cerny, CEO & Co-Founder; contact@serenitypower.ca; serenitypower.ca.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "contact-form",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#contact",
+      "status": "verified",
+      "acceptance": "Locally prepares email draft with source subject/body format; no server submission. Includes copy fallback.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "market-oil",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#oil-gas",
+      "status": "verified",
+      "acceptance": "Potential application; no customer/deployment claim.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "market-data",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#data-centres",
+      "status": "verified",
+      "acceptance": "Potential application; no customer/deployment claim.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "market-remote",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#distributed",
+      "status": "verified",
+      "acceptance": "Potential application; no customer/deployment claim.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "market-rental",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#distributed",
+      "status": "verified",
+      "acceptance": "Potential application; no customer/deployment claim.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "market-mining",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "destination": "/#distributed",
+      "status": "verified",
+      "acceptance": "Potential application; no customer/deployment claim.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "linkedin",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "https://www.linkedin.com/company/105534097/",
+      "status": "verified",
+      "acceptance": "Original footer social destination.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    },
+    {
+      "sourceId": "footer",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "destination": "/#contact",
+      "status": "verified",
+      "acceptance": "2026 company name and industrial SOFC positioning retained.",
+      "destinationVerified": true,
+      "verificationDate": "2026-12-11",
+      "verificationEvidence": [
+        "docs/content-verification.json",
+        "docs/qa-report.json"
+      ]
+    }
+  ]
+}

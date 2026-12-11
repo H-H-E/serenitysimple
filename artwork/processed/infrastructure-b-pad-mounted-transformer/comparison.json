@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 248,
+    "height": 186,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1665582726326743,
+    "translucentFraction": 0.8333116545265349,
+    "opaqueFraction": 0.00013007284079084288,
+    "visibleBoundingBox": [
+      0,
+      0,
+      248,
+      186
+    ],
+    "sha256": "a5964a9488bd8024eeba14779a9c8e417a410581bd4b98747d188343980aedaf",
+    "belowCleanupAlphaFraction": 0.38015955601803675
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9853,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-b-pad-mounted-transformer/infrastructure-b-pad-mounted-transformer.webp",
+      "bytes": 16470,
+      "transferBytes": 16470,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007872070668942797,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9968712244196197
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008338179184264757,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.99576778321991
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005111997994871498,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.999226633374718
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005100738427130931,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9992498651086962
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-b-pad-mounted-transformer/infrastructure-b-pad-mounted-transformer.avif",
+      "bytes": 12902,
+      "transferBytes": 12902,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0069566865941659345,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.997901706780303
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007444247209810043,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.996797452307274
+        },
+        "alphaIntersectionOverUnion": 0.9997846838441111
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004668324753696957,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9994775839107128
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004591127306379779,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9995602226977944
+          },
+          "alphaIntersectionOverUnion": 0.9996090313752322
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-b-pad-mounted-transformer/infrastructure-b-pad-mounted-transformer.svg",
+      "bytes": 34692,
+      "transferBytes": 13354,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05782942151308436,
+          "p95AbsoluteError": 0.2078431372549019,
+          "ssim": 0.8195328047075431
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05481586899992971,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.8286886489277091
+        },
+        "alphaIntersectionOverUnion": 0.9764507989907485
+      },
+      "pathCount": 130,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04619746659725837,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.8583012311190598
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.043666223224786464,
+            "p95AbsoluteError": 0.14509803921568631,
+            "ssim": 0.8697114579489557
+          },
+          "alphaIntersectionOverUnion": 0.9756772224341854
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10746,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01120087145969499,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9929206851106144
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011188540305010892,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9927819141720002
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-b-pad-mounted-transformer/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10746,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01120087145969499,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9929206851106144
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011188540305010892,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9927819141720002
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-b-pad-mounted-transformer/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

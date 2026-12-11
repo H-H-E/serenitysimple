@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 255,
+    "height": 165,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3639691027926322,
+    "translucentFraction": 0.6323232323232323,
+    "opaqueFraction": 0.0037076648841354726,
+    "visibleBoundingBox": [
+      0,
+      0,
+      255,
+      165
+    ],
+    "sha256": "1c72451df767eebe755033a17604a09d43c700b873802d7019af1d1bffa67fa1",
+    "belowCleanupAlphaFraction": 0.4868211527035056
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5169,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-flat-laboratory-ceiling-beam/foreground-b-flat-laboratory-ceiling-beam.webp",
+      "bytes": 12224,
+      "transferBytes": 12224,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005744146579210015,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9960621325397144
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005590577050784664,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9953937403339397
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0036931024414347644,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.998977027390991
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003680434831435438,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9989590288923694
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-flat-laboratory-ceiling-beam/foreground-b-flat-laboratory-ceiling-beam.avif",
+      "bytes": 10528,
+      "transferBytes": 10528,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004511489365007241,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9974437775125518
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004356117887836458,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9968429734086067
+        },
+        "alphaIntersectionOverUnion": 0.9997164327236637
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0030227073647328354,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9992907968015892
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00296853311771444,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9993250540785796
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-flat-laboratory-ceiling-beam/foreground-b-flat-laboratory-ceiling-beam.svg",
+      "bytes": 24031,
+      "transferBytes": 8341,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.043821777948652225,
+          "p95AbsoluteError": 0.18431372549019606,
+          "ssim": 0.8465608478129276
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.038503823315818704,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.8611460531501121
+        },
+        "alphaIntersectionOverUnion": 0.9814892136395268
+      },
+      "pathCount": 36,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0353034611324484,
+            "p95AbsoluteError": 0.14901960784313723,
+            "ssim": 0.9022992420550877
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03047764076993913,
+            "p95AbsoluteError": 0.12549019607843132,
+            "ssim": 0.9169768034655663
+          },
+          "alphaIntersectionOverUnion": 0.9818840579710145
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 7698,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009753559304858895,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9906218543204768
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009718751583320667,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9903143128866881
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-flat-laboratory-ceiling-beam/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 7698,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009753559304858895,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9906218543204768
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009718751583320667,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9903143128866881
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-flat-laboratory-ceiling-beam/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    283,
+    560,
+    836,
+    1122
+  ],
+  "gridY": [
+    0,
+    255,
+    560,
+    829,
+    1088,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "landscape-b-snow-lined-triangular-summit",
+      "box": [
+        12,
+        78,
+        268,
+        172
+      ]
+    },
+    {
+      "id": "landscape-b-layered-shale-bluff",
+      "box": [
+        294,
+        89,
+        263,
+        157
+      ]
+    },
+    {
+      "id": "landscape-b-wide-asymmetric-mountain-ridge",
+      "box": [
+        568,
+        103,
+        258,
+        136
+      ]
+    },
+    {
+      "id": "landscape-b-u-shaped-glacial-valley",
+      "box": [
+        843,
+        121,
+        269,
+        125
+      ]
+    },
+    {
+      "id": "landscape-b-eroded-river-canyon",
+      "box": [
+        13,
+        367,
+        267,
+        170
+      ]
+    },
+    {
+      "id": "landscape-b-coastal-promontory",
+      "box": [
+        294,
+        369,
+        261,
+        168
+      ]
+    },
+    {
+      "id": "landscape-b-birch-tree-cluster",
+      "box": [
+        578,
+        317,
+        240,
+        238
+      ]
+    },
+    {
+      "id": "landscape-b-low-alpine-shrub-group",
+      "box": [
+        840,
+        403,
+        271,
+        122
+      ]
+    },
+    {
+      "id": "landscape-b-ridge-of-spruce-silhouettes",
+      "box": [
+        12,
+        629,
+        267,
+        179
+      ]
+    },
+    {
+      "id": "landscape-b-sparse-larch-stand",
+      "box": [
+        303,
+        596,
+        250,
+        228
+      ]
+    },
+    {
+      "id": "landscape-b-meandering-stream-segment",
+      "box": [
+        573,
+        638,
+        256,
+        170
+      ]
+    },
+    {
+      "id": "landscape-b-braided-river-delta",
+      "box": [
+        841,
+        642,
+        271,
+        155
+      ]
+    },
+    {
+      "id": "landscape-b-gravel-service-road-junction",
+      "box": [
+        15,
+        918,
+        261,
+        145
+      ]
+    },
+    {
+      "id": "landscape-b-road-bridge-approach",
+      "box": [
+        291,
+        918,
+        265,
+        143
+      ]
+    },
+    {
+      "id": "landscape-b-isolated-flat-topped-mesa",
+      "box": [
+        566,
+        893,
+        267,
+        167
+      ]
+    },
+    {
+      "id": "landscape-b-rough-sloped-scree-field",
+      "box": [
+        841,
+        891,
+        271,
+        171
+      ]
+    },
+    {
+      "id": "landscape-b-parallel-geological-contour-island",
+      "box": [
+        12,
+        1158,
+        267,
+        158
+      ]
+    },
+    {
+      "id": "landscape-b-broken-basalt-escarpment",
+      "box": [
+        292,
+        1154,
+        264,
+        164
+      ]
+    },
+    {
+      "id": "landscape-b-winding-upland-footpath",
+      "box": [
+        567,
+        1159,
+        261,
+        164
+      ]
+    },
+    {
+      "id": "landscape-b-long-foreground-stone-bank",
+      "box": [
+        840,
+        1182,
+        272,
+        124
+      ]
+    }
+  ]
+}

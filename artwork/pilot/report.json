@@ -1,0 +1,429 @@
+{
+  "status": "visually-approved-with-documented-simplification",
+  "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+  "reviewedBy": "Implementation agents; root inspected source and traced pilot",
+  "assetCount": 20,
+  "svgCount": 15,
+  "rasterCount": 5,
+  "rawProductionBytes": 302592,
+  "estimatedCompressedTransferBytes": 170480,
+  "nativeProvider": "OpenAI built-in image generation; native Gemini credential unavailable",
+  "alphaCleanup": {
+    "threshold": 32,
+    "reason": "Generated sheet has low-alpha colored debris; preserve near-opaque foreground."
+  },
+  "qualityDecision": "Supporting landscape illustrations intentionally simplify fine source engraving to five colors. SSIM screening threshold .70; silhouette IoU .95 retained. Five detailed or fragile silhouettes retain original colors and detail as AVIF. Rich hero retained as optimized WebP. This is not lossless vector conversion.",
+  "comparisons": [
+    {
+      "id": "landscape-access-embankment",
+      "format": "svg",
+      "rawBytes": 21074,
+      "transferBytes": 8384,
+      "paths": 22,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04454041041336662,
+          "p95AbsoluteError": 0.20392156862745103,
+          "ssim": 0.7551780272050376
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0413159896546478,
+          "p95AbsoluteError": 0.17647058823529416,
+          "ssim": 0.7633551667805968
+        },
+        "alphaIntersectionOverUnion": 0.964015538744633
+      }
+    },
+    {
+      "id": "landscape-alpine-conifers",
+      "format": "avif",
+      "rawBytes": 19542,
+      "transferBytes": 19542,
+      "paths": 0,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006278895033796993,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.994794549177676
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0033435841573096477,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9949802628376625
+        },
+        "alphaIntersectionOverUnion": 0.9978345035763502
+      }
+    },
+    {
+      "id": "landscape-alpine-ridgeline",
+      "format": "svg",
+      "rawBytes": 12391,
+      "transferBytes": 5303,
+      "paths": 11,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.046676890084597994,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.7218156223329264
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0438796872873952,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7326899566149685
+        },
+        "alphaIntersectionOverUnion": 0.9798055054505529
+      }
+    },
+    {
+      "id": "landscape-conifer-ridge",
+      "format": "avif",
+      "rawBytes": 12685,
+      "transferBytes": 12685,
+      "paths": 0,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006322084389311278,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9958587895317844
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005296711277103434,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9945288643900232
+        },
+        "alphaIntersectionOverUnion": 0.9992670688391498
+      }
+    },
+    {
+      "id": "landscape-folded-mountain",
+      "format": "avif",
+      "rawBytes": 16911,
+      "transferBytes": 16911,
+      "paths": 0,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006557589923386572,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9943552587767622
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007270542249042023,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9938603467625003
+        },
+        "alphaIntersectionOverUnion": 0.9997720537953043
+      }
+    },
+    {
+      "id": "landscape-foreground-crag-left",
+      "format": "svg",
+      "rawBytes": 11863,
+      "transferBytes": 4900,
+      "paths": 28,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03324543832514949,
+          "p95AbsoluteError": 0.19607843137254902,
+          "ssim": 0.829519265829031
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.021472510572856596,
+          "p95AbsoluteError": 0.12549019607843137,
+          "ssim": 0.8964432713168268
+        },
+        "alphaIntersectionOverUnion": 0.9806170569898489
+      }
+    },
+    {
+      "id": "landscape-foreground-crag-right",
+      "format": "svg",
+      "rawBytes": 6200,
+      "transferBytes": 2714,
+      "paths": 6,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03790804597701149,
+          "p95AbsoluteError": 0.2509803921568627,
+          "ssim": 0.8134593662880957
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.025803552769070013,
+          "p95AbsoluteError": 0.18823529411764706,
+          "ssim": 0.8745175921791657
+        },
+        "alphaIntersectionOverUnion": 0.965992251399053
+      }
+    },
+    {
+      "id": "landscape-forested-terrain",
+      "format": "avif",
+      "rawBytes": 15563,
+      "transferBytes": 15563,
+      "paths": 0,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00548868890755981,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9953029169442026
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0037527429947485217,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9951897126314392
+        },
+        "alphaIntersectionOverUnion": 0.9994093034703421
+      }
+    },
+    {
+      "id": "landscape-glacial-valley",
+      "format": "svg",
+      "rawBytes": 17049,
+      "transferBytes": 6912,
+      "paths": 28,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.047288404785487195,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.7326030153969153
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04754833446910024,
+          "p95AbsoluteError": 0.16078431372549018,
+          "ssim": 0.7433671451302845
+        },
+        "alphaIntersectionOverUnion": 0.978342657113881
+      }
+    },
+    {
+      "id": "landscape-granite-outcrop",
+      "format": "svg",
+      "rawBytes": 11395,
+      "transferBytes": 4842,
+      "paths": 8,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.046770222079099276,
+          "p95AbsoluteError": 0.19607843137254904,
+          "ssim": 0.7399936509689569
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.042488878154668196,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7593236998208196
+        },
+        "alphaIntersectionOverUnion": 0.9791728212703102
+      }
+    },
+    {
+      "id": "landscape-grassy-hillside",
+      "format": "svg",
+      "rawBytes": 17966,
+      "transferBytes": 7188,
+      "paths": 31,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04207897799570303,
+          "p95AbsoluteError": 0.1686274509803921,
+          "ssim": 0.7248507463825135
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04076614122063484,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7160436783428075
+        },
+        "alphaIntersectionOverUnion": 0.9833116036505867
+      }
+    },
+    {
+      "id": "landscape-limestone-ridge",
+      "format": "svg",
+      "rawBytes": 17263,
+      "transferBytes": 6983,
+      "paths": 35,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.035477396920019874,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.8096154988523377
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04196335583413693,
+          "p95AbsoluteError": 0.1803921568627451,
+          "ssim": 0.7745141715434141
+        },
+        "alphaIntersectionOverUnion": 0.9771603273086953
+      }
+    },
+    {
+      "id": "landscape-mountain-saddle",
+      "format": "svg",
+      "rawBytes": 8196,
+      "transferBytes": 3446,
+      "paths": 18,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03468753931832779,
+          "p95AbsoluteError": 0.12941176470588234,
+          "ssim": 0.7903059572559357
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0342968834499915,
+          "p95AbsoluteError": 0.1411764705882353,
+          "ssim": 0.8117619438800847
+        },
+        "alphaIntersectionOverUnion": 0.9715830054449346
+      }
+    },
+    {
+      "id": "landscape-river-bend",
+      "format": "avif",
+      "rawBytes": 14668,
+      "transferBytes": 14668,
+      "paths": 0,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008776137412842831,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9953968693495585
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009265072496028594,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9948077628794124
+        },
+        "alphaIntersectionOverUnion": 0.9998995647807164
+      }
+    },
+    {
+      "id": "landscape-riverbank",
+      "format": "svg",
+      "rawBytes": 23955,
+      "transferBytes": 9490,
+      "paths": 59,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05623346792237028,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7411175995705945
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06158381407016943,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.7137933157304691
+        },
+        "alphaIntersectionOverUnion": 0.9774978823702721
+      }
+    },
+    {
+      "id": "landscape-rocky-plateau",
+      "format": "svg",
+      "rawBytes": 17980,
+      "transferBytes": 7233,
+      "paths": 39,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.057249534274257205,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7472309107463359
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.053330897576421885,
+          "p95AbsoluteError": 0.16078431372549024,
+          "ssim": 0.7552777433217212
+        },
+        "alphaIntersectionOverUnion": 0.9812410749058809
+      }
+    },
+    {
+      "id": "landscape-shale-foothill",
+      "format": "svg",
+      "rawBytes": 10509,
+      "transferBytes": 4432,
+      "paths": 19,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03756894805488156,
+          "p95AbsoluteError": 0.1529411764705882,
+          "ssim": 0.7546495313106907
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03626021014128431,
+          "p95AbsoluteError": 0.16862745098039214,
+          "ssim": 0.7745535158979021
+        },
+        "alphaIntersectionOverUnion": 0.9722174288179465
+      }
+    },
+    {
+      "id": "landscape-snow-peaks",
+      "format": "svg",
+      "rawBytes": 7962,
+      "transferBytes": 3464,
+      "paths": 15,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.035190880585038255,
+          "p95AbsoluteError": 0.1215686274509804,
+          "ssim": 0.8074239797150607
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.038657706468830925,
+          "p95AbsoluteError": 0.15294117647058814,
+          "ssim": 0.798924680026674
+        },
+        "alphaIntersectionOverUnion": 0.9753180338954398
+      }
+    },
+    {
+      "id": "landscape-terraced-escarpment",
+      "format": "svg",
+      "rawBytes": 24924,
+      "transferBytes": 9847,
+      "paths": 46,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.037452810988444565,
+          "p95AbsoluteError": 0.15294117647058825,
+          "ssim": 0.7697566212487235
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04449081770689886,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7316665174294027
+        },
+        "alphaIntersectionOverUnion": 0.9816103079063577
+      }
+    },
+    {
+      "id": "landscape-twin-summit",
+      "format": "svg",
+      "rawBytes": 14496,
+      "transferBytes": 5973,
+      "paths": 11,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03919374661295534,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.7936262935305615
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.038597203714279674,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7853041148746431
+        },
+        "alphaIntersectionOverUnion": 0.9830817610062893
+      }
+    }
+  ],
+  "visualEvidence": [
+    "artwork/pilot/before-after-contact-sheet.webp",
+    "artwork/pilot/representative-scene.webp"
+  ],
+  "finalDeliveryUpdate": {
+    "note": "Historical pilot acceptance and candidate measurements above are retained. Five historical AVIF choices now use WebP to support older Safari. Subsequent production raster encoding does not change the pilot silhouette decision. Current files and metrics are authoritative in artwork/registry.json.",
+    "svgCount": 15,
+    "webpCount": 5,
+    "rawProductionBytes": 266103,
+    "selectedTransferBytes": 133991
+  }
+}

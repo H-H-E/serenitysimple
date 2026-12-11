@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 249,
+    "height": 195,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.0107095046854083,
+    "translucentFraction": 0.9884049016579137,
+    "opaqueFraction": 0.000885593656677994,
+    "visibleBoundingBox": [
+      0,
+      0,
+      249,
+      195
+    ],
+    "sha256": "ecbe0db607f089d13fa213393b4181947293c604d69ec2b9b84c6012818b2642",
+    "belowCleanupAlphaFraction": 0.2536710946349501
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 11797,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-a-small-remote-control-building/infrastructure-a-small-remote-control-building.webp",
+      "bytes": 15616,
+      "transferBytes": 15616,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007250722346399172,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9950046308058674
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007974731168683448,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9929525166389107
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004999348267322124,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.99835391096432
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005014989851591159,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9983436846184404
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-a-small-remote-control-building/infrastructure-a-small-remote-control-building.avif",
+      "bytes": 11947,
+      "transferBytes": 11947,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006448559446433295,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9965851078615229
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007149038587734549,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9945395739559573
+        },
+        "alphaIntersectionOverUnion": 0.999802961211507
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004748263597936801,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9986461321982346
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004684356553637599,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9987600959415437
+          },
+          "alphaIntersectionOverUnion": 0.9999223361292326
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-a-small-remote-control-building/infrastructure-a-small-remote-control-building.svg",
+      "bytes": 32953,
+      "transferBytes": 12911,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.048163237834865515,
+          "p95AbsoluteError": 0.207843137254902,
+          "ssim": 0.8490021805920839
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04780873115387644,
+          "p95AbsoluteError": 0.18823529411764706,
+          "ssim": 0.836352306662208
+        },
+        "alphaIntersectionOverUnion": 0.980404603538211
+      },
+      "pathCount": 87,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03925769510083236,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.9026062259166798
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.039323836657169986,
+            "p95AbsoluteError": 0.14901960784313723,
+            "ssim": 0.8939766572891168
+          },
+          "alphaIntersectionOverUnion": 0.9826757231168435
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10008,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.010890637358977563,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9899646305242583
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010925440239790184,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9897965395187758
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-a-small-remote-control-building/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10008,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.010890637358977563,
+        "p95AbsoluteError": 0.03921568627450983,
+        "ssim": 0.9899646305242583
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010925440239790184,
+        "p95AbsoluteError": 0.03921568627450989,
+        "ssim": 0.9897965395187758
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-a-small-remote-control-building/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

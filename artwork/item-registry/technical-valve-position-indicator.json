@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-valve-position-indicator",
+      "name": "Valve position indicator",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        583,
+        615,
+        231,
+        218
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-valve-position-indicator-b42599e0fd0e.png",
+      "sourceSha256": "b42599e0fd0ec3a031b4287c675523eaf96f5ada034f48da79b86d662a3a239f",
+      "viewBox": [
+        0,
+        0,
+        231,
+        218
+      ],
+      "anchors": {
+        "center": [
+          115.5,
+          109.0
+        ],
+        "ground": [
+          115.5,
+          214
+        ]
+      },
+      "palette": [
+        "#79807e",
+        "#374b51",
+        "#f1eee7",
+        "#d0d1cc",
+        "#9dadad",
+        "#abb0af",
+        "#9aadb0"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        227,
+        214
+      ],
+      "file": "assets/universe/svg/technical-valve-position-indicator.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 12478,
+      "compressedTransferBytes": 12478,
+      "svgPathCount": 0,
+      "sha256": "32e99f20d1db0cb4a5b2c1c4fbc89c79f381387493538a240af96a558366268f",
+      "processing": {
+        "validation": {
+          "width": 231,
+          "height": 218,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1683942968346638,
+          "translucentFraction": 0.8313872671670837,
+          "opaqueFraction": 0.00021843599825251202,
+          "visibleBoundingBox": [
+            0,
+            0,
+            231,
+            218
+          ],
+          "sha256": "b42599e0fd0ec3a031b4287c675523eaf96f5ada034f48da79b86d662a3a239f",
+          "belowCleanupAlphaFraction": 0.2556892648635768
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4396,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-valve-position-indicator/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005128785786615115,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.997278788312858
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005082757985823437,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9972875579718838
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-valve-position-indicator/technical-valve-position-indicator.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01150309506518657,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9848740434835455
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011426358197600028,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9843130477104546
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        189
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

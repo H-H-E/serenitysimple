@@ -1,0 +1,333 @@
+{
+  "p": 0.96375,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 852,
+      "y0": 23,
+      "x1": 920,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 950,
+      "y0": 23,
+      "x1": 992,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1022,
+      "y0": 23,
+      "x1": 1055,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1085,
+      "y0": 23,
+      "x1": 1118,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1148,
+      "y0": 23,
+      "x1": 1196,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1226,
+      "y0": 23,
+      "x1": 1305,
+      "y1": 67
+    },
+    {
+      "label": "h2: Let\u2019s build what comes next.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 47,
+      "fontWeight": 450,
+      "x0": 89,
+      "y0": 154,
+      "x1": 663,
+      "y1": 250
+    },
+    {
+      "label": "p: Investing in industrial energy. Planning a pilot. Bringing a new idea.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 268,
+      "x1": 663,
+      "y1": 313
+    },
+    {
+      "label": "button: Start an inquiry",
+      "color": "rgb(244, 241, 233)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 338,
+      "x1": 274,
+      "y1": 387
+    },
+    {
+      "label": "a: contact@serenitypower.ca",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 298,
+      "y0": 342,
+      "x1": 490,
+      "y1": 384
+    },
+    {
+      "label": "p: Aleisha Cerny CEO & Co-Founder",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 387,
+      "x1": 663,
+      "y1": 426
+    },
+    {
+      "label": "a: Careers",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 89,
+      "y0": 452,
+      "x1": 172,
+      "y1": 494
+    },
+    {
+      "label": "a: LinkedIn",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 197,
+      "y0": 452,
+      "x1": 284,
+      "y1": 494
+    },
+    {
+      "label": "a: Italiano",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 309,
+      "y0": 452,
+      "x1": 390,
+      "y1": 494
+    },
+    {
+      "label": "a: Current company website",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 1159,
+      "y0": 733,
+      "x1": 1277,
+      "y1": 749
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1366,
+  "viewport": [
+    1366,
+    768
+  ],
+  "activeScene": 15,
+  "loadedSVGs": 1,
+  "domElements": 703,
+  "contrastAudits": [
+    {
+      "label": "a: Technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Impact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Team",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: News",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Contact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.104,
+      "reasons": []
+    },
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h2: Let\u2019s build what comes next.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 11.987,
+      "worstCell": 11.987,
+      "lastLineP20": 11.987,
+      "backgroundStd": 0.009,
+      "reasons": []
+    },
+    {
+      "label": "p: Investing in industrial energy. Planning a pilot. Bringing a new idea.",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 11.987,
+      "worstCell": 11.987,
+      "lastLineP20": 11.987,
+      "backgroundStd": 0.008,
+      "reasons": []
+    },
+    {
+      "label": "button: Start an inquiry",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.018,
+      "reasons": []
+    },
+    {
+      "label": "a: contact@serenitypower.ca",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.065,
+      "reasons": []
+    },
+    {
+      "label": "p: Aleisha Cerny CEO & Co-Founder",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.783,
+      "worstCell": 5.783,
+      "lastLineP20": 5.783,
+      "backgroundStd": 0.077,
+      "reasons": []
+    },
+    {
+      "label": "a: Careers",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.076,
+      "reasons": []
+    },
+    {
+      "label": "a: LinkedIn",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.075,
+      "reasons": []
+    },
+    {
+      "label": "a: Italiano",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.076,
+      "reasons": []
+    },
+    {
+      "label": "a: Current company website",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    }
+  ]
+}

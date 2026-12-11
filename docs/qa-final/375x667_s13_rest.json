@@ -1,0 +1,375 @@
+{
+  "p": 0.77625,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: The people building it.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 120
+    },
+    {
+      "label": "p: Meet the leadership guiding Serenity from fuel-cell research toward fi",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 133,
+      "x1": 351,
+      "y1": 170
+    },
+    {
+      "label": "figcaption: Aleisha Reese Cerny CEO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 318,
+      "x1": 181,
+      "y1": 357
+    },
+    {
+      "label": "strong: Aleisha Reese Cerny",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 24,
+      "y0": 324,
+      "x1": 181,
+      "y1": 341
+    },
+    {
+      "label": "span: CEO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 344,
+      "x1": 181,
+      "y1": 357
+    },
+    {
+      "label": "figcaption: Yvonne Liu COO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 318,
+      "x1": 351,
+      "y1": 357
+    },
+    {
+      "label": "strong: Yvonne Liu",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 195,
+      "y0": 324,
+      "x1": 351,
+      "y1": 341
+    },
+    {
+      "label": "span: COO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 344,
+      "x1": 351,
+      "y1": 357
+    },
+    {
+      "label": "figcaption: Michael Pastula CTO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 502,
+      "x1": 181,
+      "y1": 542
+    },
+    {
+      "label": "strong: Michael Pastula",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 24,
+      "y0": 508,
+      "x1": 181,
+      "y1": 526
+    },
+    {
+      "label": "span: CTO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 529,
+      "x1": 181,
+      "y1": 542
+    },
+    {
+      "label": "figcaption: Yifei Yan Head of R&D",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 502,
+      "x1": 351,
+      "y1": 542
+    },
+    {
+      "label": "strong: Yifei Yan",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 195,
+      "y0": 508,
+      "x1": 351,
+      "y1": 526
+    },
+    {
+      "label": "span: Head of R&D",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 529,
+      "x1": 351,
+      "y1": 542
+    },
+    {
+      "label": "a: Join the team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 552,
+      "x1": 130,
+      "y1": 594
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 12,
+  "loadedSVGs": 2,
+  "domElements": 751,
+  "contrastAudits": [
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Index +",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h2: The people building it.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: Meet the leadership guiding Serenity from fuel-cell research toward fi",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "figcaption: Aleisha Reese Cerny CEO",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "strong: Aleisha Reese Cerny",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: CEO",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "figcaption: Yvonne Liu COO",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "strong: Yvonne Liu",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: COO",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "figcaption: Michael Pastula CTO",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "strong: Michael Pastula",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: CTO",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "figcaption: Yifei Yan Head of R&D",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "strong: Yifei Yan",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: Head of R&D",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Join the team",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 11.885,
+      "lastLineP20": 7.408,
+      "backgroundStd": 0.163,
+      "reasons": []
+    }
+  ]
+}

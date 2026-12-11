@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "editorial-vernier-caliper-instrument",
+      "name": "Vernier caliper instrument",
+      "category": "editorial-milestones",
+      "intendedScenes": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Closed engineering field notebook; Unrolled technical drawing without text; Vernier caliper instrument; Precision micrometer.\nRow2: Small laboratory microscope; Analytical balance; Programmable laboratory furnace; Electrochemical testing workstation.\nRow3: Ceramic research sample display; Architectural laboratory workbench; Aviation terminal silhouette; Airport service vehicle silhouette.\nRow4: Small grant-document folio without text; Contract folder without text; Three stacked research journals; Engineering award pedestal.\nRow5: Simple podium microphone; Laboratory sample shipping crate; Interlocking structural collaboration joint; Graduated test-tube rack.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-editorial.png",
+      "sourceSheetBox": [
+        568,
+        89,
+        259,
+        167
+      ],
+      "sourceSheetSha256": "acfa8e0198b39d0af06d426d68407e6559ea9176ee6415b2797b2f1a070986f0",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/editorial-vernier-caliper-instrument-781512bf4b39.png",
+      "sourceSha256": "781512bf4b396c72fe6aabb17135ddc1efe5a28ec0eb5bab8c654e85da5159b3",
+      "viewBox": [
+        0,
+        0,
+        259,
+        167
+      ],
+      "anchors": {
+        "center": [
+          129.5,
+          83.5
+        ],
+        "ground": [
+          129.5,
+          163
+        ]
+      },
+      "palette": [
+        "#ece7df",
+        "#9ba2a1",
+        "#334449",
+        "#556167",
+        "#4b6166",
+        "#596163",
+        "#556160"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        255,
+        163
+      ],
+      "file": "assets/universe/svg/editorial-vernier-caliper-instrument.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 12458,
+      "compressedTransferBytes": 12458,
+      "svgPathCount": 0,
+      "sha256": "a257c6d4256b250a8f7f716db13a89e7527205be33df3112d5fab6087cab65cf",
+      "processing": {
+        "validation": {
+          "width": 259,
+          "height": 167,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.36062238457448037,
+          "translucentFraction": 0.6374124338196194,
+          "opaqueFraction": 0.001965181605900169,
+          "visibleBoundingBox": [
+            0,
+            0,
+            259,
+            167
+          ],
+          "sha256": "781512bf4b396c72fe6aabb17135ddc1efe5a28ec0eb5bab8c654e85da5159b3",
+          "belowCleanupAlphaFraction": 0.6089750999930641
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 10742,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/editorial-vernier-caliper-instrument/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0030509175033128946,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993464534594314
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003030972755654381,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993301256507375
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/editorial-vernier-caliper-instrument/editorial-vernier-caliper-instrument.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.006139314980456227,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.993874658030292
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006110150808988428,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9935939700279334
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        259,
+        167
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-porous-scaffold-cutaway",
+      "name": "Porous scaffold cutaway",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        29,
+        1142,
+        248,
+        232
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-porous-scaffold-cutaway-a96d202ba74d.png",
+      "sourceSha256": "a96d202ba74d1af9527d6153af00d4c8fb236c149b85619f72e72fe1d24f5404",
+      "viewBox": [
+        0,
+        0,
+        248,
+        232
+      ],
+      "anchors": {
+        "center": [
+          124.0,
+          116.0
+        ],
+        "ground": [
+          124.0,
+          228
+        ]
+      },
+      "palette": [
+        "#455c62",
+        "#e8e5dd",
+        "#aeb4b2",
+        "#faf8ef",
+        "#fefcf4",
+        "#fff8ed",
+        "#fff8f1"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        244,
+        228
+      ],
+      "file": "assets/universe/svg/science-porous-scaffold-cutaway.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 12100,
+      "compressedTransferBytes": 12100,
+      "svgPathCount": 0,
+      "sha256": "e96f8067b8654b34cf87867e68a8ba8649e058030b8b9313705fc52471329969",
+      "processing": {
+        "validation": {
+          "width": 248,
+          "height": 232,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.15164418798665183,
+          "translucentFraction": 0.8468784760845384,
+          "opaqueFraction": 0.0014773359288097886,
+          "visibleBoundingBox": [
+            0,
+            0,
+            248,
+            232
+          ],
+          "sha256": "a96d202ba74d1af9527d6153af00d4c8fb236c149b85619f72e72fe1d24f5404",
+          "belowCleanupAlphaFraction": 0.299621106785317
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 8514,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-porous-scaffold-cutaway/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0051661998132586364,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9974877381232378
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005168876439464675,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9975846255275409
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-porous-scaffold-cutaway/science-porous-scaffold-cutaway.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.013077417776379713,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9642684544709439
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01306151480199923,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9648452172555136
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        187
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

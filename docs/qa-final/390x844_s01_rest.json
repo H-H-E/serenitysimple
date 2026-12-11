@@ -1,0 +1,144 @@
+{
+  "p": 0.02625,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 225,
+      "y0": 18,
+      "x1": 292,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 312,
+      "y0": 18,
+      "x1": 367,
+      "y1": 62
+    },
+    {
+      "label": "h1: Power, made local.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 62.456,
+      "fontWeight": 450,
+      "x0": 20,
+      "y0": 109,
+      "x1": 370,
+      "y1": 239
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 26,
+      "y0": 256,
+      "x1": 364,
+      "y1": 328
+    },
+    {
+      "label": "a: Follow the energy",
+      "color": "rgb(244, 241, 233)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 46,
+      "y0": 351,
+      "x1": 214,
+      "y1": 398
+    },
+    {
+      "label": "a: The technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 231,
+      "y0": 353,
+      "x1": 344,
+      "y1": 395
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 0,
+  "loadedSVGs": 3,
+  "domElements": 770,
+  "contrastAudits": [
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Index +",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h1: Power, made local.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Follow the energy",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.019,
+      "reasons": []
+    },
+    {
+      "label": "a: The technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 11.934,
+      "p15": 11.927,
+      "worstCell": 11.934,
+      "lastLineP20": 11.919,
+      "backgroundStd": 0.068,
+      "reasons": []
+    }
+  ]
+}

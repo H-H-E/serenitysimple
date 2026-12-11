@@ -1,0 +1,15 @@
+{
+  "assets": 280,
+  "formats": {
+    "webp": 259,
+    "svg": 21
+  },
+  "beforeRawBytes": 3812504,
+  "afterRawBytes": 3790128,
+  "compressedTransferBytes": 3610548,
+  "rasterEncodingCounts": {
+    "80": 65,
+    "72": 194
+  },
+  "qualityGate": "At selected export resolution SSIM >=.94 on both backgrounds and alphaIoU >=.95; originalsource used, never lossy-to-lossy reencoding."
+}

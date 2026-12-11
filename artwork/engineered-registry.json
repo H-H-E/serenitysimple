@@ -1,0 +1,2946 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "engineered-sofc-section",
+      "name": "Oxide-ion SOFC principle",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-sofc-section.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Oxygen ions travel from the cathode through the electrolyte to the anode. Electrons leave the anode through an external load and return to the cathode. Fuel and air are separate.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "electrochemistry"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          272.5,
+          319
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        70,
+        18,
+        475,
+        319
+      ],
+      "file": "assets/universe/engineered/engineered-sofc-section.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 2391,
+      "compressedTransferBytes": 737,
+      "svgPathCount": 12,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "electrochemistry"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "sofc-principle",
+        "sofc-hydrogen-equations"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "47eaf5b1529f09e79d25e0fccbc577441ec3ed7f9f039ff831a352b65392aedf"
+    },
+    {
+      "id": "engineered-cathode-layer",
+      "name": "Porous oxygen electrode",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-cathode-layer.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Conceptual porous cathode. Oxygen is reduced at this electrode; pores allow gas access. This is not a micrograph.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        480,
+        250
+      ],
+      "anchors": {
+        "center": [
+          240.0,
+          125.0
+        ],
+        "ground": [
+          240.0,
+          226
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        49,
+        59,
+        431,
+        226
+      ],
+      "file": "assets/universe/engineered/engineered-cathode-layer.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 2534,
+      "compressedTransferBytes": 519,
+      "svgPathCount": 1,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "c8824a7d836998657a3097d8e3ebd00b288126dfe6c09e928905717f538f1335"
+    },
+    {
+      "id": "engineered-electrolyte-layer",
+      "name": "Dense oxide-ion electrolyte",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-electrolyte-layer.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Dense electrolyte separates the gas streams and conducts oxide ions. This diagram does not specify material, thickness or electronic leakage.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        480,
+        250
+      ],
+      "anchors": {
+        "center": [
+          240.0,
+          125.0
+        ],
+        "ground": [
+          240.0,
+          226
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        49,
+        59,
+        431,
+        226
+      ],
+      "file": "assets/universe/engineered/engineered-electrolyte-layer.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 903,
+      "compressedTransferBytes": 452,
+      "svgPathCount": 4,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "976a87061aab3e8971e6b0bd8fa94dadedd7cb7bbeacc95944cb447388a7c815"
+    },
+    {
+      "id": "engineered-anode-layer",
+      "name": "Porous fuel electrode",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-anode-layer.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Conceptual porous anode where hydrogen oxidation can release electrons. This is not a micrograph or verified proprietary material.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        480,
+        250
+      ],
+      "anchors": {
+        "center": [
+          240.0,
+          125.0
+        ],
+        "ground": [
+          240.0,
+          223
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        49,
+        59,
+        431,
+        223
+      ],
+      "file": "assets/universe/engineered/engineered-anode-layer.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 2543,
+      "compressedTransferBytes": 532,
+      "svgPathCount": 1,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "95681d9d6690495784759199d133448f79fab15b7796048954a77726eb90a886"
+    },
+    {
+      "id": "engineered-electron-circuit",
+      "name": "External electron path",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-electron-circuit.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Anode electrons pass through an external electrical load to the cathode. The oxide-ion route is inside the separate electrolyte.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "electrochemistry",
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          300.0,
+          260
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        64,
+        42,
+        536,
+        260
+      ],
+      "file": "assets/universe/engineered/engineered-electron-circuit.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1444,
+      "compressedTransferBytes": 549,
+      "svgPathCount": 7,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "performance"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "d0fc9b50984c5b5def6feeec3999fed95218661389ed4b2f2219777bab353ebd"
+    },
+    {
+      "id": "engineered-hydrogen-oxidation",
+      "name": "Hydrogen oxidation at the anode",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-hydrogen-oxidation.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. One hydrogen molecule reacts with one oxide ion; atoms and charge balance.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        250
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          125.0
+        ],
+        "ground": [
+          320.0,
+          206
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        80,
+        53,
+        560,
+        206
+      ],
+      "file": "assets/universe/engineered/engineered-hydrogen-oxidation.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 665,
+      "compressedTransferBytes": 386,
+      "svgPathCount": 1,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "sofc-hydrogen-equations"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "148db447fed35e32644be12c663a88081fc03ceaa22e82c7ead203b92fda7d31"
+    },
+    {
+      "id": "engineered-oxygen-reduction",
+      "name": "Oxygen reduction at the cathode",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-oxygen-reduction.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Molecular oxygen accepts four electrons to form two oxide ions; atoms and charge balance.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        250
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          125.0
+        ],
+        "ground": [
+          320.0,
+          206
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        80,
+        53,
+        560,
+        206
+      ],
+      "file": "assets/universe/engineered/engineered-oxygen-reduction.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 669,
+      "compressedTransferBytes": 393,
+      "svgPathCount": 1,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "sofc-hydrogen-equations"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "60f951a4c17664ee88b24ff713970505fcd9c7b9cd17bd03cbf4f047fe9de6c6"
+    },
+    {
+      "id": "engineered-net-hydrogen-reaction",
+      "name": "Net hydrogen reaction",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-net-hydrogen-reaction.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. The ideal net reaction for hydrogen fuel. This equation is not a zero-carbon claim for hydrocarbon operation.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        250
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          125.0
+        ],
+        "ground": [
+          320.0,
+          206
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        80,
+        53,
+        560,
+        206
+      ],
+      "file": "assets/universe/engineered/engineered-net-hydrogen-reaction.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 678,
+      "compressedTransferBytes": 374,
+      "svgPathCount": 1,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "sofc-hydrogen-equations"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "795c02afff7bf3fb14d95dc5d4f7a5b4e6ea0f585dd83685761675b52fb39530"
+    },
+    {
+      "id": "engineered-fuel-manifold",
+      "name": "Conditioned fuel distribution",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-fuel-manifold.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A conceptual conditioned-fuel supply branches to three stack inlets. No untreated gas compatibility is implied.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "fuel",
+        "system",
+        "electrochemistry"
+      ],
+      "viewBox": [
+        0,
+        0,
+        500,
+        280
+      ],
+      "anchors": {
+        "center": [
+          250.0,
+          140.0
+        ],
+        "ground": [
+          253.0,
+          250
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        50,
+        34,
+        456,
+        250
+      ],
+      "file": "assets/universe/engineered/engineered-fuel-manifold.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1280,
+      "compressedTransferBytes": 479,
+      "svgPathCount": 10,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "fuel",
+        "system",
+        "electrochemistry"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "fuel-flexibility"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "a4846ce93d56a9f4c76cbd072bd8a0e9fda5a21c83e2d14d9011aaebd3a3f7d9"
+    },
+    {
+      "id": "engineered-air-manifold",
+      "name": "Air distribution",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-air-manifold.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A separate air supply branches to three cathode inlets. This path does not carry fuel or electrons.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "fuel",
+        "system",
+        "electrochemistry"
+      ],
+      "viewBox": [
+        0,
+        0,
+        500,
+        280
+      ],
+      "anchors": {
+        "center": [
+          250.0,
+          140.0
+        ],
+        "ground": [
+          253.0,
+          250
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        50,
+        34,
+        456,
+        250
+      ],
+      "file": "assets/universe/engineered/engineered-air-manifold.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1240,
+      "compressedTransferBytes": 466,
+      "svgPathCount": 10,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "fuel",
+        "system",
+        "electrochemistry"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "fuel-flexibility"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "80351cbaf44067368562afcbdbe22483969308fe32b8535117e1f86288f31d2b"
+    },
+    {
+      "id": "engineered-exhaust-collector",
+      "name": "Exhaust collection",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-exhaust-collector.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Separate conceptual exhaust outlets join a collection path. Hydrocarbon operation is not zero-emission.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "fuel",
+        "system",
+        "electrochemistry"
+      ],
+      "viewBox": [
+        0,
+        0,
+        500,
+        280
+      ],
+      "anchors": {
+        "center": [
+          250.0,
+          140.0
+        ],
+        "ground": [
+          253.0,
+          250
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        50,
+        34,
+        456,
+        250
+      ],
+      "file": "assets/universe/engineered/engineered-exhaust-collector.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1258,
+      "compressedTransferBytes": 459,
+      "svgPathCount": 10,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "fuel",
+        "system",
+        "electrochemistry"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "fuel-flexibility"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "bd29e48406505711f13893c70e26be29b159ecc9e2e37365c55bbc3374846366"
+    },
+    {
+      "id": "engineered-heat-recuperator",
+      "name": "Separated heat-exchange channels",
+      "category": "machinery",
+      "sourceImage": "artwork/geometry/engineered-heat-recuperator.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Conceptual counter-flow heat recuperation with separated gas streams. Arrows distinguish opposing flows; no thermal efficiency is asserted.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          315.0,
+          298
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        62,
+        44,
+        568,
+        298
+      ],
+      "file": "assets/universe/engineered/engineered-heat-recuperator.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1488,
+      "compressedTransferBytes": 533,
+      "svgPathCount": 13,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "research"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "4e1e6057b6451ee20e381d8a304dfe9ba76f5184f74579377d295f3f9774c592"
+    },
+    {
+      "id": "engineered-dc-power-path",
+      "name": "Electrical power integration",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-dc-power-path.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Conceptual DC output from a cell stack passes through power electronics to a site load. No exact conversion architecture or rating is specified.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "data-centres",
+        "distributed"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          310.0,
+          235
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        49,
+        52,
+        571,
+        235
+      ],
+      "file": "assets/universe/engineered/engineered-dc-power-path.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1455,
+      "compressedTransferBytes": 535,
+      "svgPathCount": 7,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "data-centres",
+        "distributed"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "db2c67d817ffd42e6f1a1d631d30e1017ed746dd69c6798323fa694e2e7df747"
+    },
+    {
+      "id": "engineered-volume-diesel",
+      "name": "Diesel equivalent volume",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-volume-diesel.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Equivalent cube, not equipment shape. The comparison refers to the source site’s 300 kW target row.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "footprint",
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        320,
+        270
+      ],
+      "anchors": {
+        "center": [
+          160.0,
+          135.0
+        ],
+        "ground": [
+          139.0,
+          243
+        ]
+      },
+      "physicalOrConceptualScale": "15 m³ represented as an equivalent cube with side proportional to cube root of volume.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        52,
+        25,
+        226,
+        243
+      ],
+      "file": "assets/universe/engineered/engineered-volume-diesel.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 886,
+      "compressedTransferBytes": 460,
+      "svgPathCount": 3,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "footprint",
+        "performance"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "system-volume",
+        "volume-baselines"
+      ],
+      "mathematicalGeometry": {
+        "volumeCubicMetres": 15,
+        "sideCoordinateUnits": 108.51333127054068,
+        "sideFormula": "44 * cbrt(volume)",
+        "sameProjectionAcrossVolumes": true
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "0f19d9573f7adbff8415592994fb32db1b122edc3c2231872c0ddc1bc5cb4a33"
+    },
+    {
+      "id": "engineered-volume-conventional-sofc",
+      "name": "Conventional SOFC equivalent volume",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-volume-conventional-sofc.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Equivalent cube, not equipment shape. The comparison refers to the source site’s 300 kW target row.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "footprint",
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        320,
+        270
+      ],
+      "anchors": {
+        "center": [
+          160.0,
+          135.0
+        ],
+        "ground": [
+          155.5,
+          243
+        ]
+      },
+      "physicalOrConceptualScale": "20 m³ represented as an equivalent cube with side proportional to cube root of volume.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        51,
+        11,
+        260,
+        243
+      ],
+      "file": "assets/universe/engineered/engineered-volume-conventional-sofc.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 930,
+      "compressedTransferBytes": 473,
+      "svgPathCount": 3,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "footprint",
+        "performance"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "system-volume",
+        "volume-baselines"
+      ],
+      "mathematicalGeometry": {
+        "volumeCubicMetres": 20,
+        "sideCoordinateUnits": 119.43437513017588,
+        "sideFormula": "44 * cbrt(volume)",
+        "sameProjectionAcrossVolumes": true
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "95cc9e0f9265d9fb6c69d70b4bc1450eb6c621eea7ae863c3adcaff997c20b78"
+    },
+    {
+      "id": "engineered-volume-serenity-target",
+      "name": "Serenity target equivalent volume",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-volume-serenity-target.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Equivalent cube, not equipment shape. The comparison refers to the source site’s 300 kW target row.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "footprint",
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        320,
+        270
+      ],
+      "anchors": {
+        "center": [
+          160.0,
+          135.0
+        ],
+        "ground": [
+          145.0,
+          243
+        ]
+      },
+      "physicalOrConceptualScale": "1 m³ represented as an equivalent cube with side proportional to cube root of volume.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        52,
+        110,
+        238,
+        243
+      ],
+      "file": "assets/universe/engineered/engineered-volume-serenity-target.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 886,
+      "compressedTransferBytes": 449,
+      "svgPathCount": 3,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "footprint",
+        "performance"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "system-volume",
+        "volume-baselines"
+      ],
+      "mathematicalGeometry": {
+        "volumeCubicMetres": 1,
+        "sideCoordinateUnits": 44.0,
+        "sideFormula": "44 * cbrt(volume)",
+        "sameProjectionAcrossVolumes": true
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "3ae3059e6044c651ecd4bc8d072d7a07f50b9dec2dacc1c3aee84a381b35a51e"
+    },
+    {
+      "id": "engineered-volume-comparison",
+      "name": "Volume comparison with cube-root scaling",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-volume-comparison.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Conventional SOFC 20 m³, diesel 15 m³, Serenity development target 1 m³. Linear sides scale with the cube root of volume, not with volume itself.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "footprint",
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        680,
+        360
+      ],
+      "anchors": {
+        "center": [
+          340.0,
+          180.0
+        ],
+        "ground": [
+          317.5,
+          334
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        37,
+        66,
+        598,
+        334
+      ],
+      "file": "assets/universe/engineered/engineered-volume-comparison.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 2221,
+      "compressedTransferBytes": 674,
+      "svgPathCount": 9,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "footprint",
+        "performance"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "system-volume",
+        "volume-baselines"
+      ],
+      "mathematicalGeometry": {
+        "volumes": {
+          "conventionalSOFC": 20,
+          "diesel": 15,
+          "serenityTarget": 1
+        },
+        "linearScaling": "cube root",
+        "sameProjection": true
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "8b0cfdee689824651325018ba0d3845bdea19521f618f2c926012fcf19b2a9c0"
+    },
+    {
+      "id": "engineered-efficiency-threshold",
+      "name": "Efficiency comparison with open target threshold",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-efficiency-threshold.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. The diesel comparator spans 20–30%. The Serenity target is greater than 60%, represented as a threshold and direction rather than an invented achieved value.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          324.0,
+          260
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        51,
+        78,
+        597,
+        260
+      ],
+      "file": "assets/universe/engineered/engineered-efficiency-threshold.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 2191,
+      "compressedTransferBytes": 593,
+      "svgPathCount": 11,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "performance"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "efficiency",
+        "diesel-efficiency"
+      ],
+      "mathematicalGeometry": {
+        "axis": [
+          0,
+          100
+        ],
+        "dieselRange": [
+          20,
+          30
+        ],
+        "serenityThreshold": 60,
+        "comparator": "greater-than"
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "3538c4b3c4e5d54e09597a79a135b911f4f6d9920a8f4de2160d121db2397de2"
+    },
+    {
+      "id": "engineered-startup-timeline",
+      "name": "Startup target on a linear time axis",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-startup-timeline.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. The source comparator is 3 hours, converted to 180 minutes. The target is less than 15 minutes, shown at its stated upper bound. This is not a measured startup trace.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          324.0,
+          312
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        57,
+        73,
+        591,
+        312
+      ],
+      "file": "assets/universe/engineered/engineered-startup-timeline.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 2057,
+      "compressedTransferBytes": 600,
+      "svgPathCount": 8,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "performance"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "startup",
+        "startup-baselines"
+      ],
+      "mathematicalGeometry": {
+        "axisMinutes": [
+          0,
+          180
+        ],
+        "conventionalMinutes": 180,
+        "targetUpperBoundMinutes": 15,
+        "comparator": "less-than"
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "55eaaad4c90ecc8382a5d0239fc81c405ea881986d79ca69a01e2b7460f91746"
+    },
+    {
+      "id": "engineered-fuel-saving-grid",
+      "name": "77 of 100 modeled fuel-saving units",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-fuel-saving-grid.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A 10 by 10 grid contains exactly 77 highlighted cells: seven full rows and seven cells in the next row. It illustrates the published modeled 77% reduction, not measured fuel consumption.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "impact",
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          273.5,
+          308
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        40,
+        45,
+        507,
+        308
+      ],
+      "file": "assets/universe/engineered/engineered-fuel-saving-grid.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1392,
+      "compressedTransferBytes": 611,
+      "svgPathCount": 4,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "impact",
+        "performance"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#impact"
+      ],
+      "claimIds": [
+        "fuel-savings"
+      ],
+      "mathematicalGeometry": {
+        "grid": [
+          10,
+          10
+        ],
+        "highlightedCells": 77,
+        "totalCells": 100
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "519a63cfc0d60f8d3ace67b71cd039f0d273f1f37ebd3af3f904c443cefe2c0a"
+    },
+    {
+      "id": "engineered-deployment-grid",
+      "name": "A hypothetical 1,000-unit grid",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-deployment-grid.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. 40 columns by 25 rows show exactly 1,000 conceptual units. This represents a scenario, never an installed base or order book.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "impact",
+        "future"
+      ],
+      "viewBox": [
+        0,
+        0,
+        480,
+        360
+      ],
+      "anchors": {
+        "center": [
+          240.0,
+          180.0
+        ],
+        "ground": [
+          239.0,
+          338
+        ]
+      },
+      "physicalOrConceptualScale": "A count grid: one cell represents one hypothetical unit; no geographical or system size scale.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        2,
+        2,
+        476,
+        338
+      ],
+      "file": "assets/universe/engineered/engineered-deployment-grid.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 760,
+      "compressedTransferBytes": 461,
+      "svgPathCount": 2,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "impact",
+        "future"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#impact"
+      ],
+      "claimIds": [
+        "deployment-scenario"
+      ],
+      "mathematicalGeometry": {
+        "columns": 40,
+        "rows": 25,
+        "units": 1000
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "a63b4cca3bb82c1d2d2a6fed16c5c2bf0816201d462f84233650ba886f752ec6"
+    },
+    {
+      "id": "engineered-noise-distance",
+      "name": "Noise target measurement distance",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-noise-distance.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A receiver is shown at the stated distance of 1 metre. The source target is less than 40 dB; no diesel baseline or sound-pressure decay is invented.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "impact"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          305.0,
+          324
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        79,
+        68,
+        531,
+        324
+      ],
+      "file": "assets/universe/engineered/engineered-noise-distance.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1111,
+      "compressedTransferBytes": 529,
+      "svgPathCount": 3,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "impact"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#impact"
+      ],
+      "claimIds": [
+        "noise"
+      ],
+      "mathematicalGeometry": {
+        "measurementDistanceMetres": 1,
+        "targetDecibels": 40,
+        "comparator": "less-than",
+        "soundDecayModel": null
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "5f863ada35c8dcb6bd0eba16d4a20cda9b929ff99a30dd8a8eb231b8353edbbc"
+    },
+    {
+      "id": "engineered-topographic-contours",
+      "name": "Geological contour field",
+      "category": "landscape",
+      "sourceImage": "artwork/geometry/engineered-topographic-contours.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Closed conceptual contours supply terrain alignment and transitions. No contour interval, real place or measured elevation is asserted.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          314.5,
+          329
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        29,
+        100,
+        600,
+        329
+      ],
+      "file": "assets/universe/engineered/engineered-topographic-contours.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1100,
+      "compressedTransferBytes": 505,
+      "svgPathCount": 7,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "bd50bc8a7fcbcf250ea75c89477be8f0681ffc2a6171aa7e64c4b111a959e312"
+    },
+    {
+      "id": "engineered-foundation-grid",
+      "name": "Industrial foundation plane",
+      "category": "infrastructure",
+      "sourceImage": "artwork/geometry/engineered-foundation-grid.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. An orthographic construction plane anchors modular illustrations. It is a compositional aid, not a structural engineering plan.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "oil-gas",
+        "data-centres",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          315.0,
+          251
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        58,
+        89,
+        572,
+        251
+      ],
+      "file": "assets/universe/engineered/engineered-foundation-grid.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 687,
+      "compressedTransferBytes": 380,
+      "svgPathCount": 3,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "oil-gas",
+        "data-centres",
+        "research"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "cfdf227f9a01df4cd63fc89fc858cbf50ccf4d9328b34b2750312c28db8087d8"
+    },
+    {
+      "id": "engineered-blueprint-section",
+      "name": "Conceptual assembly study",
+      "category": "machinery",
+      "sourceImage": "artwork/geometry/engineered-blueprint-section.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A simple integration drawing indicates distinct subsystems and interfaces without implying a verified Serenity proprietary arrangement or dimensions.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          320.0,
+          345
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        84,
+        44,
+        556,
+        345
+      ],
+      "file": "assets/universe/engineered/engineered-blueprint-section.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1014,
+      "compressedTransferBytes": 516,
+      "svgPathCount": 6,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "research"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "e15554439bb611e869707c2a98ff7d9bfe7a5abc0defe1babe082f173f055f8c"
+    },
+    {
+      "id": "engineered-branching-network",
+      "name": "Potential distributed applications",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-branching-network.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Five branches represent the five published application categories. No branch is an actual deployment, partner or customer.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          321.0,
+          313
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        59,
+        20,
+        583,
+        313
+      ],
+      "file": "assets/universe/engineered/engineered-branching-network.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 2036,
+      "compressedTransferBytes": 575,
+      "svgPathCount": 5,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "sources": [],
+      "claimIds": [
+        "application-oil-gas",
+        "application-data-centers",
+        "application-utilities",
+        "application-rental",
+        "application-mining"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "3dc44da230a468ca86d602b80ba585f192128d33d1dfd157eb708fa9b91f0365"
+    },
+    {
+      "id": "engineered-microgrid-bus",
+      "name": "Conceptual microgrid bus",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-microgrid-bus.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Potential local electricity distribution; not a contracted or certified microgrid.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "distributed",
+        "future"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          317.0,
+          333
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        54,
+        41,
+        580,
+        333
+      ],
+      "file": "assets/universe/engineered/engineered-microgrid-bus.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1409,
+      "compressedTransferBytes": 499,
+      "svgPathCount": 8,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "distributed",
+        "future"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "f6fdb33c1b4310ce46febab50e51c8afd629b487fab810be927fc33f3e7f70b5"
+    },
+    {
+      "id": "engineered-data-centre-bus",
+      "name": "Conceptual data-centre power path",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-data-centre-bus.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Illustrates a possible modular or auxiliary application, not hyperscale supply or a rated capacity.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "data-centres",
+        "future"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          309.5,
+          310
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        44,
+        41,
+        575,
+        310
+      ],
+      "file": "assets/universe/engineered/engineered-data-centre-bus.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1684,
+      "compressedTransferBytes": 542,
+      "svgPathCount": 10,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "data-centres",
+        "future"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "7126858f24cb611a48f37e84c2ab98f9b31f5aeffa7f33c004a718b8c521399c"
+    },
+    {
+      "id": "engineered-rental-connectors",
+      "name": "Conceptual rental power connections",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-rental-connectors.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Temporary-power connections are illustrative; connector standard, rating and deployment are unspecified.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "distributed",
+        "future"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          321.5,
+          278
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        54,
+        41,
+        589,
+        278
+      ],
+      "file": "assets/universe/engineered/engineered-rental-connectors.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1542,
+      "compressedTransferBytes": 572,
+      "svgPathCount": 8,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "distributed",
+        "future"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "4697d8a37a8f339c92961f705af71d8b8af219195a4c1b8dde44d2f6c637425a"
+    },
+    {
+      "id": "engineered-mine-distribution",
+      "name": "Conceptual industrial distribution",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-mine-distribution.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Potential electricity distribution at a mine or industrial site; no installed project is represented.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "distributed",
+        "future"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          312.5,
+          333
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        59,
+        41,
+        566,
+        333
+      ],
+      "file": "assets/universe/engineered/engineered-mine-distribution.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1183,
+      "compressedTransferBytes": 512,
+      "svgPathCount": 5,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "distributed",
+        "future"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "6426c1a2046dd13f7a45f4672f0f8bcb8a3370617d49cf087e641e8a4da4ad20"
+    },
+    {
+      "id": "engineered-gas-conditioning-gate",
+      "name": "Site fuel qualification",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-gas-conditioning-gate.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A qualitative intake sequence distinguishes gas availability from fuel suitability. Composition and contaminants require assessment and conditioning.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "fuel",
+        "system",
+        "oil-gas"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          320.0,
+          268
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        39,
+        109,
+        601,
+        268
+      ],
+      "file": "assets/universe/engineered/engineered-gas-conditioning-gate.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1851,
+      "compressedTransferBytes": 587,
+      "svgPathCount": 7,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "fuel",
+        "system",
+        "oil-gas"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "fuel-flexibility"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "2be6282f459decfda2b20733013a8aae18083b5ad5061cbb1e294b8b5da46555"
+    },
+    {
+      "id": "engineered-hydrogen-route",
+      "name": "Hydrogen fuel route",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-hydrogen-route.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A conceptual hydrogen supply path to an SOFC fuel electrode. Balance-of-plant requirements and operating conditions are intentionally unspecified.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "fuel",
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          312.5,
+          263
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        69,
+        104,
+        556,
+        263
+      ],
+      "file": "assets/universe/engineered/engineered-hydrogen-route.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1066,
+      "compressedTransferBytes": 497,
+      "svgPathCount": 4,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "fuel",
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "fuel-flexibility"
+      ],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "45285ddded9e85e36bb3bc0721764ce951f9cba81ce3376111bb2518035bdfc1"
+    },
+    {
+      "id": "engineered-hydrocarbon-carbon-path",
+      "name": "Hydrocarbon carbon accounting",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-hydrocarbon-carbon-path.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Balanced ideal net methane oxidation. It is overall carbon accounting, not a mechanistic claim about direct methane electrochemistry. Hydrocarbon operation is not zero-carbon.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "electrochemistry",
+        "impact"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        280
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          140.0
+        ],
+        "ground": [
+          320.0,
+          223
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        131,
+        78,
+        509,
+        223
+      ],
+      "file": "assets/universe/engineered/engineered-hydrocarbon-carbon-path.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 893,
+      "compressedTransferBytes": 452,
+      "svgPathCount": 0,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "impact"
+      ],
+      "sources": [
+        "https://www.netl.doe.gov/carbon-management/sofc/operating-principle"
+      ],
+      "claimIds": [
+        "emissions-baselines"
+      ],
+      "mathematicalGeometry": {
+        "carbonAtomsInput": 1,
+        "carbonAtomsOutput": 1,
+        "hydrogenAtomsInput": 4,
+        "hydrogenAtomsOutput": 4,
+        "oxygenAtomsInput": 4,
+        "oxygenAtomsOutput": 4
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "c5961e7fcbaa60ea8f184d0e19ddae1cfc8660a826e921b613256c763ceeee09"
+    },
+    {
+      "id": "engineered-heat-electricity-separation",
+      "name": "Electrical and thermal outputs",
+      "category": "energy",
+      "sourceImage": "artwork/geometry/engineered-heat-electricity-separation.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A conceptual split distinguishes electrical power from thermal energy. No combined heat-and-power efficiency or claimed delivered output is supplied.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "performance"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          364.5,
+          323
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        146,
+        44,
+        583,
+        323
+      ],
+      "file": "assets/universe/engineered/engineered-heat-electricity-separation.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1491,
+      "compressedTransferBytes": 585,
+      "svgPathCount": 7,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "performance"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "9fe5df274fc4809e83ee19aaefb901b4aa95384ab491f785fe9c8214ca47cd31"
+    },
+    {
+      "id": "engineered-cell-stack-repetition",
+      "name": "Conceptual repeated cell stack",
+      "category": "machinery",
+      "sourceImage": "artwork/geometry/engineered-cell-stack-repetition.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. Six schematic layers illustrate repetition only. They do not specify the number of cells, interconnect design or output of a Serenity product.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          315.0,
+          332
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        119,
+        39,
+        511,
+        332
+      ],
+      "file": "assets/universe/engineered/engineered-cell-stack-repetition.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1238,
+      "compressedTransferBytes": 485,
+      "svgPathCount": 6,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "89aa980e5933e3252ed947e430051abfed18a96bea144bf97d51e2e344e3378b"
+    },
+    {
+      "id": "engineered-research-test-boundary",
+      "name": "Instrumented development test",
+      "category": "scientific",
+      "sourceImage": "artwork/geometry/engineered-research-test-boundary.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A conceptual test article with fuel input, electrical observation and temperature probe. No measured result, facility photograph or certification is implied.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          295.5,
+          335
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        60,
+        44,
+        531,
+        335
+      ],
+      "file": "assets/universe/engineered/engineered-research-test-boundary.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1472,
+      "compressedTransferBytes": 605,
+      "svgPathCount": 5,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "research"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "d68b6cf9dad35be069e72360ea2877825041b1d99131d5053e5805a51ec9515c"
+    },
+    {
+      "id": "engineered-power-scale-roadmap",
+      "name": "Different stages of development",
+      "category": "editorial",
+      "sourceImage": "artwork/geometry/engineered-power-scale-roadmap.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. The company reports an existing 100 W integrated generator, plans a 1 kW-class station, and publishes a separate compact 300 kW platform target. Spacing is categorical, not proportional to power or time.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "research",
+        "momentum"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          308.0,
+          293
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        13,
+        96,
+        603,
+        293
+      ],
+      "file": "assets/universe/engineered/engineered-power-scale-roadmap.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1720,
+      "compressedTransferBytes": 580,
+      "svgPathCount": 1,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "research",
+        "momentum"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/news/dair-aviation-funding",
+        "https://www.serenitypower.ca/#technology"
+      ],
+      "claimIds": [
+        "dair-system",
+        "system-volume"
+      ],
+      "mathematicalGeometry": {
+        "stagesWatts": [
+          100,
+          1000,
+          300000
+        ],
+        "spacing": "categorical, not quantitative"
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "429ddbf7cba4a678d777f4a8d0e85f9533d449f3d303f1940e07fa77a30cdbe2"
+    },
+    {
+      "id": "engineered-emissions-scenario",
+      "name": "Published emissions scenario arithmetic",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-emissions-scenario.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. The source model multiplies 1,000 hypothetical units by 8 tonnes per unit per year to give 8,000 tonnes per year. The model does not establish actual deployments or a link to the 300 kW target.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "impact",
+        "future"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          320.0,
+          275
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        147,
+        62,
+        493,
+        275
+      ],
+      "file": "assets/universe/engineered/engineered-emissions-scenario.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1053,
+      "compressedTransferBytes": 477,
+      "svgPathCount": 0,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "impact",
+        "future"
+      ],
+      "sources": [
+        "https://www.serenitypower.ca/#impact"
+      ],
+      "claimIds": [
+        "co2-per-unit",
+        "deployment-scenario",
+        "scenario-co2"
+      ],
+      "mathematicalGeometry": {
+        "unitCount": 1000,
+        "tonnesPerUnitYear": 8,
+        "tonnesPerYear": 8000
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "9478be6a250422b25d4db3589e0b30c700246d5bfa78381762791c1aee2e792a"
+    },
+    {
+      "id": "engineered-percentage-axis",
+      "name": "Exact percentage scale",
+      "category": "comparison",
+      "sourceImage": "artwork/geometry/engineered-percentage-axis.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A reusable 0–100 percent linear scale for sourced comparisons. No indicator value is specified in this standalone asset.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "performance",
+        "impact"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        190
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          95.0
+        ],
+        "ground": [
+          324.0,
+          150
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        31,
+        104,
+        617,
+        150
+      ],
+      "file": "assets/universe/engineered/engineered-percentage-axis.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 1666,
+      "compressedTransferBytes": 462,
+      "svgPathCount": 7,
+      "animationCapabilities": [
+        "transform",
+        "path-reveal"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "performance",
+        "impact"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": {
+        "min": 0,
+        "max": 100,
+        "majorTickStep": 20,
+        "minorTickStep": 5
+      },
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "a3d19df08877af71b6ec98a88c386c8bc76e5b4a336179f182e322d46caf1fa3"
+    },
+    {
+      "id": "engineered-enclosure-aperture",
+      "name": "Machinery enclosure transition aperture",
+      "category": "transition",
+      "sourceImage": "artwork/geometry/engineered-enclosure-aperture.svg",
+      "generationPrompt": "Vector-native geometry authored by tools/assets/engineered.py. A solid outer bulkhead with a transparent central aperture supports physical scene occlusion. It is a transition element, not a depicted product enclosure.",
+      "referenceImage": null,
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "anchors": {
+        "center": [
+          320.0,
+          180.0
+        ],
+        "ground": [
+          320.0,
+          360
+        ]
+      },
+      "physicalOrConceptualScale": "Conceptual diagram; no engineering dimensions or proprietary configuration implied.",
+      "depthPlane": "technical-details",
+      "palette": [
+        "#f4f1e9",
+        "#e2e5df",
+        "#1d3034",
+        "#102b35",
+        "#587078",
+        "#af633d",
+        "#b97a38"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "file": "assets/universe/engineered/engineered-enclosure-aperture.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 673,
+      "compressedTransferBytes": 391,
+      "svgPathCount": 3,
+      "animationCapabilities": [
+        "scale",
+        "clip-window",
+        "foreground-occlusion"
+      ],
+      "dependencies": [],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "sources": [],
+      "claimIds": [],
+      "mathematicalGeometry": null,
+      "provenance": {
+        "method": "engineered-svg",
+        "provider": "authored mathematical geometry",
+        "authenticity": "generic educational diagram, not a Serenity proprietary blueprint"
+      },
+      "sha256": "84c23bd810535943f09096fde2373e690950e41911858ae19f2cb13fecb8a300"
+    }
+  ],
+  "count": 40,
+  "method": "vector-native authored mathematical geometry; not raster generated"
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 256,
+    "height": 170,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.03768382352941176,
+    "translucentFraction": 0.9621323529411765,
+    "opaqueFraction": 0.0001838235294117647,
+    "visibleBoundingBox": [
+      0,
+      0,
+      256,
+      170
+    ],
+    "sha256": "a576093bc9ace33d83fa4113ca51bcce81e2931cb7a42df668b72a4ff2fdbddf",
+    "belowCleanupAlphaFraction": 0.18127297794117647
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6249,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-meandering-stream-segment/landscape-b-meandering-stream-segment.webp",
+      "bytes": 25780,
+      "transferBytes": 25780,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.01079927191464821,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9922466190025134
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010674350009611687,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.992004020001512
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007085490196078432,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9987947491501642
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00707764705882353,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9987819263643616
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-meandering-stream-segment/landscape-b-meandering-stream-segment.avif",
+      "bytes": 21583,
+      "transferBytes": 21583,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008854076557093424,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9956705366065882
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008746395617070359,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9954551157239738
+        },
+        "alphaIntersectionOverUnion": 0.9996526772793054
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005983790849673203,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9993182699704796
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005891503267973856,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9993988258947565
+          },
+          "alphaIntersectionOverUnion": 0.9998319751323196
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-meandering-stream-segment/landscape-b-meandering-stream-segment.svg",
+      "bytes": 69315,
+      "transferBytes": 24078,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05760482747020377,
+          "p95AbsoluteError": 0.19999999999999996,
+          "ssim": 0.7161789265679787
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.056071703191080347,
+          "p95AbsoluteError": 0.18823529411764706,
+          "ssim": 0.7116284806698295
+        },
+        "alphaIntersectionOverUnion": 0.9708841549097859
+      },
+      "pathCount": 336,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.047254727668845316,
+            "p95AbsoluteError": 0.1568627450980392,
+            "ssim": 0.8388062847351005
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04605446623093681,
+            "p95AbsoluteError": 0.14901960784313717,
+            "ssim": 0.8452029502379429
+          },
+          "alphaIntersectionOverUnion": 0.9682694654625336
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 14640,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01726910413288122,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9786269010136253
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.017260209346896652,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9785233082660598
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-meandering-stream-segment/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 14640,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01726910413288122,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9786269010136253
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.017260209346896652,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9785233082660598
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-meandering-stream-segment/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

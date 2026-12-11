@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 240,
+    "height": 238,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.19121148459383752,
+    "translucentFraction": 0.8086134453781513,
+    "opaqueFraction": 0.00017507002801120448,
+    "visibleBoundingBox": [
+      0,
+      0,
+      240,
+      238
+    ],
+    "sha256": "2fe244d30e4a19ef6141a2bb8c01d7c4fca7862e230aabbf54300444eb8c88b1",
+    "belowCleanupAlphaFraction": 0.4626575630252101
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 15510,
+    "removedComponents": 5
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-birch-tree-cluster/landscape-b-birch-tree-cluster.webp",
+      "bytes": 32050,
+      "transferBytes": 32050,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00811382069167536,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9929018308762133
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00690927024404533,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9919548004543991
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004209618224620198,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9989050762276801
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00420423739965785,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9986146245652432
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-birch-tree-cluster/landscape-b-birch-tree-cluster.avif",
+      "bytes": 27104,
+      "transferBytes": 27104,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006897186979366908,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.995684485775752
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005662680104721627,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9955323721961392
+        },
+        "alphaIntersectionOverUnion": 0.9991045524553172
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0037108391455016013,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993240944866749
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0035390621573013997,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9993421706271115
+          },
+          "alphaIntersectionOverUnion": 0.9994516040581299
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-birch-tree-cluster/landscape-b-birch-tree-cluster.svg",
+      "bytes": 39371,
+      "transferBytes": 15521,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0768042282272386,
+          "p95AbsoluteError": 0.3490196078431373,
+          "ssim": 0.6467216983252169
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.046676163929624134,
+          "p95AbsoluteError": 0.2274509803921569,
+          "ssim": 0.7337859784648987
+        },
+        "alphaIntersectionOverUnion": 0.9116388462417927
+      },
+      "pathCount": 42,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.06799239666037929,
+            "p95AbsoluteError": 0.3137254901960784,
+            "ssim": 0.7290274053647512
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04226901200450352,
+            "p95AbsoluteError": 0.19215686274509802,
+            "ssim": 0.7890574984919257
+          },
+          "alphaIntersectionOverUnion": 0.9138608070849695
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 21994,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01010071301247772,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9824316228931863
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010086551792434145,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9791555588975362
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-birch-tree-cluster/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 21994,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01010071301247772,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9824316228931863
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010086551792434145,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9791555588975362
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-birch-tree-cluster/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

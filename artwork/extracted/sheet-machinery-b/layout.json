@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    294,
+    560,
+    829,
+    1122
+  ],
+  "gridY": [
+    0,
+    306,
+    593,
+    829,
+    1090,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "machinery-b-diesel-generator-enclosure",
+      "box": [
+        25,
+        71,
+        258,
+        230
+      ]
+    },
+    {
+      "id": "machinery-b-diesel-engine-cylinder-block",
+      "box": [
+        302,
+        72,
+        248,
+        221
+      ]
+    },
+    {
+      "id": "machinery-b-diesel-alternator-assembly",
+      "box": [
+        571,
+        69,
+        247,
+        220
+      ]
+    },
+    {
+      "id": "machinery-b-exhaust-muffler-assembly",
+      "box": [
+        832,
+        70,
+        268,
+        208
+      ]
+    },
+    {
+      "id": "machinery-b-liquid-cooling-radiator",
+      "box": [
+        31,
+        340,
+        245,
+        253
+      ]
+    },
+    {
+      "id": "machinery-b-fuel-injection-pump",
+      "box": [
+        301,
+        348,
+        244,
+        226
+      ]
+    },
+    {
+      "id": "machinery-b-mechanical-flywheel",
+      "box": [
+        591,
+        343,
+        211,
+        249
+      ]
+    },
+    {
+      "id": "machinery-b-engine-piston-and-rod",
+      "box": [
+        917,
+        335,
+        110,
+        251
+      ]
+    },
+    {
+      "id": "machinery-b-fuel-cell-ceramic-interconnect-plate",
+      "box": [
+        20,
+        649,
+        271,
+        175
+      ]
+    },
+    {
+      "id": "machinery-b-gasket-sealing-frame",
+      "box": [
+        301,
+        653,
+        256,
+        165
+      ]
+    },
+    {
+      "id": "machinery-b-ceramic-flow-field-plate",
+      "box": [
+        566,
+        647,
+        262,
+        173
+      ]
+    },
+    {
+      "id": "machinery-b-fuel-distribution-header",
+      "box": [
+        838,
+        647,
+        264,
+        165
+      ]
+    },
+    {
+      "id": "machinery-b-air-distribution-header",
+      "box": [
+        17,
+        896,
+        273,
+        172
+      ]
+    },
+    {
+      "id": "machinery-b-high-temperature-sensor-probe",
+      "box": [
+        320,
+        872,
+        233,
+        213
+      ]
+    },
+    {
+      "id": "machinery-b-terminal-connector-pair",
+      "box": [
+        583,
+        885,
+        205,
+        189
+      ]
+    },
+    {
+      "id": "machinery-b-braided-electrical-grounding-strap",
+      "box": [
+        831,
+        898,
+        273,
+        169
+      ]
+    },
+    {
+      "id": "machinery-b-air-duct-elbow",
+      "box": [
+        28,
+        1137,
+        249,
+        231
+      ]
+    },
+    {
+      "id": "machinery-b-check-valve-assembly",
+      "box": [
+        306,
+        1157,
+        240,
+        186
+      ]
+    },
+    {
+      "id": "machinery-b-inline-particulate-filter",
+      "box": [
+        564,
+        1172,
+        263,
+        170
+      ]
+    },
+    {
+      "id": "machinery-b-water-condensate-drain-trap",
+      "box": [
+        895,
+        1124,
+        153,
+        245
+      ]
+    }
+  ]
+}

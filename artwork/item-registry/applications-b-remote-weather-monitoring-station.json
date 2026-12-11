@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-b-remote-weather-monitoring-station",
+      "name": "Remote weather monitoring station",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote community cluster of houses; Small community utility building; Village distribution pole; Microgrid energy control kiosk.\nRow2: Rental generator trailer; Towable industrial lighting mast; Portable site power distribution board; Construction-site office container.\nRow3: Open-pit mine terrace; Mine conveyor transfer tower; Mining haul truck; Crushing plant hopper.\nRow4: Mine ventilation headframe; Exploration camp cabins; Industrial water pump station; Remote weather monitoring station.\nRow5: Rural cold-storage building; Railside signal hut; Small river-crossing utility bridge; Coastal research field station.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-b.png",
+      "sourceSheetBox": [
+        870,
+        866,
+        201,
+        215
+      ],
+      "sourceSheetSha256": "59186e79ee19c3ed31a10aa930347800543378857794ab73a66283bb2067348c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-b-remote-weather-monitoring-station-ea65b030a236.png",
+      "sourceSha256": "ea65b030a2366386a12369cd611bcde31113c7d284740cae3149b3016121bbaa",
+      "viewBox": [
+        0,
+        0,
+        201,
+        215
+      ],
+      "anchors": {
+        "center": [
+          100.5,
+          107.5
+        ],
+        "ground": [
+          100.5,
+          211
+        ]
+      },
+      "palette": [
+        "#c5c8c4",
+        "#597179",
+        "#334952",
+        "#425b64",
+        "#4d5b62",
+        "#485b5b",
+        "#485b61"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        197,
+        211
+      ],
+      "file": "assets/universe/svg/applications-b-remote-weather-monitoring-station.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 13628,
+      "compressedTransferBytes": 13628,
+      "svgPathCount": 0,
+      "sha256": "db4c8f54862e2006fe8b52dfb54292895bac19baad2e9a55bd5a98cb79d1e612",
+      "processing": {
+        "validation": {
+          "width": 201,
+          "height": 215,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.4054610667592271,
+          "translucentFraction": 0.5939835705194956,
+          "opaqueFraction": 0.0005553627212773343,
+          "visibleBoundingBox": [
+            0,
+            0,
+            201,
+            215
+          ],
+          "sha256": "ea65b030a2366386a12369cd611bcde31113c7d284740cae3149b3016121bbaa",
+          "belowCleanupAlphaFraction": 0.7032974661575842
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 12871,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-b-remote-weather-monitoring-station/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002607905384375972,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994954773050119
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0026085278555866786,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9994322690374061
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-b-remote-weather-monitoring-station/applications-b-remote-weather-monitoring-station.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.005682115270350565,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9951059057473531
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005682464786271014,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9943324422549812
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        187,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

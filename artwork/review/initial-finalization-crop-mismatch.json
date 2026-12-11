@@ -1,0 +1,1269 @@
+{
+  "summary": {
+    "generatedAssets": 280,
+    "sheetCount": 14,
+    "formats": {
+      "webp": 259,
+      "svg": 21
+    },
+    "selectedRawBytes": 4775162,
+    "selectedTransferBytes": 4595582,
+    "redundantPublicExportsRemoved": 8,
+    "nativeSVGTracesRetained": 280,
+    "failedAssessments": [
+      {
+        "id": "landscape-alpine-ridgeline",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-alpine-ridgeline"
+      },
+      {
+        "id": "landscape-twin-summit",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-twin-summit"
+      },
+      {
+        "id": "landscape-limestone-ridge",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-limestone-ridge"
+      },
+      {
+        "id": "landscape-shale-foothill",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-shale-foothill"
+      },
+      {
+        "id": "landscape-glacial-valley",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-glacial-valley"
+      },
+      {
+        "id": "landscape-rocky-plateau",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-rocky-plateau"
+      },
+      {
+        "id": "landscape-forested-terrain",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-forested-terrain"
+      },
+      {
+        "id": "landscape-riverbank",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-riverbank"
+      },
+      {
+        "id": "landscape-terraced-escarpment",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-terraced-escarpment"
+      },
+      {
+        "id": "landscape-river-bend",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-river-bend"
+      },
+      {
+        "id": "landscape-folded-mountain",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-folded-mountain"
+      },
+      {
+        "id": "landscape-access-embankment",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-access-embankment"
+      },
+      {
+        "id": "landscape-snow-peaks",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-snow-peaks"
+      },
+      {
+        "id": "landscape-conifer-ridge",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-conifer-ridge"
+      },
+      {
+        "id": "landscape-granite-outcrop",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-granite-outcrop"
+      },
+      {
+        "id": "landscape-grassy-hillside",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-grassy-hillside"
+      },
+      {
+        "id": "landscape-foreground-crag-left",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-foreground-crag-left"
+      },
+      {
+        "id": "landscape-foreground-crag-right",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-foreground-crag-right"
+      },
+      {
+        "id": "landscape-mountain-saddle",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-mountain-saddle"
+      },
+      {
+        "id": "landscape-alpine-conifers",
+        "status": "failed",
+        "error": "No candidate passes display scale QA for landscape-alpine-conifers"
+      }
+    ]
+  },
+  "assessments": [
+    {
+      "id": "landscape-alpine-ridgeline",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-alpine-ridgeline"
+    },
+    {
+      "id": "landscape-twin-summit",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-twin-summit"
+    },
+    {
+      "id": "landscape-limestone-ridge",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-limestone-ridge"
+    },
+    {
+      "id": "landscape-shale-foothill",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-shale-foothill"
+    },
+    {
+      "id": "landscape-glacial-valley",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-glacial-valley"
+    },
+    {
+      "id": "landscape-rocky-plateau",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-rocky-plateau"
+    },
+    {
+      "id": "landscape-forested-terrain",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-forested-terrain"
+    },
+    {
+      "id": "landscape-riverbank",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-riverbank"
+    },
+    {
+      "id": "landscape-terraced-escarpment",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-terraced-escarpment"
+    },
+    {
+      "id": "landscape-river-bend",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-river-bend"
+    },
+    {
+      "id": "landscape-folded-mountain",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-folded-mountain"
+    },
+    {
+      "id": "landscape-access-embankment",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-access-embankment"
+    },
+    {
+      "id": "landscape-snow-peaks",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-snow-peaks"
+    },
+    {
+      "id": "landscape-conifer-ridge",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-conifer-ridge"
+    },
+    {
+      "id": "landscape-granite-outcrop",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-granite-outcrop"
+    },
+    {
+      "id": "landscape-grassy-hillside",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-grassy-hillside"
+    },
+    {
+      "id": "landscape-foreground-crag-left",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-foreground-crag-left"
+    },
+    {
+      "id": "landscape-foreground-crag-right",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-foreground-crag-right"
+    },
+    {
+      "id": "landscape-mountain-saddle",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-mountain-saddle"
+    },
+    {
+      "id": "landscape-alpine-conifers",
+      "status": "failed",
+      "error": "No candidate passes display scale QA for landscape-alpine-conifers"
+    },
+    {
+      "id": "landscape-b-snow-lined-triangular-summit",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-layered-shale-bluff",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-wide-asymmetric-mountain-ridge",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-u-shaped-glacial-valley",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-eroded-river-canyon",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-coastal-promontory",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-birch-tree-cluster",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-low-alpine-shrub-group",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-ridge-of-spruce-silhouettes",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-sparse-larch-stand",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-meandering-stream-segment",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-braided-river-delta",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-gravel-service-road-junction",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-road-bridge-approach",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-isolated-flat-topped-mesa",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-rough-sloped-scree-field",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-parallel-geological-contour-island",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-broken-basalt-escarpment",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-winding-upland-footpath",
+      "status": "passed"
+    },
+    {
+      "id": "landscape-b-long-foreground-stone-bank",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-gas-pressure-regulator-skid",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-horizontal-gas-separator-vessel",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-vertical-knock-out-drum",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-metering-station-shelter",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-pipeline-right-angle-manifold",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-flanged-pipe-bridge",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-buried-pipeline-marker-post",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-cathodic-protection-junction-box",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-gas-wellhead-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-compact-pumpjack",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-large-industrial-valve-wheel",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-instrumentation-mast",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-communications-antenna-tower",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-small-remote-control-building",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-double-storage-tank-platform",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-piping-support-trestle",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-industrial-access-gate",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-safety-bollard-group",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-field-control-cabinet",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-a-pressure-gauge-instrument-stand",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-electrical-substation-bay",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-lattice-transmission-pylon",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-two-pole-distribution-structure",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-pad-mounted-transformer",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-medium-voltage-switchgear-cabinet",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-cable-tray-bridge",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-underground-cable-access-chamber",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-compact-power-conversion-shelter",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-industrial-vent-stack",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-louvered-equipment-room-wall",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-open-steel-service-gantry",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-steel-maintenance-stairs",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-raised-service-walkway",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-concrete-machinery-foundation",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-modular-utility-enclosure",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-site-service-pickup-truck",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-fuel-storage-bund-platform",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-air-handling-rooftop-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-corrugated-workshop-building",
+      "status": "passed"
+    },
+    {
+      "id": "infrastructure-b-low-profile-railway-service-shed",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-conceptual-planar-ceramic-stack",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-lifted-enclosure-roof-panel",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-ventilated-enclosure-side-panel",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-bolted-base-frame",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-air-inlet-filter-housing",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-centrifugal-air-blower",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-tubular-heat-recuperator",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-insulated-hotbox-shell",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-fuel-conditioning-cartridge",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-compact-reformer-vessel",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-anode-exhaust-manifold",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-cathode-air-manifold",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-dc-busbar-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-power-electronics-module",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-inverter-housing-with-fins",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-electronic-control-unit",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-flexible-thermal-expansion-coupling",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-high-temperature-insulation-block",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-a-stack-compression-endplate",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-diesel-generator-enclosure",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-diesel-engine-cylinder-block",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-diesel-alternator-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-exhaust-muffler-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-liquid-cooling-radiator",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-fuel-injection-pump",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-mechanical-flywheel",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-engine-piston-and-rod",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-fuel-cell-ceramic-interconnect-plate",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-gasket-sealing-frame",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-ceramic-flow-field-plate",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-fuel-distribution-header",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-air-distribution-header",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-high-temperature-sensor-probe",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-terminal-connector-pair",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-braided-electrical-grounding-strap",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-air-duct-elbow",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-check-valve-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-inline-particulate-filter",
+      "status": "passed"
+    },
+    {
+      "id": "machinery-b-water-condensate-drain-trap",
+      "status": "passed"
+    },
+    {
+      "id": "science-porous-ceramic-electrode-tile",
+      "status": "passed"
+    },
+    {
+      "id": "science-dense-ceramic-electrolyte-tile",
+      "status": "passed"
+    },
+    {
+      "id": "science-layered-ceramic-cross-section-specimen",
+      "status": "passed"
+    },
+    {
+      "id": "science-honeycomb-support-specimen",
+      "status": "passed"
+    },
+    {
+      "id": "science-granular-ceramic-powder-mound",
+      "status": "passed"
+    },
+    {
+      "id": "science-pressed-circular-button-cell",
+      "status": "passed"
+    },
+    {
+      "id": "science-microstructure-ceramic-grain-cluster",
+      "status": "passed"
+    },
+    {
+      "id": "science-electrode-mesh-square",
+      "status": "passed"
+    },
+    {
+      "id": "science-coated-ceramic-test-coupon",
+      "status": "passed"
+    },
+    {
+      "id": "science-ceramic-tube-specimen",
+      "status": "passed"
+    },
+    {
+      "id": "science-sintering-crucible",
+      "status": "passed"
+    },
+    {
+      "id": "science-alumina-specimen-boat",
+      "status": "passed"
+    },
+    {
+      "id": "science-small-ceramic-spacer-ring",
+      "status": "passed"
+    },
+    {
+      "id": "science-cross-section-microscope-sample-mount",
+      "status": "passed"
+    },
+    {
+      "id": "science-fine-mesh-current-collector",
+      "status": "passed"
+    },
+    {
+      "id": "science-stack-of-ceramic-coupons",
+      "status": "passed"
+    },
+    {
+      "id": "science-porous-scaffold-cutaway",
+      "status": "passed"
+    },
+    {
+      "id": "science-material-sample-tray",
+      "status": "passed"
+    },
+    {
+      "id": "science-screen-printing-stencil-frame",
+      "status": "passed"
+    },
+    {
+      "id": "science-lab-specimen-holder-with-contacts",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-remote-gas-processing-site",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-small-pipeline-compressor-facility",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-single-gas-gathering-wellpad",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-modular-data-center-exterior",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-open-data-center-structural-section",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-server-rack-front-view",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-server-rack-rear-view",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-rack-power-distribution-unit",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-data-center-coolant-manifold",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-computer-room-cooling-unit",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-fiber-optic-network-distribution-cabinet",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-battery-backup-cabinet",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-raised-server-room-floor-bay",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-data-center-overhead-cable-basket",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-remote-telecommunications-station",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-small-edge-compute-shelter",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-airport-ground-support-charging-unit",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-electric-airport-service-cart",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-remote-runway-communications-mast",
+      "status": "passed"
+    },
+    {
+      "id": "applications-a-portable-emergency-communications-shelter",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-remote-community-cluster-of-houses",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-small-community-utility-building",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-village-distribution-pole",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-microgrid-energy-control-kiosk",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-rental-generator-trailer",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-towable-industrial-lighting-mast",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-portable-site-power-distribution-board",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-construction-site-office-container",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-open-pit-mine-terrace",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-mine-conveyor-transfer-tower",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-mining-haul-truck",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-crushing-plant-hopper",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-mine-ventilation-headframe",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-exploration-camp-cabins",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-industrial-water-pump-station",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-remote-weather-monitoring-station",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-rural-cold-storage-building",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-railside-signal-hut",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-small-river-crossing-utility-bridge",
+      "status": "passed"
+    },
+    {
+      "id": "applications-b-coastal-research-field-station",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-left-edge-rocky-foreground-ledge",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-right-edge-rocky-foreground-ledge",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-low-full-width-stone-shelf",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-slender-left-edge-spruce-frame",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-slender-right-edge-spruce-frame",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-overhanging-pine-branch",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-angular-granite-foreground-spur",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-low-creeping-shrub-border",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-steel-flange-aperture-left-half",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-steel-flange-aperture-right-half",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-close-pipeline-bend-framing-left",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-close-pipeline-bend-framing-right",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-large-flange-aperture-ring",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-vertical-engraved-steel-column",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-horizontal-industrial-crossbeam",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-steel-i-beam-corner-bracket",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-cable-tray-perspective-foreground",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-handrail-perspective-edge",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-industrial-doorway-left-jamb",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-a-industrial-doorway-right-jamb",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-enclosure-sliding-panel-left",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-enclosure-sliding-panel-right",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-open-louver-panel-edge",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-ceramic-plate-closeup-left-edge",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-ceramic-plate-closeup-right-edge",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-copper-busbar-corner-frame",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-insulated-pipe-cross-section-ring",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-rectangular-service-hatch-surround",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-laboratory-partition-left-column",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-laboratory-partition-right-column",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-workbench-front-lip",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-steel-instrument-rack-side",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-glass-free-observation-window-frame",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-drafting-desk-corner",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-layered-geological-section-border",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-engraved-architectural-cornice",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-flat-laboratory-ceiling-beam",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-diagonal-structural-brace",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-portrait-plinth-left-support",
+      "status": "passed"
+    },
+    {
+      "id": "foreground-b-portrait-plinth-right-support",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-closed-engineering-field-notebook",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-unrolled-technical-drawing-without-text",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-vernier-caliper-instrument",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-precision-micrometer",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-small-laboratory-microscope",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-analytical-balance",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-programmable-laboratory-furnace",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-electrochemical-testing-workstation",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-ceramic-research-sample-display",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-architectural-laboratory-workbench",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-aviation-terminal-silhouette",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-airport-service-vehicle-silhouette",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-small-grant-document-folio-without-text",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-contract-folder-without-text",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-three-stacked-research-journals",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-engineering-award-pedestal",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-simple-podium-microphone",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-laboratory-sample-shipping-crate",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-interlocking-structural-collaboration-joint",
+      "status": "passed"
+    },
+    {
+      "id": "editorial-graduated-test-tube-rack",
+      "status": "passed"
+    },
+    {
+      "id": "environment-diesel-fuel-drum",
+      "status": "passed"
+    },
+    {
+      "id": "environment-natural-gas-meter-body",
+      "status": "passed"
+    },
+    {
+      "id": "environment-empty-transparent-window-fuel-gauge-housing",
+      "status": "passed"
+    },
+    {
+      "id": "environment-compact-water-vessel",
+      "status": "passed"
+    },
+    {
+      "id": "environment-carbon-emissions-sampling-probe",
+      "status": "passed"
+    },
+    {
+      "id": "environment-acoustic-measurement-microphone",
+      "status": "passed"
+    },
+    {
+      "id": "environment-sound-level-meter-without-labels",
+      "status": "passed"
+    },
+    {
+      "id": "environment-exhaust-treatment-housing",
+      "status": "passed"
+    },
+    {
+      "id": "environment-industrial-ventilation-silencer",
+      "status": "passed"
+    },
+    {
+      "id": "environment-fuel-volume-measuring-tank",
+      "status": "passed"
+    },
+    {
+      "id": "environment-single-vehicle-side-silhouette",
+      "status": "passed"
+    },
+    {
+      "id": "environment-group-of-five-vehicle-silhouettes",
+      "status": "passed"
+    },
+    {
+      "id": "environment-small-broadleaf-sapling",
+      "status": "passed"
+    },
+    {
+      "id": "environment-mature-deciduous-tree",
+      "status": "passed"
+    },
+    {
+      "id": "environment-riverbank-restoration-segment",
+      "status": "passed"
+    },
+    {
+      "id": "environment-industrial-spill-containment-tray",
+      "status": "passed"
+    },
+    {
+      "id": "environment-weather-instrument-tripod",
+      "status": "passed"
+    },
+    {
+      "id": "environment-low-emission-exhaust-vent-concept",
+      "status": "passed"
+    },
+    {
+      "id": "environment-fuel-cylinder-storage-rack",
+      "status": "passed"
+    },
+    {
+      "id": "environment-waste-heat-recovery-radiator",
+      "status": "passed"
+    },
+    {
+      "id": "technical-analog-pressure-gauge-without-text",
+      "status": "passed"
+    },
+    {
+      "id": "technical-analog-temperature-dial-without-text",
+      "status": "passed"
+    },
+    {
+      "id": "technical-flowmeter-transparent-housing",
+      "status": "passed"
+    },
+    {
+      "id": "technical-industrial-toggle-switch",
+      "status": "passed"
+    },
+    {
+      "id": "technical-emergency-stop-button",
+      "status": "passed"
+    },
+    {
+      "id": "technical-multi-pin-electrical-connector",
+      "status": "passed"
+    },
+    {
+      "id": "technical-coaxial-test-cable-loop",
+      "status": "passed"
+    },
+    {
+      "id": "technical-ceramic-terminal-insulator",
+      "status": "passed"
+    },
+    {
+      "id": "technical-industrial-circuit-breaker",
+      "status": "passed"
+    },
+    {
+      "id": "technical-fuse-holder-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "technical-valve-position-indicator",
+      "status": "passed"
+    },
+    {
+      "id": "technical-small-instrument-calibration-weight",
+      "status": "passed"
+    },
+    {
+      "id": "technical-single-laboratory-beaker",
+      "status": "passed"
+    },
+    {
+      "id": "technical-graduated-cylinder-without-markings",
+      "status": "passed"
+    },
+    {
+      "id": "technical-insulated-lab-forceps",
+      "status": "passed"
+    },
+    {
+      "id": "technical-safety-goggles-side-view",
+      "status": "passed"
+    },
+    {
+      "id": "technical-lab-sample-vial",
+      "status": "passed"
+    },
+    {
+      "id": "technical-perforated-mounting-rail",
+      "status": "passed"
+    },
+    {
+      "id": "technical-cable-gland-assembly",
+      "status": "passed"
+    },
+    {
+      "id": "technical-electrical-connection-terminal-block",
+      "status": "passed"
+    }
+  ],
+  "removedPublicVariants": [
+    "assets/universe/svg/landscape-conifer-ridge.avif",
+    "assets/universe/svg/landscape-forested-terrain.avif",
+    "assets/universe/svg/landscape-b-u-shaped-glacial-valley.avif",
+    "assets/universe/svg/landscape-folded-mountain.avif",
+    "assets/universe/svg/landscape-alpine-conifers.avif",
+    "assets/universe/svg/landscape-river-bend.avif",
+    "assets/universe/svg/landscape-b-long-foreground-stone-bank.avif",
+    "assets/universe/svg/landscape-b-snow-lined-triangular-summit.avif"
+  ],
+  "diagnosticCorrection": "These20 pilot errors were caused by comparing the pilot trimmed exports against a differently trimmed extraction. They were not valid artwork failures. Pilot acceptance is governed by artwork/pilot/report.json. Finalizer now uses that explicit contract and preserves high-resolution overrides."
+}

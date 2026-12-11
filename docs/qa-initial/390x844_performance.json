@@ -1,0 +1,167 @@
+{
+  "p": 0.44,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 225,
+      "y0": 18,
+      "x1": 292,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 312,
+      "y0": 18,
+      "x1": 367,
+      "y1": 62
+    },
+    {
+      "label": "h2: A lower-emission pathway.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 43.466,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 100,
+      "x1": 366,
+      "y1": 191
+    },
+    {
+      "label": "p: Serenity models lower fuel use and emissions than diesel generation in",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 207,
+      "x1": 366,
+      "y1": 274
+    },
+    {
+      "label": "p: At a modeled 1,000 units: 8,000 tonnes of CO\u2082 avoided each year, descr",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 387,
+      "x1": 366,
+      "y1": 445
+    },
+    {
+      "label": "p: Company model. Rating, run hours, baseline and emissions factors are n",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 461,
+      "x1": 366,
+      "y1": 506
+    },
+    {
+      "label": "a: Source",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 43,
+      "y0": 485,
+      "x1": 77,
+      "y1": 510
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 7,
+  "loadedSVGs": 2,
+  "domElements": 671,
+  "contrastAudits": [
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.13,
+      "reasons": []
+    },
+    {
+      "label": "button: Index +",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.135,
+      "reasons": []
+    },
+    {
+      "label": "h2: A lower-emission pathway.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.158,
+      "reasons": []
+    },
+    {
+      "label": "p: Serenity models lower fuel use and emissions than diesel generation in",
+      "passed": false,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 10.505,
+      "worstCell": 12.203,
+      "lastLineP20": 11.751,
+      "backgroundStd": 0.215,
+      "reasons": [
+        "busy background across text"
+      ]
+    },
+    {
+      "label": "p: At a modeled 1,000 units: 8,000 tonnes of CO\u2082 avoided each year, descr",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.72,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.157,
+      "reasons": []
+    },
+    {
+      "label": "p: Company model. Rating, run hours, baseline and emissions factors are n",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 4.223,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.177,
+      "reasons": []
+    },
+    {
+      "label": "a: Source",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 4.948,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.175,
+      "reasons": []
+    }
+  ]
+}

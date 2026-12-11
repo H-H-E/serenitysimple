@@ -1,0 +1,40 @@
+{
+  "id": "environment-acoustic-measurement-microphone",
+  "name": "Acoustic measurement microphone",
+  "category": "environmental-comparison",
+  "intendedScenes": [
+    "impact",
+    "performance",
+    "footprint",
+    "future"
+  ],
+  "depthPlane": "midground",
+  "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+  "animationCapabilities": [
+    "translate",
+    "scale",
+    "parent-depth-transform"
+  ],
+  "reuseOpportunities": [
+    "impact",
+    "performance",
+    "footprint",
+    "future"
+  ],
+  "dependencies": [],
+  "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3\u20137 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel fuel drum; Natural gas meter body; Empty transparent-window fuel gauge housing; Compact water vessel.\nRow2: Carbon-emissions sampling probe; Acoustic measurement microphone; Sound-level meter without labels; Exhaust treatment housing.\nRow3: Industrial ventilation silencer; Fuel volume measuring tank; Single vehicle side silhouette; Group of five vehicle silhouettes.\nRow4: Small broadleaf sapling; Mature deciduous tree; Riverbank restoration segment; Industrial spill containment tray.\nRow5: Weather instrument tripod; Low-emission exhaust vent concept; Fuel-cylinder storage rack; Waste-heat recovery radiator.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+  "referenceImage": "artwork/reference/master-composition.png",
+  "sourceSheet": "artwork/sources/sheet-environment.png",
+  "sourceSheetBox": [
+    336,
+    329,
+    172,
+    246
+  ],
+  "sourceSheetSha256": "a937aa8cc162f063e27c065edc0ba6807c1310dbd6ded2bc6f0833481803a380",
+  "provenance": {
+    "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+    "provider": "OpenAI built-in image generation (not Nano Banana)",
+    "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+  }
+}

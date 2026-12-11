@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 250,
+    "height": 168,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.13335714285714287,
+    "translucentFraction": 0.8616428571428572,
+    "opaqueFraction": 0.005,
+    "visibleBoundingBox": [
+      0,
+      0,
+      250,
+      168
+    ],
+    "sha256": "e60924458b25672c7692fdd41c736cfd06efb8f9ea2cc695dfc22c63353d4f72",
+    "belowCleanupAlphaFraction": 0.23757142857142857
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4377,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-layered-geological-section-border/foreground-b-layered-geological-section-border.webp",
+      "bytes": 15726,
+      "transferBytes": 15726,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00791310301898537,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9897944921041375
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008147152194211017,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9885231365827672
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005097003818028863,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9972859102306102
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005091654263465561,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9971703104393197
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-layered-geological-section-border/foreground-b-layered-geological-section-border.avif",
+      "bytes": 14771,
+      "transferBytes": 14771,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006104139433551198,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9957959145322273
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006330656707127295,
+          "p95AbsoluteError": 0.0196078431372549,
+          "ssim": 0.9945830656047682
+        },
+        "alphaIntersectionOverUnion": 0.9998418071946088
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004335123708449276,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9988058898874367
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004264457818330853,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9987844811082279
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-layered-geological-section-border/foreground-b-layered-geological-section-border.svg",
+      "bytes": 25748,
+      "transferBytes": 10398,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.048509835045129165,
+          "p95AbsoluteError": 0.180392156862745,
+          "ssim": 0.6437304574302335
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.051725210084033614,
+          "p95AbsoluteError": 0.196078431372549,
+          "ssim": 0.621914526160949
+        },
+        "alphaIntersectionOverUnion": 0.9867928062944923
+      },
+      "pathCount": 40,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04079984469035139,
+            "p95AbsoluteError": 0.1411764705882353,
+            "ssim": 0.7451128801927154
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04369757760089734,
+            "p95AbsoluteError": 0.1450980392156862,
+            "ssim": 0.7457197370534097
+          },
+          "alphaIntersectionOverUnion": 0.9691543141119013
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8808,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.013613598673300165,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9608065905984331
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013588527948492829,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9605586302845095
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-layered-geological-section-border/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8808,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.013613598673300165,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9608065905984331
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.013588527948492829,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9605586302845095
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-layered-geological-section-border/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

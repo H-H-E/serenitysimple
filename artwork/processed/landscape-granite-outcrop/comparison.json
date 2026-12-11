@@ -1,0 +1,106 @@
+{
+  "input": {
+    "width": 328,
+    "height": 145,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.18002523128679562,
+    "translucentFraction": 0.8191757779646762,
+    "opaqueFraction": 0.000798990748528175,
+    "visibleBoundingBox": [
+      0,
+      0,
+      328,
+      145
+    ],
+    "sha256": "c79b5d2155a2ea1ddce6642b72f5126c9fc6131b2df93cfa85f055b6212a9f0e",
+    "belowCleanupAlphaFraction": 0.4299411269974769
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 11886,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      324,
+      141
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-granite-outcrop/landscape-granite-outcrop.webp",
+      "bytes": 14506,
+      "transferBytes": 14506,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.031693204045608506,
+          "p95AbsoluteError": 0.12941176470588234,
+          "ssim": 0.8710275875804423
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03162283526549305,
+          "p95AbsoluteError": 0.12941176470588234,
+          "ssim": 0.8615573826183925
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-granite-outcrop/landscape-granite-outcrop.avif",
+      "bytes": 6283,
+      "transferBytes": 6283,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0319398227660894,
+          "p95AbsoluteError": 0.1256862745097583,
+          "ssim": 0.8726706283014408
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03183066170507132,
+          "p95AbsoluteError": 0.12549019607843137,
+          "ssim": 0.8633967327151554
+        },
+        "alphaIntersectionOverUnion": 0.9997737641868708
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-granite-outcrop/landscape-granite-outcrop.svg",
+      "bytes": 11395,
+      "transferBytes": 4842,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.046770222079099276,
+          "p95AbsoluteError": 0.19607843137254904,
+          "ssim": 0.7399936509689569
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.042488878154668196,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7593236998208196
+        },
+        "alphaIntersectionOverUnion": 0.9791728212703102
+      },
+      "pathCount": 8,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among requested formats passing recorded SSIM and alpha IoU thresholds. An explicit format request may prefer vector scalability over absolute smallest transfer.",
+  "status": "passed"
+}

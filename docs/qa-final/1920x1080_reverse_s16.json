@@ -1,0 +1,167 @@
+{
+  "p": 0.96375,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1381,
+      "y0": 23,
+      "x1": 1449,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1479,
+      "y0": 23,
+      "x1": 1521,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1551,
+      "y0": 23,
+      "x1": 1584,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1614,
+      "y0": 23,
+      "x1": 1647,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 23,
+      "x1": 1725,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1755,
+      "y0": 23,
+      "x1": 1834,
+      "y1": 67
+    },
+    {
+      "label": "h2: Let\u2019s build what comes next.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 77.76,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 216,
+      "x1": 941,
+      "y1": 376
+    },
+    {
+      "label": "p: Investing in industrial energy. Planning a pilot. Bringing a new idea.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 19,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 398,
+      "x1": 764,
+      "y1": 461
+    },
+    {
+      "label": "button: Start an inquiry",
+      "color": "rgb(244, 241, 233)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 486,
+      "x1": 320,
+      "y1": 535
+    },
+    {
+      "label": "a: contact@serenitypower.ca",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 344,
+      "y0": 489,
+      "x1": 536,
+      "y1": 531
+    },
+    {
+      "label": "p: Aleisha Cerny CEO & Co-Founder",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 535,
+      "x1": 764,
+      "y1": 584
+    },
+    {
+      "label": "a: Careers",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 610,
+      "x1": 217,
+      "y1": 652
+    },
+    {
+      "label": "a: LinkedIn",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 242,
+      "y0": 610,
+      "x1": 329,
+      "y1": 652
+    },
+    {
+      "label": "a: Italiano",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 354,
+      "y0": 610,
+      "x1": 435,
+      "y1": 652
+    },
+    {
+      "label": "a: Current company website",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 1045,
+      "x1": 1795,
+      "y1": 1061
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1920,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "activeScene": 15,
+  "loadedSVGs": 1,
+  "domElements": 703,
+  "contrastAudits": []
+}

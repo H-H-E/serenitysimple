@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-a-ventilated-enclosure-side-panel",
+      "name": "Ventilated enclosure side panel",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "productionRole": "core-scene",
+      "generationHistory": [
+        {
+          "sourceImage": "artwork/sources/sheet-machinery-a.png",
+          "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Conceptual integrated fuel-cell enclosure; Conceptual planar ceramic stack; Lifted enclosure roof panel; Ventilated enclosure side panel.\nRow2: Bolted base frame; Air inlet filter housing; Centrifugal air blower; Tubular heat recuperator.\nRow3: Insulated hotbox shell; Fuel conditioning cartridge; Compact reformer vessel; Anode exhaust manifold.\nRow4: Cathode air manifold; DC busbar assembly; Power electronics module; Inverter housing with fins.\nRow5: Electronic control unit; Flexible thermal expansion coupling; High-temperature insulation block; Stack compression endplate.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+          "sourceSha256": "7fdf2dd4fc5416a7a0fad15256ecc0bb3f995d9624c59d7967a2670d73c08323",
+          "referenceImages": [
+            "artwork/reference/master-composition.png",
+            "artwork/sources/sheet-landscape-a.png"
+          ]
+        },
+        {
+          "sourceImage": "artwork/sources/highres-enclosure-panels.png",
+          "generationPrompt": "Create a high-resolution replacement production asset sheet with EXACTLY TWO independent isolated machinery panels, one in the upper half and one in the lower half of a square canvas. Very wide completely transparent gutter between the objects. TRUE TRANSPARENT RGBA outside objects; no grid, no labels, no typography, no shadows outside objects. Match the supplied two small original images precisely in object design, orthographic three-quarter camera, industrial architectural drawing style, and restrained colours, while redrawing at much higher optical detail and clean resolution. TOP OBJECT: a lifted rectangular enclosure roof panel, seen from slightly below so its underside is visible, ivory narrow raised perimeter flange with a neat row of small circular fastening holes, two upright lifting lugs on the rear corners, four clean inset muted-blue rectangular underside panels separated by straight stiffening ribs. Make it broad and flat, exactly the shallow aspect ratio of the first reference, occupying almost the full canvas width. BOTTOM OBJECT: an isolated nearly vertical rectangular service enclosure side panel in three-quarter perspective, ivory metal frame with two separate areas: narrow solid service strip at left with a recessed vertical pull handle, and a large clean ventilation louver field at right with exactly aligned parallel horizontal slats; circular fasteners around the perimeter. Match the second reference's geometry and orientation. It should fit fully inside its lower-half cell with clear empty margins, no cutoff. Use clean closed flat regions and smooth deliberate graphite outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, graphite #1d3034, midnight #102b35, extremely restrained copper only if existing reference calls for it. Three to seven solid principal colours; fine consistent architectural line weight. No glow, gradient, photographic grain, noise, irregular distressed lines, additional machinery or filler. Conceptual components, not proprietary engineering drawings. The priority is straight precise edges, clean bolt circles, orderly parallel louver slats, and exceptional legibility at 600–700 px native object width. Render at maximum available resolution.",
+          "sourceSha256": "bbb2b8be459a15dff6e51f3e163e34d918522c1bdde52c47ccad66d069a3c970",
+          "referenceImages": [
+            "artwork/source-crops/machinery-a-lifted-enclosure-roof-panel-013a16c6ff8a.png",
+            "artwork/source-crops/machinery-a-ventilated-enclosure-side-panel-2a0f371c039c.png"
+          ],
+          "reason": "Final full-size scene review found softness when original sheet crops were enlarged; SVG alternatives lost straight edges and fastener detail."
+        }
+      ],
+      "generationPrompt": "Create a high-resolution replacement production asset sheet with EXACTLY TWO independent isolated machinery panels, one in the upper half and one in the lower half of a square canvas. Very wide completely transparent gutter between the objects. TRUE TRANSPARENT RGBA outside objects; no grid, no labels, no typography, no shadows outside objects. Match the supplied two small original images precisely in object design, orthographic three-quarter camera, industrial architectural drawing style, and restrained colours, while redrawing at much higher optical detail and clean resolution. TOP OBJECT: a lifted rectangular enclosure roof panel, seen from slightly below so its underside is visible, ivory narrow raised perimeter flange with a neat row of small circular fastening holes, two upright lifting lugs on the rear corners, four clean inset muted-blue rectangular underside panels separated by straight stiffening ribs. Make it broad and flat, exactly the shallow aspect ratio of the first reference, occupying almost the full canvas width. BOTTOM OBJECT: an isolated nearly vertical rectangular service enclosure side panel in three-quarter perspective, ivory metal frame with two separate areas: narrow solid service strip at left with a recessed vertical pull handle, and a large clean ventilation louver field at right with exactly aligned parallel horizontal slats; circular fasteners around the perimeter. Match the second reference's geometry and orientation. It should fit fully inside its lower-half cell with clear empty margins, no cutoff. Use clean closed flat regions and smooth deliberate graphite outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, graphite #1d3034, midnight #102b35, extremely restrained copper only if existing reference calls for it. Three to seven solid principal colours; fine consistent architectural line weight. No glow, gradient, photographic grain, noise, irregular distressed lines, additional machinery or filler. Conceptual components, not proprietary engineering drawings. The priority is straight precise edges, clean bolt circles, orderly parallel louver slats, and exceptional legibility at 600–700 px native object width. Render at maximum available resolution.",
+      "referenceImage": "artwork/source-crops/machinery-a-lifted-enclosure-roof-panel-013a16c6ff8a.png",
+      "sourceSheet": "artwork/sources/highres-enclosure-panels.png",
+      "sourceSheetBox": [
+        327,
+        560,
+        599,
+        692
+      ],
+      "sourceSheetSha256": "bbb2b8be459a15dff6e51f3e163e34d918522c1bdde52c47ccad66d069a3c970",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-a-ventilated-enclosure-side-panel-cab6fab19c2c.png",
+      "sourceSha256": "cab6fab19c2c9d6d8a25ce2165bda2a288c63c432ad4f8c91a955ad89aa0477d",
+      "viewBox": [
+        0,
+        0,
+        554,
+        640
+      ],
+      "anchors": {
+        "center": [
+          277.0,
+          320.0
+        ],
+        "ground": [
+          277.0,
+          639
+        ]
+      },
+      "palette": [
+        "#eee7dd",
+        "#193137",
+        "#677c81",
+        "#f0ebe2",
+        "#d0d0ca",
+        "#4b676f",
+        "#596767"
+      ],
+      "boundingBox": [
+        1,
+        2,
+        553,
+        639
+      ],
+      "file": "assets/universe/svg/machinery-a-ventilated-enclosure-side-panel.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 59686,
+      "compressedTransferBytes": 59686,
+      "svgPathCount": 0,
+      "sha256": "07b152ceae81923bde5fcf3321b78742d1d8072c8d887894d0b3e9a837feff4c",
+      "processing": {
+        "validation": {
+          "width": 599,
+          "height": 692,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.22239377768342228,
+          "translucentFraction": 0.7767739102743494,
+          "opaqueFraction": 0.0008323120422283768,
+          "visibleBoundingBox": [
+            0,
+            1,
+            599,
+            692
+          ],
+          "sha256": "cab6fab19c2c9d6d8a25ce2165bda2a288c63c432ad4f8c91a955ad89aa0477d",
+          "belowCleanupAlphaFraction": 0.2362632325552221
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5749,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007389231008181484,
+            "p95AbsoluteError": 0.027450980392156862,
+            "ssim": 0.9969083747736442
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.007288597562767352,
+            "p95AbsoluteError": 0.02745098039215685,
+            "ssim": 0.9967662160082668
+          },
+          "alphaIntersectionOverUnion": 0.9999155287687895
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/machinery-a-ventilated-enclosure-side-panel.svg",
+      "rasterPixelDimensions": [
+        554,
+        640
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008192011160661615,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9956064960901557
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008198695317477177,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9954390394303007
+        },
+        "alphaIntersectionOverUnion": 1.0
+      }
+    }
+  ]
+}

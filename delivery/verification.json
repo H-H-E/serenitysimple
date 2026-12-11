@@ -1,0 +1,27 @@
+{
+  "sourceCommit": "2341282452f0ca56741bcd8db226f75d99e60b12",
+  "baseCommit": "0a7939b2553e3bab5cfdbe0f9fed72a39642fd18",
+  "allArchivedGitBlobShasMatchSourceCommit": true,
+  "archivedFiles": 2047,
+  "archivedBytes": 128243962,
+  "partCount": 64,
+  "maxPartBytes": 2000000,
+  "retainedOnlineReviewFiles": [
+    "docs/qa-art-review/corrections/overview-1440.webp",
+    "docs/qa-art-review/corrections/overview-390.webp",
+    "docs/qa-final/contact-sheets/1366x768_rest.jpg",
+    "docs/qa-final/contact-sheets/1440x900_rest.jpg",
+    "docs/qa-final/contact-sheets/1920x1080_rest.jpg",
+    "docs/qa-final/contact-sheets/375x667_rest.jpg",
+    "docs/qa-final/contact-sheets/390x844_rest.jpg",
+    "docs/qa-final/contact-sheets/768x1024_rest.jpg"
+  ],
+  "modifiedPortraitCount": 4,
+  "cleanBuildRestoredPublicOnly": true,
+  "cleanBuildFileCount": 403,
+  "cleanBuildMatchesEveryFrozenDistPathAndSha256": true,
+  "allRestoredFilesMatchManifestSha256": true,
+  "distManifestSha256": "35efb3c025caa9500fa221da33391e3b272d2479e881ccb35a0041c872cc725d",
+  "verification": "Fresh checkout assembled without archived binaries; production build restored only public files; --all then restored all original paths; every file hash matched.",
+  "deterministicRepeatMatchesEveryPartAndManifestSha256": true
+}

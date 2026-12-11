@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 267,
+    "height": 170,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.05109054857898215,
+    "translucentFraction": 0.9480061687596387,
+    "opaqueFraction": 0.0009032826613791584,
+    "visibleBoundingBox": [
+      0,
+      0,
+      267,
+      170
+    ],
+    "sha256": "df794ee259170f95cb16fffdfb4cd896b00dc2b76315cfc4a996075422c5286b",
+    "belowCleanupAlphaFraction": 0.1590658735404274
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4901,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-eroded-river-canyon/landscape-b-eroded-river-canyon.webp",
+      "bytes": 21948,
+      "transferBytes": 21948,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.010441734452464983,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9907458337284191
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010737616042230948,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9899620707512004
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007097222222222223,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9984017058311749
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0071062091503267975,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9984152645029535
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-eroded-river-canyon/landscape-b-eroded-river-canyon.avif",
+      "bytes": 18369,
+      "transferBytes": 18369,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008357574945965755,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.995546375013282
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008655818059029442,
+          "p95AbsoluteError": 0.02745098039215682,
+          "ssim": 0.9948157731401339
+        },
+        "alphaIntersectionOverUnion": 0.9998675426512663
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0058664669571532315,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9991233391484841
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005796840958605664,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9992247036463952
+          },
+          "alphaIntersectionOverUnion": 0.9997479203428283
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-eroded-river-canyon/landscape-b-eroded-river-canyon.svg",
+      "bytes": 61454,
+      "transferBytes": 22868,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.051239295747674114,
+          "p95AbsoluteError": 0.1725490196078432,
+          "ssim": 0.7208651246659441
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05268342484236111,
+          "p95AbsoluteError": 0.1764705882352941,
+          "ssim": 0.7107241685154848
+        },
+        "alphaIntersectionOverUnion": 0.9884244709826105
+      },
+      "pathCount": 226,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.041349763979665936,
+            "p95AbsoluteError": 0.1294117647058824,
+            "ssim": 0.8440510539729429
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.042978485838779966,
+            "p95AbsoluteError": 0.12549019607843137,
+            "ssim": 0.8491849506578337
+          },
+          "alphaIntersectionOverUnion": 0.9792609661756234
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11254,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.017199526529772014,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9740952923875349
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01722561885646647,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9740749617220388
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-eroded-river-canyon/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11254,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.017199526529772014,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9740952923875349
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.01722561885646647,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9740749617220388
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-eroded-river-canyon/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

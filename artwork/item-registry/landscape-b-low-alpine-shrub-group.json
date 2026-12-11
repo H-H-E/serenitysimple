@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-b-low-alpine-shrub-group",
+      "name": "Low alpine shrub group",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Snow-lined triangular summit; Layered shale bluff; Wide asymmetric mountain ridge; U-shaped glacial valley.\nRow2: Eroded river canyon; Coastal promontory; Birch tree cluster; Low alpine shrub group.\nRow3: Ridge of spruce silhouettes; Sparse larch stand; Meandering stream segment; Braided river delta.\nRow4: Gravel service road junction; Road bridge approach; Isolated flat-topped mesa; Rough sloped scree field.\nRow5: Parallel geological contour island; Broken basalt escarpment; Winding upland footpath; Long foreground stone bank.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-b.png",
+      "sourceSheetBox": [
+        840,
+        403,
+        271,
+        122
+      ],
+      "sourceSheetSha256": "88a687e7809e59725071765cc74503fb62a76a9840522dcf5a4b9670709f2029",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-b-low-alpine-shrub-group-f0d103322d3e.png",
+      "sourceSha256": "f0d103322d3ee1528a3f3212a412ec68778fbdc1ac0a6c9414299c260c9e3378",
+      "viewBox": [
+        0,
+        0,
+        271,
+        122
+      ],
+      "anchors": {
+        "center": [
+          135.5,
+          61.0
+        ],
+        "ground": [
+          135.5,
+          118
+        ]
+      },
+      "palette": [
+        "#37555b",
+        "#9aa5a2",
+        "#2c464e",
+        "#25464d",
+        "#1f3d45",
+        "#284551",
+        "#28464d"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        267,
+        118
+      ],
+      "file": "assets/universe/svg/landscape-b-low-alpine-shrub-group.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10022,
+      "compressedTransferBytes": 10022,
+      "svgPathCount": 0,
+      "sha256": "a2b14e68501ae8cdd3282ff869c49b33d7da9265571d864ca4dd4dafd2cf84c3",
+      "processing": {
+        "validation": {
+          "width": 271,
+          "height": 122,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2410017542798379,
+          "translucentFraction": 0.7587865222914524,
+          "opaqueFraction": 0.00021172342870969693,
+          "visibleBoundingBox": [
+            0,
+            0,
+            270,
+            122
+          ],
+          "sha256": "f0d103322d3ee1528a3f3212a412ec68778fbdc1ac0a6c9414299c260c9e3378",
+          "belowCleanupAlphaFraction": 0.4506381949065392
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 6936,
+          "removedComponents": 5
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-b-low-alpine-shrub-group/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00413443547353582,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9992585637527028
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0041262334999359225,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9986579575464419
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/landscape-b-low-alpine-shrub-group/landscape-b-low-alpine-shrub-group.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.010613289760348586,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9855047575662382
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010583732752360206,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9791472714607304
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        90
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

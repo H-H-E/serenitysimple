@@ -1,0 +1,77 @@
+{
+  "p": 0.0475,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h1: Power, made local.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 44,
+      "fontWeight": 450,
+      "x0": 20,
+      "y0": 85,
+      "x1": 355,
+      "y1": 131
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 26,
+      "y0": 145,
+      "x1": 349,
+      "y1": 207
+    },
+    {
+      "label": "a: Follow the energy",
+      "color": "rgb(244, 241, 233)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 39,
+      "y0": 224,
+      "x1": 206,
+      "y1": 271
+    },
+    {
+      "label": "a: The technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 223,
+      "y0": 227,
+      "x1": 336,
+      "y1": 269
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 0,
+  "loadedSVGs": 3,
+  "domElements": 770,
+  "contrastAudits": []
+}

@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "auditedAt": "2026-12-11",
+  "rights": "Actual editorial images from Serenity Power’s current website, reused for the company redesign.",
+  "items": [
+    {
+      "sourceUrl": "https://www.serenitypower.ca/news/serenity-dair-funding.webp",
+      "sourceFile": "artwork/source-company/news/dair-aviation-funding.webp",
+      "sourceSha256": "e6e721b985fb29fe5372e3015deb6de5d9bb0657f8a74c324dea4a0d94c96702",
+      "sourceBytes": 189118,
+      "originalDimensions": [
+        1920,
+        1080
+      ],
+      "file": "assets/news/dair-aviation-funding.v1.webp",
+      "bytes": 29748,
+      "dimensions": [
+        800,
+        450
+      ],
+      "quality": 76,
+      "smallFile": "assets/news/dair-aviation-funding.small.v1.webp",
+      "smallBytes": 10894,
+      "smallDimensions": [
+        400,
+        225
+      ],
+      "smallQuality": 76,
+      "operation": "EXIF orientation, whole-frame resize and WebP compression only",
+      "release": "dair-aviation-funding",
+      "role": "primary",
+      "id": "company-editorial-dair-aviation-funding-primary",
+      "classification": "actual-company-editorial-media",
+      "generated": false,
+      "animationCapabilities": [],
+      "format": "webp"
+    },
+    {
+      "sourceUrl": "https://www.serenitypower.ca/news/michael-pastula-cto.webp",
+      "sourceFile": "artwork/source-company/news/michael-pastula-cto.webp",
+      "sourceSha256": "094d4bbd9a79580b50231b9c955ab0763bf090b963e3a9b27e23209e430feb5d",
+      "sourceBytes": 131112,
+      "originalDimensions": [
+        1600,
+        900
+      ],
+      "file": "assets/news/michael-pastula-cto.v1.webp",
+      "bytes": 30492,
+      "dimensions": [
+        800,
+        450
+      ],
+      "quality": 76,
+      "smallFile": "assets/news/michael-pastula-cto.small.v1.webp",
+      "smallBytes": 11426,
+      "smallDimensions": [
+        400,
+        225
+      ],
+      "smallQuality": 76,
+      "operation": "EXIF orientation, whole-frame resize and WebP compression only",
+      "release": "michael-pastula-cto",
+      "role": "primary",
+      "id": "company-editorial-michael-pastula-cto-primary",
+      "classification": "actual-company-editorial-media",
+      "generated": false,
+      "animationCapabilities": [],
+      "format": "webp"
+    },
+    {
+      "sourceUrl": "https://www.serenitypower.ca/news/serenity-pre-seed-round.webp",
+      "sourceFile": "artwork/source-company/news/pre-seed-funding-round.webp",
+      "sourceSha256": "50ef8d2d0be84c2d8468383631e22849de6ed906acd57cbcaf3436c7c72120d6",
+      "sourceBytes": 247908,
+      "originalDimensions": [
+        1600,
+        900
+      ],
+      "file": "assets/news/pre-seed-funding-round.v1.webp",
+      "bytes": 44514,
+      "dimensions": [
+        800,
+        450
+      ],
+      "quality": 76,
+      "smallFile": "assets/news/pre-seed-funding-round.small.v1.webp",
+      "smallBytes": 12024,
+      "smallDimensions": [
+        400,
+        225
+      ],
+      "smallQuality": 76,
+      "operation": "EXIF orientation, whole-frame resize and WebP compression only",
+      "release": "pre-seed-funding-round",
+      "role": "primary",
+      "id": "company-editorial-pre-seed-funding-round-primary",
+      "classification": "actual-company-editorial-media",
+      "generated": false,
+      "animationCapabilities": [],
+      "format": "webp"
+    },
+    {
+      "sourceUrl": "https://www.serenitypower.ca/news/serenity-team-shot.webp",
+      "sourceFile": "artwork/source-company/news/pre-seed-funding-round-secondary.webp",
+      "sourceSha256": "28b0813da3bc426dee9ac881098805d25c1000c334d556dbbc4ab97230b1f09b",
+      "sourceBytes": 63418,
+      "originalDimensions": [
+        1600,
+        900
+      ],
+      "file": "assets/news/pre-seed-funding-round-secondary.v1.webp",
+      "bytes": 18924,
+      "dimensions": [
+        800,
+        450
+      ],
+      "quality": 76,
+      "smallFile": "assets/news/pre-seed-funding-round-secondary.small.v1.webp",
+      "smallBytes": 8326,
+      "smallDimensions": [
+        400,
+        225
+      ],
+      "smallQuality": 76,
+      "operation": "EXIF orientation, whole-frame resize and WebP compression only",
+      "release": "pre-seed-funding-round",
+      "role": "secondary",
+      "id": "company-editorial-pre-seed-funding-round-secondary",
+      "classification": "actual-company-editorial-media",
+      "generated": false,
+      "animationCapabilities": [],
+      "format": "webp"
+    },
+    {
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant.webp",
+      "sourceFile": "artwork/source-company/news/ngif-accelerator-grant.webp",
+      "sourceSha256": "89f842226aabbfb352c06f6dee3941dc6417235adaab9d8f78ba8f710ec32a3e",
+      "sourceBytes": 139572,
+      "originalDimensions": [
+        1600,
+        900
+      ],
+      "file": "assets/news/ngif-accelerator-grant.v1.webp",
+      "bytes": 27404,
+      "dimensions": [
+        800,
+        450
+      ],
+      "quality": 76,
+      "smallFile": "assets/news/ngif-accelerator-grant.small.v1.webp",
+      "smallBytes": 9362,
+      "smallDimensions": [
+        400,
+        225
+      ],
+      "smallQuality": 76,
+      "operation": "EXIF orientation, whole-frame resize and WebP compression only",
+      "release": "ngif-accelerator-grant",
+      "role": "primary",
+      "id": "company-editorial-ngif-accelerator-grant-primary",
+      "classification": "actual-company-editorial-media",
+      "generated": false,
+      "animationCapabilities": [],
+      "format": "webp"
+    },
+    {
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-serenity-grant-cheque.jpeg",
+      "sourceFile": "artwork/source-company/news/ngif-accelerator-grant-secondary.jpeg",
+      "sourceSha256": "72561b57d6c056b978c9e4caa78ceac199f8d2f11fec89d806f5879dfcddcd8f",
+      "sourceBytes": 240161,
+      "originalDimensions": [
+        1651,
+        1076
+      ],
+      "file": "assets/news/ngif-accelerator-grant-secondary.v1.webp",
+      "bytes": 25156,
+      "dimensions": [
+        800,
+        521
+      ],
+      "quality": 76,
+      "smallFile": "assets/news/ngif-accelerator-grant-secondary.small.v1.webp",
+      "smallBytes": 10190,
+      "smallDimensions": [
+        400,
+        261
+      ],
+      "smallQuality": 76,
+      "operation": "EXIF orientation, whole-frame resize and WebP compression only",
+      "release": "ngif-accelerator-grant",
+      "role": "secondary",
+      "id": "company-editorial-ngif-accelerator-grant-secondary",
+      "classification": "actual-company-editorial-media",
+      "generated": false,
+      "animationCapabilities": [],
+      "format": "webp"
+    },
+    {
+      "sourceUrl": "https://www.serenitypower.ca/news/AB_Serenity.jpeg",
+      "sourceFile": "artwork/source-company/news/alberta-innovates-grant.jpeg",
+      "sourceSha256": "cd87dfa3a44b6d65c15fbcedd688c96a28b69e412e05595bce64ac2ccd689ca7",
+      "sourceBytes": 549957,
+      "originalDimensions": [
+        1920,
+        1080
+      ],
+      "file": "assets/news/alberta-innovates-grant.v1.webp",
+      "bytes": 27198,
+      "dimensions": [
+        800,
+        450
+      ],
+      "quality": 76,
+      "smallFile": "assets/news/alberta-innovates-grant.small.v1.webp",
+      "smallBytes": 5498,
+      "smallDimensions": [
+        400,
+        225
+      ],
+      "smallQuality": 76,
+      "operation": "EXIF orientation, whole-frame resize and WebP compression only",
+      "release": "alberta-innovates-grant",
+      "role": "primary",
+      "id": "company-editorial-alberta-innovates-grant-primary",
+      "classification": "actual-company-editorial-media",
+      "generated": false,
+      "animationCapabilities": [],
+      "format": "webp"
+    }
+  ],
+  "optimizedTotalBytes": 271156
+}

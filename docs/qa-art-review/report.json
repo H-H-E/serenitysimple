@@ -1,0 +1,587 @@
+{
+  "captures": [
+    {
+      "tag": "1440x900_hero_open",
+      "p": 0,
+      "path": "docs/qa-art-review/1440x900_hero_open.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 0,
+      "loadedSVGs": 3,
+      "domElements": 818,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s01_rest",
+      "p": 0.02625,
+      "path": "docs/qa-art-review/1440x900_s01_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 0,
+      "loadedSVGs": 3,
+      "domElements": 818,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s02_rest",
+      "p": 0.08875,
+      "path": "docs/qa-art-review/1440x900_s02_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 1,
+      "loadedSVGs": 2,
+      "domElements": 891,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s03_rest",
+      "p": 0.15125,
+      "path": "docs/qa-art-review/1440x900_s03_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 2,
+      "loadedSVGs": 2,
+      "domElements": 882,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s04_rest",
+      "p": 0.21375,
+      "path": "docs/qa-art-review/1440x900_s04_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 3,
+      "loadedSVGs": 2,
+      "domElements": 1038,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s05_rest",
+      "p": 0.27625,
+      "path": "docs/qa-art-review/1440x900_s05_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 4,
+      "loadedSVGs": 2,
+      "domElements": 984,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s06_rest",
+      "p": 0.33875,
+      "path": "docs/qa-art-review/1440x900_s06_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 5,
+      "loadedSVGs": 2,
+      "domElements": 751,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s07_rest",
+      "p": 0.40125,
+      "path": "docs/qa-art-review/1440x900_s07_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 6,
+      "loadedSVGs": 2,
+      "domElements": 790,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s08_rest",
+      "p": 0.46375,
+      "path": "docs/qa-art-review/1440x900_s08_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 7,
+      "loadedSVGs": 2,
+      "domElements": 911,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s09_rest",
+      "p": 0.52625,
+      "path": "docs/qa-art-review/1440x900_s09_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 8,
+      "loadedSVGs": 2,
+      "domElements": 920,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s10_rest",
+      "p": 0.58875,
+      "path": "docs/qa-art-review/1440x900_s10_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 9,
+      "loadedSVGs": 2,
+      "domElements": 920,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s11_rest",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/1440x900_s11_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 929,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s12_rest",
+      "p": 0.71375,
+      "path": "docs/qa-art-review/1440x900_s12_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 11,
+      "loadedSVGs": 2,
+      "domElements": 805,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s13_rest",
+      "p": 0.77625,
+      "path": "docs/qa-art-review/1440x900_s13_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 12,
+      "loadedSVGs": 2,
+      "domElements": 799,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s14_rest",
+      "p": 0.83875,
+      "path": "docs/qa-art-review/1440x900_s14_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 13,
+      "loadedSVGs": 2,
+      "domElements": 924,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s15_rest",
+      "p": 0.90125,
+      "path": "docs/qa-art-review/1440x900_s15_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 14,
+      "loadedSVGs": 2,
+      "domElements": 837,
+      "contrastAudits": []
+    },
+    {
+      "tag": "1440x900_s16_rest",
+      "p": 0.96375,
+      "path": "docs/qa-art-review/1440x900_s16_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ],
+      "activeScene": 15,
+      "loadedSVGs": 1,
+      "domElements": 703,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_hero_open",
+      "p": 0,
+      "path": "docs/qa-art-review/390x844_hero_open.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 0,
+      "loadedSVGs": 3,
+      "domElements": 770,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s01_rest",
+      "p": 0.02625,
+      "path": "docs/qa-art-review/390x844_s01_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 0,
+      "loadedSVGs": 3,
+      "domElements": 770,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s02_rest",
+      "p": 0.08875,
+      "path": "docs/qa-art-review/390x844_s02_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 1,
+      "loadedSVGs": 2,
+      "domElements": 836,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s03_rest",
+      "p": 0.15125,
+      "path": "docs/qa-art-review/390x844_s03_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 2,
+      "loadedSVGs": 2,
+      "domElements": 844,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s04_rest",
+      "p": 0.21375,
+      "path": "docs/qa-art-review/390x844_s04_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 3,
+      "loadedSVGs": 2,
+      "domElements": 955,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s05_rest",
+      "p": 0.27625,
+      "path": "docs/qa-art-review/390x844_s05_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 4,
+      "loadedSVGs": 2,
+      "domElements": 934,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s06_rest",
+      "p": 0.33875,
+      "path": "docs/qa-art-review/390x844_s06_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 5,
+      "loadedSVGs": 2,
+      "domElements": 744,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s07_rest",
+      "p": 0.40125,
+      "path": "docs/qa-art-review/390x844_s07_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 6,
+      "loadedSVGs": 2,
+      "domElements": 751,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s08_rest",
+      "p": 0.46375,
+      "path": "docs/qa-art-review/390x844_s08_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 7,
+      "loadedSVGs": 2,
+      "domElements": 830,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s09_rest",
+      "p": 0.52625,
+      "path": "docs/qa-art-review/390x844_s09_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 8,
+      "loadedSVGs": 2,
+      "domElements": 830,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s10_rest",
+      "p": 0.58875,
+      "path": "docs/qa-art-review/390x844_s10_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 9,
+      "loadedSVGs": 2,
+      "domElements": 830,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s11_rest",
+      "p": 0.65125,
+      "path": "docs/qa-art-review/390x844_s11_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 10,
+      "loadedSVGs": 2,
+      "domElements": 830,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s12_rest",
+      "p": 0.71375,
+      "path": "docs/qa-art-review/390x844_s12_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 11,
+      "loadedSVGs": 2,
+      "domElements": 757,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s13_rest",
+      "p": 0.77625,
+      "path": "docs/qa-art-review/390x844_s13_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 12,
+      "loadedSVGs": 2,
+      "domElements": 751,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s14_rest",
+      "p": 0.83875,
+      "path": "docs/qa-art-review/390x844_s14_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 13,
+      "loadedSVGs": 2,
+      "domElements": 824,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s15_rest",
+      "p": 0.90125,
+      "path": "docs/qa-art-review/390x844_s15_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 14,
+      "loadedSVGs": 2,
+      "domElements": 785,
+      "contrastAudits": []
+    },
+    {
+      "tag": "390x844_s16_rest",
+      "p": 0.96375,
+      "path": "docs/qa-art-review/390x844_s16_rest.webp",
+      "overflow": [],
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "activeScene": 15,
+      "loadedSVGs": 1,
+      "domElements": 703,
+      "contrastAudits": []
+    }
+  ],
+  "checks": [],
+  "issues": [],
+  "runtimeErrors": [],
+  "reviewTarget": "dist",
+  "indexSHA256": "2864c5182f60dc302f96265e4fd45d7de9120770752b06369971fce9c8313578"
+}

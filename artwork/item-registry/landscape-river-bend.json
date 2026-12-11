@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-river-bend",
+      "name": "River Bend",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create a transparent RGBA sprite/asset sheet of exactly20 separate isolated illustrations in a perfectly regular 4-column by5-row grid, equal-size cells, generous empty transparent gutter, NO gridlines, NO text, NO labels, NO border, nothing touching any cell boundary. Each item must be a coherent standalone terrain object. Match the attached reference's fine architectural-engraving illustration and exact mineral palette: graphite #1d3034 outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, midnight #102b35, tiny copper #af633d. Flat clean closed colour regions, sparse elegant geological contour line details, no gradients, no photographic grain, no shadows outside objects. Common eye-level landscape perspective, upper-left light in flat planes. All objects fully bounded on all sides, large distinct silhouettes. Row1: (1) long jagged alpine ridgeline (2) twin mountain summit massif (3) stepped limestone ridge (4) rounded shale foothill. Row2: (5) wide glacial valley cross-section (6) rocky shelf plateau (7) forested island of terrain (8) low riverbank with meandering water. Row3: (9) terraced geological escarpment (10) narrow river bend (11) folded sedimentary mountain (12) sloping gravel access embankment. Row4: (13) snow-capped distant peaks (14) low ridge with sparse conifer grove (15) granite rock outcrop (16) curved grassy hillside. Row5: (17) near-camera dark crag framing wedge from lower left (18) complementary rock framing wedge lower right (19) distant blue mountain saddle (20) sparse alpine conifer cluster with 5 different trees. All20 discrete assets and no other imagery. Background must be fully transparent, including between objects. Highest resolution sheet.",
+      "referenceImage": "artwork/reference/master.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+      "sourceSheetBox": [
+        365,
+        541,
+        305,
+        121
+      ],
+      "sourceSheetSha256": "ca3af4fb607266291c8469c8ebf990c9320a5d1a9d973404483e0f7f95359d7a",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-river-bend-e1d7449161a7.png",
+      "sourceSha256": "e1d7449161a756d5c28e98b6afcb723c6b06b2d7980a24a402b96e03f7cf492e",
+      "viewBox": [
+        0,
+        0,
+        297,
+        113
+      ],
+      "anchors": {
+        "center": [
+          148.5,
+          56.5
+        ],
+        "ground": [
+          148.5,
+          113
+        ]
+      },
+      "palette": [
+        "#b8c2c0",
+        "#4b6367",
+        "#d3d6d1",
+        "#7d8d8c",
+        "#ebebe7"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        297,
+        113
+      ],
+      "file": "assets/universe/svg/landscape-river-bend.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8000,
+      "compressedTransferBytes": 8000,
+      "svgPathCount": 0,
+      "sha256": "5757b80af87094baefd8524ddf6d01ce95c9c740395b865ac890b9108af9626e",
+      "processing": {
+        "validation": {
+          "width": 305,
+          "height": 121,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.007261888632976561,
+          "translucentFraction": 0.9914916677956916,
+          "opaqueFraction": 0.001246443571331798,
+          "visibleBoundingBox": [
+            0,
+            0,
+            305,
+            121
+          ],
+          "sha256": "e1d7449161a756d5c28e98b6afcb723c6b06b2d7980a24a402b96e03f7cf492e",
+          "belowCleanupAlphaFraction": 0.17303888362010567
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 6,
+          "removedPixels": 6118,
+          "removedComponents": 0,
+          "sourceCropBox": [
+            4,
+            4,
+            301,
+            117
+          ]
+        },
+        "colors": 5,
+        "precision": 1,
+        "tolerance": 1.2,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-river-bend/comparison.json"
+      },
+      "referenceImages": [
+        "artwork/reference/master.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.018239594083247334,
+          "p95AbsoluteError": 0.0549019607843137,
+          "ssim": 0.9776935174574042
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.018236670106639145,
+          "p95AbsoluteError": 0.0549019607843137,
+          "ssim": 0.9786002560286069
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        76
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

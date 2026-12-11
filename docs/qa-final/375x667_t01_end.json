@@ -1,0 +1,87 @@
+{
+  "p": 0.06249375,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: The energy is already there.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 153
+    },
+    {
+      "label": "p: At a remote site, fuel can be nearby while reliable electricity is a l",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 166,
+      "x1": 351,
+      "y1": 222
+    },
+    {
+      "label": "p: Natural gas, hydrogen and biogas are part of the fuel-flexibility obje",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 235,
+      "x1": 351,
+      "y1": 288
+    },
+    {
+      "label": "span: Fuel supply",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 304,
+      "x1": 108,
+      "y1": 316
+    },
+    {
+      "label": "span: Local electricity",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 125,
+      "y0": 304,
+      "x1": 229,
+      "y1": 316
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 1,
+  "loadedSVGs": 2,
+  "domElements": 836,
+  "contrastAudits": []
+}

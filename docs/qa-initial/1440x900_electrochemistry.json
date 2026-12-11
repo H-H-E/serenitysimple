@@ -1,0 +1,270 @@
+{
+  "p": 0.28,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 923,
+      "y0": 23,
+      "x1": 991,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1021,
+      "y0": 23,
+      "x1": 1063,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1093,
+      "y0": 23,
+      "x1": 1125,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1155,
+      "y0": 23,
+      "x1": 1189,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1219,
+      "y0": 23,
+      "x1": 1267,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1297,
+      "y0": 23,
+      "x1": 1375,
+      "y1": 67
+    },
+    {
+      "label": "h2: Electricity through chemistry.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 64.8,
+      "fontWeight": 450,
+      "x0": 94,
+      "y0": 135,
+      "x1": 583,
+      "y1": 268
+    },
+    {
+      "label": "p: At the air electrode, oxygen accepts electrons. Oxide ions pass throug",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 17.568,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 290,
+      "x1": 583,
+      "y1": 406
+    },
+    {
+      "label": "p: Air electrode O\u2082 + 4e\u207b \u2192 2O\u00b2\u207b",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 20,
+      "fontWeight": 400,
+      "x0": 113,
+      "y0": 431,
+      "x1": 583,
+      "y1": 482
+    },
+    {
+      "label": "p: Fuel electrode, hydrogen example 2H\u2082 + 2O\u00b2\u207b \u2192 2H\u2082O + 4e\u207b",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 20,
+      "fontWeight": 400,
+      "x0": 113,
+      "y0": 494,
+      "x1": 583,
+      "y1": 545
+    },
+    {
+      "label": "p: Hydrogen is shown for clarity. Carbon-containing fuels produce CO\u2082 and",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 606,
+      "x1": 583,
+      "y1": 639
+    },
+    {
+      "label": "a: DOE fuel-cell handbook",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 617,
+      "x1": 214,
+      "y1": 642
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1440,
+  "viewport": [
+    1440,
+    900
+  ],
+  "activeScene": 4,
+  "loadedSVGs": 2,
+  "domElements": 846,
+  "contrastAudits": [
+    {
+      "label": "a: Technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.176,
+      "reasons": []
+    },
+    {
+      "label": "a: Impact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.183,
+      "reasons": []
+    },
+    {
+      "label": "a: Team",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.18,
+      "reasons": []
+    },
+    {
+      "label": "a: News",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.172,
+      "reasons": []
+    },
+    {
+      "label": "a: Contact",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.172,
+      "reasons": []
+    },
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.137,
+      "reasons": []
+    },
+    {
+      "label": "h2: Electricity through chemistry.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.153,
+      "reasons": []
+    },
+    {
+      "label": "p: At the air electrode, oxygen accepts electrons. Oxide ions pass throug",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.183,
+      "reasons": []
+    },
+    {
+      "label": "p: Air electrode O\u2082 + 4e\u207b \u2192 2O\u00b2\u207b",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.091,
+      "reasons": []
+    },
+    {
+      "label": "p: Fuel electrode, hydrogen example 2H\u2082 + 2O\u00b2\u207b \u2192 2H\u2082O + 4e\u207b",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.126,
+      "reasons": []
+    },
+    {
+      "label": "p: Hydrogen is shown for clarity. Carbon-containing fuels produce CO\u2082 and",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.166,
+      "reasons": []
+    },
+    {
+      "label": "a: DOE fuel-cell handbook",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 4.873,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.182,
+      "reasons": []
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 262,
+    "height": 148,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.21446255415721063,
+    "translucentFraction": 0.7830101093459872,
+    "opaqueFraction": 0.0025273364968021457,
+    "visibleBoundingBox": [
+      0,
+      0,
+      262,
+      148
+    ],
+    "sha256": "c705d9f2e7ede5891ec659ce9fe432d3fa4b534ce250b5538c5b1e1fd611662c",
+    "belowCleanupAlphaFraction": 0.36579327419022073
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5868,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-rental-generator-trailer/applications-b-rental-generator-trailer.webp",
+      "bytes": 12544,
+      "transferBytes": 12544,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007310296376304458,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9954962496797287
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007091004340667565,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9942070099204313
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004802973215429964,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9989788900895148
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004786159169550172,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9987310099878545
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-rental-generator-trailer/applications-b-rental-generator-trailer.avif",
+      "bytes": 10707,
+      "transferBytes": 10707,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006384314264871066,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9969861888859185
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006148537401343869,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9961574780898388
+        },
+        "alphaIntersectionOverUnion": 0.9997081265896677
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004401589132384981,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992450867873182
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004308701781366142,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992201110355713
+          },
+          "alphaIntersectionOverUnion": 0.9992374173868835
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-rental-generator-trailer/applications-b-rental-generator-trailer.svg",
+      "bytes": 16291,
+      "transferBytes": 6805,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04780087676360689,
+          "p95AbsoluteError": 0.19215686274509805,
+          "ssim": 0.8159210223456798
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0455779533462515,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.8059714820919373
+        },
+        "alphaIntersectionOverUnion": 0.9752308130312767
+      },
+      "pathCount": 57,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.040450390875304366,
+            "p95AbsoluteError": 0.16862745098039217,
+            "ssim": 0.8805859376863553
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.039343842112008205,
+            "p95AbsoluteError": 0.1647058823529412,
+            "ssim": 0.8526418777215803
+          },
+          "alphaIntersectionOverUnion": 0.97183446571958
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 10678,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008308319545409802,
+          "p95AbsoluteError": 0.03137254901960787,
+          "ssim": 0.9930623631154736
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008259977534786696,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9919264864470927
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-rental-generator-trailer/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 10678,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008308319545409802,
+        "p95AbsoluteError": 0.03137254901960787,
+        "ssim": 0.9930623631154736
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008259977534786696,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9919264864470927
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-rental-generator-trailer/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

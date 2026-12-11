@@ -1,0 +1,148 @@
+{
+  "input": {
+    "width": 323,
+    "height": 120,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.14055727554179567,
+    "translucentFraction": 0.8591589267285862,
+    "opaqueFraction": 0.00028379772961816305,
+    "visibleBoundingBox": [
+      0,
+      0,
+      323,
+      120
+    ],
+    "sha256": "d82d7712d553ebebd81fe3463e3bf0d934e5d8ad769b94000acf66666fd0be00",
+    "belowCleanupAlphaFraction": 0.5111713106295149
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 14365,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      319,
+      116
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-conifer-ridge/landscape-conifer-ridge.webp",
+      "bytes": 14664,
+      "transferBytes": 14664,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007462466468068706,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9931772863545368
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006495227720717917,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9904750093051632
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-conifer-ridge/landscape-conifer-ridge.avif",
+      "bytes": 12685,
+      "transferBytes": 12685,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006322084389311278,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9958587895317844
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005296711277103434,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9945288643900232
+        },
+        "alphaIntersectionOverUnion": 0.9992670688391498
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-conifer-ridge/landscape-conifer-ridge.svg",
+      "bytes": 9462,
+      "transferBytes": 4066,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.08788130066841553,
+          "p95AbsoluteError": 0.3176470588235295,
+          "ssim": 0.6563859204130208
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06541842662991122,
+          "p95AbsoluteError": 0.2588235294117648,
+          "ssim": 0.7271489708886467
+        },
+        "alphaIntersectionOverUnion": 0.9360646217200781
+      },
+      "pathCount": 13,
+      "tracer": "vtracer",
+      "qualityEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "Original-detail WebP for older Safari compatibility; AVIF retained as measured alternate.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 7274,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009770137162846358,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.988225474105551
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009796188898094449,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9806316636714953
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-conifer-ridge/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 7274,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009770137162846358,
+        "p95AbsoluteError": 0.03921568627450989,
+        "ssim": 0.988225474105551
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009796188898094449,
+        "p95AbsoluteError": 0.03921568627450989,
+        "ssim": 0.9806316636714953
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-conifer-ridge/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

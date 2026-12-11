@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 267,
+    "height": 226,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.33353219979450466,
+    "translucentFraction": 0.6659872062576646,
+    "opaqueFraction": 0.00048059394783069834,
+    "visibleBoundingBox": [
+      0,
+      0,
+      267,
+      226
+    ],
+    "sha256": "eefa74eb47188c53bade2402dd977a47a324d677c04adbee898140b7d143290b",
+    "belowCleanupAlphaFraction": 0.624854993205396
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 17579,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-b-cable-tray-bridge/infrastructure-b-cable-tray-bridge.webp",
+      "bytes": 24382,
+      "transferBytes": 24382,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006195470133961905,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9959069001202561
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005138531719958763,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9947736146950988
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0027114747911413037,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.999541504659852
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0027080438474602437,
+            "p95AbsoluteError": 0.015686274509803894,
+            "ssim": 0.9992036380272741
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-b-cable-tray-bridge/infrastructure-b-cable-tray-bridge.avif",
+      "bytes": 20229,
+      "transferBytes": 20229,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005580565504294365,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9972259588219778
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004504390334570075,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9966923543018276
+        },
+        "alphaIntersectionOverUnion": 0.9979322411324957
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0025410941279398894,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9997138012440937
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002423481378553171,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.9996117268279238
+          },
+          "alphaIntersectionOverUnion": 0.9979821758870019
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-b-cable-tray-bridge/infrastructure-b-cable-tray-bridge.svg",
+      "bytes": 34708,
+      "transferBytes": 13347,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05766733107128149,
+          "p95AbsoluteError": 0.30980392156862746,
+          "ssim": 0.7804263243871375
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03073819100408716,
+          "p95AbsoluteError": 0.15294117647058822,
+          "ssim": 0.8392494186913505
+        },
+        "alphaIntersectionOverUnion": 0.8311573747353563
+      },
+      "pathCount": 72,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.050709347606059045,
+            "p95AbsoluteError": 0.2705882352941176,
+            "ssim": 0.8473559306636426
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.02717170157651862,
+            "p95AbsoluteError": 0.13725490196078427,
+            "ssim": 0.8860909745038948
+          },
+          "alphaIntersectionOverUnion": 0.8298882681564246
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 15580,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.006457245620141548,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.993078298651512
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006462350620721661,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9887648893136771
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-b-cable-tray-bridge/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 15580,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.006457245620141548,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.993078298651512
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.006462350620721661,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9887648893136771
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-b-cable-tray-bridge/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

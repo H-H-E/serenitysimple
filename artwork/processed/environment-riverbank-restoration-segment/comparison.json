@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 271,
+    "height": 192,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.10343634686346863,
+    "translucentFraction": 0.8965444341943419,
+    "opaqueFraction": 1.9218942189421895e-05,
+    "visibleBoundingBox": [
+      0,
+      0,
+      271,
+      192
+    ],
+    "sha256": "d8853fc423a00f995e70f3f20960eeb41a1cc764dfd0966f367b8b621d0ee065",
+    "belowCleanupAlphaFraction": 0.3402713714637146
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 12325,
+    "removedComponents": 2
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/environment-riverbank-restoration-segment/environment-riverbank-restoration-segment.webp",
+      "bytes": 25678,
+      "transferBytes": 25678,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.010071479391264498,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9948211505886349
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009227177443343062,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9947671954919678
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006071196612817035,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9991882830696961
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006073745221358983,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9991245982589744
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/environment-riverbank-restoration-segment/environment-riverbank-restoration-segment.avif",
+      "bytes": 21410,
+      "transferBytes": 21410,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008384257249435237,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9965542002324926
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00751787236009615,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9966454443769696
+        },
+        "alphaIntersectionOverUnion": 0.9991181121518063
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005055288362724545,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9994730597909407
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004950466559789535,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9995058102649452
+          },
+          "alphaIntersectionOverUnion": 0.9993005595523581
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/environment-riverbank-restoration-segment/environment-riverbank-restoration-segment.svg",
+      "bytes": 51396,
+      "transferBytes": 18500,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06031707988648513,
+          "p95AbsoluteError": 0.21960784313725495,
+          "ssim": 0.7070922240934427
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.052109712273593324,
+          "p95AbsoluteError": 0.180392156862745,
+          "ssim": 0.7322070563881575
+        },
+        "alphaIntersectionOverUnion": 0.9588949180232219
+      },
+      "pathCount": 197,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04897019772269495,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.820862194235895
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.042326139680190736,
+            "p95AbsoluteError": 0.14117647058823526,
+            "ssim": 0.837123399554219
+          },
+          "alphaIntersectionOverUnion": 0.9524081477251095
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 13014,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01473013900395839,
+          "p95AbsoluteError": 0.0549019607843137,
+          "ssim": 0.9864179891489403
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014751311792322565,
+          "p95AbsoluteError": 0.0549019607843137,
+          "ssim": 0.9853797393406418
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/environment-riverbank-restoration-segment/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 13014,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01473013900395839,
+        "p95AbsoluteError": 0.0549019607843137,
+        "ssim": 0.9864179891489403
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.014751311792322565,
+        "p95AbsoluteError": 0.0549019607843137,
+        "ssim": 0.9853797393406418
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/environment-riverbank-restoration-segment/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

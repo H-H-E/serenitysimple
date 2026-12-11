@@ -1,0 +1,123 @@
+{
+  "p": 0,
+  "boxes": [
+    {
+      "label": "h1: Power, made local.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 62.456,
+      "fontWeight": 450,
+      "x0": 20,
+      "y0": 109,
+      "x1": 370,
+      "y1": 239
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 26,
+      "y0": 256,
+      "x1": 364,
+      "y1": 328
+    },
+    {
+      "label": "a: Follow the energy",
+      "color": "rgb(244, 241, 233)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 46,
+      "y0": 351,
+      "x1": 214,
+      "y1": 398
+    },
+    {
+      "label": "a: The technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 231,
+      "y0": 353,
+      "x1": 344,
+      "y1": 395
+    },
+    {
+      "label": "p: Solid oxide fuel cells. Built for remote and industrial power.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 39,
+      "y0": 418,
+      "x1": 351,
+      "y1": 434
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 0,
+  "loadedSVGs": 2,
+  "domElements": 639,
+  "contrastAudits": [
+    {
+      "label": "h1: Power, made local.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.123,
+      "reasons": []
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 11.905,
+      "worstCell": 11.934,
+      "lastLineP20": 11.934,
+      "backgroundStd": 0.194,
+      "reasons": []
+    },
+    {
+      "label": "a: Follow the energy",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.072,
+      "reasons": []
+    },
+    {
+      "label": "a: The technology",
+      "passed": true,
+      "required": 4.5,
+      "median": 11.934,
+      "p15": 11.911,
+      "worstCell": 11.934,
+      "lastLineP20": 11.934,
+      "backgroundStd": 0.151,
+      "reasons": []
+    },
+    {
+      "label": "p: Solid oxide fuel cells. Built for remote and industrial power.",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.757,
+      "p15": 4.656,
+      "worstCell": 5.757,
+      "lastLineP20": 5.746,
+      "backgroundStd": 0.193,
+      "reasons": []
+    }
+  ]
+}

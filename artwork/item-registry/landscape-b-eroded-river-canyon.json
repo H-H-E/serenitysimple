@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-b-eroded-river-canyon",
+      "name": "Eroded river canyon",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Snow-lined triangular summit; Layered shale bluff; Wide asymmetric mountain ridge; U-shaped glacial valley.\nRow2: Eroded river canyon; Coastal promontory; Birch tree cluster; Low alpine shrub group.\nRow3: Ridge of spruce silhouettes; Sparse larch stand; Meandering stream segment; Braided river delta.\nRow4: Gravel service road junction; Road bridge approach; Isolated flat-topped mesa; Rough sloped scree field.\nRow5: Parallel geological contour island; Broken basalt escarpment; Winding upland footpath; Long foreground stone bank.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-b.png",
+      "sourceSheetBox": [
+        13,
+        367,
+        267,
+        170
+      ],
+      "sourceSheetSha256": "88a687e7809e59725071765cc74503fb62a76a9840522dcf5a4b9670709f2029",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-b-eroded-river-canyon-df794ee25917.png",
+      "sourceSha256": "df794ee259170f95cb16fffdfb4cd896b00dc2b76315cfc4a996075422c5286b",
+      "viewBox": [
+        0,
+        0,
+        267,
+        170
+      ],
+      "anchors": {
+        "center": [
+          133.5,
+          85.0
+        ],
+        "ground": [
+          133.5,
+          166
+        ]
+      },
+      "palette": [
+        "#45636a",
+        "#cfcfc8",
+        "#e3e1d8",
+        "#70878a",
+        "#b5bbb7",
+        "#a1a7a7",
+        "#9aadaf"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        263,
+        166
+      ],
+      "file": "assets/universe/svg/landscape-b-eroded-river-canyon.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 11254,
+      "compressedTransferBytes": 11254,
+      "svgPathCount": 0,
+      "sha256": "4388c8d8d9c8dfb6185ca1b8f4a5538ae350d8d97d1746d84edde023cd790782",
+      "processing": {
+        "validation": {
+          "width": 267,
+          "height": 170,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.05109054857898215,
+          "translucentFraction": 0.9480061687596387,
+          "opaqueFraction": 0.0009032826613791584,
+          "visibleBoundingBox": [
+            0,
+            0,
+            267,
+            170
+          ],
+          "sha256": "df794ee259170f95cb16fffdfb4cd896b00dc2b76315cfc4a996075422c5286b",
+          "belowCleanupAlphaFraction": 0.1590658735404274
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4901,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-b-eroded-river-canyon/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007097222222222223,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9984017058311749
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0071062091503267975,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9984152645029535
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/landscape-b-eroded-river-canyon/landscape-b-eroded-river-canyon.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.017199526529772014,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9740952923875349
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01722561885646647,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9740749617220388
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        127
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

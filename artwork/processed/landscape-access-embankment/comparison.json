@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 321,
+    "height": 148,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.08783783783783784,
+    "translucentFraction": 0.9119306222109961,
+    "opaqueFraction": 0.0002315399511661194,
+    "visibleBoundingBox": [
+      0,
+      0,
+      321,
+      148
+    ],
+    "sha256": "75de5396fad453ee136d3fbe394f8679d249ac246d31f6ae7a6c89206f5dad6a"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 18838,
+    "removedComponents": 2,
+    "sourceCropBox": [
+      4,
+      4,
+      317,
+      144
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-access-embankment/landscape-access-embankment.webp",
+      "bytes": 18038,
+      "transferBytes": 18038,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.028126083234145626,
+          "p95AbsoluteError": 0.10588235294117654,
+          "ssim": 0.9244378142990866
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.02845058364133726,
+          "p95AbsoluteError": 0.10588235294117654,
+          "ssim": 0.9172052814397994
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-access-embankment/landscape-access-embankment.avif",
+      "bytes": 7630,
+      "transferBytes": 7630,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.028110004385140636,
+          "p95AbsoluteError": 0.10588235294117654,
+          "ssim": 0.9254673171180067
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.02845741491484773,
+          "p95AbsoluteError": 0.10588235294117648,
+          "ssim": 0.9186886221886504
+        },
+        "alphaIntersectionOverUnion": 0.9996607150430468
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-access-embankment/landscape-access-embankment.svg",
+      "bytes": 21074,
+      "transferBytes": 8384,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04454041041336662,
+          "p95AbsoluteError": 0.20392156862745103,
+          "ssim": 0.7551780272050376
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0413159896546478,
+          "p95AbsoluteError": 0.17647058823529416,
+          "ssim": 0.7633551667805968
+        },
+        "alphaIntersectionOverUnion": 0.964015538744633
+      },
+      "pathCount": 22,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 260,
+    "height": 153,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2150326797385621,
+    "translucentFraction": 0.7832076420311714,
+    "opaqueFraction": 0.0017596782302664656,
+    "visibleBoundingBox": [
+      0,
+      0,
+      260,
+      153
+    ],
+    "sha256": "5d0bc802d22b2fcfad93e926513c58291756248e27f96ec3f5aaff674c2a7e0b",
+    "belowCleanupAlphaFraction": 0.3296882855706385
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4561,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/technical-fuse-holder-assembly/technical-fuse-holder-assembly.webp",
+      "bytes": 14138,
+      "transferBytes": 14138,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006914434619163569,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9946730325346426
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007169234712487307,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9929442358332796
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004691325014854426,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9986163332755637
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004693008516537927,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9985448571244137
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/technical-fuse-holder-assembly/technical-fuse-holder-assembly.avif",
+      "bytes": 12453,
+      "transferBytes": 12453,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0059162978078779686,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9964020818499567
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006148621338932757,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9947688953231042
+        },
+        "alphaIntersectionOverUnion": 0.999885627144491
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0043585858585858585,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9989422599893327
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004292038027332144,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9990377103505255
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/technical-fuse-holder-assembly/technical-fuse-holder-assembly.svg",
+      "bytes": 28082,
+      "transferBytes": 11358,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05807933832155285,
+          "p95AbsoluteError": 0.25098039215686274,
+          "ssim": 0.791775523780753
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05316183453438355,
+          "p95AbsoluteError": 0.22745098039215683,
+          "ssim": 0.7847776130569133
+        },
+        "alphaIntersectionOverUnion": 0.981257014590348
+      },
+      "pathCount": 63,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.049786393345216874,
+            "p95AbsoluteError": 0.21176470588235297,
+            "ssim": 0.8490862819721158
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.045158348187759954,
+            "p95AbsoluteError": 0.18823529411764703,
+            "ssim": 0.845747255610412
+          },
+          "alphaIntersectionOverUnion": 0.9798332582244255
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8492,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01184186329899191,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9887616856467459
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011841475573280158,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9883275815139975
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/technical-fuse-holder-assembly/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8492,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01184186329899191,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9887616856467459
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011841475573280158,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9883275815139975
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/technical-fuse-holder-assembly/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

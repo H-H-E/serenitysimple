@@ -1,0 +1,187 @@
+{
+  "p": 0.7975,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: The people building it.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 120
+    },
+    {
+      "label": "p: Meet the leadership guiding Serenity from fuel-cell research toward fi",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 133,
+      "x1": 351,
+      "y1": 170
+    },
+    {
+      "label": "figcaption: Aleisha Reese Cerny CEO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 318,
+      "x1": 181,
+      "y1": 357
+    },
+    {
+      "label": "strong: Aleisha Reese Cerny",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 24,
+      "y0": 324,
+      "x1": 181,
+      "y1": 341
+    },
+    {
+      "label": "span: CEO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 344,
+      "x1": 181,
+      "y1": 357
+    },
+    {
+      "label": "figcaption: Yvonne Liu COO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 318,
+      "x1": 351,
+      "y1": 357
+    },
+    {
+      "label": "strong: Yvonne Liu",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 195,
+      "y0": 324,
+      "x1": 351,
+      "y1": 341
+    },
+    {
+      "label": "span: COO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 344,
+      "x1": 351,
+      "y1": 357
+    },
+    {
+      "label": "figcaption: Michael Pastula CTO",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 502,
+      "x1": 181,
+      "y1": 542
+    },
+    {
+      "label": "strong: Michael Pastula",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 24,
+      "y0": 508,
+      "x1": 181,
+      "y1": 526
+    },
+    {
+      "label": "span: CTO",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 529,
+      "x1": 181,
+      "y1": 542
+    },
+    {
+      "label": "figcaption: Yifei Yan Head of R&D",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 502,
+      "x1": 351,
+      "y1": 542
+    },
+    {
+      "label": "strong: Yifei Yan",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 195,
+      "y0": 508,
+      "x1": 351,
+      "y1": 526
+    },
+    {
+      "label": "span: Head of R&D",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 195,
+      "y0": 529,
+      "x1": 351,
+      "y1": 542
+    },
+    {
+      "label": "a: Join the team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 552,
+      "x1": 130,
+      "y1": 594
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 12,
+  "loadedSVGs": 2,
+  "domElements": 752,
+  "contrastAudits": []
+}

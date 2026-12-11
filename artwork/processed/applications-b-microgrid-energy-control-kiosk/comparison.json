@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 254,
+    "height": 206,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.31927987156945187,
+    "translucentFraction": 0.680108554391866,
+    "opaqueFraction": 0.0006115740386820579,
+    "visibleBoundingBox": [
+      0,
+      0,
+      253,
+      206
+    ],
+    "sha256": "b976b5d50dd8658287b6efd52fe5624b0aa292797c8e822ea654067ac2981391",
+    "belowCleanupAlphaFraction": 0.47999006192187144
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 8409,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-microgrid-energy-control-kiosk/applications-b-microgrid-energy-control-kiosk.webp",
+      "bytes": 17246,
+      "transferBytes": 17246,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006886078846083702,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9956905132575723
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006628108522414138,
+          "p95AbsoluteError": 0.02745098039215682,
+          "ssim": 0.9952938070796312
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004317511339690703,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9991586329162798
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004312154005500197,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.999148780785819
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-microgrid-energy-control-kiosk/applications-b-microgrid-energy-control-kiosk.avif",
+      "bytes": 14249,
+      "transferBytes": 14249,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005933767131193123,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9975148975878226
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005666128541470865,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9971613837672312
+        },
+        "alphaIntersectionOverUnion": 0.9996158574062692
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003908568163148685,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9994889784282006
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0038290653237615623,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9995642723613356
+          },
+          "alphaIntersectionOverUnion": 0.99967155682067
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-microgrid-energy-control-kiosk/applications-b-microgrid-energy-control-kiosk.svg",
+      "bytes": 21208,
+      "transferBytes": 8723,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05833029794747957,
+          "p95AbsoluteError": 0.2235294117647058,
+          "ssim": 0.7807266138963926
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04821816604734802,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.8020086980562676
+        },
+        "alphaIntersectionOverUnion": 0.9575728584044746
+      },
+      "pathCount": 44,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05025079467123826,
+            "p95AbsoluteError": 0.18823529411764706,
+            "ssim": 0.8458345596501541
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.042128361727204536,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.8628723988514345
+          },
+          "alphaIntersectionOverUnion": 0.962685780541794
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11122,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009908375695957396,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9886922525959982
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009907286371338657,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9883631257268785
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-microgrid-energy-control-kiosk/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11122,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009908375695957396,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9886922525959982
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009907286371338657,
+        "p95AbsoluteError": 0.04313725490196074,
+        "ssim": 0.9883631257268785
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-microgrid-energy-control-kiosk/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

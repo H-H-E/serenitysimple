@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-a-conceptual-planar-ceramic-stack",
+      "name": "Conceptual planar ceramic stack",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationHistory": [
+        {
+          "sourceImage": "artwork/sources/sheet-machinery-a.png",
+          "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Conceptual integrated fuel-cell enclosure; Conceptual planar ceramic stack; Lifted enclosure roof panel; Ventilated enclosure side panel.\nRow2: Bolted base frame; Air inlet filter housing; Centrifugal air blower; Tubular heat recuperator.\nRow3: Insulated hotbox shell; Fuel conditioning cartridge; Compact reformer vessel; Anode exhaust manifold.\nRow4: Cathode air manifold; DC busbar assembly; Power electronics module; Inverter housing with fins.\nRow5: Electronic control unit; Flexible thermal expansion coupling; High-temperature insulation block; Stack compression endplate.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+          "referenceImages": [
+            "artwork/reference/master-composition.png"
+          ],
+          "status": "retained original; superseded for large scene display"
+        },
+        {
+          "sourceImage": "artwork/sources/highres-machinery.png",
+          "generationPrompt": "Create a high-resolution production asset sheet with EXACTLY FOUR independent industrial illustrations in a regular 2-column by2-row invisible grid, square canvas, each object large and finely detailed but vector-ready. True transparent RGBA everywhere outside objects, wide clear gutters. No grid lines, labels, text, logos, watermarks, no shadowsoutsideobjects. Use attached sheets as style and objectgeometry references. Top-left: a conceptual integrated solid-oxide fuel-cell generator enclosure, square precision ivory cabinet with clean bolted panels, side louvers, lower copper gas connection and restrained rooftop thermal housing, three-quarter orthographic viewpoint. Top-right: a conceptual planar ceramic fuel-cell stack, finely separated horizontal thin plates between bolted compression endplates, graphite-blue plates with ivory ends and two small copper terminal tabs, correctly coherent mechanical geometry, no flow diagram. Bottom-left: the separate rectangular bolted base frame for that enclosure, open center with two crossmembers, shallow elevation, lifting points, ivory steel beams and graphite outlines. Bottom-right: a sophisticated research-laboratory workbench, low wide cabinet with drawers, solid flat tabletop, adjustable examination lamp, several ceramic test specimens and one small precision instrument, no people, no text. Exactly4items,85% of eachcell; no overlap. Contemporary Swiss/Japanese architectural engraving with clean closed shapes, sparse fine lines, 5–7 flat colours: graphite #1d3034, ivory #f4f1e9, mineral #e2e5df, blue #587078, midnight #102b35, restrained copper #af633d. Upperleft flat-plane light. No gradients, glow, grain, photographic texture. All equipment conceptual, not a proprietary blueprint or actual lab. Highestresolution for500–700pxdesktop display.",
+          "referenceImages": [
+            "artwork/sources/sheet-machinery-a.png",
+            "artwork/sources/sheet-editorial.png"
+          ],
+          "status": "preferred higher resolution source"
+        }
+      ],
+      "productionRole": "core-scene",
+      "referenceImages": [
+        "artwork/sources/sheet-machinery-a.png",
+        "artwork/sources/sheet-editorial.png"
+      ],
+      "generationPrompt": "Create a high-resolution production asset sheet with EXACTLY FOUR independent industrial illustrations in a regular 2-column by2-row invisible grid, square canvas, each object large and finely detailed but vector-ready. True transparent RGBA everywhere outside objects, wide clear gutters. No grid lines, labels, text, logos, watermarks, no shadowsoutsideobjects. Use attached sheets as style and objectgeometry references. Top-left: a conceptual integrated solid-oxide fuel-cell generator enclosure, square precision ivory cabinet with clean bolted panels, side louvers, lower copper gas connection and restrained rooftop thermal housing, three-quarter orthographic viewpoint. Top-right: a conceptual planar ceramic fuel-cell stack, finely separated horizontal thin plates between bolted compression endplates, graphite-blue plates with ivory ends and two small copper terminal tabs, correctly coherent mechanical geometry, no flow diagram. Bottom-left: the separate rectangular bolted base frame for that enclosure, open center with two crossmembers, shallow elevation, lifting points, ivory steel beams and graphite outlines. Bottom-right: a sophisticated research-laboratory workbench, low wide cabinet with drawers, solid flat tabletop, adjustable examination lamp, several ceramic test specimens and one small precision instrument, no people, no text. Exactly4items,85% of eachcell; no overlap. Contemporary Swiss/Japanese architectural engraving with clean closed shapes, sparse fine lines, 5–7 flat colours: graphite #1d3034, ivory #f4f1e9, mineral #e2e5df, blue #587078, midnight #102b35, restrained copper #af633d. Upperleft flat-plane light. No gradients, glow, grain, photographic texture. All equipment conceptual, not a proprietary blueprint or actual lab. Highestresolution for500–700pxdesktop display.",
+      "referenceImage": "artwork/sources/sheet-machinery-a.png",
+      "sourceSheet": "artwork/sources/highres-machinery.png",
+      "sourceSheetBox": [
+        678,
+        78,
+        539,
+        492
+      ],
+      "sourceSheetSha256": "5b69a26962e6ff90bf1b4363d2606f01d0106b027e7e59db820b7efc3fc366a0",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-a-conceptual-planar-ceramic-stack-60da62849899.png",
+      "sourceSha256": "60da62849899ba904c0fd2ef0984cf9cf67e7e9e243ac1ffd412bd41dcf18097",
+      "viewBox": [
+        0,
+        0,
+        539,
+        492
+      ],
+      "anchors": {
+        "center": [
+          269.5,
+          246.0
+        ],
+        "ground": [
+          269.5,
+          488
+        ]
+      },
+      "palette": [
+        "#e4e0d8",
+        "#75878c",
+        "#2b3a40",
+        "#9eaaab",
+        "#aaaaaa",
+        "#d8aa88",
+        "#aaaaa7"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        535,
+        488
+      ],
+      "file": "assets/universe/svg/machinery-a-conceptual-planar-ceramic-stack.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 61936,
+      "compressedTransferBytes": 61936,
+      "svgPathCount": 0,
+      "sha256": "fc9d78048f05570febb5f93777e98996e09d5829e8b94c0e1734434dfed6340f",
+      "processing": {
+        "validation": {
+          "width": 539,
+          "height": 492,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2813664268368101,
+          "translucentFraction": 0.7166613873930947,
+          "opaqueFraction": 0.0019721857700951777,
+          "visibleBoundingBox": [
+            0,
+            1,
+            539,
+            492
+          ],
+          "sha256": "60da62849899ba904c0fd2ef0984cf9cf67e7e9e243ac1ffd412bd41dcf18097",
+          "belowCleanupAlphaFraction": 0.31011207143611325
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 7623,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 539,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006313498545513302,
+            "p95AbsoluteError": 0.023529411764705882,
+            "ssim": 0.9973697970441462
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006300465492922964,
+            "p95AbsoluteError": 0.023529411764705882,
+            "ssim": 0.9973352731371928
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/machinery-a-conceptual-planar-ceramic-stack.svg",
+      "rasterPixelDimensions": [
+        539,
+        492
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.00871846644545968,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9951300645362599
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008700750563837263,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9950048509035119
+        },
+        "alphaIntersectionOverUnion": 1.0
+      }
+    }
+  ]
+}

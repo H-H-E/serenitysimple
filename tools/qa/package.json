@@ -1,0 +1,11 @@
+{
+  "name": "serenity-performance-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "lighthouse": "13.8.0",
+    "chrome-launcher": "1.2.3"
+  }
+}

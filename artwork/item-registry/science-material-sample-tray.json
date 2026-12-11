@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-material-sample-tray",
+      "name": "Material sample tray",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        288,
+        1162,
+        262,
+        188
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-material-sample-tray-22a4d9323654.png",
+      "sourceSha256": "22a4d93236549231e910755ecf8dda9d23f302524e86d983b0c5a72eb5f86400",
+      "viewBox": [
+        0,
+        0,
+        262,
+        188
+      ],
+      "anchors": {
+        "center": [
+          131.0,
+          94.0
+        ],
+        "ground": [
+          130.5,
+          184
+        ]
+      },
+      "palette": [
+        "#dbdad4",
+        "#596a6f",
+        "#8f9c9d",
+        "#a2abab",
+        "#9baba9",
+        "#9daba5",
+        "#9daba6"
+      ],
+      "boundingBox": [
+        3,
+        4,
+        258,
+        184
+      ],
+      "file": "assets/universe/svg/science-material-sample-tray.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 15566,
+      "compressedTransferBytes": 15566,
+      "svgPathCount": 0,
+      "sha256": "5d92dab710f0971ae297e7a9c48474986926b393421e2e1853db6872fd9d5bda",
+      "processing": {
+        "validation": {
+          "width": 262,
+          "height": 188,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.22261247360727626,
+          "translucentFraction": 0.7737331492610038,
+          "opaqueFraction": 0.0036543771317199933,
+          "visibleBoundingBox": [
+            0,
+            0,
+            262,
+            188
+          ],
+          "sha256": "22a4d93236549231e910755ecf8dda9d23f302524e86d983b0c5a72eb5f86400",
+          "belowCleanupAlphaFraction": 0.3221130420659412
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4901,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-material-sample-tray/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005311950294521101,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9984322665600042
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005284273380133947,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9985194203982759
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-material-sample-tray/science-material-sample-tray.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.010901243178230635,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9825657201659537
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010836143780234198,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9828946897699316
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        262,
+        188
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

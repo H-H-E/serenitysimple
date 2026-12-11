@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 249,
+    "height": 214,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2375295574822655,
+    "translucentFraction": 0.7618323762339075,
+    "opaqueFraction": 0.0006380662838268964,
+    "visibleBoundingBox": [
+      0,
+      0,
+      249,
+      214
+    ],
+    "sha256": "d1dfa51c27ea07adbe242abbcf00e3730ebaf0754bdf234ff168ecad7a77b0ce",
+    "belowCleanupAlphaFraction": 0.4755658146605112
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 12684,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-dc-busbar-assembly/machinery-a-dc-busbar-assembly.webp",
+      "bytes": 21062,
+      "transferBytes": 21062,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00784740574907289,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9966550075320934
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00814215263104829,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9950220220587624
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0054976946851091855,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9994002726249359
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005487223657766293,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9993589565656003
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-dc-busbar-assembly/machinery-a-dc-busbar-assembly.avif",
+      "bytes": 18157,
+      "transferBytes": 18157,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006793700978245642,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9977062919749904
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00708925740221898,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9961698738273124
+        },
+        "alphaIntersectionOverUnion": 0.999630450849963
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004946986201888163,
+            "p95AbsoluteError": 0.023529411764705854,
+            "ssim": 0.9995989819476556
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004875107665805341,
+            "p95AbsoluteError": 0.023529411764705854,
+            "ssim": 0.9996330827636962
+          },
+          "alphaIntersectionOverUnion": 0.9996946564885496
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-dc-busbar-assembly/machinery-a-dc-busbar-assembly.svg",
+      "bytes": 31041,
+      "transferBytes": 12199,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0646056953978028,
+          "p95AbsoluteError": 0.2627450980392157,
+          "ssim": 0.795319363507428
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06033722575844886,
+          "p95AbsoluteError": 0.23921568627450981,
+          "ssim": 0.801808449602133
+        },
+        "alphaIntersectionOverUnion": 0.9668715602887571
+      },
+      "pathCount": 55,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05644451199945956,
+            "p95AbsoluteError": 0.22745098039215683,
+            "ssim": 0.8411031610856902
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05328084308658864,
+            "p95AbsoluteError": 0.20784313725490197,
+            "ssim": 0.8384197481827962
+          },
+          "alphaIntersectionOverUnion": 0.9660666863381528
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 13860,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.011977960176318588,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9928679886939997
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011957212342301262,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9924091386683337
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-dc-busbar-assembly/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 13860,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.011977960176318588,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9928679886939997
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011957212342301262,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9924091386683337
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-dc-busbar-assembly/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

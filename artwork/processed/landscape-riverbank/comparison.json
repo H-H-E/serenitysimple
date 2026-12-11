@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 320,
+    "height": 105,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.02023809523809524,
+    "translucentFraction": 0.9793452380952381,
+    "opaqueFraction": 0.0004166666666666667,
+    "visibleBoundingBox": [
+      0,
+      0,
+      320,
+      105
+    ],
+    "sha256": "18a803e1883956bf6a6f6f4b50e02f9e699a6f09daf5fafa94f36a6f2f9eea9c"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 5761,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      316,
+      101
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-riverbank/landscape-riverbank.webp",
+      "bytes": 15640,
+      "transferBytes": 15640,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03383627131353026,
+          "p95AbsoluteError": 0.09019607843137256,
+          "ssim": 0.9185079258734972
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.034084328065528795,
+          "p95AbsoluteError": 0.09019607843137245,
+          "ssim": 0.9188598999526427
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-riverbank/landscape-riverbank.avif",
+      "bytes": 6916,
+      "transferBytes": 6916,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.033675507386847596,
+          "p95AbsoluteError": 0.0862745098039216,
+          "ssim": 0.9197415103090096
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.033947406612658285,
+          "p95AbsoluteError": 0.0862745098039216,
+          "ssim": 0.9200844314466642
+        },
+        "alphaIntersectionOverUnion": 0.9998869758505067
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-riverbank/landscape-riverbank.svg",
+      "bytes": 23955,
+      "transferBytes": 9490,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05623346792237028,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.7411175995705945
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06158381407016943,
+          "p95AbsoluteError": 0.19215686274509802,
+          "ssim": 0.7137933157304691
+        },
+        "alphaIntersectionOverUnion": 0.9774978823702721
+      },
+      "pathCount": 59,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 244,
+    "height": 226,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1393261279558973,
+    "translucentFraction": 0.8599847671550849,
+    "opaqueFraction": 0.0006891048890178442,
+    "visibleBoundingBox": [
+      0,
+      0,
+      244,
+      226
+    ],
+    "sha256": "3b509acd57809dc989b35ba98849548ba97547c216f79bbdb7f0994e9f3f05c5",
+    "belowCleanupAlphaFraction": 0.3891447845640505
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 13776,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-b-fuel-injection-pump/machinery-b-fuel-injection-pump.webp",
+      "bytes": 24492,
+      "transferBytes": 24492,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008667431864665202,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9964049668896039
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008074190070631473,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9950701865582886
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005369633704800866,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9992345068347047
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005365495838623219,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991454614222317
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-b-fuel-injection-pump/machinery-b-fuel-injection-pump.avif",
+      "bytes": 21622,
+      "transferBytes": 21622,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007319280050140853,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9976977378506716
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006701527266934628,
+          "p95AbsoluteError": 0.023529411764705903,
+          "ssim": 0.9965405252630247
+        },
+        "alphaIntersectionOverUnion": 0.9998160355664572
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004674973746493001,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9994725300722272
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004574411059387784,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9994962345174601
+          },
+          "alphaIntersectionOverUnion": 0.99983791231056
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-b-fuel-injection-pump/machinery-b-fuel-injection-pump.svg",
+      "bytes": 53482,
+      "transferBytes": 19959,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.060030849711130645,
+          "p95AbsoluteError": 0.2274509803921569,
+          "ssim": 0.7986163327054775
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.051953198707792025,
+          "p95AbsoluteError": 0.18823529411764706,
+          "ssim": 0.811595093436178
+        },
+        "alphaIntersectionOverUnion": 0.9690963658514843
+      },
+      "pathCount": 214,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04933559035124841,
+            "p95AbsoluteError": 0.18039215686274507,
+            "ssim": 0.868379627352835
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0430386984530023,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.8733906000087803
+          },
+          "alphaIntersectionOverUnion": 0.9701950298836112
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 16088,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012325066242713302,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9909354619497244
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012315668609786256,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9898364875910812
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-b-fuel-injection-pump/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 16088,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012325066242713302,
+        "p95AbsoluteError": 0.047058823529411764,
+        "ssim": 0.9909354619497244
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012315668609786256,
+        "p95AbsoluteError": 0.047058823529411764,
+        "ssim": 0.9898364875910812
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-b-fuel-injection-pump/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

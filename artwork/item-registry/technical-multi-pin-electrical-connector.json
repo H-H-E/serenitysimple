@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-multi-pin-electrical-connector",
+      "name": "Multi-pin electrical connector",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        303,
+        341,
+        222,
+        213
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-multi-pin-electrical-connector-728421c0a519.png",
+      "sourceSha256": "728421c0a519d3dc93082d83ff235220c007a4f0f96f765f3d4d89f19e036bdd",
+      "viewBox": [
+        0,
+        0,
+        222,
+        213
+      ],
+      "anchors": {
+        "center": [
+          111.0,
+          106.5
+        ],
+        "ground": [
+          111.0,
+          209
+        ]
+      },
+      "palette": [
+        "#e6e3dc",
+        "#1d2a2c",
+        "#bbbdb9",
+        "#425458",
+        "#7a8788",
+        "#67767a",
+        "#63787d"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        218,
+        209
+      ],
+      "file": "assets/universe/svg/technical-multi-pin-electrical-connector.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 14592,
+      "compressedTransferBytes": 14592,
+      "svgPathCount": 0,
+      "sha256": "20929463d65a0c86bc82e1f1610e13f848f44d00f3c16a234aa7a621670c8b48",
+      "processing": {
+        "validation": {
+          "width": 222,
+          "height": 213,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1419024658461278,
+          "translucentFraction": 0.8575688364420759,
+          "opaqueFraction": 0.0005286977117963034,
+          "visibleBoundingBox": [
+            0,
+            0,
+            222,
+            213
+          ],
+          "sha256": "728421c0a519d3dc93082d83ff235220c007a4f0f96f765f3d4d89f19e036bdd",
+          "belowCleanupAlphaFraction": 0.2345091570443683
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4379,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-multi-pin-electrical-connector/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005799201161946261,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9985226226950296
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005802166545630597,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9984190083841912
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-multi-pin-electrical-connector/technical-multi-pin-electrical-connector.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.013226443355119825,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9861045355219399
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013223651960784314,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9852808542750018
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        192
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

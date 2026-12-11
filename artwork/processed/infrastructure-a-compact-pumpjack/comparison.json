@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 254,
+    "height": 226,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.13593129398648177,
+    "translucentFraction": 0.8638596613476413,
+    "opaqueFraction": 0.00020904466587694237,
+    "visibleBoundingBox": [
+      0,
+      0,
+      254,
+      226
+    ],
+    "sha256": "d37e35c707876ed60762e77d0f3c63cbbf9e4f4e09bf58afc11d22dc3b2cb264",
+    "belowCleanupAlphaFraction": 0.5580795763361438
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 24234,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-a-compact-pumpjack/infrastructure-a-compact-pumpjack.webp",
+      "bytes": 23802,
+      "transferBytes": 23802,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009159959247676026,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9952585570132496
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007089642815991052,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9933735687709593
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004340131374187102,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.999348120951188
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004336331023637525,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.999014330547198
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-a-compact-pumpjack/infrastructure-a-compact-pumpjack.avif",
+      "bytes": 18927,
+      "transferBytes": 18927,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008454034994714673,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9966033236083337
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006358396376923473,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9951468406002864
+        },
+        "alphaIntersectionOverUnion": 0.998991449243587
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004155486756105951,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9995745123820412
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004029551001687224,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9994509360240342
+          },
+          "alphaIntersectionOverUnion": 0.9994945027170479
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-a-compact-pumpjack/infrastructure-a-compact-pumpjack.svg",
+      "bytes": 36790,
+      "transferBytes": 14063,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06355420109185986,
+          "p95AbsoluteError": 0.2901960784313725,
+          "ssim": 0.8047617746042336
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.041061860370004505,
+          "p95AbsoluteError": 0.18039215686274512,
+          "ssim": 0.8448788654249735
+        },
+        "alphaIntersectionOverUnion": 0.8992976087128087
+      },
+      "pathCount": 130,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05483807558110963,
+            "p95AbsoluteError": 0.24313725490196078,
+            "ssim": 0.8685832993833412
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03617927170868348,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.8875606617528572
+          },
+          "alphaIntersectionOverUnion": 0.8977414595392124
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 20904,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007101324723790057,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9949456583750695
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007100299995035757,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9933113865702372
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-a-compact-pumpjack/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 20904,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007101324723790057,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9949456583750695
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.007100299995035757,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9933113865702372
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-a-compact-pumpjack/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

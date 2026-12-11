@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-a-electric-airport-service-cart",
+      "name": "Electric airport service cart",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote gas processing site; Small pipeline compressor facility; Single gas gathering wellpad; Modular data-center exterior.\nRow2: Open data-center structural section; Server rack front view; Server rack rear view; Rack power distribution unit.\nRow3: Data-center coolant manifold; Computer-room cooling unit; Fiber-optic network distribution cabinet; Battery backup cabinet.\nRow4: Raised server-room floor bay; Data-center overhead cable basket; Remote telecommunications station; Small edge compute shelter.\nRow5: Airport ground-support charging unit; Electric airport service cart; Remote runway communications mast; Portable emergency communications shelter.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-a.png",
+      "sourceSheetBox": [
+        303,
+        1170,
+        257,
+        185
+      ],
+      "sourceSheetSha256": "1b52d1987035e47300e0fdc1aa476de9781beabfb7133a22818f90d149e6e174",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-a-electric-airport-service-cart-da65414bf260.png",
+      "sourceSha256": "da65414bf2601b0c7deef691a8e892dcfa400b25a3d1f840119d6965e5838166",
+      "viewBox": [
+        0,
+        0,
+        257,
+        185
+      ],
+      "anchors": {
+        "center": [
+          128.5,
+          92.5
+        ],
+        "ground": [
+          128.5,
+          181
+        ]
+      },
+      "palette": [
+        "#e2e1da",
+        "#808785",
+        "#173039",
+        "#394e55",
+        "#465d64",
+        "#5d5d5d",
+        "#715d49"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        253,
+        181
+      ],
+      "file": "assets/universe/svg/applications-a-electric-airport-service-cart.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 16382,
+      "compressedTransferBytes": 16382,
+      "svgPathCount": 0,
+      "sha256": "a6fd26d49b517d68f53f8e0ccf34934aeed99b659c2e7b825ba8781d54a42123",
+      "processing": {
+        "validation": {
+          "width": 257,
+          "height": 185,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.22494478914712376,
+          "translucentFraction": 0.7731622673256915,
+          "opaqueFraction": 0.0018929435271847724,
+          "visibleBoundingBox": [
+            0,
+            0,
+            257,
+            185
+          ],
+          "sha256": "da65414bf2601b0c7deef691a8e892dcfa400b25a3d1f840119d6965e5838166",
+          "belowCleanupAlphaFraction": 0.43297928278473025
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 9891,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-a-electric-airport-service-cart/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0043621399176954736,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9992266366077445
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004357056402808037,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9988382492661252
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-a-electric-airport-service-cart/applications-a-electric-airport-service-cart.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.007654970145242518,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9932448753130609
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00764199310319704,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9911765825190035
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        257,
+        185
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

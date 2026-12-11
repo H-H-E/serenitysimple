@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "infrastructure-a-communications-antenna-tower",
+      "name": "Communications antenna tower",
+      "category": "industrial-infrastructure",
+      "intendedScenes": [
+        "fuel",
+        "oil-gas",
+        "future"
+      ],
+      "depthPlane": "primary-environment",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "fuel",
+        "oil-gas",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Gas pressure regulator skid; Horizontal gas separator vessel; Vertical knock-out drum; Metering station shelter.\nRow2: Pipeline right-angle manifold; Flanged pipe bridge; Buried-pipeline marker post; Cathodic protection junction box.\nRow3: Gas wellhead assembly; Compact pumpjack; Large industrial valve wheel; Instrumentation mast.\nRow4: Communications antenna tower; Small remote control building; Double storage tank platform; Piping support trestle.\nRow5: Industrial access gate; Safety bollard group; Field control cabinet; Pressure-gauge instrument stand.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-infrastructure-a.png",
+      "sourceSheetBox": [
+        46,
+        847,
+        205,
+        274
+      ],
+      "sourceSheetSha256": "98bcf9377fe4003ebcc09f1bc9682f4f83350e062ccb1effde5b5e4594798aac",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/infrastructure-a-communications-antenna-tower-2eebe155c0a8.png",
+      "sourceSha256": "2eebe155c0a87042640692c23017c00c50851fd51b1cd40c55b1aa91b40f8079",
+      "viewBox": [
+        0,
+        0,
+        205,
+        274
+      ],
+      "anchors": {
+        "center": [
+          102.5,
+          137.0
+        ],
+        "ground": [
+          102.5,
+          270
+        ]
+      },
+      "palette": [
+        "#475354",
+        "#babdb6",
+        "#6f8284",
+        "#75827f",
+        "#758283",
+        "#8b8276",
+        "#758282"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        201,
+        270
+      ],
+      "file": "assets/universe/svg/infrastructure-a-communications-antenna-tower.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 17566,
+      "compressedTransferBytes": 17566,
+      "svgPathCount": 0,
+      "sha256": "55c11c9dae6e7c4560a2c03d26c400d34710d000e42aa71b3366305c610d1719",
+      "processing": {
+        "validation": {
+          "width": 205,
+          "height": 274,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2024568274879829,
+          "translucentFraction": 0.797329535339149,
+          "opaqueFraction": 0.00021363717286807904,
+          "visibleBoundingBox": [
+            0,
+            0,
+            205,
+            274
+          ],
+          "sha256": "2eebe155c0a87042640692c23017c00c50851fd51b1cd40c55b1aa91b40f8079",
+          "belowCleanupAlphaFraction": 0.6555634680434396
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 25451,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/infrastructure-a-communications-antenna-tower/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002460395269218798,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9996266686117674
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.002457983193277311,
+            "p95AbsoluteError": 0.011764705882352955,
+            "ssim": 0.99941516433381
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/infrastructure-a-communications-antenna-tower/infrastructure-a-communications-antenna-tower.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.004682587057729744,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9969170439991426
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004678211917370355,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9958267993111997
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        205,
+        274
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

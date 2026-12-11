@@ -1,0 +1,56 @@
+{
+  "replacements": 10,
+  "uniqueAssetCountIncrease": 0,
+  "results": [
+    {
+      "id": "applications-a-open-data-center-structural-section",
+      "status": "passed",
+      "log": "artwork/processed/applications-a-open-data-center-structural-section/pipeline.log"
+    },
+    {
+      "id": "applications-a-remote-gas-processing-site",
+      "status": "passed",
+      "log": "artwork/processed/applications-a-remote-gas-processing-site/pipeline.log"
+    },
+    {
+      "id": "applications-b-remote-community-cluster-of-houses",
+      "status": "passed",
+      "log": "artwork/processed/applications-b-remote-community-cluster-of-houses/pipeline.log"
+    },
+    {
+      "id": "applications-b-open-pit-mine-terrace",
+      "status": "passed",
+      "log": "artwork/processed/applications-b-open-pit-mine-terrace/pipeline.log"
+    },
+    {
+      "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+      "status": "passed",
+      "log": "artwork/processed/machinery-a-conceptual-integrated-fuel-cell-enclosure/pipeline.log"
+    },
+    {
+      "id": "machinery-a-conceptual-planar-ceramic-stack",
+      "status": "passed",
+      "log": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/pipeline.log"
+    },
+    {
+      "id": "machinery-a-bolted-base-frame",
+      "status": "passed",
+      "log": "artwork/processed/machinery-a-bolted-base-frame/pipeline.log"
+    },
+    {
+      "id": "editorial-architectural-laboratory-workbench",
+      "status": "passed",
+      "log": "artwork/processed/editorial-architectural-laboratory-workbench/pipeline.log"
+    },
+    {
+      "id": "machinery-a-lifted-enclosure-roof-panel",
+      "status": "passed",
+      "log": "artwork/processed/machinery-a-lifted-enclosure-roof-panel/pipeline.log"
+    },
+    {
+      "id": "machinery-a-ventilated-enclosure-side-panel",
+      "status": "passed",
+      "log": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/pipeline.log"
+    }
+  ]
+}

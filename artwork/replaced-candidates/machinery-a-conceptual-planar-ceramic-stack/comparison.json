@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 237,
+    "height": 219,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.19469009498487563,
+    "translucentFraction": 0.8046741036163613,
+    "opaqueFraction": 0.0006358013987630773,
+    "visibleBoundingBox": [
+      0,
+      0,
+      237,
+      219
+    ],
+    "sha256": "497c3f75310ae1c19b746c02adf67f65bcdafb62b2461ef0dd6a3f8bb8de860c",
+    "belowCleanupAlphaFraction": 0.3193842359786525
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6472,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/machinery-a-conceptual-planar-ceramic-stack.webp",
+      "bytes": 23056,
+      "transferBytes": 23056,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008685306515081741,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.997660565129894
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008774336340576986,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9964040538643845
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006069998902838513,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.9994179150449626
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006062914374382847,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.9993916330942548
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/machinery-a-conceptual-planar-ceramic-stack.avif",
+      "bytes": 19469,
+      "transferBytes": 19469,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007217284026173006,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9985645790552151
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00730666644503655,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9973377678451784
+        },
+        "alphaIntersectionOverUnion": 0.9999422849392549
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005309571950282911,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9996599968478053
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005248569771633673,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9996686120779413
+          },
+          "alphaIntersectionOverUnion": 0.9998563115166319
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/machinery-a-conceptual-planar-ceramic-stack.svg",
+      "bytes": 62117,
+      "transferBytes": 21834,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.07101673697756208,
+          "p95AbsoluteError": 0.2588235294117647,
+          "ssim": 0.7883536948058186
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06928573020638422,
+          "p95AbsoluteError": 0.25098039215686274,
+          "ssim": 0.785270079852391
+        },
+        "alphaIntersectionOverUnion": 0.9810311146343536
+      },
+      "pathCount": 155,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.059917869625867926,
+            "p95AbsoluteError": 0.21176470588235297,
+            "ssim": 0.8404609728737183
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05775633610758451,
+            "p95AbsoluteError": 0.2078431372549019,
+            "ssim": 0.8368962944294177
+          },
+          "alphaIntersectionOverUnion": 0.9798634091389143
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 17328,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.013224165389460153,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.993587436686207
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013199257186513958,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9933265890495838
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 17328,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.013224165389460153,
+        "p95AbsoluteError": 0.047058823529411764,
+        "ssim": 0.993587436686207
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.013199257186513958,
+        "p95AbsoluteError": 0.047058823529411764,
+        "ssim": 0.9933265890495838
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-conceptual-planar-ceramic-stack/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

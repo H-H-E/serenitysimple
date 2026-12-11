@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-a-vertical-engraved-steel-column",
+      "name": "Vertical engraved steel column",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "foreground-framing",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Left-edge rocky foreground ledge; Right-edge rocky foreground ledge; Low full-width stone shelf; Slender left-edge spruce frame.\nRow2: Slender right-edge spruce frame; Overhanging pine branch; Angular granite foreground spur; Low creeping shrub border.\nRow3: Dark basalt aperture left half; Dark basalt aperture right half; Close pipeline bend framing left; Close pipeline bend framing right.\nRow4: Large flange aperture ring; Vertical engraved steel column; Horizontal industrial crossbeam; Steel I-beam corner bracket.\nRow5: Cable-tray perspective foreground; Handrail perspective edge; Industrial doorway left jamb; Industrial doorway right jamb.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-a.png",
+      "sourceSheetBox": [
+        353,
+        842,
+        136,
+        241
+      ],
+      "sourceSheetSha256": "e8d21b33498e353e2642f005c0ddf9e6e15a4581723106fbdf879676720eb803",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-a-vertical-engraved-steel-column-1cd8224aeec7.png",
+      "sourceSha256": "1cd8224aeec717123951bddf58185637b63e6aad291fc88dd258f5fb6a4f939e",
+      "viewBox": [
+        0,
+        0,
+        136,
+        241
+      ],
+      "anchors": {
+        "center": [
+          68.0,
+          120.5
+        ],
+        "ground": [
+          68.0,
+          237
+        ]
+      },
+      "palette": [
+        "#d7d8d2",
+        "#3e555d",
+        "#a3acac",
+        "#647b81",
+        "#717b80",
+        "#6c7b83",
+        "#6c7b7d"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        132,
+        237
+      ],
+      "file": "assets/universe/svg/foreground-a-vertical-engraved-steel-column.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 7604,
+      "compressedTransferBytes": 7604,
+      "svgPathCount": 0,
+      "sha256": "288f8cf6e59326268095960102510ebd14eb424caf7c8f7510ca7631a75271aa",
+      "processing": {
+        "validation": {
+          "width": 136,
+          "height": 241,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.31742738589211617,
+          "translucentFraction": 0.6786673175494264,
+          "opaqueFraction": 0.003905296558457408,
+          "visibleBoundingBox": [
+            0,
+            0,
+            136,
+            241
+          ],
+          "sha256": "1cd8224aeec717123951bddf58185637b63e6aad291fc88dd258f5fb6a4f939e",
+          "belowCleanupAlphaFraction": 0.5014644862094215
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 6032,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-a-vertical-engraved-steel-column/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0037630654876329617,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9982685165936707
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0037576316801230295,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9982329143673584
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-a-vertical-engraved-steel-column/foreground-a-vertical-engraved-steel-column.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.007266874693901643,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9852137525719165
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007250682389952156,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9850734861029579
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        136,
+        241
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

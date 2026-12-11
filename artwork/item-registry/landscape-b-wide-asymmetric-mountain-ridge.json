@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-b-wide-asymmetric-mountain-ridge",
+      "name": "Wide asymmetric mountain ridge",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Snow-lined triangular summit; Layered shale bluff; Wide asymmetric mountain ridge; U-shaped glacial valley.\nRow2: Eroded river canyon; Coastal promontory; Birch tree cluster; Low alpine shrub group.\nRow3: Ridge of spruce silhouettes; Sparse larch stand; Meandering stream segment; Braided river delta.\nRow4: Gravel service road junction; Road bridge approach; Isolated flat-topped mesa; Rough sloped scree field.\nRow5: Parallel geological contour island; Broken basalt escarpment; Winding upland footpath; Long foreground stone bank.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-b.png",
+      "sourceSheetBox": [
+        568,
+        103,
+        258,
+        136
+      ],
+      "sourceSheetSha256": "88a687e7809e59725071765cc74503fb62a76a9840522dcf5a4b9670709f2029",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-b-wide-asymmetric-mountain-ridge-dac936347258.png",
+      "sourceSha256": "dac9363472587c6ae85e3000bb3c0362f9b702f0b048c173b0f421d595866bf1",
+      "viewBox": [
+        0,
+        0,
+        258,
+        136
+      ],
+      "anchors": {
+        "center": [
+          129.0,
+          68.0
+        ],
+        "ground": [
+          129.0,
+          132
+        ]
+      },
+      "palette": [
+        "#dfddd6",
+        "#2b4c53",
+        "#668188",
+        "#4f6c74",
+        "#596d73",
+        "#596a6a",
+        "#5e6c72"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        254,
+        132
+      ],
+      "file": "assets/universe/svg/landscape-b-wide-asymmetric-mountain-ridge.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10132,
+      "compressedTransferBytes": 10132,
+      "svgPathCount": 0,
+      "sha256": "2beb5aac27c10e761ad63ad040940f696064ece7ca9734b761426bb5ab662b05",
+      "processing": {
+        "validation": {
+          "width": 258,
+          "height": 136,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.15110579115367076,
+          "translucentFraction": 0.8484667122663019,
+          "opaqueFraction": 0.0004274965800273598,
+          "visibleBoundingBox": [
+            0,
+            0,
+            258,
+            136
+          ],
+          "sha256": "dac9363472587c6ae85e3000bb3c0362f9b702f0b048c173b0f421d595866bf1",
+          "belowCleanupAlphaFraction": 0.2802667578659371
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4532,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004899920024268498,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9968341949019693
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004876864951325115,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9965859139508932
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/landscape-b-wide-asymmetric-mountain-ridge.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008990057491304776,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9760019677615424
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008946357840901979,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9756973482788839
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        258,
+        136
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

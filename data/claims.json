@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "auditedAt": "2026-12-11",
+  "method": "Live browser + deployed source bundles + primary publication checks",
+  "claims": [
+    {
+      "id": "company-identity",
+      "title": "Company identity",
+      "value": "Serenity Power Inc.",
+      "status": "company-description",
+      "sourceUrl": "https://www.serenitypower.ca/",
+      "qualification": "Canadian company developing integrated solid oxide fuel cell power systems. No production deployments inferred.",
+      "intendedScene": 1
+    },
+    {
+      "id": "efficiency",
+      "title": "Electrical efficiency",
+      "value": ">60%",
+      "status": "development-target",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "The hero says 60% efficiency but the comparison explicitly qualifies >60% as a target. Use target wording consistently; no test conditions or certified measurement are supplied.",
+      "intendedScene": 7,
+      "unit": "percent",
+      "comparator": "greater-than",
+      "numericValue": 60
+    },
+    {
+      "id": "startup",
+      "title": "Start-up time",
+      "value": "<15 minutes",
+      "status": "development-target",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "System development target; not a demonstrated startup result.",
+      "intendedScene": 7,
+      "unit": "minutes",
+      "comparator": "less-than",
+      "numericValue": 15
+    },
+    {
+      "id": "system-volume",
+      "title": "Compact system volume",
+      "value": "1 m³ for a 300 kW system",
+      "status": "development-target",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "A larger-platform design target. Do not describe this as the existing 100 W generator or a validated delivered unit.",
+      "intendedScene": 6,
+      "unit": "m3",
+      "numericValue": 1,
+      "powerKW": 300
+    },
+    {
+      "id": "tco",
+      "title": "Total cost of ownership",
+      "value": "Lower TCO",
+      "status": "design-objective",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "No numerical reduction, price, cost model or payback period is stated.",
+      "intendedScene": 7
+    },
+    {
+      "id": "fuel-flexibility",
+      "title": "Fuel flexibility",
+      "value": "Natural gas, H₂, biogas",
+      "status": "development-target",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "Supply composition, contamination, conditioning, reforming, load and ambient conditions require site evaluation. Do not imply arbitrary untreated gas is suitable.",
+      "intendedScene": 2
+    },
+    {
+      "id": "diesel-efficiency",
+      "title": "Diesel comparison",
+      "value": "20–30%",
+      "status": "company-comparison-estimate",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "Company-supplied baseline range, not a universal specification for all diesel equipment.",
+      "intendedScene": 7,
+      "unit": "percent",
+      "numericRange": [
+        20,
+        30
+      ]
+    },
+    {
+      "id": "conventional-efficiency",
+      "title": "Conventional SOFC efficiency comparison",
+      "value": ">60%",
+      "status": "company-comparison-estimate",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "Company-supplied baseline, not a claim that all commercial SOFCs exceed this value.",
+      "intendedScene": 7
+    },
+    {
+      "id": "startup-baselines",
+      "title": "Start-up comparison",
+      "value": "Diesel: seconds; conventional SOFC: 3 hours",
+      "status": "company-comparison-estimate",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "Comparison estimates are dependent on system architecture and conditions.",
+      "intendedScene": 7
+    },
+    {
+      "id": "volume-baselines",
+      "title": "System volume comparison",
+      "value": "Diesel: 15 m³; conventional SOFC: 20 m³",
+      "status": "company-comparison-estimate",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "Comparison row is labeled 300 kW target. If drawn as equivalent cubes, linear dimensions must scale as the cube root of volume. Shapes are illustrative, not equipment dimensions.",
+      "intendedScene": 6
+    },
+    {
+      "id": "fuel-baselines",
+      "title": "Fuel flexibility comparison",
+      "value": "Diesel: diesel only; conventional SOFC: limited",
+      "status": "company-comparison-estimate",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "These are the original site’s shorthand comparison labels. They are not universal descriptions of every generator or SOFC product.",
+      "intendedScene": 7
+    },
+    {
+      "id": "emissions-baselines",
+      "title": "Emissions comparison",
+      "value": "Diesel: high CO₂/NOx/SOx; conventional SOFC: low; Serenity: low",
+      "status": "company-comparison-estimate",
+      "sourceUrl": "https://www.serenitypower.ca/#technology",
+      "qualification": "Preserve low-emission wording; hydrocarbon operation is not zero-carbon. Upstream impacts and auxiliary processes remain relevant.",
+      "intendedScene": 7
+    },
+    {
+      "id": "co2-per-unit",
+      "title": "CO₂ avoided per unit per year",
+      "value": "8 metric tons",
+      "status": "modeled-projection",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "qualification": "No auditable model, rated unit size, operating hours, baseline fuel use or emissions factor is published in this impact section. Do not infer a rating or present as measured avoidance.",
+      "intendedScene": 8,
+      "unit": "metric tons CO2/year",
+      "numericValue": 8
+    },
+    {
+      "id": "noise",
+      "title": "Noise at one metre",
+      "value": "<40 decibels",
+      "status": "development-target",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "qualification": "Distance is given as 1 m. No test protocol, weighting, load condition or verified result is supplied.",
+      "intendedScene": 8,
+      "unit": "dB",
+      "numericValue": 40,
+      "comparator": "less-than",
+      "measurementDistanceMetres": 1
+    },
+    {
+      "id": "fuel-savings",
+      "title": "Fuel savings against diesel",
+      "value": "77%",
+      "status": "modeled-projection",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "qualification": "Site states modeled vs diesel generators. Baseline, duty cycle and calculation inputs are not published. Do not derive this figure from the efficiency table.",
+      "intendedScene": 8,
+      "unit": "percent",
+      "numericValue": 77
+    },
+    {
+      "id": "nox-sox",
+      "title": "NOx/SOx profile",
+      "value": "Lower than combustion generators",
+      "status": "design-objective",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "qualification": "Qualitative lower-emission claim; not zero emissions or a measured pollution certificate.",
+      "intendedScene": 8
+    },
+    {
+      "id": "deployment-scenario",
+      "title": "Modeled deployment scale",
+      "value": "1,000 units",
+      "status": "hypothetical-scenario",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "qualification": "A modeled deployment scenario, not installed base, commercial traction or an order book.",
+      "intendedScene": 8,
+      "unit": "units",
+      "numericValue": 1000
+    },
+    {
+      "id": "scenario-co2",
+      "title": "Modeled annual CO₂ avoided at 1,000 units",
+      "value": "8,000 tons",
+      "status": "modeled-projection",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "qualification": "Source arithmetic is 1,000 × 8. The underlying per-unit assumptions are unpublished.",
+      "intendedScene": 8,
+      "unit": "tons CO2/year",
+      "numericValue": 8000
+    },
+    {
+      "id": "scenario-cars",
+      "title": "Estimated car equivalence",
+      "value": "1,700 cars",
+      "status": "modeled-projection",
+      "sourceUrl": "https://www.serenitypower.ca/#impact",
+      "qualification": "Equivalence reported by the company. No emissions-factor citation or model year is provided; not a literal traffic reduction.",
+      "intendedScene": 8,
+      "unit": "car equivalents",
+      "numericValue": 1700
+    },
+    {
+      "id": "application-oil-gas",
+      "title": "Target market",
+      "value": "Oil & Gas Operations",
+      "status": "target-market",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "qualification": "Potential application, not an announced customer, installed project or market-specific certification.",
+      "intendedScene": 9
+    },
+    {
+      "id": "application-data-centers",
+      "title": "Target market",
+      "value": "Data Centers & Cloud Infrastructure",
+      "status": "target-market",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "qualification": "Potential application, not an announced customer, installed project or market-specific certification.",
+      "intendedScene": 10
+    },
+    {
+      "id": "application-utilities",
+      "title": "Target market",
+      "value": "Remote Utilities & Microgrids",
+      "status": "target-market",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "qualification": "Potential application, not an announced customer, installed project or market-specific certification.",
+      "intendedScene": 11
+    },
+    {
+      "id": "application-rental",
+      "title": "Target market",
+      "value": "Rental Power Providers",
+      "status": "target-market",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "qualification": "Potential application, not an announced customer, installed project or market-specific certification.",
+      "intendedScene": 11
+    },
+    {
+      "id": "application-mining",
+      "title": "Target market",
+      "value": "Mining & Industrial Operations",
+      "status": "target-market",
+      "sourceUrl": "https://www.serenitypower.ca/#contact",
+      "qualification": "Potential application, not an announced customer, installed project or market-specific certification.",
+      "intendedScene": 11
+    },
+    {
+      "id": "dair-award",
+      "title": "DAIR funding",
+      "value": "$75,000",
+      "status": "company-announcement",
+      "sourceUrl": "https://www.serenitypower.ca/news/dair-aviation-funding",
+      "qualification": "Published November 5, 2026; opening dateline November 3, 2026. Both dates retained. Funding supports 1 kW-class development with RXN HUB.",
+      "intendedScene": 14,
+      "amount": 75000,
+      "currency": "not separately labeled in release",
+      "publicationDate": "2026-11-05",
+      "datelineDate": "2026-11-03"
+    },
+    {
+      "id": "dair-system",
+      "title": "DAIR system roadmap",
+      "value": "Existing 100 W integrated generator; planned 1 kW-class station",
+      "status": "company-announcement",
+      "sourceUrl": "https://www.serenitypower.ca/news/dair-aviation-funding",
+      "qualification": "Company wording as of November 2026. Announcement does not establish independent validation, field uptime or commercial deployment.",
+      "intendedScene": 12
+    },
+    {
+      "id": "dair-fuels",
+      "title": "DAIR fuel-flexible station",
+      "value": "Hydrogen, renewable natural gas, biogas, conventional natural gas; >60% electrical efficiency target",
+      "status": "development-target",
+      "sourceUrl": "https://www.serenitypower.ca/news/dair-aviation-funding",
+      "qualification": "Future 1 kW-class system scope. Includes charging, power electronics, fuel processing, thermal management, controls and safety systems.",
+      "intendedScene": 12
+    },
+    {
+      "id": "cto-appointment",
+      "title": "CTO appointment",
+      "value": "Michael Pastula",
+      "status": "company-announcement",
+      "sourceUrl": "https://www.serenitypower.ca/news/michael-pastula-cto",
+      "qualification": "Published May 11, 2026. Older third-party stories naming Yifei Yan CTO are historical; current site lists Yifei as Head of R&D.",
+      "intendedScene": 13,
+      "publicationDate": "2026-05-11"
+    },
+    {
+      "id": "preseed",
+      "title": "Oversubscribed pre-seed round",
+      "value": "$1,165,000 CAD",
+      "status": "company-announcement",
+      "sourceUrl": "https://www.serenitypower.ca/news/pre-seed-funding-round",
+      "qualification": "Headline rounds to $1.16M; exact body amount retained. Led by Avatar Ventures with named participants; no funding sum rederived.",
+      "intendedScene": 14,
+      "amount": 1165000,
+      "currency": "CAD",
+      "publicationDate": "2026-04-27"
+    },
+    {
+      "id": "capital-as-of",
+      "title": "Total capital reported in April 2026",
+      "value": "$2 million CAD",
+      "status": "company-announcement",
+      "sourceUrl": "https://www.serenitypower.ca/news/pre-seed-funding-round",
+      "qualification": "Historical as-of-April-27 total including prior non-dilutive funding. Do not add the already-included grants or investment prizes again.",
+      "intendedScene": 14,
+      "amount": 2000000,
+      "currency": "CAD",
+      "publicationDate": "2026-04-27"
+    },
+    {
+      "id": "ngif-award",
+      "title": "NGIF Industry Grants award",
+      "value": "$231,792.53",
+      "status": "company-announcement",
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant",
+      "qualification": "Headline rounds to $231,792; full cents from the body. Funding for 100 W prototype development and field testing; not completed testing.",
+      "intendedScene": 14,
+      "amount": 231792.53,
+      "currency": "not separately labeled in release",
+      "publicationDate": "2026-04-23"
+    },
+    {
+      "id": "alberta-award",
+      "title": "Alberta Innovates funding",
+      "value": "$300,000",
+      "status": "company-announcement",
+      "sourceUrl": "https://www.serenitypower.ca/news/alberta-innovates-grant",
+      "qualification": "Supports design, build and testing of the first MVP; no delivered product implied.",
+      "intendedScene": 14,
+      "amount": 300000,
+      "currency": "not separately labeled in release",
+      "publicationDate": "2026-04-20"
+    },
+    {
+      "id": "elevate-prize",
+      "title": "Elevate Women+ investment prize",
+      "value": "$100,000",
+      "status": "third-party-report",
+      "sourceUrl": "https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/",
+      "qualification": "Investment from The Firehood angels. Do not label this non-dilutive grant funding.",
+      "intendedScene": 14,
+      "amount": 100000,
+      "sourceDatePrecision": "month",
+      "sourceDate": "2025-10"
+    },
+    {
+      "id": "startupfest-prize",
+      "title": "Startupfest Black Entrepreneur Investment Prize",
+      "value": "$100,000",
+      "status": "third-party-report",
+      "sourceUrl": "https://www.blackventures.org/blackleaders/aleisha-cerny",
+      "qualification": "Investment prize. Article recounts July 10 event; site labels July 2025. Do not invent an exact publication date from sortDate.",
+      "intendedScene": 14,
+      "amount": 100000,
+      "sourceDatePrecision": "month",
+      "sourceDate": "2025-07"
+    },
+    {
+      "id": "research-origin",
+      "title": "Research origin",
+      "value": "University of Toronto, Prof. Olivera Kesler’s research group",
+      "status": "third-party-report",
+      "sourceUrl": "https://news.engineering.utoronto.ca/this-u-of-t-engineering-startup-aims-to-provide-clean-distributed-power-with-compact-fuel-cells/",
+      "qualification": "Research origin supported. Source says founded 2023; current company says established 2024. Do not resolve this discrepancy without company confirmation.",
+      "intendedScene": 12
+    },
+    {
+      "id": "sofc-principle",
+      "title": "Oxide-ion SOFC principle",
+      "value": "Oxygen ions cross the electrolyte from cathode to anode; electrons travel from anode through the external circuit to cathode.",
+      "status": "educational-principle",
+      "sourceUrl": "https://www.netl.doe.gov/carbon-management/sofc/operating-principle",
+      "qualification": "Generic oxide-ion-conducting SOFC explanation, not Serenity proprietary architecture.",
+      "intendedScene": 5
+    },
+    {
+      "id": "sofc-hydrogen-equations",
+      "title": "Hydrogen SOFC half-reactions",
+      "value": {
+        "cathode": "O₂ + 4e⁻ → 2O²⁻",
+        "anode": "2H₂ + 2O²⁻ → 2H₂O + 4e⁻",
+        "net": "2H₂ + O₂ → 2H₂O"
+      },
+      "status": "educational-principle",
+      "sourceUrl": "https://keslerlab.mie.utoronto.ca/background/",
+      "qualification": "Atom and charge balance checked independently. Hydrogen example; hydrocarbon fuels need suitable processing and can emit CO₂. Keep gas/ion/electron flow paths distinct.",
+      "intendedScene": 5
+    },
+    {
+      "id": "hydrocarbon-co2",
+      "title": "Carbon-containing fuel reaction",
+      "value": "CO + O²⁻ → CO₂ + 2e⁻",
+      "status": "educational-principle",
+      "sourceUrl": "https://netl.doe.gov/sites/default/files/netl-file/FCHandbook7.pdf",
+      "qualification": "Illustrative CO oxidation in oxide-ion SOFC. Atom and charge balanced; avoid zero-carbon implication for natural gas or biogas operation.",
+      "intendedScene": 5
+    }
+  ]
+}

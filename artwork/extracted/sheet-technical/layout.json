@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    252,
+    550,
+    827,
+    1122
+  ],
+  "gridY": [
+    0,
+    308,
+    591,
+    850,
+    1115,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "technical-analog-pressure-gauge-without-text",
+      "box": [
+        27,
+        23,
+        222,
+        273
+      ]
+    },
+    {
+      "id": "technical-analog-temperature-dial-without-text",
+      "box": [
+        314,
+        19,
+        206,
+        284
+      ]
+    },
+    {
+      "id": "technical-flowmeter-transparent-housing",
+      "box": [
+        645,
+        13,
+        140,
+        283
+      ]
+    },
+    {
+      "id": "technical-industrial-toggle-switch",
+      "box": [
+        867,
+        27,
+        232,
+        244
+      ]
+    },
+    {
+      "id": "technical-emergency-stop-button",
+      "box": [
+        37,
+        330,
+        204,
+        248
+      ]
+    },
+    {
+      "id": "technical-multi-pin-electrical-connector",
+      "box": [
+        303,
+        341,
+        222,
+        213
+      ]
+    },
+    {
+      "id": "technical-coaxial-test-cable-loop",
+      "box": [
+        575,
+        353,
+        249,
+        219
+      ]
+    },
+    {
+      "id": "technical-ceramic-terminal-insulator",
+      "box": [
+        882,
+        318,
+        218,
+        268
+      ]
+    },
+    {
+      "id": "technical-industrial-circuit-breaker",
+      "box": [
+        38,
+        604,
+        191,
+        241
+      ]
+    },
+    {
+      "id": "technical-fuse-holder-assembly",
+      "box": [
+        284,
+        658,
+        260,
+        153
+      ]
+    },
+    {
+      "id": "technical-valve-position-indicator",
+      "box": [
+        583,
+        615,
+        231,
+        218
+      ]
+    },
+    {
+      "id": "technical-small-instrument-calibration-weight",
+      "box": [
+        909,
+        618,
+        150,
+        222
+      ]
+    },
+    {
+      "id": "technical-single-laboratory-beaker",
+      "box": [
+        44,
+        886,
+        180,
+        218
+      ]
+    },
+    {
+      "id": "technical-graduated-cylinder-without-markings",
+      "box": [
+        350,
+        865,
+        118,
+        245
+      ]
+    },
+    {
+      "id": "technical-insulated-lab-forceps",
+      "box": [
+        557,
+        900,
+        262,
+        201
+      ]
+    },
+    {
+      "id": "technical-safety-goggles-side-view",
+      "box": [
+        844,
+        923,
+        268,
+        148
+      ]
+    },
+    {
+      "id": "technical-lab-sample-vial",
+      "box": [
+        76,
+        1142,
+        117,
+        244
+      ]
+    },
+    {
+      "id": "technical-perforated-mounting-rail",
+      "box": [
+        265,
+        1167,
+        282,
+        196
+      ]
+    },
+    {
+      "id": "technical-cable-gland-assembly",
+      "box": [
+        605,
+        1144,
+        168,
+        238
+      ]
+    },
+    {
+      "id": "technical-electrical-connection-terminal-block",
+      "box": [
+        853,
+        1151,
+        245,
+        218
+      ]
+    }
+  ]
+}

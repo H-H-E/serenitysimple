@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 285,
+    "height": 216,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.2549545159194282,
+    "translucentFraction": 0.7442170240415854,
+    "opaqueFraction": 0.0008284600389863548,
+    "visibleBoundingBox": [
+      0,
+      0,
+      285,
+      216
+    ],
+    "sha256": "83d3fbe156335d8ff1adaf922dc8d4a88005ec9867f9f403c1764e93c076e269",
+    "belowCleanupAlphaFraction": 0.3785737491877843
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7610,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-inverter-housing-with-fins/machinery-a-inverter-housing-with-fins.webp",
+      "bytes": 22248,
+      "transferBytes": 22248,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007256621947024423,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9982229539321845
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007275286982889323,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.997296464508492
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004740282077743378,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9995801230518131
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0047360776669342205,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9995891208243115
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-inverter-housing-with-fins/machinery-a-inverter-housing-with-fins.avif",
+      "bytes": 18506,
+      "transferBytes": 18506,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0060959922197165615,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9988638499245068
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006105335354848025,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9979765255562223
+        },
+        "alphaIntersectionOverUnion": 0.9999203568015291
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004274892023086038,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9997294970206102
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004232007032832627,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.999748557611356
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-inverter-housing-with-fins/machinery-a-inverter-housing-with-fins.svg",
+      "bytes": 57647,
+      "transferBytes": 18342,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06551949954770732,
+          "p95AbsoluteError": 0.24705882352941178,
+          "ssim": 0.8414380900745555
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06241426611796982,
+          "p95AbsoluteError": 0.2313725490196078,
+          "ssim": 0.8459703093874685
+        },
+        "alphaIntersectionOverUnion": 0.9845771794536662
+      },
+      "pathCount": 142,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05113817222795551,
+            "p95AbsoluteError": 0.19215686274509805,
+            "ssim": 0.8888352723520596
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04991010205251691,
+            "p95AbsoluteError": 0.18039215686274512,
+            "ssim": 0.8810876474043507
+          },
+          "alphaIntersectionOverUnion": 0.9811143474584234
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11228,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.011927330581355351,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.9958532450299837
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011928276573787411,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.9956049067887534
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-inverter-housing-with-fins/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11228,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.011927330581355351,
+        "p95AbsoluteError": 0.04705882352941171,
+        "ssim": 0.9958532450299837
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011928276573787411,
+        "p95AbsoluteError": 0.04705882352941171,
+        "ssim": 0.9956049067887534
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-inverter-housing-with-fins/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

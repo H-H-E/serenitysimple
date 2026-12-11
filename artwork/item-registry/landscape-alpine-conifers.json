@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-alpine-conifers",
+      "name": "Alpine Conifers",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create a transparent RGBA sprite/asset sheet of exactly20 separate isolated illustrations in a perfectly regular 4-column by5-row grid, equal-size cells, generous empty transparent gutter, NO gridlines, NO text, NO labels, NO border, nothing touching any cell boundary. Each item must be a coherent standalone terrain object. Match the attached reference's fine architectural-engraving illustration and exact mineral palette: graphite #1d3034 outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, midnight #102b35, tiny copper #af633d. Flat clean closed colour regions, sparse elegant geological contour line details, no gradients, no photographic grain, no shadows outside objects. Common eye-level landscape perspective, upper-left light in flat planes. All objects fully bounded on all sides, large distinct silhouettes. Row1: (1) long jagged alpine ridgeline (2) twin mountain summit massif (3) stepped limestone ridge (4) rounded shale foothill. Row2: (5) wide glacial valley cross-section (6) rocky shelf plateau (7) forested island of terrain (8) low riverbank with meandering water. Row3: (9) terraced geological escarpment (10) narrow river bend (11) folded sedimentary mountain (12) sloping gravel access embankment. Row4: (13) snow-capped distant peaks (14) low ridge with sparse conifer grove (15) granite rock outcrop (16) curved grassy hillside. Row5: (17) near-camera dark crag framing wedge from lower left (18) complementary rock framing wedge lower right (19) distant blue mountain saddle (20) sparse alpine conifer cluster with 5 different trees. All20 discrete assets and no other imagery. Background must be fully transparent, including between objects. Highest resolution sheet.",
+      "referenceImage": "artwork/reference/master.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+      "sourceSheetBox": [
+        1050,
+        937,
+        308,
+        164
+      ],
+      "sourceSheetSha256": "ca3af4fb607266291c8469c8ebf990c9320a5d1a9d973404483e0f7f95359d7a",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-alpine-conifers-39aca4f944a9.png",
+      "sourceSha256": "39aca4f944a96a69c89107ea7e1df28cdf0d2bb9df55e0e76fbf3a7c608f8955",
+      "viewBox": [
+        0,
+        0,
+        300,
+        156
+      ],
+      "anchors": {
+        "center": [
+          150.0,
+          78.0
+        ],
+        "ground": [
+          150.0,
+          156
+        ]
+      },
+      "palette": [
+        "#1f3f46",
+        "#6d8281",
+        "#2c474c",
+        "#26474d",
+        "#2d4749"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        300,
+        156
+      ],
+      "file": "assets/universe/svg/landscape-alpine-conifers.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 11424,
+      "compressedTransferBytes": 11424,
+      "svgPathCount": 0,
+      "sha256": "f35a5e16b3d82566b17c9aa874518d3ac1cefb6884ce774810b57c96dc340bfd",
+      "processing": {
+        "validation": {
+          "width": 308,
+          "height": 164,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2726084890719037,
+          "translucentFraction": 0.7263026607538803,
+          "opaqueFraction": 0.0010888501742160278,
+          "visibleBoundingBox": [
+            0,
+            0,
+            308,
+            164
+          ],
+          "sha256": "39aca4f944a96a69c89107ea7e1df28cdf0d2bb9df55e0e76fbf3a7c608f8955",
+          "belowCleanupAlphaFraction": 0.6297117516629712
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 6,
+          "removedPixels": 18048,
+          "removedComponents": 8,
+          "sourceCropBox": [
+            4,
+            4,
+            304,
+            160
+          ]
+        },
+        "colors": 5,
+        "precision": 1,
+        "tolerance": 1.2,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-alpine-conifers/comparison.json"
+      },
+      "referenceImages": [
+        "artwork/reference/master.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.0057236676721970844,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9927235718456282
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0057241075917546505,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9777358572808424
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        104
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

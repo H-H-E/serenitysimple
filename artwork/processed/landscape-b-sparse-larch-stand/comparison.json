@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 250,
+    "height": 228,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.30566666666666664,
+    "translucentFraction": 0.6942456140350877,
+    "opaqueFraction": 8.771929824561403e-05,
+    "visibleBoundingBox": [
+      0,
+      0,
+      250,
+      228
+    ],
+    "sha256": "d1422643101aefe5f83594a8e780bcf02985393e3ee3710f1d78b73ed24d5b16",
+    "belowCleanupAlphaFraction": 0.6196666666666667
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 17908,
+    "removedComponents": 10
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-sparse-larch-stand/landscape-b-sparse-larch-stand.webp",
+      "bytes": 29728,
+      "transferBytes": 29728,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007654145166838664,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9900113229959508
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004017520926499255,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.992156017103005
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.002085396689089261,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.999679688844545
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00208552390948269,
+            "p95AbsoluteError": 0.011764705882352927,
+            "ssim": 0.9984751413946267
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-sparse-larch-stand/landscape-b-sparse-larch-stand.avif",
+      "bytes": 26751,
+      "transferBytes": 26751,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0071273477812177485,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9910202633451074
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.003447678018575852,
+          "p95AbsoluteError": 0.015686274509803866,
+          "ssim": 0.9948658382288049
+        },
+        "alphaIntersectionOverUnion": 0.9954610787502837
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0021506607509183717,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9997168663129098
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0018934211154047994,
+            "p95AbsoluteError": 0.007843137254901988,
+            "ssim": 0.9991233281692921
+          },
+          "alphaIntersectionOverUnion": 0.9954838709677419
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-sparse-larch-stand/landscape-b-sparse-larch-stand.svg",
+      "bytes": 25528,
+      "transferBytes": 10236,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.10844701295722968,
+          "p95AbsoluteError": 0.47450980392156866,
+          "ssim": 0.6374584633097021
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.034333677330581354,
+          "p95AbsoluteError": 0.16078431372549024,
+          "ssim": 0.7759716802450369
+        },
+        "alphaIntersectionOverUnion": 0.6066335449443371
+      },
+      "pathCount": 29,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.10204894804637182,
+            "p95AbsoluteError": 0.4352941176470588,
+            "ssim": 0.6994621256107599
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0327956999507021,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.8010361764289847
+          },
+          "alphaIntersectionOverUnion": 0.5901806156194352
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 20000,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.004843675931911226,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9950659372976666
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004852474323062559,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9871754854469376
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-sparse-larch-stand/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 20000,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.004843675931911226,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9950659372976666
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.004852474323062559,
+        "p95AbsoluteError": 0.027450980392156876,
+        "ssim": 0.9871754854469376
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-sparse-larch-stand/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

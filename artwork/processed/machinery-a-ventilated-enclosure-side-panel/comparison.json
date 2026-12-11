@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 599,
+    "height": 692,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.22239377768342228,
+    "translucentFraction": 0.7767739102743494,
+    "opaqueFraction": 0.0008323120422283768,
+    "visibleBoundingBox": [
+      0,
+      1,
+      599,
+      692
+    ],
+    "sha256": "cab6fab19c2c9d6d8a25ce2165bda2a288c63c432ad4f8c91a955ad89aa0477d",
+    "belowCleanupAlphaFraction": 0.2362632325552221
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5749,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/machinery-a-ventilated-enclosure-side-panel.webp",
+      "bytes": 74630,
+      "transferBytes": 74630,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006280110043415681,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9972129438112761
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006233092364502966,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9970350759995805
+        },
+        "alphaIntersectionOverUnion": 0.9999554049232965
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.007389231008181484,
+            "p95AbsoluteError": 0.027450980392156862,
+            "ssim": 0.9969083747736442
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.007288597562767352,
+            "p95AbsoluteError": 0.02745098039215685,
+            "ssim": 0.9967662160082668
+          },
+          "alphaIntersectionOverUnion": 0.9999155287687895
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/machinery-a-ventilated-enclosure-side-panel.avif",
+      "bytes": 55027,
+      "transferBytes": 55027,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004925895448432082,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9982191753852768
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00485024244354782,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9981054297729488
+        },
+        "alphaIntersectionOverUnion": 0.9998996651789862
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006608791836152151,
+            "p95AbsoluteError": 0.023529411764705882,
+            "ssim": 0.9975528845513084
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006485230101460414,
+            "p95AbsoluteError": 0.023529411764705882,
+            "ssim": 0.9974470936449726
+          },
+          "alphaIntersectionOverUnion": 0.9999155294823224
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/machinery-a-ventilated-enclosure-side-panel.svg",
+      "bytes": 216872,
+      "transferBytes": 60214,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04723316093886412,
+          "p95AbsoluteError": 0.203921568627451,
+          "ssim": 0.885127890105078
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.038913446621127404,
+          "p95AbsoluteError": 0.16862745098039217,
+          "ssim": 0.9025425020763806
+        },
+        "alphaIntersectionOverUnion": 0.9842064644499146
+      },
+      "pathCount": 838,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 600,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04798317948459623,
+            "p95AbsoluteError": 0.21176470588235297,
+            "ssim": 0.8954864425304792
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.038760096716914126,
+            "p95AbsoluteError": 0.17254901960784308,
+            "ssim": 0.9108201446982243
+          },
+          "alphaIntersectionOverUnion": 0.9870019426217891
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 59686,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008192011160661615,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9956064960901557
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008198695317477177,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9954390394303007
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 59686,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008192011160661615,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9956064960901557
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008198695317477177,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9954390394303007
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-ventilated-enclosure-side-panel/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,2561 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "edge",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "ridge",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "landscape-foreground-crag-left",
+          "depth": 8,
+          "desktop": [
+            -95,
+            840,
+            680,
+            200
+          ],
+          "mobile": [
+            -10,
+            1584,
+            530,
+            156
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "landscape-foreground-crag-right",
+          "depth": 9,
+          "desktop": [
+            1180,
+            840,
+            600,
+            200
+          ],
+          "mobile": [
+            806,
+            1584,
+            468,
+            156
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": []
+    },
+    {
+      "id": "fuel",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "aperture",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "infrastructure-a-horizontal-gas-separator-vessel",
+          "depth": 3,
+          "desktop": [
+            900,
+            530,
+            365,
+            235
+          ],
+          "mobile": [
+            229,
+            1232,
+            387,
+            249
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "infrastructure-a-gas-pressure-regulator-skid",
+          "depth": 4,
+          "desktop": [
+            1120,
+            620,
+            370,
+            245
+          ],
+          "mobile": [
+            453,
+            1313,
+            392,
+            260
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "infrastructure-a-metering-station-shelter",
+          "depth": 2,
+          "desktop": [
+            740,
+            440,
+            230,
+            190
+          ],
+          "mobile": [
+            66,
+            1151,
+            244,
+            201
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "infrastructure-a-instrumentation-mast",
+          "depth": 2,
+          "desktop": [
+            1390,
+            290,
+            110,
+            350
+          ],
+          "mobile": [
+            729,
+            1016,
+            117,
+            371
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "infrastructure-a-pipeline-right-angle-manifold",
+          "depth": 5,
+          "desktop": [
+            750,
+            680,
+            295,
+            195
+          ],
+          "mobile": [
+            76,
+            1367,
+            313,
+            207
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "landscape-b-wide-asymmetric-mountain-ridge",
+          "depth": 1,
+          "desktop": [
+            700,
+            335,
+            900,
+            190
+          ],
+          "mobile": [
+            25,
+            1056,
+            954,
+            201
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-a-close-pipeline-bend-framing-right",
+          "depth": 8,
+          "desktop": [
+            1350,
+            780,
+            430,
+            360
+          ],
+          "mobile": [
+            688,
+            1457,
+            456,
+            382
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "landscape-shale-foothill",
+        "landscape-forested-terrain",
+        "landscape-river-bend",
+        "landscape-snow-peaks",
+        "landscape-grassy-hillside",
+        "landscape-b-snow-lined-triangular-summit",
+        "landscape-b-coastal-promontory",
+        "landscape-b-ridge-of-spruce-silhouettes",
+        "landscape-b-braided-river-delta",
+        "landscape-b-isolated-flat-topped-mesa",
+        "landscape-b-broken-basalt-escarpment",
+        "infrastructure-a-vertical-knock-out-drum",
+        "infrastructure-a-cathodic-protection-junction-box",
+        "infrastructure-a-small-remote-control-building",
+        "infrastructure-a-industrial-access-gate",
+        "infrastructure-a-pressure-gauge-instrument-stand",
+        "infrastructure-b-two-pole-distribution-structure",
+        "infrastructure-b-cable-tray-bridge",
+        "infrastructure-b-industrial-vent-stack",
+        "infrastructure-b-steel-maintenance-stairs",
+        "infrastructure-b-modular-utility-enclosure",
+        "infrastructure-b-air-handling-rooftop-assembly"
+      ]
+    },
+    {
+      "id": "conversion",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "shutters",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "machinery-b-diesel-engine-cylinder-block",
+          "depth": 3,
+          "desktop": [
+            710,
+            420,
+            310,
+            340
+          ],
+          "mobile": [
+            35,
+            1133,
+            329,
+            360
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-b-diesel-alternator-assembly",
+          "depth": 4,
+          "desktop": [
+            820,
+            650,
+            220,
+            180
+          ],
+          "mobile": [
+            147,
+            1340,
+            233,
+            191
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+          "depth": 3,
+          "desktop": [
+            1140,
+            420,
+            345,
+            345
+          ],
+          "mobile": [
+            474,
+            1133,
+            366,
+            366
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-b-exhaust-muffler-assembly",
+          "depth": 2,
+          "desktop": [
+            740,
+            340,
+            190,
+            120
+          ],
+          "mobile": [
+            66,
+            1061,
+            201,
+            127
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-conceptual-planar-ceramic-stack",
+          "depth": 4,
+          "desktop": [
+            1280,
+            660,
+            190,
+            170
+          ],
+          "mobile": [
+            617,
+            1349,
+            201,
+            180
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-b-enclosure-sliding-panel-left",
+          "depth": 8,
+          "desktop": [
+            680,
+            840,
+            300,
+            270
+          ],
+          "mobile": [
+            5,
+            1511,
+            318,
+            286
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-b-enclosure-sliding-panel-right",
+          "depth": 8,
+          "desktop": [
+            1380,
+            820,
+            300,
+            280
+          ],
+          "mobile": [
+            719,
+            1493,
+            318,
+            297
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "machinery-a-compact-reformer-vessel",
+        "machinery-a-cathode-air-manifold",
+        "machinery-a-electronic-control-unit",
+        "machinery-a-stack-compression-endplate",
+        "machinery-b-fuel-injection-pump",
+        "machinery-b-fuel-cell-ceramic-interconnect-plate",
+        "machinery-b-fuel-distribution-header",
+        "machinery-b-terminal-connector-pair",
+        "machinery-b-check-valve-assembly"
+      ]
+    },
+    {
+      "id": "system",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "slab",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "machinery-a-bolted-base-frame",
+          "depth": 3,
+          "desktop": [
+            890,
+            700,
+            570,
+            220
+          ],
+          "mobile": [
+            219,
+            1530,
+            604,
+            233
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-conceptual-planar-ceramic-stack",
+          "depth": 4,
+          "desktop": [
+            1020,
+            450,
+            360,
+            290
+          ],
+          "mobile": [
+            351,
+            1305,
+            382,
+            307
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-lifted-enclosure-roof-panel",
+          "depth": 5,
+          "desktop": [
+            900,
+            255,
+            530,
+            200
+          ],
+          "mobile": [
+            229,
+            1130,
+            562,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-ventilated-enclosure-side-panel",
+          "depth": 4,
+          "desktop": [
+            1350,
+            420,
+            230,
+            350
+          ],
+          "mobile": [
+            688,
+            1278,
+            244,
+            371
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-air-inlet-filter-housing",
+          "depth": 3,
+          "desktop": [
+            760,
+            555,
+            170,
+            180
+          ],
+          "mobile": [
+            86,
+            1400,
+            180,
+            191
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-centrifugal-air-blower",
+          "depth": 4,
+          "desktop": [
+            850,
+            570,
+            170,
+            200
+          ],
+          "mobile": [
+            178,
+            1413,
+            180,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-fuel-conditioning-cartridge",
+          "depth": 3,
+          "desktop": [
+            850,
+            365,
+            170,
+            160
+          ],
+          "mobile": [
+            178,
+            1228,
+            180,
+            170
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-tubular-heat-recuperator",
+          "depth": 4,
+          "desktop": [
+            1410,
+            650,
+            150,
+            185
+          ],
+          "mobile": [
+            749,
+            1485,
+            159,
+            196
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "machinery-a-power-electronics-module",
+          "depth": 5,
+          "desktop": [
+            1170,
+            785,
+            210,
+            145
+          ],
+          "mobile": [
+            504,
+            1606,
+            223,
+            154
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "machinery-a-inverter-housing-with-fins",
+        "machinery-a-high-temperature-insulation-block",
+        "machinery-b-liquid-cooling-radiator",
+        "machinery-b-engine-piston-and-rod",
+        "machinery-b-ceramic-flow-field-plate",
+        "machinery-b-high-temperature-sensor-probe",
+        "machinery-b-air-duct-elbow",
+        "machinery-b-water-condensate-drain-trap",
+        "foreground-b-rectangular-service-hatch-surround",
+        "foreground-b-steel-instrument-rack-side",
+        "foreground-b-engraved-architectural-cornice",
+        "technical-fuse-holder-assembly",
+        "technical-small-instrument-calibration-weight",
+        "technical-graduated-cylinder-without-markings",
+        "technical-safety-goggles-side-view",
+        "technical-perforated-mounting-rail",
+        "technical-electrical-connection-terminal-block"
+      ]
+    },
+    {
+      "id": "electrochemistry",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "aperture",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "science-porous-ceramic-electrode-tile",
+          "depth": 2,
+          "desktop": [
+            850,
+            340,
+            590,
+            170
+          ],
+          "mobile": [
+            178,
+            1061,
+            625,
+            180
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "science-dense-ceramic-electrolyte-tile",
+          "depth": 3,
+          "desktop": [
+            850,
+            520,
+            590,
+            100
+          ],
+          "mobile": [
+            178,
+            1223,
+            625,
+            106
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "science-layered-ceramic-cross-section-specimen",
+          "depth": 5,
+          "desktop": [
+            1260,
+            775,
+            210,
+            160
+          ],
+          "mobile": [
+            596,
+            1452,
+            223,
+            170
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "science-microstructure-ceramic-grain-cluster",
+          "depth": 5,
+          "desktop": [
+            760,
+            775,
+            230,
+            150
+          ],
+          "mobile": [
+            86,
+            1452,
+            244,
+            159
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "science-honeycomb-support-specimen",
+        "science-granular-ceramic-powder-mound",
+        "science-pressed-circular-button-cell",
+        "science-electrode-mesh-square",
+        "science-coated-ceramic-test-coupon",
+        "science-ceramic-tube-specimen",
+        "science-sintering-crucible",
+        "science-alumina-specimen-boat",
+        "science-small-ceramic-spacer-ring",
+        "science-cross-section-microscope-sample-mount",
+        "science-fine-mesh-current-collector",
+        "science-stack-of-ceramic-coupons",
+        "science-porous-scaffold-cutaway",
+        "science-lab-specimen-holder-with-contacts",
+        "foreground-b-glass-free-observation-window-frame",
+        "foreground-b-flat-laboratory-ceiling-beam"
+      ]
+    },
+    {
+      "id": "footprint",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "column",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "foreground-b-ceramic-plate-closeup-left-edge",
+          "depth": 6,
+          "desktop": [
+            690,
+            850,
+            230,
+            200
+          ],
+          "mobile": [
+            15,
+            1520,
+            244,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "editorial-vernier-caliper-instrument",
+          "depth": 5,
+          "desktop": [
+            1320,
+            820,
+            200,
+            170
+          ],
+          "mobile": [
+            657,
+            1493,
+            212,
+            180
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": []
+    },
+    {
+      "id": "performance",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "ridge",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+          "depth": 3,
+          "desktop": [
+            1280,
+            570,
+            270,
+            260
+          ],
+          "mobile": [
+            617,
+            1268,
+            286,
+            276
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "technical-analog-pressure-gauge-without-text",
+          "depth": 2,
+          "desktop": [
+            1320,
+            385,
+            130,
+            130
+          ],
+          "mobile": [
+            657,
+            1102,
+            138,
+            138
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "technical-analog-temperature-dial-without-text",
+          "depth": 2,
+          "desktop": [
+            1460,
+            385,
+            130,
+            130
+          ],
+          "mobile": [
+            800,
+            1102,
+            138,
+            138
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": []
+    },
+    {
+      "id": "impact",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "column",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "environment-acoustic-measurement-microphone",
+          "depth": 5,
+          "desktop": [
+            1250,
+            770,
+            150,
+            150
+          ],
+          "mobile": [
+            586,
+            1448,
+            159,
+            159
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "environment-fuel-volume-measuring-tank",
+          "depth": 5,
+          "desktop": [
+            1370,
+            740,
+            180,
+            180
+          ],
+          "mobile": [
+            708,
+            1421,
+            191,
+            191
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "environment-single-vehicle-side-silhouette",
+          "depth": 4,
+          "desktop": [
+            880,
+            820,
+            180,
+            100
+          ],
+          "mobile": [
+            209,
+            1493,
+            191,
+            106
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "environment-mature-deciduous-tree",
+          "depth": 4,
+          "desktop": [
+            700,
+            760,
+            150,
+            210
+          ],
+          "mobile": [
+            25,
+            1439,
+            159,
+            223
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "environment-diesel-fuel-drum",
+        "environment-natural-gas-meter-body",
+        "environment-empty-transparent-window-fuel-gauge-housing",
+        "environment-compact-water-vessel",
+        "environment-carbon-emissions-sampling-probe",
+        "environment-sound-level-meter-without-labels",
+        "environment-exhaust-treatment-housing",
+        "environment-industrial-ventilation-silencer",
+        "environment-group-of-five-vehicle-silhouettes",
+        "environment-small-broadleaf-sapling",
+        "environment-riverbank-restoration-segment",
+        "environment-industrial-spill-containment-tray",
+        "environment-weather-instrument-tripod",
+        "environment-low-emission-exhaust-vent-concept",
+        "environment-fuel-cylinder-storage-rack",
+        "environment-waste-heat-recovery-radiator"
+      ]
+    },
+    {
+      "id": "oil-gas",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "grid",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "applications-a-remote-gas-processing-site",
+          "depth": 3,
+          "desktop": [
+            870,
+            420,
+            630,
+            370
+          ],
+          "mobile": [
+            198,
+            1133,
+            668,
+            392
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "infrastructure-a-compact-pumpjack",
+          "depth": 4,
+          "desktop": [
+            700,
+            490,
+            250,
+            260
+          ],
+          "mobile": [
+            25,
+            1196,
+            265,
+            276
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-single-gas-gathering-wellpad",
+          "depth": 5,
+          "desktop": [
+            1150,
+            700,
+            290,
+            200
+          ],
+          "mobile": [
+            484,
+            1385,
+            307,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "infrastructure-a-communications-antenna-tower",
+          "depth": 2,
+          "desktop": [
+            1420,
+            210,
+            125,
+            330
+          ],
+          "mobile": [
+            759,
+            944,
+            132,
+            350
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "landscape-b-wide-asymmetric-mountain-ridge",
+          "depth": 1,
+          "desktop": [
+            590,
+            300,
+            1100,
+            200
+          ],
+          "mobile": [
+            -87,
+            1025,
+            1166,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-a-close-pipeline-bend-framing-left",
+          "depth": 8,
+          "desktop": [
+            650,
+            810,
+            500,
+            260
+          ],
+          "mobile": [
+            -26,
+            1484,
+            530,
+            276
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "landscape-twin-summit",
+        "landscape-glacial-valley",
+        "landscape-riverbank",
+        "landscape-folded-mountain",
+        "landscape-conifer-ridge",
+        "landscape-mountain-saddle",
+        "landscape-b-u-shaped-glacial-valley",
+        "landscape-b-birch-tree-cluster",
+        "landscape-b-sparse-larch-stand",
+        "landscape-b-gravel-service-road-junction",
+        "landscape-b-rough-sloped-scree-field",
+        "landscape-b-winding-upland-footpath",
+        "infrastructure-a-flanged-pipe-bridge",
+        "infrastructure-a-gas-wellhead-assembly",
+        "infrastructure-a-double-storage-tank-platform",
+        "infrastructure-a-safety-bollard-group",
+        "infrastructure-b-electrical-substation-bay",
+        "infrastructure-b-pad-mounted-transformer",
+        "infrastructure-b-underground-cable-access-chamber",
+        "infrastructure-b-louvered-equipment-room-wall",
+        "infrastructure-b-raised-service-walkway",
+        "infrastructure-b-site-service-pickup-truck",
+        "infrastructure-b-corrugated-workshop-building"
+      ]
+    },
+    {
+      "id": "data-centres",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "column",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "applications-a-open-data-center-structural-section",
+          "depth": 3,
+          "desktop": [
+            810,
+            310,
+            730,
+            540
+          ],
+          "mobile": [
+            137,
+            1034,
+            774,
+            572
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-server-rack-front-view",
+          "depth": 4,
+          "desktop": [
+            1060,
+            460,
+            135,
+            250
+          ],
+          "mobile": [
+            392,
+            1169,
+            143,
+            265
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-server-rack-rear-view",
+          "depth": 4,
+          "desktop": [
+            1200,
+            460,
+            140,
+            250
+          ],
+          "mobile": [
+            535,
+            1169,
+            148,
+            265
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-computer-room-cooling-unit",
+          "depth": 4,
+          "desktop": [
+            1380,
+            590,
+            150,
+            210
+          ],
+          "mobile": [
+            719,
+            1286,
+            159,
+            223
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-data-center-coolant-manifold",
+          "depth": 5,
+          "desktop": [
+            850,
+            660,
+            180,
+            170
+          ],
+          "mobile": [
+            178,
+            1349,
+            191,
+            180
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-a-vertical-engraved-steel-column",
+          "depth": 9,
+          "desktop": [
+            1510,
+            120,
+            160,
+            920
+          ],
+          "mobile": [
+            851,
+            863,
+            170,
+            975
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "applications-a-battery-backup-cabinet",
+        "applications-a-remote-telecommunications-station",
+        "applications-a-portable-emergency-communications-shelter",
+        "applications-b-towable-industrial-lighting-mast",
+        "applications-b-crushing-plant-hopper",
+        "applications-b-industrial-water-pump-station",
+        "applications-b-railside-signal-hut",
+        "technical-flowmeter-transparent-housing",
+        "technical-industrial-toggle-switch",
+        "technical-emergency-stop-button",
+        "technical-multi-pin-electrical-connector",
+        "technical-coaxial-test-cable-loop",
+        "technical-ceramic-terminal-insulator",
+        "technical-industrial-circuit-breaker",
+        "technical-valve-position-indicator",
+        "technical-single-laboratory-beaker",
+        "technical-insulated-lab-forceps",
+        "technical-lab-sample-vial",
+        "technical-cable-gland-assembly"
+      ]
+    },
+    {
+      "id": "distributed",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "slab",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "applications-b-remote-community-cluster-of-houses",
+          "depth": 3,
+          "desktop": [
+            890,
+            465,
+            520,
+            350
+          ],
+          "mobile": [
+            219,
+            1174,
+            551,
+            371
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-b-small-community-utility-building",
+          "depth": 4,
+          "desktop": [
+            740,
+            660,
+            240,
+            200
+          ],
+          "mobile": [
+            66,
+            1349,
+            254,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-b-rental-generator-trailer",
+          "depth": 3,
+          "desktop": [
+            1020,
+            480,
+            500,
+            340
+          ],
+          "mobile": [
+            351,
+            1187,
+            530,
+            360
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-b-open-pit-mine-terrace",
+          "depth": 3,
+          "desktop": [
+            800,
+            420,
+            690,
+            420
+          ],
+          "mobile": [
+            127,
+            1133,
+            731,
+            445
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-b-mining-haul-truck",
+          "depth": 4,
+          "desktop": [
+            1170,
+            730,
+            220,
+            150
+          ],
+          "mobile": [
+            504,
+            1412,
+            233,
+            159
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "landscape-b-layered-shale-bluff",
+          "depth": 1,
+          "desktop": [
+            680,
+            340,
+            1000,
+            250
+          ],
+          "mobile": [
+            5,
+            1061,
+            1060,
+            265
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "applications-a-raised-server-room-floor-bay",
+        "applications-a-small-edge-compute-shelter",
+        "applications-b-village-distribution-pole",
+        "applications-b-portable-site-power-distribution-board",
+        "applications-b-mine-ventilation-headframe",
+        "applications-b-remote-weather-monitoring-station",
+        "applications-b-small-river-crossing-utility-bridge",
+        "foreground-a-left-edge-rocky-foreground-ledge",
+        "foreground-a-low-full-width-stone-shelf",
+        "foreground-a-slender-left-edge-spruce-frame",
+        "foreground-a-slender-right-edge-spruce-frame",
+        "foreground-a-overhanging-pine-branch",
+        "foreground-a-angular-granite-foreground-spur",
+        "foreground-a-low-creeping-shrub-border",
+        "foreground-a-steel-flange-aperture-left-half",
+        "foreground-a-steel-flange-aperture-right-half",
+        "foreground-a-large-flange-aperture-ring",
+        "foreground-a-horizontal-industrial-crossbeam",
+        "foreground-a-steel-i-beam-corner-bracket",
+        "foreground-a-cable-tray-perspective-foreground",
+        "foreground-a-handrail-perspective-edge",
+        "foreground-a-industrial-doorway-left-jamb",
+        "foreground-a-industrial-doorway-right-jamb"
+      ]
+    },
+    {
+      "id": "research",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "column",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "editorial-architectural-laboratory-workbench",
+          "depth": 3,
+          "desktop": [
+            760,
+            650,
+            750,
+            265
+          ],
+          "mobile": [
+            86,
+            1340,
+            795,
+            281
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "editorial-small-laboratory-microscope",
+          "depth": 4,
+          "desktop": [
+            780,
+            445,
+            200,
+            230
+          ],
+          "mobile": [
+            107,
+            1156,
+            212,
+            244
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "editorial-electrochemical-testing-workstation",
+          "depth": 4,
+          "desktop": [
+            1060,
+            440,
+            260,
+            250
+          ],
+          "mobile": [
+            392,
+            1151,
+            276,
+            265
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "editorial-programmable-laboratory-furnace",
+          "depth": 4,
+          "desktop": [
+            1360,
+            475,
+            200,
+            225
+          ],
+          "mobile": [
+            698,
+            1182,
+            212,
+            238
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "science-material-sample-tray",
+          "depth": 5,
+          "desktop": [
+            1010,
+            650,
+            250,
+            110
+          ],
+          "mobile": [
+            341,
+            1340,
+            265,
+            117
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-b-laboratory-partition-right-column",
+          "depth": 8,
+          "desktop": [
+            1530,
+            200,
+            130,
+            850
+          ],
+          "mobile": [
+            872,
+            935,
+            138,
+            901
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "machinery-a-insulated-hotbox-shell",
+        "machinery-a-anode-exhaust-manifold",
+        "machinery-a-dc-busbar-assembly",
+        "machinery-a-flexible-thermal-expansion-coupling",
+        "machinery-b-diesel-generator-enclosure",
+        "machinery-b-mechanical-flywheel",
+        "machinery-b-gasket-sealing-frame",
+        "machinery-b-air-distribution-header",
+        "machinery-b-braided-electrical-grounding-strap",
+        "machinery-b-inline-particulate-filter",
+        "science-screen-printing-stencil-frame",
+        "foreground-b-laboratory-partition-left-column",
+        "foreground-b-drafting-desk-corner",
+        "foreground-b-diagonal-structural-brace",
+        "editorial-unrolled-technical-drawing-without-text",
+        "editorial-analytical-balance",
+        "editorial-airport-service-vehicle-silhouette",
+        "editorial-contract-folder-without-text",
+        "editorial-engineering-award-pedestal",
+        "editorial-laboratory-sample-shipping-crate",
+        "science-porous-ceramic-electrode-tile",
+        "science-dense-ceramic-electrolyte-tile"
+      ]
+    },
+    {
+      "id": "team",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "column",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "foreground-b-portrait-plinth-left-support",
+          "depth": 4,
+          "desktop": [
+            20,
+            800,
+            250,
+            330
+          ],
+          "mobile": [
+            0,
+            1560,
+            250,
+            250
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-b-portrait-plinth-right-support",
+          "depth": 4,
+          "desktop": [
+            1350,
+            800,
+            250,
+            330
+          ],
+          "mobile": [
+            650,
+            1560,
+            250,
+            250
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": []
+    },
+    {
+      "id": "momentum",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "ridge",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "editorial-aviation-terminal-silhouette",
+          "depth": 2,
+          "desktop": [
+            940,
+            370,
+            470,
+            270
+          ],
+          "mobile": [
+            270,
+            1088,
+            498,
+            286
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-electric-airport-service-cart",
+          "depth": 3,
+          "desktop": [
+            1150,
+            600,
+            280,
+            160
+          ],
+          "mobile": [
+            484,
+            1295,
+            297,
+            170
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-airport-ground-support-charging-unit",
+          "depth": 4,
+          "desktop": [
+            840,
+            630,
+            240,
+            200
+          ],
+          "mobile": [
+            168,
+            1322,
+            254,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "editorial-interlocking-structural-collaboration-joint",
+          "depth": 4,
+          "desktop": [
+            1330,
+            760,
+            170,
+            170
+          ],
+          "mobile": [
+            668,
+            1439,
+            180,
+            180
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "applications-a-rack-power-distribution-unit",
+        "applications-a-fiber-optic-network-distribution-cabinet",
+        "applications-a-data-center-overhead-cable-basket",
+        "applications-a-remote-runway-communications-mast",
+        "applications-b-microgrid-energy-control-kiosk",
+        "applications-b-construction-site-office-container",
+        "applications-b-exploration-camp-cabins",
+        "applications-b-rural-cold-storage-building",
+        "applications-b-coastal-research-field-station",
+        "foreground-b-open-louver-panel-edge",
+        "foreground-b-ceramic-plate-closeup-right-edge",
+        "foreground-b-copper-busbar-corner-frame",
+        "foreground-b-insulated-pipe-cross-section-ring",
+        "foreground-b-workbench-front-lip",
+        "foreground-b-layered-geological-section-border",
+        "editorial-closed-engineering-field-notebook",
+        "editorial-precision-micrometer",
+        "editorial-ceramic-research-sample-display",
+        "editorial-small-grant-document-folio-without-text",
+        "editorial-three-stacked-research-journals",
+        "editorial-simple-podium-microphone",
+        "editorial-graduated-test-tube-rack"
+      ]
+    },
+    {
+      "id": "future",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "ridge",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [
+        {
+          "id": "applications-a-modular-data-center-exterior",
+          "depth": 3,
+          "desktop": [
+            1110,
+            500,
+            330,
+            210
+          ],
+          "mobile": [
+            443,
+            1205,
+            350,
+            223
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-b-remote-community-cluster-of-houses",
+          "depth": 4,
+          "desktop": [
+            700,
+            670,
+            310,
+            210
+          ],
+          "mobile": [
+            25,
+            1358,
+            329,
+            223
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-a-small-pipeline-compressor-facility",
+          "depth": 5,
+          "desktop": [
+            1050,
+            760,
+            310,
+            180
+          ],
+          "mobile": [
+            382,
+            1439,
+            329,
+            191
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "applications-b-mine-conveyor-transfer-tower",
+          "depth": 4,
+          "desktop": [
+            1380,
+            570,
+            170,
+            290
+          ],
+          "mobile": [
+            719,
+            1268,
+            180,
+            307
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "landscape-alpine-ridgeline",
+          "depth": 1,
+          "desktop": [
+            600,
+            330,
+            1100,
+            250
+          ],
+          "mobile": [
+            -77,
+            1052,
+            1166,
+            265
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        },
+        {
+          "id": "foreground-a-right-edge-rocky-foreground-ledge",
+          "depth": 8,
+          "desktop": [
+            1210,
+            875,
+            500,
+            200
+          ],
+          "mobile": [
+            545,
+            1542,
+            530,
+            212
+          ],
+          "anchor": "bottom-center",
+          "role": "narrative primary or framing",
+          "status": "available"
+        }
+      ],
+      "detailAssets": [
+        "landscape-limestone-ridge",
+        "landscape-rocky-plateau",
+        "landscape-terraced-escarpment",
+        "landscape-access-embankment",
+        "landscape-granite-outcrop",
+        "landscape-alpine-conifers",
+        "landscape-b-eroded-river-canyon",
+        "landscape-b-low-alpine-shrub-group",
+        "landscape-b-meandering-stream-segment",
+        "landscape-b-road-bridge-approach",
+        "landscape-b-parallel-geological-contour-island",
+        "landscape-b-long-foreground-stone-bank",
+        "infrastructure-a-buried-pipeline-marker-post",
+        "infrastructure-a-large-industrial-valve-wheel",
+        "infrastructure-a-piping-support-trestle",
+        "infrastructure-a-field-control-cabinet",
+        "infrastructure-b-lattice-transmission-pylon",
+        "infrastructure-b-medium-voltage-switchgear-cabinet",
+        "infrastructure-b-compact-power-conversion-shelter",
+        "infrastructure-b-open-steel-service-gantry",
+        "infrastructure-b-concrete-machinery-foundation",
+        "infrastructure-b-fuel-storage-bund-platform",
+        "infrastructure-b-low-profile-railway-service-shed"
+      ]
+    },
+    {
+      "id": "contact",
+      "viewBox": {
+        "desktop": [
+          0,
+          0,
+          1600,
+          1000
+        ],
+        "mobile": [
+          0,
+          0,
+          900,
+          1800
+        ]
+      },
+      "readingPocket": {
+        "desktop": [
+          100,
+          140,
+          550,
+          620
+        ],
+        "mobile": [
+          55,
+          200,
+          790,
+          780
+        ]
+      },
+      "camera": {
+        "function": "normalized scroll, reversible",
+        "rest": [
+          0,
+          0.76
+        ],
+        "transition": [
+          0.76,
+          1
+        ]
+      },
+      "transition": "none",
+      "logicalDepthGroups": [
+        "atmosphere",
+        "distant-terrain",
+        "distant-infrastructure",
+        "primary-environment",
+        "central-subject",
+        "technical-details",
+        "energy-pathways",
+        "midground",
+        "foreground",
+        "near-camera"
+      ],
+      "assets": [],
+      "detailAssets": []
+    }
+  ]
+}

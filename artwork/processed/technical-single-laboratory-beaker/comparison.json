@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 180,
+    "height": 218,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1446738022426096,
+    "translucentFraction": 0.8549694189602447,
+    "opaqueFraction": 0.0003567787971457696,
+    "visibleBoundingBox": [
+      0,
+      0,
+      180,
+      218
+    ],
+    "sha256": "0489fdfe5940e96925413b13c0cc46df6fdcae6ad213c4011db100ebd5f23ee2",
+    "belowCleanupAlphaFraction": 0.24722222222222223
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4024,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/technical-single-laboratory-beaker/technical-single-laboratory-beaker.webp",
+      "bytes": 8314,
+      "transferBytes": 8314,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005262470601560366,
+          "p95AbsoluteError": 0.0196078431372549,
+          "ssim": 0.9953179100261051
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005551757910095741,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9939151663384375
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004217021575655351,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9973906438552986
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00419460257221168,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9973407376727541
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/technical-single-laboratory-beaker/technical-single-laboratory-beaker.avif",
+      "bytes": 6788,
+      "transferBytes": 6788,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004675201375147407,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9965739007216163
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0049743159241270405,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9951951233402001
+        },
+        "alphaIntersectionOverUnion": 0.999552865102841
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003955161993112656,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9978926221326778
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003899360461030289,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9979058788956501
+          },
+          "alphaIntersectionOverUnion": 0.9999273678094132
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/technical-single-laboratory-beaker/technical-single-laboratory-beaker.svg",
+      "bytes": 13829,
+      "transferBytes": 5987,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03617357238512122,
+          "p95AbsoluteError": 0.23921568627450984,
+          "ssim": 0.8961112002826429
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04260711692084242,
+          "p95AbsoluteError": 0.2784313725490196,
+          "ssim": 0.8421068873078852
+        },
+        "alphaIntersectionOverUnion": 0.9840560576825429
+      },
+      "pathCount": 14,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.034818680160236135,
+            "p95AbsoluteError": 0.20392156862745103,
+            "ssim": 0.9008045799061043
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04116360952983344,
+            "p95AbsoluteError": 0.23529411764705882,
+            "ssim": 0.8555373938973693
+          },
+          "alphaIntersectionOverUnion": 0.9850468627030121
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 6800,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.00809570211923153,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9910982958549198
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008060487225193107,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9907869405727652
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/technical-single-laboratory-beaker/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 6800,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.00809570211923153,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9910982958549198
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008060487225193107,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9907869405727652
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/technical-single-laboratory-beaker/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

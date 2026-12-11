@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 234,
+    "height": 226,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1576847439679298,
+    "translucentFraction": 0.840310869071931,
+    "opaqueFraction": 0.0020043869601391725,
+    "visibleBoundingBox": [
+      0,
+      0,
+      234,
+      226
+    ],
+    "sha256": "9fefe057706860c1a395d2488573121b7b0e200069e067775d0329e9f71cb2a0",
+    "belowCleanupAlphaFraction": 0.2808978140836548
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6516,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-insulated-pipe-cross-section-ring/foreground-b-insulated-pipe-cross-section-ring.webp",
+      "bytes": 20648,
+      "transferBytes": 20648,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00786145333256213,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9949164301394547
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008177720827382462,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9936502427991778
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0056716399969949675,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9978494125979982
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0056585981519044395,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9978290385617857
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-insulated-pipe-cross-section-ring/foreground-b-insulated-pipe-cross-section-ring.avif",
+      "bytes": 18693,
+      "transferBytes": 18693,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006625105731473942,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9962584599089828
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0069449326260015145,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9951331627195283
+        },
+        "alphaIntersectionOverUnion": 0.9998400938116305
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005061137405153632,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9981518036994996
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004996889790398918,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9983828145372713
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-insulated-pipe-cross-section-ring/foreground-b-insulated-pipe-cross-section-ring.svg",
+      "bytes": 50289,
+      "transferBytes": 18472,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06752139223942105,
+          "p95AbsoluteError": 0.23529411764705876,
+          "ssim": 0.7579571358705095
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06565166923487242,
+          "p95AbsoluteError": 0.2196078431372549,
+          "ssim": 0.7589343495631825
+        },
+        "alphaIntersectionOverUnion": 0.9866929651545037
+      },
+      "pathCount": 146,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05764483509879047,
+            "p95AbsoluteError": 0.1921568627450981,
+            "ssim": 0.8179674093474071
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05526773345353467,
+            "p95AbsoluteError": 0.17647058823529416,
+            "ssim": 0.8246967149081929
+          },
+          "alphaIntersectionOverUnion": 0.9882209845720504
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 13680,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012575603643875511,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9868172296589035
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01254292390531342,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.986648927312575
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-insulated-pipe-cross-section-ring/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 13680,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012575603643875511,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.9868172296589035
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.01254292390531342,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.986648927312575
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-insulated-pipe-cross-section-ring/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 266,
+    "height": 151,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.11350395857192651,
+    "translucentFraction": 0.8838569934770701,
+    "opaqueFraction": 0.0026390479510033362,
+    "visibleBoundingBox": [
+      0,
+      0,
+      266,
+      151
+    ],
+    "sha256": "7ec14690a51e7dc48b4c836be763e370f3c39490791f89e3de65b41ec173d341",
+    "belowCleanupAlphaFraction": 0.2399541901110392
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5079,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-modular-data-center-exterior/applications-a-modular-data-center-exterior.webp",
+      "bytes": 16296,
+      "transferBytes": 16296,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008231688167308286,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9965182019745873
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007970224223069035,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9953317262814352
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005476457772651545,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9989514653854493
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005468460848391644,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9988675873694202
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-modular-data-center-exterior/applications-a-modular-data-center-exterior.avif",
+      "bytes": 13839,
+      "transferBytes": 13839,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007093730951193072,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9977256985275551
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006811178055514062,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9967562135344781
+        },
+        "alphaIntersectionOverUnion": 0.9998324565224675
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005098449314366269,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9991756602854116
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004995309496347558,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992381140019102
+          },
+          "alphaIntersectionOverUnion": 0.999894525893893
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-modular-data-center-exterior/applications-a-modular-data-center-exterior.svg",
+      "bytes": 36973,
+      "transferBytes": 14182,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.060857571796000834,
+          "p95AbsoluteError": 0.2313725490196078,
+          "ssim": 0.7765934859778034
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.051388892956973645,
+          "p95AbsoluteError": 0.1843137254901961,
+          "ssim": 0.8200777861478437
+        },
+        "alphaIntersectionOverUnion": 0.9777501064980175
+      },
+      "pathCount": 144,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0478633346148917,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.8742468060807955
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.040585928489042675,
+            "p95AbsoluteError": 0.13725490196078433,
+            "ssim": 0.8943040340768226
+          },
+          "alphaIntersectionOverUnion": 0.9803516028955532
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 13710,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.010001467764984465,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9943878876397314
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009968467461342619,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.99364606629252
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-modular-data-center-exterior/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 13710,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.010001467764984465,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.9943878876397314
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009968467461342619,
+        "p95AbsoluteError": 0.03529411764705881,
+        "ssim": 0.99364606629252
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-modular-data-center-exterior/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "p": 0.71375,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: Built from the cell up.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 153
+    },
+    {
+      "label": "p: From ceramic materials to integrated controls, progress happens throug",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 166,
+      "x1": 351,
+      "y1": 203
+    },
+    {
+      "label": "p: 100 W Existing integrated generator reported in the November 2026 comp",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 220,
+      "x1": 351,
+      "y1": 294
+    },
+    {
+      "label": "strong: 100 W",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 28,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 234,
+      "x1": 104,
+      "y1": 281
+    },
+    {
+      "label": "span: Existing integrated generator reported in the November 2026 company re",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 122,
+      "y0": 240,
+      "x1": 351,
+      "y1": 275
+    },
+    {
+      "label": "p: 1 kW Class of system to be developed through the $75,000 DAIR-funded p",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 294,
+      "x1": 351,
+      "y1": 367
+    },
+    {
+      "label": "strong: 1 kW",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 28,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 308,
+      "x1": 104,
+      "y1": 354
+    },
+    {
+      "label": "span: Class of system to be developed through the $75,000 DAIR-funded projec",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 122,
+      "y0": 313,
+      "x1": 351,
+      "y1": 348
+    },
+    {
+      "label": "a: Read the development update",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 406,
+      "x1": 237,
+      "y1": 448
+    },
+    {
+      "label": "p: The laboratory is an illustration. It is not a photograph of Serenity\u2019",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 460,
+      "x1": 351,
+      "y1": 487
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 11,
+  "loadedSVGs": 2,
+  "domElements": 758,
+  "contrastAudits": [
+    {
+      "label": "button: Reading view",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "button: Index +",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "h2: Built from the cell up.",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: From ceramic materials to integrated controls, progress happens throug",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: 100 W Existing integrated generator reported in the November 2026 comp",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.042,
+      "reasons": []
+    },
+    {
+      "label": "strong: 100 W",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: Existing integrated generator reported in the November 2026 company re",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "p: 1 kW Class of system to be developed through the $75,000 DAIR-funded p",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.042,
+      "reasons": []
+    },
+    {
+      "label": "strong: 1 kW",
+      "passed": true,
+      "required": 3.0,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "span: Class of system to be developed through the $75,000 DAIR-funded projec",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    },
+    {
+      "label": "a: Read the development update",
+      "passed": true,
+      "required": 4.5,
+      "median": 12.203,
+      "p15": 12.203,
+      "worstCell": 12.203,
+      "lastLineP20": 12.203,
+      "backgroundStd": 0.064,
+      "reasons": []
+    },
+    {
+      "label": "p: The laboratory is an illustration. It is not a photograph of Serenity\u2019",
+      "passed": true,
+      "required": 4.5,
+      "median": 5.887,
+      "p15": 5.887,
+      "worstCell": 5.887,
+      "lastLineP20": 5.887,
+      "backgroundStd": 0.0,
+      "reasons": []
+    }
+  ]
+}

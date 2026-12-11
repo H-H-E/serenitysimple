@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-a-steel-i-beam-corner-bracket",
+      "name": "Steel I-beam corner bracket",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "foreground-framing",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Left-edge rocky foreground ledge; Right-edge rocky foreground ledge; Low full-width stone shelf; Slender left-edge spruce frame.\nRow2: Slender right-edge spruce frame; Overhanging pine branch; Angular granite foreground spur; Low creeping shrub border.\nRow3: Dark basalt aperture left half; Dark basalt aperture right half; Close pipeline bend framing left; Close pipeline bend framing right.\nRow4: Large flange aperture ring; Vertical engraved steel column; Horizontal industrial crossbeam; Steel I-beam corner bracket.\nRow5: Cable-tray perspective foreground; Handrail perspective edge; Industrial doorway left jamb; Industrial doorway right jamb.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-a.png",
+      "sourceSheetBox": [
+        859,
+        858,
+        238,
+        206
+      ],
+      "sourceSheetSha256": "e8d21b33498e353e2642f005c0ddf9e6e15a4581723106fbdf879676720eb803",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-a-steel-i-beam-corner-bracket-3940469e28a5.png",
+      "sourceSha256": "3940469e28a5739a1832db243629784e097b880cbe525fe59e1fc9337f668cc9",
+      "viewBox": [
+        0,
+        0,
+        238,
+        206
+      ],
+      "anchors": {
+        "center": [
+          119.0,
+          103.0
+        ],
+        "ground": [
+          119.0,
+          202
+        ]
+      },
+      "palette": [
+        "#ccceca",
+        "#2b444c",
+        "#677c81",
+        "#9da2a8",
+        "#97a2a4",
+        "#9fa2a2",
+        "#9da2a3"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        234,
+        202
+      ],
+      "file": "assets/universe/svg/foreground-a-steel-i-beam-corner-bracket.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 7802,
+      "compressedTransferBytes": 7802,
+      "svgPathCount": 0,
+      "sha256": "86e4d514fa444e25da928d2d0fc566956ee7d3e8547e46ecee39eb2638dbd4e7",
+      "processing": {
+        "validation": {
+          "width": 238,
+          "height": 206,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.25824018927959536,
+          "translucentFraction": 0.7416374316716978,
+          "opaqueFraction": 0.0001223790487068614,
+          "visibleBoundingBox": [
+            0,
+            0,
+            238,
+            206
+          ],
+          "sha256": "3940469e28a5739a1832db243629784e097b880cbe525fe59e1fc9337f668cc9",
+          "belowCleanupAlphaFraction": 0.466141796524435
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 10193,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-a-steel-i-beam-corner-bracket/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0038090832914362324,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9982689226533794
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003811898776604659,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9981949202125192
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-a-steel-i-beam-corner-bracket/foreground-a-steel-i-beam-corner-bracket.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.009676451698213002,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.979361885740255
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009681438664097621,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9784592743601754
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        173
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

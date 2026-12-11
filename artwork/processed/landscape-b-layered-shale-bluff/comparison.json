@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 263,
+    "height": 157,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.20401540287229664,
+    "translucentFraction": 0.7925698094015645,
+    "opaqueFraction": 0.003414787726138868,
+    "visibleBoundingBox": [
+      0,
+      0,
+      263,
+      157
+    ],
+    "sha256": "a90f334ba4edf09db60c81ae3f71715b7fd640cfd18d89266c2c20b4e58b3ba5",
+    "belowCleanupAlphaFraction": 0.33225158024751156
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5295,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-layered-shale-bluff/landscape-b-layered-shale-bluff.webp",
+      "bytes": 16454,
+      "transferBytes": 16454,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008212617508476027,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.991916059029668
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008356091461796023,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9911412082764962
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005477705156136528,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9984904977553578
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005484095860566448,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9983978508183018
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-layered-shale-bluff/landscape-b-layered-shale-bluff.avif",
+      "bytes": 14007,
+      "transferBytes": 14007,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0066424768061786234,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9957542540877657
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006784114596812707,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9952145317211252
+        },
+        "alphaIntersectionOverUnion": 0.9998518134331122
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004669281045751633,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9990204397363068
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0045835875090777045,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.999147091337012
+          },
+          "alphaIntersectionOverUnion": 0.9997730110089661
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-layered-shale-bluff/landscape-b-layered-shale-bluff.svg",
+      "bytes": 34090,
+      "transferBytes": 13008,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.04966991018473537,
+          "p95AbsoluteError": 0.1686274509803921,
+          "ssim": 0.7325041359462384
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04725380501186936,
+          "p95AbsoluteError": 0.1568627450980392,
+          "ssim": 0.7543447101159119
+        },
+        "alphaIntersectionOverUnion": 0.9793201030366796
+      },
+      "pathCount": 122,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04025446623093682,
+            "p95AbsoluteError": 0.12941176470588234,
+            "ssim": 0.8568948662649127
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03860091987412248,
+            "p95AbsoluteError": 0.12156862745098046,
+            "ssim": 0.863308359227437
+          },
+          "alphaIntersectionOverUnion": 0.9726178646350889
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 13458,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.010302265618977563,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9844281270542435
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010299827954722129,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9838486624320786
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-layered-shale-bluff/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 13458,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.010302265618977563,
+        "p95AbsoluteError": 0.039215686274509776,
+        "ssim": 0.9844281270542435
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010299827954722129,
+        "p95AbsoluteError": 0.039215686274509776,
+        "ssim": 0.9838486624320786
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-layered-shale-bluff/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

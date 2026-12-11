@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-a-centrifugal-air-blower",
+      "name": "Centrifugal air blower",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Conceptual integrated fuel-cell enclosure; Conceptual planar ceramic stack; Lifted enclosure roof panel; Ventilated enclosure side panel.\nRow2: Bolted base frame; Air inlet filter housing; Centrifugal air blower; Tubular heat recuperator.\nRow3: Insulated hotbox shell; Fuel conditioning cartridge; Compact reformer vessel; Anode exhaust manifold.\nRow4: Cathode air manifold; DC busbar assembly; Power electronics module; Inverter housing with fins.\nRow5: Electronic control unit; Flexible thermal expansion coupling; High-temperature insulation block; Stack compression endplate.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-a.png",
+      "sourceSheetBox": [
+        581,
+        344,
+        240,
+        209
+      ],
+      "sourceSheetSha256": "7fdf2dd4fc5416a7a0fad15256ecc0bb3f995d9624c59d7967a2670d73c08323",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-a-centrifugal-air-blower-374cb6a688f4.png",
+      "sourceSha256": "374cb6a688f419e77ae87920f68c41ba7e18fc37b1e05e41988d1429816b6ebb",
+      "viewBox": [
+        0,
+        0,
+        240,
+        209
+      ],
+      "anchors": {
+        "center": [
+          120.0,
+          104.5
+        ],
+        "ground": [
+          120.0,
+          205
+        ]
+      },
+      "palette": [
+        "#2a414a",
+        "#d3d2ca",
+        "#818f90",
+        "#e5e3dc",
+        "#aab8b8",
+        "#b8bebb",
+        "#a6b9b9"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        236,
+        205
+      ],
+      "file": "assets/universe/svg/machinery-a-centrifugal-air-blower.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 17076,
+      "compressedTransferBytes": 17076,
+      "svgPathCount": 0,
+      "sha256": "b8dcdb8cf28c3bf20e25f51c2bc93b4382cb1b2fe59b7be9f2e832b073a42100",
+      "processing": {
+        "validation": {
+          "width": 240,
+          "height": 209,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.12314593301435407,
+          "translucentFraction": 0.8763755980861244,
+          "opaqueFraction": 0.0004784688995215311,
+          "visibleBoundingBox": [
+            0,
+            0,
+            240,
+            209
+          ],
+          "sha256": "374cb6a688f419e77ae87920f68c41ba7e18fc37b1e05e41988d1429816b6ebb",
+          "belowCleanupAlphaFraction": 0.2771331738437002
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 7724,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-a-centrifugal-air-blower/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0058961898584709545,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989456558747701
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005875567529810907,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989395925121717
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-a-centrifugal-air-blower/machinery-a-centrifugal-air-blower.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01042999656002752,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9927274138854505
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010401642847463283,
+          "p95AbsoluteError": 0.03529411764705892,
+          "ssim": 0.9926659384457833
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        240,
+        209
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

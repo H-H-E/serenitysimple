@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 225,
+    "height": 231,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.5149398749398749,
+    "translucentFraction": 0.4844059644059644,
+    "opaqueFraction": 0.0006541606541606541,
+    "visibleBoundingBox": [
+      0,
+      0,
+      225,
+      231
+    ],
+    "sha256": "b3414f5aa0321e326afbaeb32136b2343cfa05bb7e17ba0bca206c1651fb5b56",
+    "belowCleanupAlphaFraction": 0.7431072631072632
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 11863,
+    "removedComponents": 4
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-a-slender-right-edge-spruce-frame/foreground-a-slender-right-edge-spruce-frame.webp",
+      "bytes": 15348,
+      "transferBytes": 15348,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0043051617953578725,
+          "p95AbsoluteError": 0.0196078431372549,
+          "ssim": 0.9958934597945504
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.002074778283928611,
+          "p95AbsoluteError": 0.011764705882352941,
+          "ssim": 0.9943116976053028
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.001429432655862954,
+            "p95AbsoluteError": 0.007843137254901988,
+            "ssim": 0.9996497554876087
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0014300295460650011,
+            "p95AbsoluteError": 0.00784313725490196,
+            "ssim": 0.9974670844707877
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-a-slender-right-edge-spruce-frame/foreground-a-slender-right-edge-spruce-frame.avif",
+      "bytes": 13362,
+      "transferBytes": 13362,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004137157444346985,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9962138117222884
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0017686985007246447,
+          "p95AbsoluteError": 0.007843137254902044,
+          "ssim": 0.9970340004352297
+        },
+        "alphaIntersectionOverUnion": 0.9984447900466563
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0014833318411078282,
+            "p95AbsoluteError": 0.007843137254901988,
+            "ssim": 0.9996504096557336
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0013237234010803713,
+            "p95AbsoluteError": 0.00784313725490196,
+            "ssim": 0.9984487168335201
+          },
+          "alphaIntersectionOverUnion": 0.998915636521362
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-a-slender-right-edge-spruce-frame/foreground-a-slender-right-edge-spruce-frame.svg",
+      "bytes": 8414,
+      "transferBytes": 3577,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05490945558919414,
+          "p95AbsoluteError": 0.3921568627450981,
+          "ssim": 0.805546071149856
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01548952330651677,
+          "p95AbsoluteError": 0.06666666666666665,
+          "ssim": 0.9320272790598676
+        },
+        "alphaIntersectionOverUnion": 0.814773321383225
+      },
+      "pathCount": 11,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05147312501865282,
+            "p95AbsoluteError": 0.36470588235294116,
+            "ssim": 0.8355584257456534
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.015078461217059122,
+            "p95AbsoluteError": 0.0627450980392157,
+            "ssim": 0.9334879199300706
+          },
+          "alphaIntersectionOverUnion": 0.8228255045543847
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12066,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.002960750796044914,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9971085330343388
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00296289592760181,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9882952941820788
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-a-slender-right-edge-spruce-frame/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12066,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.002960750796044914,
+        "p95AbsoluteError": 0.019607843137254832,
+        "ssim": 0.9971085330343388
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.00296289592760181,
+        "p95AbsoluteError": 0.019607843137254888,
+        "ssim": 0.9882952941820788
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-a-slender-right-edge-spruce-frame/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-a-cable-tray-perspective-foreground",
+      "name": "Cable-tray perspective foreground",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "foreground-framing",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Left-edge rocky foreground ledge; Right-edge rocky foreground ledge; Low full-width stone shelf; Slender left-edge spruce frame.\nRow2: Slender right-edge spruce frame; Overhanging pine branch; Angular granite foreground spur; Low creeping shrub border.\nRow3: Dark basalt aperture left half; Dark basalt aperture right half; Close pipeline bend framing left; Close pipeline bend framing right.\nRow4: Large flange aperture ring; Vertical engraved steel column; Horizontal industrial crossbeam; Steel I-beam corner bracket.\nRow5: Cable-tray perspective foreground; Handrail perspective edge; Industrial doorway left jamb; Industrial doorway right jamb.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-a.png",
+      "sourceSheetBox": [
+        15,
+        1144,
+        261,
+        233
+      ],
+      "sourceSheetSha256": "e8d21b33498e353e2642f005c0ddf9e6e15a4581723106fbdf879676720eb803",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-a-cable-tray-perspective-foreground-62893be6f083.png",
+      "sourceSha256": "62893be6f08351032e633b8e4c3ebb284d053ca29df7829c8bcfd797f68f7685",
+      "viewBox": [
+        0,
+        0,
+        261,
+        233
+      ],
+      "anchors": {
+        "center": [
+          130.5,
+          116.5
+        ],
+        "ground": [
+          130.5,
+          229
+        ]
+      },
+      "palette": [
+        "#283d43",
+        "#b8bebc",
+        "#57696b",
+        "#7c898a",
+        "#6f8982",
+        "#6f898c",
+        "#6d898e"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        257,
+        229
+      ],
+      "file": "assets/universe/svg/foreground-a-cable-tray-perspective-foreground.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 16116,
+      "compressedTransferBytes": 16116,
+      "svgPathCount": 0,
+      "sha256": "f668e24d146b64285fa64e3b75d3ae5f2ebdcdd361accbbbe682bd70c03baea2",
+      "processing": {
+        "validation": {
+          "width": 261,
+          "height": 233,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.33877624849949844,
+          "translucentFraction": 0.6598424678933781,
+          "opaqueFraction": 0.0013812836071234768,
+          "visibleBoundingBox": [
+            0,
+            0,
+            261,
+            233
+          ],
+          "sha256": "62893be6f08351032e633b8e4c3ebb284d053ca29df7829c8bcfd797f68f7685",
+          "belowCleanupAlphaFraction": 0.5086741321756861
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 10332,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-a-cable-tray-perspective-foreground/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004231392059311286,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9996299750258428
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004228985790004227,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9994762898523376
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-a-cable-tray-perspective-foreground/foreground-a-cable-tray-perspective-foreground.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01022631175375178,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9943290392338519
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010226129185379927,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9925546844133062
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        179
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

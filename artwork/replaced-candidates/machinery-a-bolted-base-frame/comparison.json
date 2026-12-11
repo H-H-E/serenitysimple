@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 274,
+    "height": 174,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3663268730598205,
+    "translucentFraction": 0.6331697290041111,
+    "opaqueFraction": 0.0005033979360684622,
+    "visibleBoundingBox": [
+      0,
+      0,
+      274,
+      174
+    ],
+    "sha256": "211eeb8d20745a9233a17285643a11a527ce9c090de72c4e200711586e67db8a",
+    "belowCleanupAlphaFraction": 0.5402298850574713
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 8291,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-bolted-base-frame/machinery-a-bolted-base-frame.webp",
+      "bytes": 19774,
+      "transferBytes": 19774,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006382351021903293,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9978410715070727
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006778351914639503,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9957599193510085
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0038496502694645106,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.999742888233654
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003843962848297213,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.999720908114251
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-bolted-base-frame/machinery-a-bolted-base-frame.avif",
+      "bytes": 16454,
+      "transferBytes": 16454,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005220039186074631,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9987671460279361
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005619056079517132,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9967468093013462
+        },
+        "alphaIntersectionOverUnion": 0.9993804213135068
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003334204793028322,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9998584204537692
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003277422313954822,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9998658883139642
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-bolted-base-frame/machinery-a-bolted-base-frame.svg",
+      "bytes": 39785,
+      "transferBytes": 14569,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.051334443221593244,
+          "p95AbsoluteError": 0.23921568627450984,
+          "ssim": 0.8394352068168717
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04757255812244633,
+          "p95AbsoluteError": 0.22352941176470587,
+          "ssim": 0.8411718954842536
+        },
+        "alphaIntersectionOverUnion": 0.9564047608190068
+      },
+      "pathCount": 142,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03976461414975347,
+            "p95AbsoluteError": 0.17647058823529413,
+            "ssim": 0.906717017078259
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.037252241715399606,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.90658196558832
+          },
+          "alphaIntersectionOverUnion": 0.9545107617157685
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 15712,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009595214319752009,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9944172759276428
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009576240933490602,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9939921821534762
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-bolted-base-frame/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 15712,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009595214319752009,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9944172759276428
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009576240933490602,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9939921821534762
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-bolted-base-frame/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

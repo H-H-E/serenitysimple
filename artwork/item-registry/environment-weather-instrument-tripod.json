@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "environment-weather-instrument-tripod",
+      "name": "Weather instrument tripod",
+      "category": "environmental-comparison",
+      "intendedScenes": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel fuel drum; Natural gas meter body; Empty transparent-window fuel gauge housing; Compact water vessel.\nRow2: Carbon-emissions sampling probe; Acoustic measurement microphone; Sound-level meter without labels; Exhaust treatment housing.\nRow3: Industrial ventilation silencer; Fuel volume measuring tank; Single vehicle side silhouette; Group of five vehicle silhouettes.\nRow4: Small broadleaf sapling; Mature deciduous tree; Riverbank restoration segment; Industrial spill containment tray.\nRow5: Weather instrument tripod; Low-emission exhaust vent concept; Fuel-cylinder storage rack; Waste-heat recovery radiator.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-environment.png",
+      "sourceSheetBox": [
+        75,
+        1130,
+        166,
+        243
+      ],
+      "sourceSheetSha256": "a937aa8cc162f063e27c065edc0ba6807c1310dbd6ded2bc6f0833481803a380",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/environment-weather-instrument-tripod-e11ea2b49520.png",
+      "sourceSha256": "e11ea2b4952009f126eb0d9c703c4610b06a86af5e679bb1a848d28911463546",
+      "viewBox": [
+        0,
+        0,
+        166,
+        243
+      ],
+      "anchors": {
+        "center": [
+          83.0,
+          121.5
+        ],
+        "ground": [
+          83.0,
+          239
+        ]
+      },
+      "palette": [
+        "#9aa4a4",
+        "#243a43",
+        "#485d63",
+        "#657075",
+        "#587077",
+        "#617078",
+        "#617073"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        162,
+        239
+      ],
+      "file": "assets/universe/svg/environment-weather-instrument-tripod.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 12892,
+      "compressedTransferBytes": 12892,
+      "svgPathCount": 0,
+      "sha256": "7442ebeb3711a6dc14b0476e7568dc26a346876de49bedd058e2e2293224aed5",
+      "processing": {
+        "validation": {
+          "width": 166,
+          "height": 243,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.35408299866131193,
+          "translucentFraction": 0.6452972383360603,
+          "opaqueFraction": 0.0006197630026277952,
+          "visibleBoundingBox": [
+            0,
+            0,
+            166,
+            243
+          ],
+          "sha256": "e11ea2b4952009f126eb0d9c703c4610b06a86af5e679bb1a848d28911463546",
+          "belowCleanupAlphaFraction": 0.7089592939659874
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 14315,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/environment-weather-instrument-tripod/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0024416250160194794,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.999818668497337
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0024455551283694304,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9996687655246427
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/environment-weather-instrument-tripod/environment-weather-instrument-tripod.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.0057447163780353985,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9978019094299009
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005759124087591241,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9960317440194497
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        137,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

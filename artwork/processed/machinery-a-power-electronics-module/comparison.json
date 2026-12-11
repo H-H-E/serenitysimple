@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 251,
+    "height": 218,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.17964837896121935,
+    "translucentFraction": 0.819017507949852,
+    "opaqueFraction": 0.001334113088928689,
+    "visibleBoundingBox": [
+      0,
+      0,
+      251,
+      218
+    ],
+    "sha256": "d7ff6e67c09e0a4e4b7023190228b16eb41ba670877757e2c4d2b3b413a54217",
+    "belowCleanupAlphaFraction": 0.2811871778939289
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5556,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-power-electronics-module/machinery-a-power-electronics-module.webp",
+      "bytes": 21192,
+      "transferBytes": 21192,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008277855777226882,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9969619476867692
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008565820665291105,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9956602081493738
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006189911178146473,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9992140820369095
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006165041059158706,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9992142052606423
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-power-electronics-module/machinery-a-power-electronics-module.avif",
+      "bytes": 17995,
+      "transferBytes": 17995,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007114792016200949,
+          "p95AbsoluteError": 0.02745098039215682,
+          "ssim": 0.9980642002783325
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007413793886037669,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9967079063742176
+        },
+        "alphaIntersectionOverUnion": 0.9998969789064311
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005638947544829897,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9994350885827599
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005594503100385454,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9994308002634505
+          },
+          "alphaIntersectionOverUnion": 0.9999276725010849
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-power-electronics-module/machinery-a-power-electronics-module.svg",
+      "bytes": 51892,
+      "transferBytes": 17961,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06051046757384923,
+          "p95AbsoluteError": 0.2549019607843137,
+          "ssim": 0.8411377053679786
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05415861289506481,
+          "p95AbsoluteError": 0.2196078431372549,
+          "ssim": 0.8648617076865304
+        },
+        "alphaIntersectionOverUnion": 0.9870090250413118
+      },
+      "pathCount": 154,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.049105614211496555,
+            "p95AbsoluteError": 0.19999999999999996,
+            "ssim": 0.8926275135541457
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04512572481984247,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.9096284621240898
+          },
+          "alphaIntersectionOverUnion": 0.984687700306246
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 17412,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.0106847300490429,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9950579567315803
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010631408526713439,
+          "p95AbsoluteError": 0.03921568627450983,
+          "ssim": 0.9950880100098356
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-power-electronics-module/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 17412,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.0106847300490429,
+        "p95AbsoluteError": 0.03921568627450983,
+        "ssim": 0.9950579567315803
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.010631408526713439,
+        "p95AbsoluteError": 0.03921568627450983,
+        "ssim": 0.9950880100098356
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-power-electronics-module/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "infrastructure-a-gas-pressure-regulator-skid",
+      "name": "Gas pressure regulator skid",
+      "category": "industrial-infrastructure",
+      "intendedScenes": [
+        "fuel",
+        "oil-gas",
+        "future"
+      ],
+      "depthPlane": "primary-environment",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "fuel",
+        "oil-gas",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Gas pressure regulator skid; Horizontal gas separator vessel; Vertical knock-out drum; Metering station shelter.\nRow2: Pipeline right-angle manifold; Flanged pipe bridge; Buried-pipeline marker post; Cathodic protection junction box.\nRow3: Gas wellhead assembly; Compact pumpjack; Large industrial valve wheel; Instrumentation mast.\nRow4: Communications antenna tower; Small remote control building; Double storage tank platform; Piping support trestle.\nRow5: Industrial access gate; Safety bollard group; Field control cabinet; Pressure-gauge instrument stand.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-infrastructure-a.png",
+      "sourceSheetBox": [
+        33,
+        93,
+        248,
+        181
+      ],
+      "sourceSheetSha256": "98bcf9377fe4003ebcc09f1bc9682f4f83350e062ccb1effde5b5e4594798aac",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/infrastructure-a-gas-pressure-regulator-skid-69e89de9e068.png",
+      "sourceSha256": "69e89de9e068910c5473db44c7d64a0c8152b6aeb3338c5657c71c9d1b8e1126",
+      "viewBox": [
+        0,
+        0,
+        248,
+        181
+      ],
+      "anchors": {
+        "center": [
+          124.0,
+          90.5
+        ],
+        "ground": [
+          124.0,
+          177
+        ]
+      },
+      "palette": [
+        "#344549",
+        "#6c7b7c",
+        "#c1c4be",
+        "#4f686d",
+        "#5b6862",
+        "#5b6868",
+        "#656865"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        244,
+        177
+      ],
+      "file": "assets/universe/svg/infrastructure-a-gas-pressure-regulator-skid.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 20590,
+      "compressedTransferBytes": 20590,
+      "svgPathCount": 0,
+      "sha256": "a1e8126af172ac87e0ab9c7bc8d4a2ed53238a428062e296de8ecbfcd287028c",
+      "processing": {
+        "validation": {
+          "width": 248,
+          "height": 181,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.09218499376225271,
+          "translucentFraction": 0.9077704509000178,
+          "opaqueFraction": 4.455533772945999e-05,
+          "visibleBoundingBox": [
+            0,
+            0,
+            248,
+            181
+          ],
+          "sha256": "69e89de9e068910c5473db44c7d64a0c8152b6aeb3338c5657c71c9d1b8e1126",
+          "belowCleanupAlphaFraction": 0.43448137586882907
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 15365,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/infrastructure-a-gas-pressure-regulator-skid/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00438216305890348,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9995855550863991
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004377685834782435,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.999443432359251
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/infrastructure-a-gas-pressure-regulator-skid/infrastructure-a-gas-pressure-regulator-skid.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008156771887154435,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9959827649043254
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008160091696632316,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.995237591831285
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        248,
+        181
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

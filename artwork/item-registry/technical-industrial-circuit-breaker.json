@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-industrial-circuit-breaker",
+      "name": "Industrial circuit breaker",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        38,
+        604,
+        191,
+        241
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-industrial-circuit-breaker-edcb9c648f0f.png",
+      "sourceSha256": "edcb9c648f0fa002df95c5e065f54094e42de5014a5c55bb2f87e4b1c6569702",
+      "viewBox": [
+        0,
+        0,
+        191,
+        241
+      ],
+      "anchors": {
+        "center": [
+          95.5,
+          120.5
+        ],
+        "ground": [
+          95.5,
+          237
+        ]
+      },
+      "palette": [
+        "#ece8e0",
+        "#adb3b0",
+        "#273b42",
+        "#a3aaa9",
+        "#707a7a",
+        "#babfbd",
+        "#b8c6c6"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        187,
+        237
+      ],
+      "file": "assets/universe/svg/technical-industrial-circuit-breaker.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 9410,
+      "compressedTransferBytes": 9410,
+      "svgPathCount": 0,
+      "sha256": "a21ea45d594a61014d4aeb90087177e059e8d5ff12a5576715f47ebf0e36865a",
+      "processing": {
+        "validation": {
+          "width": 191,
+          "height": 241,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1276748278334166,
+          "translucentFraction": 0.8700875496947709,
+          "opaqueFraction": 0.0022376224718124744,
+          "visibleBoundingBox": [
+            0,
+            0,
+            191,
+            241
+          ],
+          "sha256": "edcb9c648f0fa002df95c5e065f54094e42de5014a5c55bb2f87e4b1c6569702",
+          "belowCleanupAlphaFraction": 0.22573917577284874
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4514,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-industrial-circuit-breaker/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00533545705864045,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.997334548887346
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005331868695190494,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9970774777519381
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-industrial-circuit-breaker/technical-industrial-circuit-breaker.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01152821967361368,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9878350283801508
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011507707485509928,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9872227462726182
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        159,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

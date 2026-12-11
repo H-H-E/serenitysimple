@@ -1,0 +1,117 @@
+{
+  "p": 0.6725,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: Beyond the grid.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 120
+    },
+    {
+      "label": "p: Different places. A shared need for reliable local electricity.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 133,
+      "x1": 351,
+      "y1": 151
+    },
+    {
+      "label": "button: Remote utilities",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 168,
+      "x1": 132,
+      "y1": 212
+    },
+    {
+      "label": "button: Rental power",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 132,
+      "y0": 168,
+      "x1": 226,
+      "y1": 212
+    },
+    {
+      "label": "button: Mining",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 226,
+      "y0": 168,
+      "x1": 287,
+      "y1": 212
+    },
+    {
+      "label": "h3: Remote utilities & microgrids",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 18.4,
+      "fontWeight": 550,
+      "x0": 24,
+      "y0": 236,
+      "x1": 351,
+      "y1": 260
+    },
+    {
+      "label": "p: Distributed generation for communities and infrastructure beyond depen",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 270,
+      "x1": 351,
+      "y1": 320
+    },
+    {
+      "label": "p: All three are target markets. Illustrations show potential use cases.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 332,
+      "x1": 351,
+      "y1": 345
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 10,
+  "loadedSVGs": 2,
+  "domElements": 831,
+  "contrastAudits": []
+}

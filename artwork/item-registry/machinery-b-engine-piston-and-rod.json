@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-b-engine-piston-and-rod",
+      "name": "Engine piston and rod",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel generator enclosure; Diesel engine cylinder block; Diesel alternator assembly; Exhaust muffler assembly.\nRow2: Liquid cooling radiator; Fuel injection pump; Mechanical flywheel; Engine piston and rod.\nRow3: Fuel-cell ceramic interconnect plate; Gasket sealing frame; Ceramic flow-field plate; Fuel distribution header.\nRow4: Air distribution header; High-temperature sensor probe; Terminal connector pair; Braided electrical grounding strap.\nRow5: Air duct elbow; Check-valve assembly; Inline particulate filter; Water condensate drain trap.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-b.png",
+      "sourceSheetBox": [
+        917,
+        335,
+        110,
+        251
+      ],
+      "sourceSheetSha256": "d2ff14de5e440638de64b718d60145e0baab68add3029b6974ecd6b0b61c15fb",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-b-engine-piston-and-rod-4fb6c1aaaf23.png",
+      "sourceSha256": "4fb6c1aaaf2356914c128e063d9c3956669f64a8cd8ed0b1432c358cd3693b88",
+      "viewBox": [
+        0,
+        0,
+        110,
+        251
+      ],
+      "anchors": {
+        "center": [
+          55.0,
+          125.5
+        ],
+        "ground": [
+          55.0,
+          247
+        ]
+      },
+      "palette": [
+        "#445456",
+        "#8d9897",
+        "#c6c9c3",
+        "#eae6dd",
+        "#f5f0e7",
+        "#f9f6ee",
+        "#e9f0e9"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        106,
+        247
+      ],
+      "file": "assets/universe/svg/machinery-b-engine-piston-and-rod.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8954,
+      "compressedTransferBytes": 8954,
+      "svgPathCount": 0,
+      "sha256": "b1064308058025e3c06115bc8fedf44f88544399cc06056c6a3e480556f09287",
+      "processing": {
+        "validation": {
+          "width": 110,
+          "height": 251,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.05834842448388265,
+          "translucentFraction": 0.9404563563926114,
+          "opaqueFraction": 0.001195219123505976,
+          "visibleBoundingBox": [
+            0,
+            0,
+            110,
+            251
+          ],
+          "sha256": "4fb6c1aaaf2356914c128e063d9c3956669f64a8cd8ed0b1432c358cd3693b88",
+          "belowCleanupAlphaFraction": 0.3479536399855125
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 7996,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-b-engine-piston-and-rod/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005402918069584737,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9993192401781804
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0053926190004621385,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9992490023794611
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-b-engine-piston-and-rod/machinery-b-engine-piston-and-rod.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.012606283422459893,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9920290313017381
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012596999405822935,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9910024659904622
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        88,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

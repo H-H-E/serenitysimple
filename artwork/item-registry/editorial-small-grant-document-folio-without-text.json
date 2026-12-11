@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "editorial-small-grant-document-folio-without-text",
+      "name": "Small grant-document folio without text",
+      "category": "editorial-milestones",
+      "intendedScenes": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Closed engineering field notebook; Unrolled technical drawing without text; Vernier caliper instrument; Precision micrometer.\nRow2: Small laboratory microscope; Analytical balance; Programmable laboratory furnace; Electrochemical testing workstation.\nRow3: Ceramic research sample display; Architectural laboratory workbench; Aviation terminal silhouette; Airport service vehicle silhouette.\nRow4: Small grant-document folio without text; Contract folder without text; Three stacked research journals; Engineering award pedestal.\nRow5: Simple podium microphone; Laboratory sample shipping crate; Interlocking structural collaboration joint; Graduated test-tube rack.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-editorial.png",
+      "sourceSheetBox": [
+        17,
+        905,
+        241,
+        209
+      ],
+      "sourceSheetSha256": "acfa8e0198b39d0af06d426d68407e6559ea9176ee6415b2797b2f1a070986f0",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/editorial-small-grant-document-folio-without-text-82bb73254cf3.png",
+      "sourceSha256": "82bb73254cf3683f1c88b910d5c1d315b474f3e58e706c4169982cfb6e53b646",
+      "viewBox": [
+        0,
+        0,
+        241,
+        209
+      ],
+      "anchors": {
+        "center": [
+          120.5,
+          104.5
+        ],
+        "ground": [
+          120.5,
+          205
+        ]
+      },
+      "palette": [
+        "#ede7df",
+        "#465d63",
+        "#d8d5ce",
+        "#617a7f",
+        "#929997",
+        "#6a7f84",
+        "#6a7777"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        237,
+        205
+      ],
+      "file": "assets/universe/svg/editorial-small-grant-document-folio-without-text.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10090,
+      "compressedTransferBytes": 10090,
+      "svgPathCount": 0,
+      "sha256": "0ee0a9b8d447c2ded6f3aff3ff790ac8b597e36e26741b328b1d08bcb8e287f9",
+      "processing": {
+        "validation": {
+          "width": 241,
+          "height": 209,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.22497965018165936,
+          "translucentFraction": 0.7721217415473803,
+          "opaqueFraction": 0.0028986082709603128,
+          "visibleBoundingBox": [
+            0,
+            0,
+            241,
+            209
+          ],
+          "sha256": "82bb73254cf3683f1c88b910d5c1d315b474f3e58e706c4169982cfb6e53b646",
+          "belowCleanupAlphaFraction": 0.3169012686374556
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4630,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/editorial-small-grant-document-folio-without-text/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004499547511312218,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.994073529203297
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0044924417630299975,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.993971031150131
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/editorial-small-grant-document-folio-without-text/editorial-small-grant-document-folio-without-text.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.010426007782689184,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9612555533391188
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01040322641580717,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9606848928572598
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        173
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

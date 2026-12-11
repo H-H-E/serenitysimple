@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "environment-natural-gas-meter-body",
+      "name": "Natural gas meter body",
+      "category": "environmental-comparison",
+      "intendedScenes": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel fuel drum; Natural gas meter body; Empty transparent-window fuel gauge housing; Compact water vessel.\nRow2: Carbon-emissions sampling probe; Acoustic measurement microphone; Sound-level meter without labels; Exhaust treatment housing.\nRow3: Industrial ventilation silencer; Fuel volume measuring tank; Single vehicle side silhouette; Group of five vehicle silhouettes.\nRow4: Small broadleaf sapling; Mature deciduous tree; Riverbank restoration segment; Industrial spill containment tray.\nRow5: Weather instrument tripod; Low-emission exhaust vent concept; Fuel-cylinder storage rack; Waste-heat recovery radiator.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-environment.png",
+      "sourceSheetBox": [
+        305,
+        47,
+        244,
+        244
+      ],
+      "sourceSheetSha256": "a937aa8cc162f063e27c065edc0ba6807c1310dbd6ded2bc6f0833481803a380",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/environment-natural-gas-meter-body-7697e0907c32.png",
+      "sourceSha256": "7697e0907c3263db20790e44e94bb511e55622627fe6cb6152d755a2beb0c7bf",
+      "viewBox": [
+        0,
+        0,
+        244,
+        244
+      ],
+      "anchors": {
+        "center": [
+          122.0,
+          122.0
+        ],
+        "ground": [
+          122.0,
+          240
+        ]
+      },
+      "palette": [
+        "#e9e3dc",
+        "#63777c",
+        "#324b53",
+        "#b9bbb7",
+        "#919191",
+        "#859193",
+        "#bf9176"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        240,
+        240
+      ],
+      "file": "assets/universe/svg/environment-natural-gas-meter-body.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 14526,
+      "compressedTransferBytes": 14526,
+      "svgPathCount": 0,
+      "sha256": "d199ace33ca5ac0727d138461b9b2e9afb47065a1528c3dfd4a26b4add4c6aca",
+      "processing": {
+        "validation": {
+          "width": 244,
+          "height": 244,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1570478366030637,
+          "translucentFraction": 0.8419443697930664,
+          "opaqueFraction": 0.0010077936038699275,
+          "visibleBoundingBox": [
+            0,
+            0,
+            244,
+            244
+          ],
+          "sha256": "7697e0907c3263db20790e44e94bb511e55622627fe6cb6152d755a2beb0c7bf",
+          "belowCleanupAlphaFraction": 0.3371741467347487
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 10724,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/environment-natural-gas-meter-body/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005075904139433551,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9987288445471573
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005074625998547567,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9986498175646868
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/environment-natural-gas-meter-body/environment-natural-gas-meter-body.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.011440490196078429,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.987743544762231
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011426045751633985,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9869461172583317
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-b-fuel-injection-pump",
+      "name": "Fuel injection pump",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel generator enclosure; Diesel engine cylinder block; Diesel alternator assembly; Exhaust muffler assembly.\nRow2: Liquid cooling radiator; Fuel injection pump; Mechanical flywheel; Engine piston and rod.\nRow3: Fuel-cell ceramic interconnect plate; Gasket sealing frame; Ceramic flow-field plate; Fuel distribution header.\nRow4: Air distribution header; High-temperature sensor probe; Terminal connector pair; Braided electrical grounding strap.\nRow5: Air duct elbow; Check-valve assembly; Inline particulate filter; Water condensate drain trap.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-b.png",
+      "sourceSheetBox": [
+        301,
+        348,
+        244,
+        226
+      ],
+      "sourceSheetSha256": "d2ff14de5e440638de64b718d60145e0baab68add3029b6974ecd6b0b61c15fb",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-b-fuel-injection-pump-3b509acd5780.png",
+      "sourceSha256": "3b509acd57809dc989b35ba98849548ba97547c216f79bbdb7f0994e9f3f05c5",
+      "viewBox": [
+        0,
+        0,
+        244,
+        226
+      ],
+      "anchors": {
+        "center": [
+          122.0,
+          113.0
+        ],
+        "ground": [
+          122.0,
+          222
+        ]
+      },
+      "palette": [
+        "#d5d6d0",
+        "#899391",
+        "#3b4647",
+        "#5b6c6e",
+        "#976c4f",
+        "#7f6856",
+        "#7f6e5b"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        240,
+        222
+      ],
+      "file": "assets/universe/svg/machinery-b-fuel-injection-pump.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 16088,
+      "compressedTransferBytes": 16088,
+      "svgPathCount": 0,
+      "sha256": "bee8bce54f49da20cc1d5113acb4ad907a9f378dfdcf62db0095e570f4a110bb",
+      "processing": {
+        "validation": {
+          "width": 244,
+          "height": 226,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1393261279558973,
+          "translucentFraction": 0.8599847671550849,
+          "opaqueFraction": 0.0006891048890178442,
+          "visibleBoundingBox": [
+            0,
+            0,
+            244,
+            226
+          ],
+          "sha256": "3b509acd57809dc989b35ba98849548ba97547c216f79bbdb7f0994e9f3f05c5",
+          "belowCleanupAlphaFraction": 0.3891447845640505
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 13776,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-b-fuel-injection-pump/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005369633704800866,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9992345068347047
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005365495838623219,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991454614222317
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-b-fuel-injection-pump/machinery-b-fuel-injection-pump.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.012325066242713302,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9909354619497244
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012315668609786256,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9898364875910812
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        185
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

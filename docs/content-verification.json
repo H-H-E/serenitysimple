@@ -1,0 +1,456 @@
+{
+  "auditedAt": "2026-12-11",
+  "pages": 17,
+  "localLinksChecked": 342,
+  "externalLinksRetained": 28,
+  "brokenLocalLinks": [],
+  "duplicateIds": [],
+  "preservation": [
+    {
+      "type": "company-release",
+      "id": "dair-aviation-funding",
+      "passed": true,
+      "missing": [],
+      "paragraphs": 11
+    },
+    {
+      "type": "company-release",
+      "id": "michael-pastula-cto",
+      "passed": true,
+      "missing": [],
+      "paragraphs": 8
+    },
+    {
+      "type": "company-release",
+      "id": "pre-seed-funding-round",
+      "passed": true,
+      "missing": [],
+      "paragraphs": 17
+    },
+    {
+      "type": "company-release",
+      "id": "ngif-accelerator-grant",
+      "passed": true,
+      "missing": [],
+      "paragraphs": 10
+    },
+    {
+      "type": "company-release",
+      "id": "alberta-innovates-grant",
+      "passed": true,
+      "missing": [],
+      "paragraphs": 7
+    },
+    {
+      "type": "career",
+      "id": "lab-technician",
+      "passed": true,
+      "missing": [],
+      "blocks": 56
+    },
+    {
+      "type": "career",
+      "id": "fabrication-materials",
+      "passed": true,
+      "missing": [],
+      "blocks": 55
+    },
+    {
+      "type": "career",
+      "id": "mechanical-engineering",
+      "passed": true,
+      "missing": [],
+      "blocks": 57
+    },
+    {
+      "type": "external-news",
+      "id": 1,
+      "passed": true
+    },
+    {
+      "type": "external-news",
+      "id": 2,
+      "passed": true
+    },
+    {
+      "type": "external-news",
+      "id": 3,
+      "passed": true
+    },
+    {
+      "type": "external-news",
+      "id": 4,
+      "passed": true
+    },
+    {
+      "type": "external-news",
+      "id": 5,
+      "passed": true
+    },
+    {
+      "type": "external-news",
+      "id": 6,
+      "passed": true
+    },
+    {
+      "type": "external-news",
+      "id": 7,
+      "passed": true
+    },
+    {
+      "type": "external-news",
+      "id": 8,
+      "passed": true
+    }
+  ],
+  "realPortraitChecks": [
+    {
+      "name": "aleisha",
+      "unchangedOriginal": true,
+      "sha256": "70a1a5028db5eac21e2dcdd19fcf899b0cfaa3fee327c8b10a039ad16865199d"
+    },
+    {
+      "name": "yvonne",
+      "unchangedOriginal": true,
+      "sha256": "13f1d8039a372c10b92bbf5c72c37c86986dbab2e72cbb03a2bfd90a755166c4"
+    },
+    {
+      "name": "michael",
+      "unchangedOriginal": true,
+      "sha256": "8b7179023e08d33fc719cd376ae3e12560720a8259e5c320bb143ba8066d8147"
+    },
+    {
+      "name": "yifei",
+      "unchangedOriginal": true,
+      "sha256": "0504844feb6c9de9dfd3575978f22e7e2587afccb5c60b768abce57aee4dae8c"
+    }
+  ],
+  "coverageDestinations": [
+    {
+      "sourceId": "identity",
+      "destination": "/#edge",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "navigation",
+      "destination": "/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "language",
+      "destination": "/it/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "hero",
+      "destination": "/#edge",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "technology",
+      "destination": "/#technology",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "comparison-1",
+      "destination": "/#technology",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "comparison-2",
+      "destination": "/#technology",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "comparison-3",
+      "destination": "/#technology",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "comparison-4",
+      "destination": "/#technology",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "comparison-5",
+      "destination": "/#technology",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "comparison-caveat",
+      "destination": "/#technology",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "impact-co2-per-unit",
+      "destination": "/#impact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "impact-noise",
+      "destination": "/#impact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "impact-fuel-savings",
+      "destination": "/#impact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "impact-nox-sox",
+      "destination": "/#impact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "impact-deployment-scenario",
+      "destination": "/#impact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "impact-scenario-co2",
+      "destination": "/#impact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "impact-scenario-cars",
+      "destination": "/#impact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "team-aleisha-reese-cerny",
+      "destination": "/#team",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "team-yvonne-liu",
+      "destination": "/#team",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "team-michael-pastula",
+      "destination": "/#team",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "team-yifei-yan",
+      "destination": "/#team",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "release-dair-aviation-funding",
+      "destination": "/news/dair-aviation-funding/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "release-michael-pastula-cto",
+      "destination": "/news/michael-pastula-cto/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "download-michael-pastula-cto",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+      "passed": true,
+      "verification": "Original external source link retained"
+    },
+    {
+      "sourceId": "release-pre-seed-funding-round",
+      "destination": "/news/pre-seed-funding-round/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "download-pre-seed-funding-round",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+      "passed": true,
+      "verification": "Original external source link retained"
+    },
+    {
+      "sourceId": "release-ngif-accelerator-grant",
+      "destination": "/news/ngif-accelerator-grant/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "download-ngif-accelerator-grant",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+      "passed": true,
+      "verification": "Original external source link retained"
+    },
+    {
+      "sourceId": "release-alberta-innovates-grant",
+      "destination": "/news/alberta-innovates-grant/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "download-alberta-innovates-grant",
+      "destination": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+      "passed": true,
+      "verification": "Original external source link retained"
+    },
+    {
+      "sourceId": "external-1",
+      "destination": "/news/#external-1",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "external-2",
+      "destination": "/news/#external-2",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "external-3",
+      "destination": "/news/#external-3",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "external-4",
+      "destination": "/news/#external-4",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "external-5",
+      "destination": "/news/#external-5",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "external-6",
+      "destination": "/news/#external-6",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "external-7",
+      "destination": "/news/#external-7",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "external-8",
+      "destination": "/news/#external-8",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "news-pagination",
+      "destination": "/news/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "career-lab-technician",
+      "destination": "/careers/lab-technician/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "career-fabrication-materials",
+      "destination": "/careers/fabrication-materials/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "career-mechanical-engineering",
+      "destination": "/careers/mechanical-engineering/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "careers-index",
+      "destination": "/careers/",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "contact",
+      "destination": "/#contact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "contact-form",
+      "destination": "/#contact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "market-oil",
+      "destination": "/#oil-gas",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "market-data",
+      "destination": "/#data-centres",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "market-remote",
+      "destination": "/#distributed",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "market-rental",
+      "destination": "/#distributed",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "market-mining",
+      "destination": "/#distributed",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    },
+    {
+      "sourceId": "linkedin",
+      "destination": "https://www.linkedin.com/company/105534097/",
+      "passed": true,
+      "verification": "Original external source link retained"
+    },
+    {
+      "sourceId": "footer",
+      "destination": "/#contact",
+      "passed": true,
+      "verification": "Destination route and anchor present"
+    }
+  ],
+  "summary": {
+    "preservationPassed": 16,
+    "preservationTotal": 16,
+    "destinationPassed": 53,
+    "destinationTotal": 53,
+    "brokenLinks": 0,
+    "duplicateIds": 0
+  }
+}

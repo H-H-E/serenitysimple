@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "landscape-glacial-valley",
+      "name": "Glacial Valley",
+      "category": "landscape",
+      "intendedScenes": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "distant-terrain",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create a transparent RGBA sprite/asset sheet of exactly20 separate isolated illustrations in a perfectly regular 4-column by5-row grid, equal-size cells, generous empty transparent gutter, NO gridlines, NO text, NO labels, NO border, nothing touching any cell boundary. Each item must be a coherent standalone terrain object. Match the attached reference's fine architectural-engraving illustration and exact mineral palette: graphite #1d3034 outlines, warm ivory #f4f1e9, mineral white #e2e5df, muted blue #587078, midnight #102b35, tiny copper #af633d. Flat clean closed colour regions, sparse elegant geological contour line details, no gradients, no photographic grain, no shadows outside objects. Common eye-level landscape perspective, upper-left light in flat planes. All objects fully bounded on all sides, large distinct silhouettes. Row1: (1) long jagged alpine ridgeline (2) twin mountain summit massif (3) stepped limestone ridge (4) rounded shale foothill. Row2: (5) wide glacial valley cross-section (6) rocky shelf plateau (7) forested island of terrain (8) low riverbank with meandering water. Row3: (9) terraced geological escarpment (10) narrow river bend (11) folded sedimentary mountain (12) sloping gravel access embankment. Row4: (13) snow-capped distant peaks (14) low ridge with sparse conifer grove (15) granite rock outcrop (16) curved grassy hillside. Row5: (17) near-camera dark crag framing wedge from lower left (18) complementary rock framing wedge lower right (19) distant blue mountain saddle (20) sparse alpine conifer cluster with 5 different trees. All20 discrete assets and no other imagery. Background must be fully transparent, including between objects. Highest resolution sheet.",
+      "referenceImage": "artwork/reference/master.png",
+      "sourceSheet": "artwork/sources/sheet-landscape-a.png",
+      "sourceSheetBox": [
+        16,
+        317,
+        317,
+        123
+      ],
+      "sourceSheetSha256": "ca3af4fb607266291c8469c8ebf990c9320a5d1a9d973404483e0f7f95359d7a",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/landscape-glacial-valley-5d266cd94ee1.png",
+      "sourceSha256": "5d266cd94ee1446cde4311737d3f877b883f70f53349f49d3a5d5b80ede91b15",
+      "viewBox": [
+        0,
+        0,
+        309,
+        115
+      ],
+      "anchors": {
+        "center": [
+          154.5,
+          57.5
+        ],
+        "ground": [
+          154.5,
+          115
+        ]
+      },
+      "palette": [
+        "#ccd0cc",
+        "#6d8790",
+        "#5a7881",
+        "#45646d",
+        "#84979a"
+      ],
+      "boundingBox": [
+        0,
+        0,
+        309,
+        115
+      ],
+      "file": "assets/universe/svg/landscape-glacial-valley.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 17049,
+      "compressedTransferBytes": 6912,
+      "svgPathCount": 28,
+      "sha256": "3be70bde624480ef0296d263631de7fadc0bfb269f5c7e7d8ff0f172418cd265",
+      "processing": {
+        "validation": {
+          "width": 317,
+          "height": 123,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.01833756507912082,
+          "translucentFraction": 0.977994921905055,
+          "opaqueFraction": 0.0036675130158241647,
+          "visibleBoundingBox": [
+            0,
+            0,
+            317,
+            123
+          ],
+          "sha256": "5d266cd94ee1446cde4311737d3f877b883f70f53349f49d3a5d5b80ede91b15"
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 6,
+          "removedPixels": 7697,
+          "removedComponents": 0,
+          "sourceCropBox": [
+            4,
+            4,
+            313,
+            119
+          ]
+        },
+        "colors": 5,
+        "precision": 1,
+        "tolerance": 1.2,
+        "photograph": false,
+        "comparison": "artwork/processed/landscape-glacial-valley/comparison.json"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-11T16:58:25.494689+00:00"
+}

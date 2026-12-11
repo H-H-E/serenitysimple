@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 255,
+    "height": 165,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3604515745692216,
+    "translucentFraction": 0.6390493166963755,
+    "opaqueFraction": 0.0004991087344028521,
+    "visibleBoundingBox": [
+      0,
+      0,
+      255,
+      165
+    ],
+    "sha256": "2b8eb9a7902f012de1a04aa1441bd612a55625625d59b326ea006626015ed875",
+    "belowCleanupAlphaFraction": 0.4720855614973262
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 4697,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/foreground-a-right-edge-rocky-foreground-ledge.webp",
+      "bytes": 10438,
+      "transferBytes": 10438,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005320409011297131,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9950618818848044
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0049836931405558855,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.994129316415063
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0034926667115872693,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9987524551681966
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003511623205983424,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9981263861903663
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/foreground-a-right-edge-rocky-foreground-ledge.avif",
+      "bytes": 9540,
+      "transferBytes": 9540,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004454883319935222,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9971764133106216
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004065258505858275,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.9969034828780042
+        },
+        "alphaIntersectionOverUnion": 0.9999077150239941
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0030978146126721022,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9991522242690054
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0030543314691283156,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9987827086766509
+          },
+          "alphaIntersectionOverUnion": 0.9998660056277636
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/foreground-a-right-edge-rocky-foreground-ledge.svg",
+      "bytes": 18252,
+      "transferBytes": 7084,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03445192408514208,
+          "p95AbsoluteError": 0.16862745098039217,
+          "ssim": 0.8528111720654825
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.024678091953755157,
+          "p95AbsoluteError": 0.13725490196078427,
+          "ssim": 0.8837187026062582
+        },
+        "alphaIntersectionOverUnion": 0.9763921427284196
+      },
+      "pathCount": 66,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.02916595916717202,
+            "p95AbsoluteError": 0.14901960784313717,
+            "ssim": 0.9127229272914014
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.02113990521752802,
+            "p95AbsoluteError": 0.11764705882352941,
+            "ssim": 0.9161968417115626
+          },
+          "alphaIntersectionOverUnion": 0.9637138429752066
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 8736,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.0061825482817409,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9926192411655157
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006206874589804233,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9913074435792486
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 8736,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.0061825482817409,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9926192411655157
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.006206874589804233,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9913074435792486
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

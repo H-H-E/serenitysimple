@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-a-low-full-width-stone-shelf",
+      "name": "Low full-width stone shelf",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "foreground-framing",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Left-edge rocky foreground ledge; Right-edge rocky foreground ledge; Low full-width stone shelf; Slender left-edge spruce frame.\nRow2: Slender right-edge spruce frame; Overhanging pine branch; Angular granite foreground spur; Low creeping shrub border.\nRow3: Dark basalt aperture left half; Dark basalt aperture right half; Close pipeline bend framing left; Close pipeline bend framing right.\nRow4: Large flange aperture ring; Vertical engraved steel column; Horizontal industrial crossbeam; Steel I-beam corner bracket.\nRow5: Cable-tray perspective foreground; Handrail perspective edge; Industrial doorway left jamb; Industrial doorway right jamb.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-a.png",
+      "sourceSheetBox": [
+        569,
+        176,
+        265,
+        81
+      ],
+      "sourceSheetSha256": "e8d21b33498e353e2642f005c0ddf9e6e15a4581723106fbdf879676720eb803",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-a-low-full-width-stone-shelf-94ac63ab4a24.png",
+      "sourceSha256": "94ac63ab4a24b8963d5a29e0ce852e148d2a7cfbdaf05b98068fcb5f8d12cc42",
+      "viewBox": [
+        0,
+        0,
+        265,
+        81
+      ],
+      "anchors": {
+        "center": [
+          132.5,
+          40.5
+        ],
+        "ground": [
+          132.5,
+          77
+        ]
+      },
+      "palette": [
+        "#dfddd6",
+        "#819497",
+        "#455d64",
+        "#babbb7",
+        "#afbbb8",
+        "#b4bbb4",
+        "#b4bbb9"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        261,
+        77
+      ],
+      "file": "assets/universe/svg/foreground-a-low-full-width-stone-shelf.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 6080,
+      "compressedTransferBytes": 6080,
+      "svgPathCount": 0,
+      "sha256": "e8edc29efef63ad9a39a4bd89b039623291ff78c375be1aa283d69e36981f104",
+      "processing": {
+        "validation": {
+          "width": 265,
+          "height": 81,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.06689960400652224,
+          "translucentFraction": 0.9316561844863732,
+          "opaqueFraction": 0.001444211507104589,
+          "visibleBoundingBox": [
+            0,
+            0,
+            265,
+            81
+          ],
+          "sha256": "94ac63ab4a24b8963d5a29e0ce852e148d2a7cfbdaf05b98068fcb5f8d12cc42",
+          "belowCleanupAlphaFraction": 0.3161891451199627
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5351,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-a-low-full-width-stone-shelf/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005180259543430899,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9988304279618456
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005169461021123425,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9987575560845704
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-a-low-full-width-stone-shelf/foreground-a-low-full-width-stone-shelf.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.013248151719704277,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.97839885425488
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013235508411014677,
+          "p95AbsoluteError": 0.047058823529411764,
+          "ssim": 0.9774176219989152
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        61
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

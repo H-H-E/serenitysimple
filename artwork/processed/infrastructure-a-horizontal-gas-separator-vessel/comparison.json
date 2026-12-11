@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 238,
+    "height": 176,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.029578877005347594,
+    "translucentFraction": 0.9704211229946524,
+    "opaqueFraction": 0.0,
+    "visibleBoundingBox": [
+      0,
+      0,
+      238,
+      176
+    ],
+    "sha256": "7dd91b39e7a389d99d02b986170382b1df33da91988bcb709cb0a0dee4e1534e",
+    "belowCleanupAlphaFraction": 0.3532992742551566
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 13560,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-a-horizontal-gas-separator-vessel/infrastructure-a-horizontal-gas-separator-vessel.webp",
+      "bytes": 20032,
+      "transferBytes": 20032,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008591507012787289,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9945602348513354
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007690130419369173,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9921201572316092
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004728650218846298,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9985835984532032
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004719229032954522,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9984531476420734
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-a-horizontal-gas-separator-vessel/infrastructure-a-horizontal-gas-separator-vessel.avif",
+      "bytes": 16422,
+      "transferBytes": 16422,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007930360201121445,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9959186579829026
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007013536252290577,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9935643950313607
+        },
+        "alphaIntersectionOverUnion": 0.9990200881920627
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004597146165773617,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9988578702367441
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004480087931068323,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9988442452790376
+          },
+          "alphaIntersectionOverUnion": 0.9994880720794512
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-a-horizontal-gas-separator-vessel/infrastructure-a-horizontal-gas-separator-vessel.svg",
+      "bytes": 29764,
+      "transferBytes": 11406,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.07621693953873883,
+          "p95AbsoluteError": 0.3137254901960784,
+          "ssim": 0.7731633474824066
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.055490146147585594,
+          "p95AbsoluteError": 0.196078431372549,
+          "ssim": 0.7843941187571647
+        },
+        "alphaIntersectionOverUnion": 0.9051950452948789
+      },
+      "pathCount": 136,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.06724928850419046,
+            "p95AbsoluteError": 0.26666666666666666,
+            "ssim": 0.8271884475108633
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.048333274450921504,
+            "p95AbsoluteError": 0.1647058823529412,
+            "ssim": 0.8277404908965286
+          },
+          "alphaIntersectionOverUnion": 0.907856810785681
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 17514,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007719339964149655,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9934588932958945
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0077056401883391495,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9928641065685925
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-a-horizontal-gas-separator-vessel/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 17514,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007719339964149655,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9934588932958945
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.0077056401883391495,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9928641065685925
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-a-horizontal-gas-separator-vessel/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

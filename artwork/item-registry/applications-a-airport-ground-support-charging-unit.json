@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-a-airport-ground-support-charging-unit",
+      "name": "Airport ground-support charging unit",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "oil-gas",
+        "data-centres",
+        "distributed",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote gas processing site; Small pipeline compressor facility; Single gas gathering wellpad; Modular data-center exterior.\nRow2: Open data-center structural section; Server rack front view; Server rack rear view; Rack power distribution unit.\nRow3: Data-center coolant manifold; Computer-room cooling unit; Fiber-optic network distribution cabinet; Battery backup cabinet.\nRow4: Raised server-room floor bay; Data-center overhead cable basket; Remote telecommunications station; Small edge compute shelter.\nRow5: Airport ground-support charging unit; Electric airport service cart; Remote runway communications mast; Portable emergency communications shelter.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-a.png",
+      "sourceSheetBox": [
+        18,
+        1162,
+        256,
+        205
+      ],
+      "sourceSheetSha256": "1b52d1987035e47300e0fdc1aa476de9781beabfb7133a22818f90d149e6e174",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-a-airport-ground-support-charging-unit-cfbc2171f3ed.png",
+      "sourceSha256": "cfbc2171f3ed33d7e8ac0a4f461f9f6c4b36974e6845f1e033785b4f69939e5a",
+      "viewBox": [
+        0,
+        0,
+        256,
+        205
+      ],
+      "anchors": {
+        "center": [
+          128.0,
+          102.5
+        ],
+        "ground": [
+          128.0,
+          201
+        ]
+      },
+      "palette": [
+        "#47575b",
+        "#babfba",
+        "#e8e6df",
+        "#f7f7e9",
+        "#fdfcf8",
+        "#f5f7f2",
+        "#fffbb5"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        252,
+        201
+      ],
+      "file": "assets/universe/svg/applications-a-airport-ground-support-charging-unit.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 15322,
+      "compressedTransferBytes": 15322,
+      "svgPathCount": 0,
+      "sha256": "4c8e44fc5068114e7199a5d3690c50622783dba09c4b0a445bed4a1edf88aa2f",
+      "processing": {
+        "validation": {
+          "width": 256,
+          "height": 205,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.16781631097560976,
+          "translucentFraction": 0.8303353658536585,
+          "opaqueFraction": 0.0018483231707317072,
+          "visibleBoundingBox": [
+            0,
+            0,
+            256,
+            205
+          ],
+          "sha256": "cfbc2171f3ed33d7e8ac0a4f461f9f6c4b36974e6845f1e033785b4f69939e5a",
+          "belowCleanupAlphaFraction": 0.35699314024390244
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 9928,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-a-airport-ground-support-charging-unit/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004455410312273057,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992531146282393
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0044606390704429915,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992278695343448
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-a-airport-ground-support-charging-unit/applications-a-airport-ground-support-charging-unit.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.007804902957117808,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9948787433259706
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007820645026303204,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9945421603707589
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        256,
+        205
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

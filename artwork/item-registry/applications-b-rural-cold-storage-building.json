@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "applications-b-rural-cold-storage-building",
+      "name": "Rural cold-storage building",
+      "category": "industrial-applications",
+      "intendedScenes": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "central-subject",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Remote community cluster of houses; Small community utility building; Village distribution pole; Microgrid energy control kiosk.\nRow2: Rental generator trailer; Towable industrial lighting mast; Portable site power distribution board; Construction-site office container.\nRow3: Open-pit mine terrace; Mine conveyor transfer tower; Mining haul truck; Crushing plant hopper.\nRow4: Mine ventilation headframe; Exploration camp cabins; Industrial water pump station; Remote weather monitoring station.\nRow5: Rural cold-storage building; Railside signal hut; Small river-crossing utility bridge; Coastal research field station.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-applications-b.png",
+      "sourceSheetBox": [
+        14,
+        1183,
+        272,
+        146
+      ],
+      "sourceSheetSha256": "59186e79ee19c3ed31a10aa930347800543378857794ab73a66283bb2067348c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/applications-b-rural-cold-storage-building-6529d557c9d8.png",
+      "sourceSha256": "6529d557c9d836481cc9cdac5aeaac5a3e6f095d8ec022d2daf70dd96535b8fd",
+      "viewBox": [
+        0,
+        0,
+        272,
+        146
+      ],
+      "anchors": {
+        "center": [
+          136.0,
+          73.0
+        ],
+        "ground": [
+          136.0,
+          142
+        ]
+      },
+      "palette": [
+        "#a0a9a7",
+        "#f4f0e8",
+        "#697476",
+        "#e0ded6",
+        "#293f48",
+        "#3d5760",
+        "#465053"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        268,
+        142
+      ],
+      "file": "assets/universe/svg/applications-b-rural-cold-storage-building.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8002,
+      "compressedTransferBytes": 8002,
+      "svgPathCount": 0,
+      "sha256": "d8b744b3925f4b599b5e34deaadf0b38cd46a9052d37e0c4debed1303f68b8c3",
+      "processing": {
+        "validation": {
+          "width": 272,
+          "height": 146,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.0832745769540693,
+          "translucentFraction": 0.9155670829975826,
+          "opaqueFraction": 0.0011583400483481064,
+          "visibleBoundingBox": [
+            0,
+            0,
+            272,
+            146
+          ],
+          "sha256": "6529d557c9d836481cc9cdac5aeaac5a3e6f095d8ec022d2daf70dd96535b8fd",
+          "belowCleanupAlphaFraction": 0.22494460112812248
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5626,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/applications-b-rural-cold-storage-building/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006270959412571614,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989497321624156
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006248796363538557,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9989932222317742
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/applications-b-rural-cold-storage-building/applications-b-rural-cold-storage-building.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.014779732453729153,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9872299199088865
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014727750290147211,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.987700092008599
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        107
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

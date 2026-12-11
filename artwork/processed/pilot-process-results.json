@@ -1,0 +1,107 @@
+[
+  {
+    "id": "landscape-alpine-ridgeline",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-twin-summit",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-limestone-ridge",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-shale-foothill",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-glacial-valley",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-rocky-plateau",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-forested-terrain",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-riverbank",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-terraced-escarpment",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-river-bend",
+    "returncode": 1,
+    "result": "",
+    "error": "Asset pipeline error: No requested format passed the quality gates. Review art/processed, improve source or explicitly adjust thresholds; no asset registered.\n",
+    "fallbackReturnCode": 0,
+    "fallbackResult": "{\"id\": \"landscape-river-bend\", \"file\": \"assets/universe/svg/landscape-river-bend.avif\", \"format\": \"avif\", \"bytes\": 7572, \"transferBytes\": 7572, \"svgPathCount\": 0, \"comparison\": \"artwork/processed/landscape-river-bend/comparison.json\"}\n",
+    "fallbackError": ""
+  },
+  {
+    "id": "landscape-folded-mountain",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-access-embankment",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-snow-peaks",
+    "status": "already-completed"
+  },
+  {
+    "id": "landscape-conifer-ridge",
+    "returncode": 1,
+    "result": "",
+    "error": "Asset pipeline error: No requested format passed the quality gates. Review art/processed, improve source or explicitly adjust thresholds; no asset registered.\n",
+    "fallbackReturnCode": 0,
+    "fallbackResult": "{\"id\": \"landscape-conifer-ridge\", \"file\": \"assets/universe/svg/landscape-conifer-ridge.avif\", \"format\": \"avif\", \"bytes\": 6637, \"transferBytes\": 6637, \"svgPathCount\": 0, \"comparison\": \"artwork/processed/landscape-conifer-ridge/comparison.json\"}\n",
+    "fallbackError": ""
+  },
+  {
+    "id": "landscape-granite-outcrop",
+    "returncode": 0,
+    "result": "{\"id\": \"landscape-granite-outcrop\", \"file\": \"assets/universe/svg/landscape-granite-outcrop.svg\", \"format\": \"svg\", \"bytes\": 11395, \"transferBytes\": 4842, \"svgPathCount\": 8, \"comparison\": \"artwork/processed/landscape-granite-outcrop/comparison.json\"}\n",
+    "error": ""
+  },
+  {
+    "id": "landscape-grassy-hillside",
+    "returncode": 0,
+    "result": "{\"id\": \"landscape-grassy-hillside\", \"file\": \"assets/universe/svg/landscape-grassy-hillside.svg\", \"format\": \"svg\", \"bytes\": 17966, \"transferBytes\": 7188, \"svgPathCount\": 31, \"comparison\": \"artwork/processed/landscape-grassy-hillside/comparison.json\"}\n",
+    "error": ""
+  },
+  {
+    "id": "landscape-foreground-crag-left",
+    "returncode": 0,
+    "result": "{\"id\": \"landscape-foreground-crag-left\", \"file\": \"assets/universe/svg/landscape-foreground-crag-left.svg\", \"format\": \"svg\", \"bytes\": 11863, \"transferBytes\": 4900, \"svgPathCount\": 28, \"comparison\": \"artwork/processed/landscape-foreground-crag-left/comparison.json\"}\n",
+    "error": ""
+  },
+  {
+    "id": "landscape-foreground-crag-right",
+    "returncode": 0,
+    "result": "{\"id\": \"landscape-foreground-crag-right\", \"file\": \"assets/universe/svg/landscape-foreground-crag-right.svg\", \"format\": \"svg\", \"bytes\": 6200, \"transferBytes\": 2714, \"svgPathCount\": 6, \"comparison\": \"artwork/processed/landscape-foreground-crag-right/comparison.json\"}\n",
+    "error": ""
+  },
+  {
+    "id": "landscape-mountain-saddle",
+    "returncode": 0,
+    "result": "{\"id\": \"landscape-mountain-saddle\", \"file\": \"assets/universe/svg/landscape-mountain-saddle.svg\", \"format\": \"svg\", \"bytes\": 8196, \"transferBytes\": 3446, \"svgPathCount\": 18, \"comparison\": \"artwork/processed/landscape-mountain-saddle/comparison.json\"}\n",
+    "error": ""
+  },
+  {
+    "id": "landscape-alpine-conifers",
+    "returncode": 1,
+    "result": "",
+    "error": "Asset pipeline error: No requested format passed the quality gates. Review art/processed, improve source or explicitly adjust thresholds; no asset registered.\n",
+    "fallbackReturnCode": 0,
+    "fallbackResult": "{\"id\": \"landscape-alpine-conifers\", \"file\": \"assets/universe/svg/landscape-alpine-conifers.avif\", \"format\": \"avif\", \"bytes\": 13081, \"transferBytes\": 13081, \"svgPathCount\": 0, \"comparison\": \"artwork/processed/landscape-alpine-conifers/comparison.json\"}\n",
+    "fallbackError": ""
+  }
+]

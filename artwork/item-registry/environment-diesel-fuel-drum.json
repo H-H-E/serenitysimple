@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "environment-diesel-fuel-drum",
+      "name": "Diesel fuel drum",
+      "category": "environmental-comparison",
+      "intendedScenes": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "impact",
+        "performance",
+        "footprint",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel fuel drum; Natural gas meter body; Empty transparent-window fuel gauge housing; Compact water vessel.\nRow2: Carbon-emissions sampling probe; Acoustic measurement microphone; Sound-level meter without labels; Exhaust treatment housing.\nRow3: Industrial ventilation silencer; Fuel volume measuring tank; Single vehicle side silhouette; Group of five vehicle silhouettes.\nRow4: Small broadleaf sapling; Mature deciduous tree; Riverbank restoration segment; Industrial spill containment tray.\nRow5: Weather instrument tripod; Low-emission exhaust vent concept; Fuel-cylinder storage rack; Waste-heat recovery radiator.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-environment.png",
+      "sourceSheetBox": [
+        77,
+        53,
+        157,
+        237
+      ],
+      "sourceSheetSha256": "a937aa8cc162f063e27c065edc0ba6807c1310dbd6ded2bc6f0833481803a380",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/environment-diesel-fuel-drum-03656cfbf6b0.png",
+      "sourceSha256": "03656cfbf6b011831bdd93ed508be5960c01ba233983d9946d6900324e55f8d6",
+      "viewBox": [
+        0,
+        0,
+        157,
+        237
+      ],
+      "anchors": {
+        "center": [
+          78.5,
+          118.5
+        ],
+        "ground": [
+          78.5,
+          233
+        ]
+      },
+      "palette": [
+        "#e7e1da",
+        "#5b7379",
+        "#eae5dd",
+        "#bcbeba",
+        "#364c54",
+        "#848e8f",
+        "#e0eae3"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        153,
+        233
+      ],
+      "file": "assets/universe/svg/environment-diesel-fuel-drum.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8900,
+      "compressedTransferBytes": 8900,
+      "svgPathCount": 0,
+      "sha256": "70133948d88144923228f1cbf67f5243cb992fa261e38fe2f5e947b291fdac6e",
+      "processing": {
+        "validation": {
+          "width": 157,
+          "height": 237,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.04571474643231476,
+          "translucentFraction": 0.9526458652476552,
+          "opaqueFraction": 0.0016393883200301002,
+          "visibleBoundingBox": [
+            0,
+            0,
+            157,
+            237
+          ],
+          "sha256": "03656cfbf6b011831bdd93ed508be5960c01ba233983d9946d6900324e55f8d6",
+          "belowCleanupAlphaFraction": 0.15023247063882395
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 3889,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/environment-diesel-fuel-drum/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0059312074998349494,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9977025208166933
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005926366057085008,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9976821804360935
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/environment-diesel-fuel-drum/environment-diesel-fuel-drum.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.012616310160427805,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9861047329106628
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012593929490988313,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9858449250418096
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        132,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

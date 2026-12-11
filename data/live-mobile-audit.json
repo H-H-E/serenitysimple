@@ -1,0 +1,146 @@
+[
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "section": "hero",
+    "screenshot": "docs/qa-source/live_390x844_hero.webp",
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "SERENITY POWER INC.\nSERENITY POWER INC.\nELECTRIFYING THE\nELECTRIFYING THE\n\nFUTURE\n\nAdvanced Solid Oxide Fuel Cells delivering 60% efficiency, lower emissions, and fuel flexibility for oil & gas, data centers, and industrial operations.\n\nSub-15 Min Startup Target\nCompact SOFC Platform\nLower TCO Design Goal\nLearn More",
+    "screenshotRetained": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "section": "technology",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "NEXT GENERATION\nNEXT GENERATION\n\nPOWER SYSTEMS\n\nOur advanced Solid Oxide Fuel Cells are being developed for high-efficiency electrochemical power generation in remote and industrial settings.\n\n< 15\n\nMIN STARTUP TARGET\n\nDevelopment target for faster SOFC startup\n\n1\n\nM³ VOLUME TARGET\n\nCompact 300kW system design target\n\nTCO\n\nLOWER COST TARGET\n\nDesigned to reduce total cost of ownership\n\nTechnology Comparison\nEfficiency\nDIESEL\n20-30%\nCONVENTIONAL SOFC\n>60%\nSERENITY SOFC\n>60% target\nStart-up Time\nDIESEL\nSeconds\nCONVENTIONAL SOFC\n3 Hours\nSERENITY SOFC\n< 15 min target\nSystem Volume (300kW target)\nDIESEL\n15 m³\nCONVENTIONAL SOFC\n20 m³\nSERENITY SOFC\n1 m³ target\nFuel Flexibility\nDIESEL\nDiesel Only\nCONVENTIONAL SOFC\nLimited\nSERENITY SOFC\nNatural Gas, H₂, Biogas\nEmissions\nDIESEL\nHigh CO2/NOx/SOx\nCONVENTIONAL SOFC\nLow\nSERENITY SOFC\nLow\n\nPerformance figures shown as development targets and comparison estimates; project-specific results depend on fuel, load profile, and operating conditions.",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "section": "impact",
+    "screenshot": "docs/qa-source/live_390x844_impact.webp",
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "LOWER-EMISSION\nENERGY PATHWAY\n\nDesigned to reduce emissions and fuel use versus conventional combustion in suitable applications, while preserving a pathway to lower-carbon fuels.\n\n8\n\nMETRIC TONS CO₂\n\nModeled per unit yearly\n\n< 40\n\nDECIBELS\n\nQuiet operation target @ 1m\n\n77\n\n% FUEL SAVINGS\n\nModeled vs diesel generators\n\nLow\n\nNOx/SOx PROFILE\n\nLower than combustion generators\n\nModeled Deployment Scenario\n\nAt modeled deployment scale (1,000 units):\n\n8,000\n\nEstimated tons CO₂ avoided annually\n\n1,700\n\nEstimated equivalent cars removed from roads",
+    "screenshotRetained": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "section": "team",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "THE TEAM\nBUILDING SERENITY\n\nMeet the leadership team guiding Serenity Power from fuel-cell research to field-ready industrial power systems.\n\nAleisha Reese Cerny\n\nCEO\n\nYvonne Liu\n\nCOO\n\nMichael Pastula\n\nCTO\n\nYifei Yan\n\nHEAD OF R&D",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "section": "news",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "IN THE\nNEWS\n\nFollow Serenity Power's latest milestones alongside external coverage of our work on lower-emission distributed power.\n\nCompany Release\nNovember 5, 2026\nSerenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification\n\nSerenity Power has been awarded $75,000 through DAIR to develop a 1 kW-class solid oxide fuel cell charging and power station for airport and remote applications, in collaboration with RXN HUB.\n\nREAD PRESS RELEASE\nCBC News\nJune 11, 2026\nYoung Canadians are struggling to find jobs. The oilpatch needs 72,000 workers\nCompany Release\nMay 11, 2026\nSerenity Power Announces Michael Pastula as Chief Technology Officer\nBetaKit\nApril 27, 2026\nSerenity Power announces $1 million pre-seed investment\nCompany Release\nApril 27, 2026\nSerenity Power Closes Oversubscribed $1.16 M Pre-Seed Round for Lower-Emission Industrial Power\nCompany Release\nApril 23, 2026\nSerenity Power Awarded $231,792 Industry Grant from NGIF Accelerator to Advance Lower-Emission, Compact Fuel Cell Technology for the Energy Sector\nCompany Release\nApril 19, 2026\nSerenity Power Secures $300,000 from Alberta Innovates to Advance Lower-Emission, Portable Energy Technology\nPage 1 of 2",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "section": "contact",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "START THE\nCONVERSATION\n\nTell us about your power needs and we'll open a pre-filled email draft so you can review and send it from your preferred mail app.\n\nGet in Touch\n\nAleisha Cerny\n\nCEO & Co-Founder\n\ncontact@serenitypower.ca\nserenitypower.ca\nTarget Markets\nOil & Gas Operations\nData Centers & Cloud Infrastructure\nRemote Utilities & Microgrids\nRental Power Providers\nMining & Industrial Operations\nFull Name\nEmail Address\nCompany\nIndustry Focus\nSelect industry\nOil & Gas\nData Centers\nRemote Utilities\nMining & Industrial\nOther\nMessage\nSend Inquiry\n\nOpens your email app with your details pre-filled.",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "section": "hero",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "SERENITY POWER INC.\nSERENITY POWER INC.\nELECTRIFYING THE\nELECTRIFYING THE\n\nFUTURE\n\nAdvanced Solid Oxide Fuel Cells delivering 60% efficiency, lower emissions, and fuel flexibility for oil & gas, data centers, and industrial operations.\n\nSub-15 Min Startup Target\nCompact SOFC Platform\nLower TCO Design Goal\nLearn More",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "section": "technology",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "NEXT GENERATION\nNEXT GENERATION\n\nPOWER SYSTEMS\n\nOur advanced Solid Oxide Fuel Cells are being developed for high-efficiency electrochemical power generation in remote and industrial settings.\n\n< 15\n\nMIN STARTUP TARGET\n\nDevelopment target for faster SOFC startup\n\n1\n\nM³ VOLUME TARGET\n\nCompact 300kW system design target\n\nTCO\n\nLOWER COST TARGET\n\nDesigned to reduce total cost of ownership\n\nTechnology Comparison\nEfficiency\nDIESEL\n20-30%\nCONVENTIONAL SOFC\n>60%\nSERENITY SOFC\n>60% target\nStart-up Time\nDIESEL\nSeconds\nCONVENTIONAL SOFC\n3 Hours\nSERENITY SOFC\n< 15 min target\nSystem Volume (300kW target)\nDIESEL\n15 m³\nCONVENTIONAL SOFC\n20 m³\nSERENITY SOFC\n1 m³ target\nFuel Flexibility\nDIESEL\nDiesel Only\nCONVENTIONAL SOFC\nLimited\nSERENITY SOFC\nNatural Gas, H₂, Biogas\nEmissions\nDIESEL\nHigh CO2/NOx/SOx\nCONVENTIONAL SOFC\nLow\nSERENITY SOFC\nLow\n\nPerformance figures shown as development targets and comparison estimates; project-specific results depend on fuel, load profile, and operating conditions.",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "section": "impact",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "LOWER-EMISSION\nENERGY PATHWAY\n\nDesigned to reduce emissions and fuel use versus conventional combustion in suitable applications, while preserving a pathway to lower-carbon fuels.\n\n8\n\nMETRIC TONS CO₂\n\nModeled per unit yearly\n\n< 40\n\nDECIBELS\n\nQuiet operation target @ 1m\n\n77\n\n% FUEL SAVINGS\n\nModeled vs diesel generators\n\nLow\n\nNOx/SOx PROFILE\n\nLower than combustion generators\n\nModeled Deployment Scenario\n\nAt modeled deployment scale (1,000 units):\n\n8,000\n\nEstimated tons CO₂ avoided annually\n\n1,700\n\nEstimated equivalent cars removed from roads",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "section": "team",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "THE TEAM\nBUILDING SERENITY\n\nMeet the leadership team guiding Serenity Power from fuel-cell research to field-ready industrial power systems.\n\nAleisha Reese Cerny\n\nCEO\n\nYvonne Liu\n\nCOO\n\nMichael Pastula\n\nCTO\n\nYifei Yan\n\nHEAD OF R&D",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "section": "news",
+    "screenshot": null,
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "IN THE\nNEWS\n\nFollow Serenity Power's latest milestones alongside external coverage of our work on lower-emission distributed power.\n\nCompany Release\nNovember 5, 2026\nSerenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification\n\nSerenity Power has been awarded $75,000 through DAIR to develop a 1 kW-class solid oxide fuel cell charging and power station for airport and remote applications, in collaboration with RXN HUB.\n\nREAD PRESS RELEASE\nCBC News\nJune 11, 2026\nYoung Canadians are struggling to find jobs. The oilpatch needs 72,000 workers\nCompany Release\nMay 11, 2026\nSerenity Power Announces Michael Pastula as Chief Technology Officer\nBetaKit\nApril 27, 2026\nSerenity Power announces $1 million pre-seed investment\nCompany Release\nApril 27, 2026\nSerenity Power Closes Oversubscribed $1.16 M Pre-Seed Round for Lower-Emission Industrial Power\nCompany Release\nApril 23, 2026\nSerenity Power Awarded $231,792 Industry Grant from NGIF Accelerator to Advance Lower-Emission, Compact Fuel Cell Technology for the Energy Sector\nCompany Release\nApril 19, 2026\nSerenity Power Secures $300,000 from Alberta Innovates to Advance Lower-Emission, Portable Energy Technology\nPage 1 of 2",
+    "screenshotRetained": false
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "section": "contact",
+    "screenshot": "docs/qa-source/live_375x667_contact.webp",
+    "horizontalOverflow": false,
+    "runtimeErrors": [],
+    "text": "START THE\nCONVERSATION\n\nTell us about your power needs and we'll open a pre-filled email draft so you can review and send it from your preferred mail app.\n\nGet in Touch\n\nAleisha Cerny\n\nCEO & Co-Founder\n\ncontact@serenitypower.ca\nserenitypower.ca\nTarget Markets\nOil & Gas Operations\nData Centers & Cloud Infrastructure\nRemote Utilities & Microgrids\nRental Power Providers\nMining & Industrial Operations\nFull Name\nEmail Address\nCompany\nIndustry Focus\nSelect industry\nOil & Gas\nData Centers\nRemote Utilities\nMining & Industrial\nOther\nMessage\nSend Inquiry\n\nOpens your email app with your details pre-filled.",
+    "screenshotRetained": true
+  }
+]

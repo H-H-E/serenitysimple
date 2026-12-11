@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "infrastructure-a-field-control-cabinet",
+      "name": "Field control cabinet",
+      "category": "industrial-infrastructure",
+      "intendedScenes": [
+        "fuel",
+        "oil-gas",
+        "future"
+      ],
+      "depthPlane": "primary-environment",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "fuel",
+        "oil-gas",
+        "future"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Gas pressure regulator skid; Horizontal gas separator vessel; Vertical knock-out drum; Metering station shelter.\nRow2: Pipeline right-angle manifold; Flanged pipe bridge; Buried-pipeline marker post; Cathodic protection junction box.\nRow3: Gas wellhead assembly; Compact pumpjack; Large industrial valve wheel; Instrumentation mast.\nRow4: Communications antenna tower; Small remote control building; Double storage tank platform; Piping support trestle.\nRow5: Industrial access gate; Safety bollard group; Field control cabinet; Pressure-gauge instrument stand.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-infrastructure-a.png",
+      "sourceSheetBox": [
+        585,
+        1152,
+        212,
+        222
+      ],
+      "sourceSheetSha256": "98bcf9377fe4003ebcc09f1bc9682f4f83350e062ccb1effde5b5e4594798aac",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/infrastructure-a-field-control-cabinet-103af855c7c4.png",
+      "sourceSha256": "103af855c7c480b92e3265f92d6efcffdb0c9ac8a84da1fe30f1523d820af340",
+      "viewBox": [
+        0,
+        0,
+        212,
+        222
+      ],
+      "anchors": {
+        "center": [
+          106.0,
+          111.0
+        ],
+        "ground": [
+          106.0,
+          218
+        ]
+      },
+      "palette": [
+        "#ece7dc",
+        "#616d6e",
+        "#ccccc4",
+        "#f8f6ef",
+        "#f0ebe2",
+        "#e9ebe7",
+        "#ebebe5"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        208,
+        218
+      ],
+      "file": "assets/universe/svg/infrastructure-a-field-control-cabinet.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8862,
+      "compressedTransferBytes": 8862,
+      "svgPathCount": 0,
+      "sha256": "63bc6e3f59db88a32a2902563472a349d48eddba779f884642eb283a5434aa35",
+      "processing": {
+        "validation": {
+          "width": 212,
+          "height": 222,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.024307326194118645,
+          "translucentFraction": 0.9749915009348972,
+          "opaqueFraction": 0.0007011728709841917,
+          "visibleBoundingBox": [
+            0,
+            0,
+            212,
+            222
+          ],
+          "sha256": "103af855c7c480b92e3265f92d6efcffdb0c9ac8a84da1fe30f1523d820af340",
+          "belowCleanupAlphaFraction": 0.28346506884242734
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 12197,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/infrastructure-a-field-control-cabinet/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004068985480750188,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9980915830626846
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004053872053872054,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9981103131868985
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/infrastructure-a-field-control-cabinet/infrastructure-a-field-control-cabinet.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.008035930602607537,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9920907149541273
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008010608082674606,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9919924986198806
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        191,
+        200
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

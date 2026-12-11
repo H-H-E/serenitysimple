@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 204,
+    "height": 247,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.12010796221322537,
+    "translucentFraction": 0.874077161228864,
+    "opaqueFraction": 0.005814876557910614,
+    "visibleBoundingBox": [
+      0,
+      0,
+      204,
+      247
+    ],
+    "sha256": "f34628ff0ff3c38c4b4579e4785d16796d05aff734009d50b765bbea488453c5",
+    "belowCleanupAlphaFraction": 0.38362308486147495
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 13278,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-steel-instrument-rack-side/foreground-b-steel-instrument-rack-side.webp",
+      "bytes": 24682,
+      "transferBytes": 24682,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0076689594628039336,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9971783995912992
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00796221322537112,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9939370849165707
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004407337128399747,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9994784971153589
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004399044205495819,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9994054434108768
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-steel-instrument-rack-side/foreground-b-steel-instrument-rack-side.avif",
+      "bytes": 19421,
+      "transferBytes": 19421,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006645762218517636,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9982213273401547
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0069366552156572185,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9950858155893815
+        },
+        "alphaIntersectionOverUnion": 0.9993258502713452
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004142525827535316,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9996838203326762
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004049757537423571,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9996821733661032
+          },
+          "alphaIntersectionOverUnion": 0.9997274956853484
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-steel-instrument-rack-side/foreground-b-steel-instrument-rack-side.svg",
+      "bytes": 25931,
+      "transferBytes": 10402,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.07533555297168483,
+          "p95AbsoluteError": 0.2666666666666667,
+          "ssim": 0.6676575771714413
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06992582008061883,
+          "p95AbsoluteError": 0.2196078431372549,
+          "ssim": 0.6737347927945061
+        },
+        "alphaIntersectionOverUnion": 0.9543055734328743
+      },
+      "pathCount": 77,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05915573828097547,
+            "p95AbsoluteError": 0.19999999999999996,
+            "ssim": 0.7776141314184105
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05853095790287441,
+            "p95AbsoluteError": 0.18431372549019606,
+            "ssim": 0.7714038113203019
+          },
+          "alphaIntersectionOverUnion": 0.9562988705473501
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 16334,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.0111664091899386,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.9931192202469363
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011141810259457319,
+          "p95AbsoluteError": 0.03921568627450989,
+          "ssim": 0.992192098695715
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-steel-instrument-rack-side/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 16334,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.0111664091899386,
+        "p95AbsoluteError": 0.03921568627450989,
+        "ssim": 0.9931192202469363
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011141810259457319,
+        "p95AbsoluteError": 0.03921568627450989,
+        "ssim": 0.992192098695715
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-steel-instrument-rack-side/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

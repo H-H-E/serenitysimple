@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 198,
+    "height": 221,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3190502308149367,
+    "translucentFraction": 0.6792129439188263,
+    "opaqueFraction": 0.001736825266237031,
+    "visibleBoundingBox": [
+      0,
+      0,
+      198,
+      221
+    ],
+    "sha256": "774dd8c07b1ae572f123b5076cebc6ebe23a2b3218a8a59c31648cddf5cfdce9",
+    "belowCleanupAlphaFraction": 0.4720965309200603
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 6697,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-portrait-plinth-left-support/foreground-b-portrait-plinth-left-support.webp",
+      "bytes": 8424,
+      "transferBytes": 8424,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00489567248506118,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9970890806071596
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004521780069646274,
+          "p95AbsoluteError": 0.019607843137254916,
+          "ssim": 0.9963885909791437
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003397717295873574,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9986545184786196
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003366695932104185,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9986081109166576
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-portrait-plinth-left-support/foreground-b-portrait-plinth-left-support.avif",
+      "bytes": 7134,
+      "transferBytes": 7134,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.004337970543276193,
+          "p95AbsoluteError": 0.015686274509803977,
+          "ssim": 0.997685025595533
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.003940269222852845,
+          "p95AbsoluteError": 0.01568627450980392,
+          "ssim": 0.9971326523000268
+        },
+        "alphaIntersectionOverUnion": 0.9997357410262057
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003137970279322343,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9987805292683553
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00306370110233148,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9989593648800836
+          },
+          "alphaIntersectionOverUnion": 0.9999034749034749
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-portrait-plinth-left-support/foreground-b-portrait-plinth-left-support.svg",
+      "bytes": 11892,
+      "transferBytes": 4875,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.043777735357896835,
+          "p95AbsoluteError": 0.18431372549019615,
+          "ssim": 0.8592229656686233
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0406078051983473,
+          "p95AbsoluteError": 0.17254901960784316,
+          "ssim": 0.846455832699397
+        },
+        "alphaIntersectionOverUnion": 0.9835369552031886
+      },
+      "pathCount": 48,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03634481188827106,
+            "p95AbsoluteError": 0.14901960784313728,
+            "ssim": 0.8823981655073168
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.034772282378954904,
+            "p95AbsoluteError": 0.14901960784313728,
+            "ssim": 0.8591929289146059
+          },
+          "alphaIntersectionOverUnion": 0.9725873075478784
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 7194,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.005344785506261862,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9967253071878738
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005292298371883147,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9965245468139169
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-portrait-plinth-left-support/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 7194,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.005344785506261862,
+        "p95AbsoluteError": 0.02352941176470591,
+        "ssim": 0.9967253071878738
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.005292298371883147,
+        "p95AbsoluteError": 0.02352941176470591,
+        "ssim": 0.9965245468139169
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-portrait-plinth-left-support/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

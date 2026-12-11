@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    273,
+    548,
+    823,
+    1122
+  ],
+  "gridY": [
+    0,
+    291,
+    562,
+    841,
+    1097,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "foreground-b-enclosure-sliding-panel-left",
+      "box": [
+        24,
+        67,
+        236,
+        209
+      ]
+    },
+    {
+      "id": "foreground-b-enclosure-sliding-panel-right",
+      "box": [
+        306,
+        65,
+        230,
+        210
+      ]
+    },
+    {
+      "id": "foreground-b-open-louver-panel-edge",
+      "box": [
+        605,
+        45,
+        208,
+        241
+      ]
+    },
+    {
+      "id": "foreground-b-ceramic-plate-closeup-left-edge",
+      "box": [
+        861,
+        78,
+        236,
+        199
+      ]
+    },
+    {
+      "id": "foreground-b-ceramic-plate-closeup-right-edge",
+      "box": [
+        29,
+        343,
+        237,
+        210
+      ]
+    },
+    {
+      "id": "foreground-b-copper-busbar-corner-frame",
+      "box": [
+        306,
+        333,
+        226,
+        224
+      ]
+    },
+    {
+      "id": "foreground-b-insulated-pipe-cross-section-ring",
+      "box": [
+        578,
+        328,
+        234,
+        226
+      ]
+    },
+    {
+      "id": "foreground-b-rectangular-service-hatch-surround",
+      "box": [
+        860,
+        333,
+        237,
+        222
+      ]
+    },
+    {
+      "id": "foreground-b-laboratory-partition-left-column",
+      "box": [
+        37,
+        593,
+        220,
+        236
+      ]
+    },
+    {
+      "id": "foreground-b-laboratory-partition-right-column",
+      "box": [
+        307,
+        594,
+        220,
+        235
+      ]
+    },
+    {
+      "id": "foreground-b-workbench-front-lip",
+      "box": [
+        572,
+        622,
+        241,
+        191
+      ]
+    },
+    {
+      "id": "foreground-b-steel-instrument-rack-side",
+      "box": [
+        880,
+        589,
+        204,
+        247
+      ]
+    },
+    {
+      "id": "foreground-b-glass-free-observation-window-frame",
+      "box": [
+        23,
+        873,
+        240,
+        216
+      ]
+    },
+    {
+      "id": "foreground-b-drafting-desk-corner",
+      "box": [
+        294,
+        892,
+        251,
+        200
+      ]
+    },
+    {
+      "id": "foreground-b-layered-geological-section-border",
+      "box": [
+        570,
+        902,
+        250,
+        168
+      ]
+    },
+    {
+      "id": "foreground-b-engraved-architectural-cornice",
+      "box": [
+        843,
+        883,
+        259,
+        184
+      ]
+    },
+    {
+      "id": "foreground-b-flat-laboratory-ceiling-beam",
+      "box": [
+        15,
+        1177,
+        255,
+        165
+      ]
+    },
+    {
+      "id": "foreground-b-diagonal-structural-brace",
+      "box": [
+        307,
+        1141,
+        224,
+        227
+      ]
+    },
+    {
+      "id": "foreground-b-portrait-plinth-left-support",
+      "box": [
+        594,
+        1144,
+        198,
+        221
+      ]
+    },
+    {
+      "id": "foreground-b-portrait-plinth-right-support",
+      "box": [
+        888,
+        1144,
+        196,
+        221
+      ]
+    }
+  ]
+}

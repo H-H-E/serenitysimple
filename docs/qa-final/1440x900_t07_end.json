@@ -1,0 +1,187 @@
+{
+  "p": 0.43749375,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 923,
+      "y0": 23,
+      "x1": 991,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1021,
+      "y0": 23,
+      "x1": 1063,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1093,
+      "y0": 23,
+      "x1": 1125,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1155,
+      "y0": 23,
+      "x1": 1189,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1219,
+      "y0": 23,
+      "x1": 1267,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1297,
+      "y0": 23,
+      "x1": 1375,
+      "y1": 67
+    },
+    {
+      "label": "h2: A lower-emission pathway.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 64.8,
+      "fontWeight": 450,
+      "x0": 94,
+      "y0": 135,
+      "x1": 655,
+      "y1": 268
+    },
+    {
+      "label": "p: Serenity models lower fuel use and emissions than diesel generation in",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 17.568,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 290,
+      "x1": 655,
+      "y1": 377
+    },
+    {
+      "label": "strong: 8 t",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 57.6,
+      "fontWeight": 430,
+      "x0": 94,
+      "y0": 405,
+      "x1": 267,
+      "y1": 463
+    },
+    {
+      "label": "span: CO\u2082 avoided per unit yearly, modeled",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 471,
+      "x1": 244,
+      "y1": 502
+    },
+    {
+      "label": "strong: 77%",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 57.6,
+      "fontWeight": 430,
+      "x0": 287,
+      "y0": 405,
+      "x1": 461,
+      "y1": 463
+    },
+    {
+      "label": "span: Fuel saving versus diesel, modeled",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 287,
+      "y0": 471,
+      "x1": 437,
+      "y1": 502
+    },
+    {
+      "label": "strong: <40 dB",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 57.6,
+      "fontWeight": 430,
+      "x0": 481,
+      "y0": 405,
+      "x1": 655,
+      "y1": 463
+    },
+    {
+      "label": "span: Operating noise target at 1 m",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 481,
+      "y0": 471,
+      "x1": 631,
+      "y1": 486
+    },
+    {
+      "label": "p: At a modeled 1,000 units: 8,000 tonnes of CO\u2082 avoided each year, descr",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 530,
+      "x1": 655,
+      "y1": 579
+    },
+    {
+      "label": "p: Company model. Rating, run hours, baseline and emissions factors are n",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 94,
+      "y0": 599,
+      "x1": 655,
+      "y1": 632
+    },
+    {
+      "label": "a: Source",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 327,
+      "y0": 610,
+      "x1": 361,
+      "y1": 635
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1440,
+  "viewport": [
+    1440,
+    900
+  ],
+  "activeScene": 7,
+  "loadedSVGs": 2,
+  "domElements": 911,
+  "contrastAudits": []
+}

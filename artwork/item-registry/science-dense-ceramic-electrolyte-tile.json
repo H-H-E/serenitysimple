@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-dense-ceramic-electrolyte-tile",
+      "name": "Dense ceramic electrolyte tile",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3\u20137 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        301,
+        100,
+        254,
+        192
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-dense-ceramic-electrolyte-tile-ae246b2f82c2.png",
+      "sourceSha256": "ae246b2f82c23f240a57fa1e0152a7115e548545d9331c4cec04d5b570271027",
+      "viewBox": [
+        0,
+        0,
+        254,
+        192
+      ],
+      "anchors": {
+        "center": [
+          127.0,
+          96.0
+        ],
+        "ground": [
+          127.0,
+          188
+        ]
+      },
+      "palette": [
+        "#f0ebe3",
+        "#596e74",
+        "#8a979a",
+        "#c8cac6",
+        "#828b88",
+        "#7e8f92",
+        "#858b8b"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        250,
+        188
+      ],
+      "file": "assets/universe/svg/science-dense-ceramic-electrolyte-tile.svg",
+      "fileFormat": "svg",
+      "optimizedBytes": 10477,
+      "compressedTransferBytes": 3273,
+      "svgPathCount": 5,
+      "sha256": "42a77a571d75a4f45b709f233ad66c8d45b2acdf75a311ba36002d439566ace8",
+      "processing": {
+        "validation": {
+          "width": 254,
+          "height": 192,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.3191847112860892,
+          "translucentFraction": 0.6798720472440944,
+          "opaqueFraction": 0.000943241469816273,
+          "visibleBoundingBox": [
+            0,
+            0,
+            254,
+            192
+          ],
+          "sha256": "ae246b2f82c23f240a57fa1e0152a7115e548545d9331c4cec04d5b570271027",
+          "belowCleanupAlphaFraction": 0.42287975721784776
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5057,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-dense-ceramic-electrolyte-tile/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.01912506989029633,
+            "p95AbsoluteError": 0.07450980392156858,
+            "ssim": 0.8916882937777141
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.019482753966876817,
+            "p95AbsoluteError": 0.07843137254901955,
+            "ssim": 0.8929640133439665
+          },
+          "alphaIntersectionOverUnion": 0.9832687206692512
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-dense-ceramic-electrolyte-tile/science-dense-ceramic-electrolyte-tile.svg"
+    }
+  ],
+  "updatedAt": "2026-12-11T17:06:10.354771+00:00"
+}

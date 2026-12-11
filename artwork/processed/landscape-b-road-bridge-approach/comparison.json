@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 265,
+    "height": 143,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.08713550600343054,
+    "translucentFraction": 0.9127589391740335,
+    "opaqueFraction": 0.00010555482253595462,
+    "visibleBoundingBox": [
+      0,
+      0,
+      265,
+      143
+    ],
+    "sha256": "6afb0ccede838dc7d8bcffe6e5de53def18a4f2c2be23df7074b0be34ef8199d",
+    "belowCleanupAlphaFraction": 0.28655495447948276
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7558,
+    "removedComponents": 1
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-road-bridge-approach/landscape-b-road-bridge-approach.webp",
+      "bytes": 21110,
+      "transferBytes": 21110,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.010690702810569627,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9926533462970175
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01066800507422039,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.991590388600728
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0063745662874203175,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.998873561162613
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006385647811936846,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9988315086775006
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-road-bridge-approach/landscape-b-road-bridge-approach.avif",
+      "bytes": 17527,
+      "transferBytes": 17527,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00930334679502271,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9952775583927682
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009300587191819157,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9942904279087418
+        },
+        "alphaIntersectionOverUnion": 0.9994447088687927
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005760671346727991,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9991389561754441
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005633610371446246,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9993062361403353
+          },
+          "alphaIntersectionOverUnion": 0.9996288965858486
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-road-bridge-approach/landscape-b-road-bridge-approach.svg",
+      "bytes": 36413,
+      "transferBytes": 14279,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06975514558200463,
+          "p95AbsoluteError": 0.26274509803921575,
+          "ssim": 0.6948471087091337
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06193988031945856,
+          "p95AbsoluteError": 0.214901960784268,
+          "ssim": 0.7002868599589102
+        },
+        "alphaIntersectionOverUnion": 0.9319627274071883
+      },
+      "pathCount": 102,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05854563059791818,
+            "p95AbsoluteError": 0.21568627450980388,
+            "ssim": 0.8165313459699001
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05110476344172786,
+            "p95AbsoluteError": 0.17254901960784313,
+            "ssim": 0.8248438008339105
+          },
+          "alphaIntersectionOverUnion": 0.9322952710495963
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12452,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01467053982086662,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9827019663360699
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014701827644638102,
+          "p95AbsoluteError": 0.050980392156862786,
+          "ssim": 0.9820405560451856
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-road-bridge-approach/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12452,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01467053982086662,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9827019663360699
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.014701827644638102,
+        "p95AbsoluteError": 0.050980392156862786,
+        "ssim": 0.9820405560451856
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-road-bridge-approach/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

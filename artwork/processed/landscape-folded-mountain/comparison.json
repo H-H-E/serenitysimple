@@ -1,0 +1,148 @@
+{
+  "input": {
+    "width": 322,
+    "height": 159,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.030079299972655182,
+    "translucentFraction": 0.9696863158717137,
+    "opaqueFraction": 0.00023438415563107934,
+    "visibleBoundingBox": [
+      0,
+      0,
+      322,
+      159
+    ],
+    "sha256": "c484f0727a665a4d99b6e4b09d3b72436f0b64b17b23b5b37042e9ebc7a9f228",
+    "belowCleanupAlphaFraction": 0.3025313488808157
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 13949,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      318,
+      155
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-folded-mountain/landscape-folded-mountain.webp",
+      "bytes": 20446,
+      "transferBytes": 20446,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008250396796842498,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9893490618737263
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008942947547827217,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9888147651446829
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-folded-mountain/landscape-folded-mountain.avif",
+      "bytes": 16911,
+      "transferBytes": 16911,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006557589923386572,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9943552587767622
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007270542249042023,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9938603467625003
+        },
+        "alphaIntersectionOverUnion": 0.9997720537953043
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-folded-mountain/landscape-folded-mountain.svg",
+      "bytes": 32666,
+      "transferBytes": 12230,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.042399462280658946,
+          "p95AbsoluteError": 0.16470588235294115,
+          "ssim": 0.6930310293700612
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.044433664693503565,
+          "p95AbsoluteError": 0.18431372549019598,
+          "ssim": 0.6890434377987611
+        },
+        "alphaIntersectionOverUnion": 0.9828044921163918
+      },
+      "pathCount": 51,
+      "tracer": "vtracer",
+      "qualityEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "Original-detail WebP for older Safari compatibility; AVIF retained as measured alternate.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8138,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01480657679738562,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9672249316335604
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014820057189542485,
+          "p95AbsoluteError": 0.050980392156862675,
+          "ssim": 0.9677332855346954
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-folded-mountain/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8138,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01480657679738562,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.9672249316335604
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.014820057189542485,
+        "p95AbsoluteError": 0.050980392156862675,
+        "ssim": 0.9677332855346954
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-folded-mountain/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

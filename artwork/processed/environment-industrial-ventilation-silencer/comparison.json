@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 261,
+    "height": 162,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.12248711035428787,
+    "translucentFraction": 0.8760701953549974,
+    "opaqueFraction": 0.0014426942907147249,
+    "visibleBoundingBox": [
+      0,
+      0,
+      261,
+      162
+    ],
+    "sha256": "c2e954ceb693e1ecd021bd817903739f91f03ad99c82373cf38e46b62a9dd965",
+    "belowCleanupAlphaFraction": 0.2891774277470318
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7048,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/environment-industrial-ventilation-silencer/environment-industrial-ventilation-silencer.webp",
+      "bytes": 18794,
+      "transferBytes": 18794,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008848865058850118,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.995148021873176
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009016831587971579,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9937795988783293
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0058935038770585885,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.9986932371234905
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005887600440415114,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.9986816061413379
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/environment-industrial-ventilation-silencer/environment-industrial-ventilation-silencer.avif",
+      "bytes": 16365,
+      "transferBytes": 16365,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007438323389207787,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.997097493593263
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007617265091868385,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9957618548404779
+        },
+        "alphaIntersectionOverUnion": 0.9998303013847407
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005228195937873356,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.999196119721648
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005170192330217631,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9992370564077173
+          },
+          "alphaIntersectionOverUnion": 0.999896811474564
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/environment-industrial-ventilation-silencer/environment-industrial-ventilation-silencer.svg",
+      "bytes": 35668,
+      "transferBytes": 13896,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.058223264709128524,
+          "p95AbsoluteError": 0.2313725490196078,
+          "ssim": 0.7401162931111359
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05615538743444652,
+          "p95AbsoluteError": 0.21568627450980393,
+          "ssim": 0.7407960722107706
+        },
+        "alphaIntersectionOverUnion": 0.9807583474816073
+      },
+      "pathCount": 91,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04780424953732986,
+            "p95AbsoluteError": 0.18823529411764706,
+            "ssim": 0.8127451622649983
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04628313069552791,
+            "p95AbsoluteError": 0.17254901960784308,
+            "ssim": 0.8204663886352859
+          },
+          "alphaIntersectionOverUnion": 0.9755360918151615
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 11036,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01378673835125448,
+          "p95AbsoluteError": 0.050980392156862675,
+          "ssim": 0.9854564923282071
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013785315201349355,
+          "p95AbsoluteError": 0.050980392156862675,
+          "ssim": 0.985040870007414
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/environment-industrial-ventilation-silencer/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 11036,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01378673835125448,
+        "p95AbsoluteError": 0.050980392156862675,
+        "ssim": 0.9854564923282071
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.013785315201349355,
+        "p95AbsoluteError": 0.050980392156862675,
+        "ssim": 0.985040870007414
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/environment-industrial-ventilation-silencer/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

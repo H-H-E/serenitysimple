@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 261,
+    "height": 150,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.1958109833971903,
+    "translucentFraction": 0.8032694763729247,
+    "opaqueFraction": 0.0009195402298850574,
+    "visibleBoundingBox": [
+      0,
+      0,
+      261,
+      150
+    ],
+    "sha256": "fb3bfc37d005fce004889de7353499f693988c6d6534e10fe669d8b46fd0f09d",
+    "belowCleanupAlphaFraction": 0.3889910600255428
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7563,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/editorial-airport-service-vehicle-silhouette/editorial-airport-service-vehicle-silhouette.webp",
+      "bytes": 13826,
+      "transferBytes": 13826,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007429444319234717,
+          "p95AbsoluteError": 0.027450980392156862,
+          "ssim": 0.993263211148367
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00724617066920425,
+          "p95AbsoluteError": 0.027450980392156862,
+          "ssim": 0.991438222760672
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004703855702487714,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9988275163872382
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004688858489132086,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.998697936197497
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/editorial-airport-service-vehicle-silhouette/editorial-airport-service-vehicle-silhouette.avif",
+      "bytes": 12486,
+      "transferBytes": 12486,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006342757452065541,
+          "p95AbsoluteError": 0.0235294117647058,
+          "ssim": 0.9957126063522406
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006135009474202624,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9942262081836273
+        },
+        "alphaIntersectionOverUnion": 0.9997408319295062
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004222222222222223,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992101753381097
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004140345543902315,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9991913480822128
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/editorial-airport-service-vehicle-silhouette/editorial-airport-service-vehicle-silhouette.svg",
+      "bytes": 19459,
+      "transferBytes": 8164,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05744061302681994,
+          "p95AbsoluteError": 0.19999999999999996,
+          "ssim": 0.825497338892121
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05279723536924349,
+          "p95AbsoluteError": 0.18039215686274512,
+          "ssim": 0.8209714580666166
+        },
+        "alphaIntersectionOverUnion": 0.9679253962279931
+      },
+      "pathCount": 49,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04795987232102143,
+            "p95AbsoluteError": 0.15294117647058825,
+            "ssim": 0.8976285077520137
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04549039874347672,
+            "p95AbsoluteError": 0.14901960784313728,
+            "ssim": 0.8818489094846885
+          },
+          "alphaIntersectionOverUnion": 0.9634656856526703
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 8660,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01120585393577721,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9880542849756571
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011183063370275645,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9859077749956889
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/editorial-airport-service-vehicle-silhouette/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 8660,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01120585393577721,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9880542849756571
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.011183063370275645,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9859077749956889
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/editorial-airport-service-vehicle-silhouette/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

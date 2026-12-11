@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-analog-temperature-dial-without-text",
+      "name": "Analog temperature dial without text",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        314,
+        19,
+        206,
+        284
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-analog-temperature-dial-without-text-0c9c21b5662a.png",
+      "sourceSha256": "0c9c21b5662ae643a76c991992bf65f5a266e21dc519ed8796ef62f6527b9bde",
+      "viewBox": [
+        0,
+        0,
+        206,
+        284
+      ],
+      "anchors": {
+        "center": [
+          103.0,
+          142.0
+        ],
+        "ground": [
+          103.0,
+          280
+        ]
+      },
+      "palette": [
+        "#f1ece3",
+        "#545f60",
+        "#d8d6cf",
+        "#abb0ae",
+        "#a1b0b1",
+        "#a3b0b0",
+        "#a3b0b2"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        202,
+        280
+      ],
+      "file": "assets/universe/svg/technical-analog-temperature-dial-without-text.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 13104,
+      "compressedTransferBytes": 13104,
+      "svgPathCount": 0,
+      "sha256": "086c98d23f715905e41d28c8e1a8f3b6eb3e45813bb121248062302662c56f7c",
+      "processing": {
+        "validation": {
+          "width": 206,
+          "height": 284,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2990222890742513,
+          "translucentFraction": 0.7000717899630794,
+          "opaqueFraction": 0.0009059209626692192,
+          "visibleBoundingBox": [
+            0,
+            0,
+            206,
+            284
+          ],
+          "sha256": "0c9c21b5662ae643a76c991992bf65f5a266e21dc519ed8796ef62f6527b9bde",
+          "belowCleanupAlphaFraction": 0.4285689867359497
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 7579,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-analog-temperature-dial-without-text/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003729687593691909,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9989539561508111
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0037013051907817157,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9988544117171024
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-analog-temperature-dial-without-text/technical-analog-temperature-dial-without-text.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.007003085203268597,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9936267249154356
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006887323049918266,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9933213292544972
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        206,
+        284
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

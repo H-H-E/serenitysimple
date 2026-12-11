@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-analog-pressure-gauge-without-text",
+      "name": "Analog pressure gauge without text",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        27,
+        23,
+        222,
+        273
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-analog-pressure-gauge-without-text-ffc313083cd5.png",
+      "sourceSha256": "ffc313083cd5fc58bdd790f5c4c0adbbdb9b717fd3ad789a85d746f9e0572ecf",
+      "viewBox": [
+        0,
+        0,
+        222,
+        273
+      ],
+      "anchors": {
+        "center": [
+          111.0,
+          136.5
+        ],
+        "ground": [
+          111.0,
+          269
+        ]
+      },
+      "palette": [
+        "#f1ede3",
+        "#576061",
+        "#d9d7d0",
+        "#a7b6ae",
+        "#b6bbb8",
+        "#a7baba",
+        "#a4b9b9"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        218,
+        269
+      ],
+      "file": "assets/universe/svg/technical-analog-pressure-gauge-without-text.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 14860,
+      "compressedTransferBytes": 14860,
+      "svgPathCount": 0,
+      "sha256": "8e6752dc03710a5ec261f0df4b7833789d0922def589e1c2b1cc05b394d856dc",
+      "processing": {
+        "validation": {
+          "width": 222,
+          "height": 273,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.2794937794937795,
+          "translucentFraction": 0.7192852192852193,
+          "opaqueFraction": 0.001221001221001221,
+          "visibleBoundingBox": [
+            0,
+            0,
+            222,
+            273
+          ],
+          "sha256": "ffc313083cd5fc58bdd790f5c4c0adbbdb9b717fd3ad789a85d746f9e0572ecf",
+          "belowCleanupAlphaFraction": 0.3681978681978682
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5376,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-analog-pressure-gauge-without-text/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004762741526483087,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.998810057313338
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004695810564663023,
+            "p95AbsoluteError": 0.019607843137254916,
+            "ssim": 0.9987980052353768
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-analog-pressure-gauge-without-text/technical-analog-pressure-gauge-without-text.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.00828596318792397,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9923345740905554
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008165437577202282,
+          "p95AbsoluteError": 0.03529411764705881,
+          "ssim": 0.9919689458078621
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        222,
+        273
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

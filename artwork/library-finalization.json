@@ -1,0 +1,1419 @@
+{
+  "summary": {
+    "generatedAssets": 280,
+    "sheetCount": 14,
+    "formats": {
+      "webp": 259,
+      "svg": 21
+    },
+    "selectedRawBytes": 3790128,
+    "selectedTransferBytes": 3610548,
+    "redundantPublicExportsRemoved": 0,
+    "highResolutionOverrides": 10,
+    "nativeSVGTracesRetained": 280,
+    "failedAssessments": []
+  },
+  "assessments": [
+    {
+      "id": "landscape-alpine-ridgeline",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-twin-summit",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-limestone-ridge",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-shale-foothill",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-glacial-valley",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-rocky-plateau",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-forested-terrain",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-riverbank",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-terraced-escarpment",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-river-bend",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-folded-mountain",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-access-embankment",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-snow-peaks",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-conifer-ridge",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-granite-outcrop",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-grassy-hillside",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-foreground-crag-left",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-foreground-crag-right",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-mountain-saddle",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-alpine-conifers",
+      "status": "separate-pilot-quality-contract",
+      "report": "artwork/pilot/report.json"
+    },
+    {
+      "id": "landscape-b-snow-lined-triangular-summit",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-snow-lined-triangular-summit/comparison.json"
+    },
+    {
+      "id": "landscape-b-layered-shale-bluff",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-layered-shale-bluff/comparison.json"
+    },
+    {
+      "id": "landscape-b-wide-asymmetric-mountain-ridge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-wide-asymmetric-mountain-ridge/comparison.json"
+    },
+    {
+      "id": "landscape-b-u-shaped-glacial-valley",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-u-shaped-glacial-valley/comparison.json"
+    },
+    {
+      "id": "landscape-b-eroded-river-canyon",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-eroded-river-canyon/comparison.json"
+    },
+    {
+      "id": "landscape-b-coastal-promontory",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-coastal-promontory/comparison.json"
+    },
+    {
+      "id": "landscape-b-birch-tree-cluster",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-birch-tree-cluster/comparison.json"
+    },
+    {
+      "id": "landscape-b-low-alpine-shrub-group",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-low-alpine-shrub-group/comparison.json"
+    },
+    {
+      "id": "landscape-b-ridge-of-spruce-silhouettes",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-ridge-of-spruce-silhouettes/comparison.json"
+    },
+    {
+      "id": "landscape-b-sparse-larch-stand",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-sparse-larch-stand/comparison.json"
+    },
+    {
+      "id": "landscape-b-meandering-stream-segment",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-meandering-stream-segment/comparison.json"
+    },
+    {
+      "id": "landscape-b-braided-river-delta",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-braided-river-delta/comparison.json"
+    },
+    {
+      "id": "landscape-b-gravel-service-road-junction",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-gravel-service-road-junction/comparison.json"
+    },
+    {
+      "id": "landscape-b-road-bridge-approach",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-road-bridge-approach/comparison.json"
+    },
+    {
+      "id": "landscape-b-isolated-flat-topped-mesa",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-isolated-flat-topped-mesa/comparison.json"
+    },
+    {
+      "id": "landscape-b-rough-sloped-scree-field",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-rough-sloped-scree-field/comparison.json"
+    },
+    {
+      "id": "landscape-b-parallel-geological-contour-island",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-parallel-geological-contour-island/comparison.json"
+    },
+    {
+      "id": "landscape-b-broken-basalt-escarpment",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-broken-basalt-escarpment/comparison.json"
+    },
+    {
+      "id": "landscape-b-winding-upland-footpath",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-winding-upland-footpath/comparison.json"
+    },
+    {
+      "id": "landscape-b-long-foreground-stone-bank",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/landscape-b-long-foreground-stone-bank/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-gas-pressure-regulator-skid",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-gas-pressure-regulator-skid/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-horizontal-gas-separator-vessel",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-horizontal-gas-separator-vessel/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-vertical-knock-out-drum",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-vertical-knock-out-drum/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-metering-station-shelter",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-metering-station-shelter/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-pipeline-right-angle-manifold",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-pipeline-right-angle-manifold/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-flanged-pipe-bridge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-flanged-pipe-bridge/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-buried-pipeline-marker-post",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-buried-pipeline-marker-post/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-cathodic-protection-junction-box",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-cathodic-protection-junction-box/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-gas-wellhead-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-gas-wellhead-assembly/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-compact-pumpjack",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-compact-pumpjack/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-large-industrial-valve-wheel",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-large-industrial-valve-wheel/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-instrumentation-mast",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-instrumentation-mast/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-communications-antenna-tower",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-communications-antenna-tower/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-small-remote-control-building",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-small-remote-control-building/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-double-storage-tank-platform",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-double-storage-tank-platform/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-piping-support-trestle",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-piping-support-trestle/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-industrial-access-gate",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-industrial-access-gate/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-safety-bollard-group",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-safety-bollard-group/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-field-control-cabinet",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-field-control-cabinet/comparison.json"
+    },
+    {
+      "id": "infrastructure-a-pressure-gauge-instrument-stand",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-a-pressure-gauge-instrument-stand/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-electrical-substation-bay",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-electrical-substation-bay/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-lattice-transmission-pylon",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-lattice-transmission-pylon/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-two-pole-distribution-structure",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-two-pole-distribution-structure/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-pad-mounted-transformer",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-pad-mounted-transformer/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-medium-voltage-switchgear-cabinet",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-medium-voltage-switchgear-cabinet/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-cable-tray-bridge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-cable-tray-bridge/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-underground-cable-access-chamber",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-underground-cable-access-chamber/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-compact-power-conversion-shelter",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-compact-power-conversion-shelter/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-industrial-vent-stack",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-industrial-vent-stack/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-louvered-equipment-room-wall",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-louvered-equipment-room-wall/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-open-steel-service-gantry",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-open-steel-service-gantry/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-steel-maintenance-stairs",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-steel-maintenance-stairs/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-raised-service-walkway",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-raised-service-walkway/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-concrete-machinery-foundation",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-concrete-machinery-foundation/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-modular-utility-enclosure",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-modular-utility-enclosure/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-site-service-pickup-truck",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-site-service-pickup-truck/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-fuel-storage-bund-platform",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-fuel-storage-bund-platform/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-air-handling-rooftop-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-air-handling-rooftop-assembly/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-corrugated-workshop-building",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-corrugated-workshop-building/comparison.json"
+    },
+    {
+      "id": "infrastructure-b-low-profile-railway-service-shed",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/infrastructure-b-low-profile-railway-service-shed/comparison.json"
+    },
+    {
+      "id": "machinery-a-conceptual-integrated-fuel-cell-enclosure",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "machinery-a-conceptual-planar-ceramic-stack",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "machinery-a-lifted-enclosure-roof-panel",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "machinery-a-ventilated-enclosure-side-panel",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "machinery-a-bolted-base-frame",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "machinery-a-air-inlet-filter-housing",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-air-inlet-filter-housing/comparison.json"
+    },
+    {
+      "id": "machinery-a-centrifugal-air-blower",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-centrifugal-air-blower/comparison.json"
+    },
+    {
+      "id": "machinery-a-tubular-heat-recuperator",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-tubular-heat-recuperator/comparison.json"
+    },
+    {
+      "id": "machinery-a-insulated-hotbox-shell",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-insulated-hotbox-shell/comparison.json"
+    },
+    {
+      "id": "machinery-a-fuel-conditioning-cartridge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-fuel-conditioning-cartridge/comparison.json"
+    },
+    {
+      "id": "machinery-a-compact-reformer-vessel",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-compact-reformer-vessel/comparison.json"
+    },
+    {
+      "id": "machinery-a-anode-exhaust-manifold",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-anode-exhaust-manifold/comparison.json"
+    },
+    {
+      "id": "machinery-a-cathode-air-manifold",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-cathode-air-manifold/comparison.json"
+    },
+    {
+      "id": "machinery-a-dc-busbar-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-dc-busbar-assembly/comparison.json"
+    },
+    {
+      "id": "machinery-a-power-electronics-module",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-power-electronics-module/comparison.json"
+    },
+    {
+      "id": "machinery-a-inverter-housing-with-fins",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-inverter-housing-with-fins/comparison.json"
+    },
+    {
+      "id": "machinery-a-electronic-control-unit",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-electronic-control-unit/comparison.json"
+    },
+    {
+      "id": "machinery-a-flexible-thermal-expansion-coupling",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/comparison.json"
+    },
+    {
+      "id": "machinery-a-high-temperature-insulation-block",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-high-temperature-insulation-block/comparison.json"
+    },
+    {
+      "id": "machinery-a-stack-compression-endplate",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-a-stack-compression-endplate/comparison.json"
+    },
+    {
+      "id": "machinery-b-diesel-generator-enclosure",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-diesel-generator-enclosure/comparison.json"
+    },
+    {
+      "id": "machinery-b-diesel-engine-cylinder-block",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-diesel-engine-cylinder-block/comparison.json"
+    },
+    {
+      "id": "machinery-b-diesel-alternator-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-diesel-alternator-assembly/comparison.json"
+    },
+    {
+      "id": "machinery-b-exhaust-muffler-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-exhaust-muffler-assembly/comparison.json"
+    },
+    {
+      "id": "machinery-b-liquid-cooling-radiator",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-liquid-cooling-radiator/comparison.json"
+    },
+    {
+      "id": "machinery-b-fuel-injection-pump",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-fuel-injection-pump/comparison.json"
+    },
+    {
+      "id": "machinery-b-mechanical-flywheel",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-mechanical-flywheel/comparison.json"
+    },
+    {
+      "id": "machinery-b-engine-piston-and-rod",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-engine-piston-and-rod/comparison.json"
+    },
+    {
+      "id": "machinery-b-fuel-cell-ceramic-interconnect-plate",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/comparison.json"
+    },
+    {
+      "id": "machinery-b-gasket-sealing-frame",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-gasket-sealing-frame/comparison.json"
+    },
+    {
+      "id": "machinery-b-ceramic-flow-field-plate",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-ceramic-flow-field-plate/comparison.json"
+    },
+    {
+      "id": "machinery-b-fuel-distribution-header",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-fuel-distribution-header/comparison.json"
+    },
+    {
+      "id": "machinery-b-air-distribution-header",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-air-distribution-header/comparison.json"
+    },
+    {
+      "id": "machinery-b-high-temperature-sensor-probe",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-high-temperature-sensor-probe/comparison.json"
+    },
+    {
+      "id": "machinery-b-terminal-connector-pair",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-terminal-connector-pair/comparison.json"
+    },
+    {
+      "id": "machinery-b-braided-electrical-grounding-strap",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-braided-electrical-grounding-strap/comparison.json"
+    },
+    {
+      "id": "machinery-b-air-duct-elbow",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-air-duct-elbow/comparison.json"
+    },
+    {
+      "id": "machinery-b-check-valve-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-check-valve-assembly/comparison.json"
+    },
+    {
+      "id": "machinery-b-inline-particulate-filter",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-inline-particulate-filter/comparison.json"
+    },
+    {
+      "id": "machinery-b-water-condensate-drain-trap",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/machinery-b-water-condensate-drain-trap/comparison.json"
+    },
+    {
+      "id": "science-porous-ceramic-electrode-tile",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-porous-ceramic-electrode-tile/comparison.json"
+    },
+    {
+      "id": "science-dense-ceramic-electrolyte-tile",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-dense-ceramic-electrolyte-tile/comparison.json"
+    },
+    {
+      "id": "science-layered-ceramic-cross-section-specimen",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-layered-ceramic-cross-section-specimen/comparison.json"
+    },
+    {
+      "id": "science-honeycomb-support-specimen",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-honeycomb-support-specimen/comparison.json"
+    },
+    {
+      "id": "science-granular-ceramic-powder-mound",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-granular-ceramic-powder-mound/comparison.json"
+    },
+    {
+      "id": "science-pressed-circular-button-cell",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-pressed-circular-button-cell/comparison.json"
+    },
+    {
+      "id": "science-microstructure-ceramic-grain-cluster",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-microstructure-ceramic-grain-cluster/comparison.json"
+    },
+    {
+      "id": "science-electrode-mesh-square",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-electrode-mesh-square/comparison.json"
+    },
+    {
+      "id": "science-coated-ceramic-test-coupon",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-coated-ceramic-test-coupon/comparison.json"
+    },
+    {
+      "id": "science-ceramic-tube-specimen",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-ceramic-tube-specimen/comparison.json"
+    },
+    {
+      "id": "science-sintering-crucible",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-sintering-crucible/comparison.json"
+    },
+    {
+      "id": "science-alumina-specimen-boat",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-alumina-specimen-boat/comparison.json"
+    },
+    {
+      "id": "science-small-ceramic-spacer-ring",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-small-ceramic-spacer-ring/comparison.json"
+    },
+    {
+      "id": "science-cross-section-microscope-sample-mount",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-cross-section-microscope-sample-mount/comparison.json"
+    },
+    {
+      "id": "science-fine-mesh-current-collector",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-fine-mesh-current-collector/comparison.json"
+    },
+    {
+      "id": "science-stack-of-ceramic-coupons",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-stack-of-ceramic-coupons/comparison.json"
+    },
+    {
+      "id": "science-porous-scaffold-cutaway",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-porous-scaffold-cutaway/comparison.json"
+    },
+    {
+      "id": "science-material-sample-tray",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-material-sample-tray/comparison.json"
+    },
+    {
+      "id": "science-screen-printing-stencil-frame",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-screen-printing-stencil-frame/comparison.json"
+    },
+    {
+      "id": "science-lab-specimen-holder-with-contacts",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/science-lab-specimen-holder-with-contacts/comparison.json"
+    },
+    {
+      "id": "applications-a-remote-gas-processing-site",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "applications-a-small-pipeline-compressor-facility",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-small-pipeline-compressor-facility/comparison.json"
+    },
+    {
+      "id": "applications-a-single-gas-gathering-wellpad",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-single-gas-gathering-wellpad/comparison.json"
+    },
+    {
+      "id": "applications-a-modular-data-center-exterior",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-modular-data-center-exterior/comparison.json"
+    },
+    {
+      "id": "applications-a-open-data-center-structural-section",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "applications-a-server-rack-front-view",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-server-rack-front-view/comparison.json"
+    },
+    {
+      "id": "applications-a-server-rack-rear-view",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-server-rack-rear-view/comparison.json"
+    },
+    {
+      "id": "applications-a-rack-power-distribution-unit",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-rack-power-distribution-unit/comparison.json"
+    },
+    {
+      "id": "applications-a-data-center-coolant-manifold",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-data-center-coolant-manifold/comparison.json"
+    },
+    {
+      "id": "applications-a-computer-room-cooling-unit",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-computer-room-cooling-unit/comparison.json"
+    },
+    {
+      "id": "applications-a-fiber-optic-network-distribution-cabinet",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-fiber-optic-network-distribution-cabinet/comparison.json"
+    },
+    {
+      "id": "applications-a-battery-backup-cabinet",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-battery-backup-cabinet/comparison.json"
+    },
+    {
+      "id": "applications-a-raised-server-room-floor-bay",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-raised-server-room-floor-bay/comparison.json"
+    },
+    {
+      "id": "applications-a-data-center-overhead-cable-basket",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-data-center-overhead-cable-basket/comparison.json"
+    },
+    {
+      "id": "applications-a-remote-telecommunications-station",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-remote-telecommunications-station/comparison.json"
+    },
+    {
+      "id": "applications-a-small-edge-compute-shelter",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-small-edge-compute-shelter/comparison.json"
+    },
+    {
+      "id": "applications-a-airport-ground-support-charging-unit",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-airport-ground-support-charging-unit/comparison.json"
+    },
+    {
+      "id": "applications-a-electric-airport-service-cart",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-electric-airport-service-cart/comparison.json"
+    },
+    {
+      "id": "applications-a-remote-runway-communications-mast",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-remote-runway-communications-mast/comparison.json"
+    },
+    {
+      "id": "applications-a-portable-emergency-communications-shelter",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-a-portable-emergency-communications-shelter/comparison.json"
+    },
+    {
+      "id": "applications-b-remote-community-cluster-of-houses",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "applications-b-small-community-utility-building",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-small-community-utility-building/comparison.json"
+    },
+    {
+      "id": "applications-b-village-distribution-pole",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-village-distribution-pole/comparison.json"
+    },
+    {
+      "id": "applications-b-microgrid-energy-control-kiosk",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-microgrid-energy-control-kiosk/comparison.json"
+    },
+    {
+      "id": "applications-b-rental-generator-trailer",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-rental-generator-trailer/comparison.json"
+    },
+    {
+      "id": "applications-b-towable-industrial-lighting-mast",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-towable-industrial-lighting-mast/comparison.json"
+    },
+    {
+      "id": "applications-b-portable-site-power-distribution-board",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-portable-site-power-distribution-board/comparison.json"
+    },
+    {
+      "id": "applications-b-construction-site-office-container",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-construction-site-office-container/comparison.json"
+    },
+    {
+      "id": "applications-b-open-pit-mine-terrace",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "applications-b-mine-conveyor-transfer-tower",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-mine-conveyor-transfer-tower/comparison.json"
+    },
+    {
+      "id": "applications-b-mining-haul-truck",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-mining-haul-truck/comparison.json"
+    },
+    {
+      "id": "applications-b-crushing-plant-hopper",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-crushing-plant-hopper/comparison.json"
+    },
+    {
+      "id": "applications-b-mine-ventilation-headframe",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-mine-ventilation-headframe/comparison.json"
+    },
+    {
+      "id": "applications-b-exploration-camp-cabins",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-exploration-camp-cabins/comparison.json"
+    },
+    {
+      "id": "applications-b-industrial-water-pump-station",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-industrial-water-pump-station/comparison.json"
+    },
+    {
+      "id": "applications-b-remote-weather-monitoring-station",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-remote-weather-monitoring-station/comparison.json"
+    },
+    {
+      "id": "applications-b-rural-cold-storage-building",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-rural-cold-storage-building/comparison.json"
+    },
+    {
+      "id": "applications-b-railside-signal-hut",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-railside-signal-hut/comparison.json"
+    },
+    {
+      "id": "applications-b-small-river-crossing-utility-bridge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-small-river-crossing-utility-bridge/comparison.json"
+    },
+    {
+      "id": "applications-b-coastal-research-field-station",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/applications-b-coastal-research-field-station/comparison.json"
+    },
+    {
+      "id": "foreground-a-left-edge-rocky-foreground-ledge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-left-edge-rocky-foreground-ledge/comparison.json"
+    },
+    {
+      "id": "foreground-a-right-edge-rocky-foreground-ledge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/comparison.json"
+    },
+    {
+      "id": "foreground-a-low-full-width-stone-shelf",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-low-full-width-stone-shelf/comparison.json"
+    },
+    {
+      "id": "foreground-a-slender-left-edge-spruce-frame",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-slender-left-edge-spruce-frame/comparison.json"
+    },
+    {
+      "id": "foreground-a-slender-right-edge-spruce-frame",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-slender-right-edge-spruce-frame/comparison.json"
+    },
+    {
+      "id": "foreground-a-overhanging-pine-branch",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-overhanging-pine-branch/comparison.json"
+    },
+    {
+      "id": "foreground-a-angular-granite-foreground-spur",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-angular-granite-foreground-spur/comparison.json"
+    },
+    {
+      "id": "foreground-a-low-creeping-shrub-border",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-low-creeping-shrub-border/comparison.json"
+    },
+    {
+      "id": "foreground-a-steel-flange-aperture-left-half",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-steel-flange-aperture-left-half/comparison.json"
+    },
+    {
+      "id": "foreground-a-steel-flange-aperture-right-half",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-steel-flange-aperture-right-half/comparison.json"
+    },
+    {
+      "id": "foreground-a-close-pipeline-bend-framing-left",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-close-pipeline-bend-framing-left/comparison.json"
+    },
+    {
+      "id": "foreground-a-close-pipeline-bend-framing-right",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-close-pipeline-bend-framing-right/comparison.json"
+    },
+    {
+      "id": "foreground-a-large-flange-aperture-ring",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-large-flange-aperture-ring/comparison.json"
+    },
+    {
+      "id": "foreground-a-vertical-engraved-steel-column",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-vertical-engraved-steel-column/comparison.json"
+    },
+    {
+      "id": "foreground-a-horizontal-industrial-crossbeam",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-horizontal-industrial-crossbeam/comparison.json"
+    },
+    {
+      "id": "foreground-a-steel-i-beam-corner-bracket",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-steel-i-beam-corner-bracket/comparison.json"
+    },
+    {
+      "id": "foreground-a-cable-tray-perspective-foreground",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-cable-tray-perspective-foreground/comparison.json"
+    },
+    {
+      "id": "foreground-a-handrail-perspective-edge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-handrail-perspective-edge/comparison.json"
+    },
+    {
+      "id": "foreground-a-industrial-doorway-left-jamb",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-industrial-doorway-left-jamb/comparison.json"
+    },
+    {
+      "id": "foreground-a-industrial-doorway-right-jamb",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-a-industrial-doorway-right-jamb/comparison.json"
+    },
+    {
+      "id": "foreground-b-enclosure-sliding-panel-left",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-enclosure-sliding-panel-left/comparison.json"
+    },
+    {
+      "id": "foreground-b-enclosure-sliding-panel-right",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-enclosure-sliding-panel-right/comparison.json"
+    },
+    {
+      "id": "foreground-b-open-louver-panel-edge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-open-louver-panel-edge/comparison.json"
+    },
+    {
+      "id": "foreground-b-ceramic-plate-closeup-left-edge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-ceramic-plate-closeup-left-edge/comparison.json"
+    },
+    {
+      "id": "foreground-b-ceramic-plate-closeup-right-edge",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-ceramic-plate-closeup-right-edge/comparison.json"
+    },
+    {
+      "id": "foreground-b-copper-busbar-corner-frame",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-copper-busbar-corner-frame/comparison.json"
+    },
+    {
+      "id": "foreground-b-insulated-pipe-cross-section-ring",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-insulated-pipe-cross-section-ring/comparison.json"
+    },
+    {
+      "id": "foreground-b-rectangular-service-hatch-surround",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-rectangular-service-hatch-surround/comparison.json"
+    },
+    {
+      "id": "foreground-b-laboratory-partition-left-column",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-laboratory-partition-left-column/comparison.json"
+    },
+    {
+      "id": "foreground-b-laboratory-partition-right-column",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-laboratory-partition-right-column/comparison.json"
+    },
+    {
+      "id": "foreground-b-workbench-front-lip",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-workbench-front-lip/comparison.json"
+    },
+    {
+      "id": "foreground-b-steel-instrument-rack-side",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-steel-instrument-rack-side/comparison.json"
+    },
+    {
+      "id": "foreground-b-glass-free-observation-window-frame",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-glass-free-observation-window-frame/comparison.json"
+    },
+    {
+      "id": "foreground-b-drafting-desk-corner",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-drafting-desk-corner/comparison.json"
+    },
+    {
+      "id": "foreground-b-layered-geological-section-border",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-layered-geological-section-border/comparison.json"
+    },
+    {
+      "id": "foreground-b-engraved-architectural-cornice",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-engraved-architectural-cornice/comparison.json"
+    },
+    {
+      "id": "foreground-b-flat-laboratory-ceiling-beam",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-flat-laboratory-ceiling-beam/comparison.json"
+    },
+    {
+      "id": "foreground-b-diagonal-structural-brace",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-diagonal-structural-brace/comparison.json"
+    },
+    {
+      "id": "foreground-b-portrait-plinth-left-support",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-portrait-plinth-left-support/comparison.json"
+    },
+    {
+      "id": "foreground-b-portrait-plinth-right-support",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/foreground-b-portrait-plinth-right-support/comparison.json"
+    },
+    {
+      "id": "editorial-closed-engineering-field-notebook",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-closed-engineering-field-notebook/comparison.json"
+    },
+    {
+      "id": "editorial-unrolled-technical-drawing-without-text",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-unrolled-technical-drawing-without-text/comparison.json"
+    },
+    {
+      "id": "editorial-vernier-caliper-instrument",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-vernier-caliper-instrument/comparison.json"
+    },
+    {
+      "id": "editorial-precision-micrometer",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-precision-micrometer/comparison.json"
+    },
+    {
+      "id": "editorial-small-laboratory-microscope",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-small-laboratory-microscope/comparison.json"
+    },
+    {
+      "id": "editorial-analytical-balance",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-analytical-balance/comparison.json"
+    },
+    {
+      "id": "editorial-programmable-laboratory-furnace",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-programmable-laboratory-furnace/comparison.json"
+    },
+    {
+      "id": "editorial-electrochemical-testing-workstation",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-electrochemical-testing-workstation/comparison.json"
+    },
+    {
+      "id": "editorial-ceramic-research-sample-display",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-ceramic-research-sample-display/comparison.json"
+    },
+    {
+      "id": "editorial-architectural-laboratory-workbench",
+      "status": "high-resolution-override-reviewed",
+      "report": "artwork/highres-processing-report.json"
+    },
+    {
+      "id": "editorial-aviation-terminal-silhouette",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-aviation-terminal-silhouette/comparison.json"
+    },
+    {
+      "id": "editorial-airport-service-vehicle-silhouette",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-airport-service-vehicle-silhouette/comparison.json"
+    },
+    {
+      "id": "editorial-small-grant-document-folio-without-text",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-small-grant-document-folio-without-text/comparison.json"
+    },
+    {
+      "id": "editorial-contract-folder-without-text",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-contract-folder-without-text/comparison.json"
+    },
+    {
+      "id": "editorial-three-stacked-research-journals",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-three-stacked-research-journals/comparison.json"
+    },
+    {
+      "id": "editorial-engineering-award-pedestal",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-engineering-award-pedestal/comparison.json"
+    },
+    {
+      "id": "editorial-simple-podium-microphone",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-simple-podium-microphone/comparison.json"
+    },
+    {
+      "id": "editorial-laboratory-sample-shipping-crate",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-laboratory-sample-shipping-crate/comparison.json"
+    },
+    {
+      "id": "editorial-interlocking-structural-collaboration-joint",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-interlocking-structural-collaboration-joint/comparison.json"
+    },
+    {
+      "id": "editorial-graduated-test-tube-rack",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/editorial-graduated-test-tube-rack/comparison.json"
+    },
+    {
+      "id": "environment-diesel-fuel-drum",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-diesel-fuel-drum/comparison.json"
+    },
+    {
+      "id": "environment-natural-gas-meter-body",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-natural-gas-meter-body/comparison.json"
+    },
+    {
+      "id": "environment-empty-transparent-window-fuel-gauge-housing",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-empty-transparent-window-fuel-gauge-housing/comparison.json"
+    },
+    {
+      "id": "environment-compact-water-vessel",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-compact-water-vessel/comparison.json"
+    },
+    {
+      "id": "environment-carbon-emissions-sampling-probe",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-carbon-emissions-sampling-probe/comparison.json"
+    },
+    {
+      "id": "environment-acoustic-measurement-microphone",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-acoustic-measurement-microphone/comparison.json"
+    },
+    {
+      "id": "environment-sound-level-meter-without-labels",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-sound-level-meter-without-labels/comparison.json"
+    },
+    {
+      "id": "environment-exhaust-treatment-housing",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-exhaust-treatment-housing/comparison.json"
+    },
+    {
+      "id": "environment-industrial-ventilation-silencer",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-industrial-ventilation-silencer/comparison.json"
+    },
+    {
+      "id": "environment-fuel-volume-measuring-tank",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-fuel-volume-measuring-tank/comparison.json"
+    },
+    {
+      "id": "environment-single-vehicle-side-silhouette",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-single-vehicle-side-silhouette/comparison.json"
+    },
+    {
+      "id": "environment-group-of-five-vehicle-silhouettes",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-group-of-five-vehicle-silhouettes/comparison.json"
+    },
+    {
+      "id": "environment-small-broadleaf-sapling",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-small-broadleaf-sapling/comparison.json"
+    },
+    {
+      "id": "environment-mature-deciduous-tree",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-mature-deciduous-tree/comparison.json"
+    },
+    {
+      "id": "environment-riverbank-restoration-segment",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-riverbank-restoration-segment/comparison.json"
+    },
+    {
+      "id": "environment-industrial-spill-containment-tray",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-industrial-spill-containment-tray/comparison.json"
+    },
+    {
+      "id": "environment-weather-instrument-tripod",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-weather-instrument-tripod/comparison.json"
+    },
+    {
+      "id": "environment-low-emission-exhaust-vent-concept",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-low-emission-exhaust-vent-concept/comparison.json"
+    },
+    {
+      "id": "environment-fuel-cylinder-storage-rack",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-fuel-cylinder-storage-rack/comparison.json"
+    },
+    {
+      "id": "environment-waste-heat-recovery-radiator",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/environment-waste-heat-recovery-radiator/comparison.json"
+    },
+    {
+      "id": "technical-analog-pressure-gauge-without-text",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-analog-pressure-gauge-without-text/comparison.json"
+    },
+    {
+      "id": "technical-analog-temperature-dial-without-text",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-analog-temperature-dial-without-text/comparison.json"
+    },
+    {
+      "id": "technical-flowmeter-transparent-housing",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-flowmeter-transparent-housing/comparison.json"
+    },
+    {
+      "id": "technical-industrial-toggle-switch",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-industrial-toggle-switch/comparison.json"
+    },
+    {
+      "id": "technical-emergency-stop-button",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-emergency-stop-button/comparison.json"
+    },
+    {
+      "id": "technical-multi-pin-electrical-connector",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-multi-pin-electrical-connector/comparison.json"
+    },
+    {
+      "id": "technical-coaxial-test-cable-loop",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-coaxial-test-cable-loop/comparison.json"
+    },
+    {
+      "id": "technical-ceramic-terminal-insulator",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-ceramic-terminal-insulator/comparison.json"
+    },
+    {
+      "id": "technical-industrial-circuit-breaker",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-industrial-circuit-breaker/comparison.json"
+    },
+    {
+      "id": "technical-fuse-holder-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-fuse-holder-assembly/comparison.json"
+    },
+    {
+      "id": "technical-valve-position-indicator",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-valve-position-indicator/comparison.json"
+    },
+    {
+      "id": "technical-small-instrument-calibration-weight",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-small-instrument-calibration-weight/comparison.json"
+    },
+    {
+      "id": "technical-single-laboratory-beaker",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-single-laboratory-beaker/comparison.json"
+    },
+    {
+      "id": "technical-graduated-cylinder-without-markings",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-graduated-cylinder-without-markings/comparison.json"
+    },
+    {
+      "id": "technical-insulated-lab-forceps",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-insulated-lab-forceps/comparison.json"
+    },
+    {
+      "id": "technical-safety-goggles-side-view",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-safety-goggles-side-view/comparison.json"
+    },
+    {
+      "id": "technical-lab-sample-vial",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-lab-sample-vial/comparison.json"
+    },
+    {
+      "id": "technical-perforated-mounting-rail",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-perforated-mounting-rail/comparison.json"
+    },
+    {
+      "id": "technical-cable-gland-assembly",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-cable-gland-assembly/comparison.json"
+    },
+    {
+      "id": "technical-electrical-connection-terminal-block",
+      "status": "delivery-selection-preserved",
+      "report": "artwork/processed/technical-electrical-connection-terminal-block/comparison.json"
+    }
+  ],
+  "removedPublicVariants": []
+}

@@ -1,0 +1,109 @@
+{
+  "results": [
+    {
+      "id": "technical-flowmeter-transparent-housing",
+      "status": "passed",
+      "log": "artwork/processed/technical-flowmeter-transparent-housing/pipeline.log"
+    },
+    {
+      "id": "technical-analog-temperature-dial-without-text",
+      "status": "passed",
+      "log": "artwork/processed/technical-analog-temperature-dial-without-text/pipeline.log"
+    },
+    {
+      "id": "technical-analog-pressure-gauge-without-text",
+      "status": "passed",
+      "log": "artwork/processed/technical-analog-pressure-gauge-without-text/pipeline.log"
+    },
+    {
+      "id": "technical-emergency-stop-button",
+      "status": "passed",
+      "log": "artwork/processed/technical-emergency-stop-button/pipeline.log"
+    },
+    {
+      "id": "technical-industrial-toggle-switch",
+      "status": "passed",
+      "log": "artwork/processed/technical-industrial-toggle-switch/pipeline.log"
+    },
+    {
+      "id": "technical-multi-pin-electrical-connector",
+      "status": "passed",
+      "log": "artwork/processed/technical-multi-pin-electrical-connector/pipeline.log"
+    },
+    {
+      "id": "technical-ceramic-terminal-insulator",
+      "status": "passed",
+      "log": "artwork/processed/technical-ceramic-terminal-insulator/pipeline.log"
+    },
+    {
+      "id": "technical-industrial-circuit-breaker",
+      "status": "passed",
+      "log": "artwork/processed/technical-industrial-circuit-breaker/pipeline.log"
+    },
+    {
+      "id": "technical-coaxial-test-cable-loop",
+      "status": "passed",
+      "log": "artwork/processed/technical-coaxial-test-cable-loop/pipeline.log"
+    },
+    {
+      "id": "technical-fuse-holder-assembly",
+      "status": "passed",
+      "log": "artwork/processed/technical-fuse-holder-assembly/pipeline.log"
+    },
+    {
+      "id": "technical-small-instrument-calibration-weight",
+      "status": "passed",
+      "log": "artwork/processed/technical-small-instrument-calibration-weight/pipeline.log"
+    },
+    {
+      "id": "technical-valve-position-indicator",
+      "status": "passed",
+      "log": "artwork/processed/technical-valve-position-indicator/pipeline.log"
+    },
+    {
+      "id": "technical-single-laboratory-beaker",
+      "status": "passed",
+      "log": "artwork/processed/technical-single-laboratory-beaker/pipeline.log"
+    },
+    {
+      "id": "technical-graduated-cylinder-without-markings",
+      "status": "passed",
+      "log": "artwork/processed/technical-graduated-cylinder-without-markings/pipeline.log"
+    },
+    {
+      "id": "technical-insulated-lab-forceps",
+      "status": "passed",
+      "log": "artwork/processed/technical-insulated-lab-forceps/pipeline.log"
+    },
+    {
+      "id": "technical-lab-sample-vial",
+      "status": "passed",
+      "log": "artwork/processed/technical-lab-sample-vial/pipeline.log"
+    },
+    {
+      "id": "technical-safety-goggles-side-view",
+      "status": "passed",
+      "log": "artwork/processed/technical-safety-goggles-side-view/pipeline.log"
+    },
+    {
+      "id": "technical-perforated-mounting-rail",
+      "status": "passed",
+      "log": "artwork/processed/technical-perforated-mounting-rail/pipeline.log"
+    },
+    {
+      "id": "technical-cable-gland-assembly",
+      "status": "passed",
+      "log": "artwork/processed/technical-cable-gland-assembly/pipeline.log"
+    },
+    {
+      "id": "technical-electrical-connection-terminal-block",
+      "status": "passed",
+      "log": "artwork/processed/technical-electrical-connection-terminal-block/pipeline.log"
+    }
+  ],
+  "summary": {
+    "assets": 280,
+    "bytes": 6118675,
+    "svgCount": 106
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 226,
+    "height": 224,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3538440265486726,
+    "translucentFraction": 0.6449312579013906,
+    "opaqueFraction": 0.001224715549936789,
+    "visibleBoundingBox": [
+      0,
+      0,
+      226,
+      224
+    ],
+    "sha256": "89af51b22ce2d3c2baee7d4b335b00b3a9d7843e107150a0f704a7611742d884",
+    "belowCleanupAlphaFraction": 0.4944295195954488
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7117,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-copper-busbar-corner-frame/foreground-b-copper-busbar-corner-frame.webp",
+      "bytes": 10168,
+      "transferBytes": 10168,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006947155705940193,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9968693264296671
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006816576187997323,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.995644242029119
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00524501761927739,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9989358504289306
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005243204515213989,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9988913582722838
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-copper-busbar-corner-frame/foreground-b-copper-busbar-corner-frame.avif",
+      "bytes": 8986,
+      "transferBytes": 8986,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006235100972542408,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9979139847858222
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00608267643340522,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.996780163624664
+        },
+        "alphaIntersectionOverUnion": 0.9998412509425725
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004888479478293928,
+            "p95AbsoluteError": 0.023529411764705882,
+            "ssim": 0.9992699085272392
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004833559971341258,
+            "p95AbsoluteError": 0.023529411764705882,
+            "ssim": 0.9992834569978629
+          },
+          "alphaIntersectionOverUnion": 0.9999096331104284
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-copper-busbar-corner-frame/foreground-b-copper-busbar-corner-frame.svg",
+      "bytes": 19022,
+      "transferBytes": 7924,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.05404566693934211,
+          "p95AbsoluteError": 0.21176470588235297,
+          "ssim": 0.8512073485614576
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04986670922056138,
+          "p95AbsoluteError": 0.19999999999999996,
+          "ssim": 0.8570410342454168
+        },
+        "alphaIntersectionOverUnion": 0.9841034253798383
+      },
+      "pathCount": 57,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.04823090757555819,
+            "p95AbsoluteError": 0.19215686274509802,
+            "ssim": 0.8937562844488932
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.045353511426942134,
+            "p95AbsoluteError": 0.1764705882352941,
+            "ssim": 0.8945076659200331
+          },
+          "alphaIntersectionOverUnion": 0.9832933439971563
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 7388,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.009495180563808015,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9937271606704396
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009484089258599063,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9933610419975204
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-copper-busbar-corner-frame/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 7388,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.009495180563808015,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9937271606704396
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.009484089258599063,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9933610419975204
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-copper-busbar-corner-frame/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

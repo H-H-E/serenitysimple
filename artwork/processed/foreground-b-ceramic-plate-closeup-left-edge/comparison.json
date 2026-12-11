@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 236,
+    "height": 199,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3214589898645771,
+    "translucentFraction": 0.676773699003492,
+    "opaqueFraction": 0.0017673111319308407,
+    "visibleBoundingBox": [
+      0,
+      1,
+      236,
+      199
+    ],
+    "sha256": "e042a5b60c8b4ffbd57e9da28153dd379b0cc416c3fab3155f8148baeee1257d",
+    "belowCleanupAlphaFraction": 0.3974320756323993
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 3568,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-b-ceramic-plate-closeup-left-edge/foreground-b-ceramic-plate-closeup-left-edge.webp",
+      "bytes": 12916,
+      "transferBytes": 12916,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00628446876010717,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9922325900269935
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0064352447960418025,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9911941729409709
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004463741051976345,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9970378596056324
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004439049693951654,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9971138218062936
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-b-ceramic-plate-closeup-left-edge/foreground-b-ceramic-plate-closeup-left-edge.avif",
+      "bytes": 11595,
+      "transferBytes": 11595,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005109517900792319,
+          "p95AbsoluteError": 0.019607843137254888,
+          "ssim": 0.9965642742687423
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005273570689383553,
+          "p95AbsoluteError": 0.019607843137254916,
+          "ssim": 0.9954485261998035
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003971158833903933,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9985104788999792
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003928969118511604,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9985485674346923
+          },
+          "alphaIntersectionOverUnion": 0.99982149232417
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-b-ceramic-plate-closeup-left-edge/foreground-b-ceramic-plate-closeup-left-edge.svg",
+      "bytes": 18966,
+      "transferBytes": 6787,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.036768727875558134,
+          "p95AbsoluteError": 0.19215686274509808,
+          "ssim": 0.7555146908909848
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03955528723711612,
+          "p95AbsoluteError": 0.20392156862745103,
+          "ssim": 0.7265609984058095
+        },
+        "alphaIntersectionOverUnion": 0.9830424644951601
+      },
+      "pathCount": 7,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.03059992392018536,
+            "p95AbsoluteError": 0.16470588235294115,
+            "ssim": 0.8128992800714439
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03514341045059999,
+            "p95AbsoluteError": 0.1764705882352941,
+            "ssim": 0.7804988131625845
+          },
+          "alphaIntersectionOverUnion": 0.9795400891842266
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 80,
+      "bytes": 10568,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.008062523763160547,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9827310197055412
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008010446605465567,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9829949681366733
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-b-ceramic-plate-closeup-left-edge/delivery-q80.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 80,
+    "bytes": 10568,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.008062523763160547,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9827310197055412
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.008010446605465567,
+        "p95AbsoluteError": 0.03137254901960784,
+        "ssim": 0.9829949681366733
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-b-ceramic-plate-closeup-left-edge/delivery-q80.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

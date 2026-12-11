@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-a-right-edge-rocky-foreground-ledge",
+      "name": "Right-edge rocky foreground ledge",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "depthPlane": "foreground-framing",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "edge",
+        "fuel",
+        "oil-gas",
+        "distributed",
+        "future",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Left-edge rocky foreground ledge; Right-edge rocky foreground ledge; Low full-width stone shelf; Slender left-edge spruce frame.\nRow2: Slender right-edge spruce frame; Overhanging pine branch; Angular granite foreground spur; Low creeping shrub border.\nRow3: Dark basalt aperture left half; Dark basalt aperture right half; Close pipeline bend framing left; Close pipeline bend framing right.\nRow4: Large flange aperture ring; Vertical engraved steel column; Horizontal industrial crossbeam; Steel I-beam corner bracket.\nRow5: Cable-tray perspective foreground; Handrail perspective edge; Industrial doorway left jamb; Industrial doorway right jamb.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-a.png",
+      "sourceSheetBox": [
+        297,
+        91,
+        255,
+        165
+      ],
+      "sourceSheetSha256": "e8d21b33498e353e2642f005c0ddf9e6e15a4581723106fbdf879676720eb803",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-a-right-edge-rocky-foreground-ledge-2b8eb9a7902f.png",
+      "sourceSha256": "2b8eb9a7902f012de1a04aa1441bd612a55625625d59b326ea006626015ed875",
+      "viewBox": [
+        0,
+        0,
+        255,
+        165
+      ],
+      "anchors": {
+        "center": [
+          127.5,
+          82.5
+        ],
+        "ground": [
+          127.5,
+          161
+        ]
+      },
+      "palette": [
+        "#17363e",
+        "#133139",
+        "#dddbd4",
+        "#708083",
+        "#2f414d",
+        "#244149",
+        "#334148"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        251,
+        161
+      ],
+      "file": "assets/universe/svg/foreground-a-right-edge-rocky-foreground-ledge.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8736,
+      "compressedTransferBytes": 8736,
+      "svgPathCount": 0,
+      "sha256": "482459206048cb53b4679f9cfd3a13a5607e5fbd0291f487db78004dc1e0176f",
+      "processing": {
+        "validation": {
+          "width": 255,
+          "height": 165,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.3604515745692216,
+          "translucentFraction": 0.6390493166963755,
+          "opaqueFraction": 0.0004991087344028521,
+          "visibleBoundingBox": [
+            0,
+            0,
+            255,
+            165
+          ],
+          "sha256": "2b8eb9a7902f012de1a04aa1441bd612a55625625d59b326ea006626015ed875",
+          "belowCleanupAlphaFraction": 0.4720855614973262
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 4697,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0034926667115872693,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9987524551681966
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003511623205983424,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9981263861903663
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-a-right-edge-rocky-foreground-ledge/foreground-a-right-edge-rocky-foreground-ledge.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 80,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.0061825482817409,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9926192411655157
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006206874589804233,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9913074435792486
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        255,
+        165
+      ],
+      "productionResolutionPolicy": "Full native illustration up to 640 px for core scene objects",
+      "productionRole": "core-scene"
+    }
+  ]
+}

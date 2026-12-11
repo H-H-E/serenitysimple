@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-b-ceramic-flow-field-plate",
+      "name": "Ceramic flow-field plate",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel generator enclosure; Diesel engine cylinder block; Diesel alternator assembly; Exhaust muffler assembly.\nRow2: Liquid cooling radiator; Fuel injection pump; Mechanical flywheel; Engine piston and rod.\nRow3: Fuel-cell ceramic interconnect plate; Gasket sealing frame; Ceramic flow-field plate; Fuel distribution header.\nRow4: Air distribution header; High-temperature sensor probe; Terminal connector pair; Braided electrical grounding strap.\nRow5: Air duct elbow; Check-valve assembly; Inline particulate filter; Water condensate drain trap.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-b.png",
+      "sourceSheetBox": [
+        566,
+        647,
+        262,
+        173
+      ],
+      "sourceSheetSha256": "d2ff14de5e440638de64b718d60145e0baab68add3029b6974ecd6b0b61c15fb",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-b-ceramic-flow-field-plate-534fb4739457.png",
+      "sourceSha256": "534fb47394579404c8359983d6566b0462705bd1ad4641f09ab67188dcdb1619",
+      "viewBox": [
+        0,
+        0,
+        262,
+        173
+      ],
+      "anchors": {
+        "center": [
+          131.0,
+          86.5
+        ],
+        "ground": [
+          131.0,
+          169
+        ]
+      },
+      "palette": [
+        "#47595d",
+        "#839291",
+        "#f4f1e9",
+        "#dddad1",
+        "#b7c4bd",
+        "#c2c4be",
+        "#b3c4c6"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        258,
+        169
+      ],
+      "file": "assets/universe/svg/machinery-b-ceramic-flow-field-plate.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10346,
+      "compressedTransferBytes": 10346,
+      "svgPathCount": 0,
+      "sha256": "f54a827cfc648673f1bc865ff8111870b6c23ba253ef481c2b55c795d06e4e81",
+      "processing": {
+        "validation": {
+          "width": 262,
+          "height": 173,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.07262939593169483,
+          "translucentFraction": 0.9270837929665093,
+          "opaqueFraction": 0.00028681110179587874,
+          "visibleBoundingBox": [
+            0,
+            0,
+            262,
+            173
+          ],
+          "sha256": "534fb47394579404c8359983d6566b0462705bd1ad4641f09ab67188dcdb1619",
+          "belowCleanupAlphaFraction": 0.45375722543352603
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 17275,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-b-ceramic-flow-field-plate/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005848462841926893,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9997032524707379
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005793622499504852,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9996811600351154
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-b-ceramic-flow-field-plate/machinery-b-ceramic-flow-field-plate.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.014172856011091306,
+          "p95AbsoluteError": 0.05490196078431375,
+          "ssim": 0.9953194422280471
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014059714795008912,
+          "p95AbsoluteError": 0.05490196078431375,
+          "ssim": 0.9949288790330268
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        132
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

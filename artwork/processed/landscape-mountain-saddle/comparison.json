@@ -1,0 +1,106 @@
+{
+  "input": {
+    "width": 323,
+    "height": 102,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.024585685667455837,
+    "translucentFraction": 0.9752929035391247,
+    "opaqueFraction": 0.00012141079341953499,
+    "visibleBoundingBox": [
+      0,
+      0,
+      323,
+      102
+    ],
+    "sha256": "53c28de8b9e05794e7584d57f2b6f955a4853a2b3c794e104c932b4d1e2b1b0b",
+    "belowCleanupAlphaFraction": 0.23638681478783463
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 6978,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      319,
+      98
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-mountain-saddle/landscape-mountain-saddle.webp",
+      "bytes": 8972,
+      "transferBytes": 8972,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.021637055137263727,
+          "p95AbsoluteError": 0.07843137254901955,
+          "ssim": 0.9502869549593541
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.02196153481092989,
+          "p95AbsoluteError": 0.07843137254901955,
+          "ssim": 0.9505182916547673
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-mountain-saddle/landscape-mountain-saddle.avif",
+      "bytes": 4206,
+      "transferBytes": 4206,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.021497595097928843,
+          "p95AbsoluteError": 0.07843137254901955,
+          "ssim": 0.9512393566931446
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.021749408983451537,
+          "p95AbsoluteError": 0.0745098039215687,
+          "ssim": 0.951836410999066
+        },
+        "alphaIntersectionOverUnion": 0.99987728555651
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-mountain-saddle/landscape-mountain-saddle.svg",
+      "bytes": 8196,
+      "transferBytes": 3446,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03468753931832779,
+          "p95AbsoluteError": 0.12941176470588234,
+          "ssim": 0.7903059572559357
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0342968834499915,
+          "p95AbsoluteError": 0.1411764705882353,
+          "ssim": 0.8117619438800847
+        },
+        "alphaIntersectionOverUnion": 0.9715830054449346
+      },
+      "pathCount": 18,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among requested formats passing recorded SSIM and alpha IoU thresholds. An explicit format request may prefer vector scalability over absolute smallest transfer.",
+  "status": "passed"
+}

@@ -1,0 +1,47 @@
+{
+  "uniqueGeneratedAssets": 280,
+  "uniqueIDs": 280,
+  "requiredFields": [
+    "id",
+    "category",
+    "sourceImage",
+    "generationPrompt",
+    "referenceImage",
+    "intendedScenes",
+    "viewBox",
+    "anchors",
+    "physicalOrConceptualScale",
+    "depthPlane",
+    "palette",
+    "boundingBox",
+    "fileFormat",
+    "optimizedBytes",
+    "svgPathCount",
+    "animationCapabilities",
+    "dependencies",
+    "reuseOpportunities"
+  ],
+  "formats": {
+    "webp": 259,
+    "svg": 21
+  },
+  "categories": {
+    "industrial-applications": 40,
+    "editorial-milestones": 20,
+    "environmental-comparison": 20,
+    "foreground-framing": 40,
+    "industrial-infrastructure": 40,
+    "landscape": 40,
+    "fuel-cell-machinery": 40,
+    "scientific-materials": 20,
+    "technical-symbols": 20
+  },
+  "selectedRawBytes": 3790128,
+  "estimatedTransferBytes": 3610548,
+  "productionHashesAndByteSizesVerified": true,
+  "allOriginalSourcesAndVectorCandidatesExist": true,
+  "errors": [],
+  "minimumRasterSSIMBothBackgrounds": 0.9520651957431402,
+  "selectedSVGPathCount": 520,
+  "maximumSelectedSVGPathCount": 59
+}

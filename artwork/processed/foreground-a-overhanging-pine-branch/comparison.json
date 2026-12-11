@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 257,
+    "height": 175,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3871928849360756,
+    "translucentFraction": 0.6126737076153419,
+    "opaqueFraction": 0.00013340744858254586,
+    "visibleBoundingBox": [
+      0,
+      0,
+      257,
+      175
+    ],
+    "sha256": "7922f35d8af73502dce01bed58429c3e43fb4202695008fc4e08d777194a1381",
+    "belowCleanupAlphaFraction": 0.6136520289049472
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 10189,
+    "removedComponents": 4
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/foreground-a-overhanging-pine-branch/foreground-a-overhanging-pine-branch.webp",
+      "bytes": 23004,
+      "transferBytes": 23004,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006002317918088117,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9944390430872222
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0028599766754951006,
+          "p95AbsoluteError": 0.011764705882352955,
+          "ssim": 0.9906136276501247
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0019256696142509293,
+            "p95AbsoluteError": 0.007843137254902044,
+            "ssim": 0.9997330577728099
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0019372036396257848,
+            "p95AbsoluteError": 0.007843137254901988,
+            "ssim": 0.996453480109078
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/foreground-a-overhanging-pine-branch/foreground-a-overhanging-pine-branch.avif",
+      "bytes": 21283,
+      "transferBytes": 21283,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005808135965151299,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9949065090462363
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0024154305042380117,
+          "p95AbsoluteError": 0.011764705882352927,
+          "ssim": 0.9960362823899107
+        },
+        "alphaIntersectionOverUnion": 0.9944368366997604
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0021592549873980095,
+            "p95AbsoluteError": 0.0117647058823529,
+            "ssim": 0.9997081966263038
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0018702208552266223,
+            "p95AbsoluteError": 0.00784313725490196,
+            "ssim": 0.9980566385594837
+          },
+          "alphaIntersectionOverUnion": 0.9961928934010152
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/foreground-a-overhanging-pine-branch/foreground-a-overhanging-pine-branch.svg",
+      "bytes": 5749,
+      "transferBytes": 2515,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.12057414613056637,
+          "p95AbsoluteError": 0.5294117647058824,
+          "ssim": 0.6317798734716192
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010380174897455739,
+          "p95AbsoluteError": 0.03529411764705882,
+          "ssim": 0.889823366337529
+        },
+        "alphaIntersectionOverUnion": 0.6659809131950397
+      },
+      "pathCount": 1,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.11710709556153617,
+            "p95AbsoluteError": 0.4784313725490196,
+            "ssim": 0.6729730237731296
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.009762655388952966,
+            "p95AbsoluteError": 0.03529411764705884,
+            "ssim": 0.8802841502352623
+          },
+          "alphaIntersectionOverUnion": 0.6607833249285594
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 13996,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.004046664744329104,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9969758954593771
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.004055843906189927,
+          "p95AbsoluteError": 0.019607843137254916,
+          "ssim": 0.9762720225047288
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/foreground-a-overhanging-pine-branch/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 13996,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.004046664744329104,
+        "p95AbsoluteError": 0.019607843137254943,
+        "ssim": 0.9969758954593771
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.004055843906189927,
+        "p95AbsoluteError": 0.019607843137254916,
+        "ssim": 0.9762720225047288
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/foreground-a-overhanging-pine-branch/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

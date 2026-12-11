@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 224,
+    "height": 231,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.025220315398886826,
+    "translucentFraction": 0.9732529375386518,
+    "opaqueFraction": 0.0015267470624613481,
+    "visibleBoundingBox": [
+      0,
+      0,
+      224,
+      231
+    ],
+    "sha256": "a494d76772b2c735efc33e2bbb092f26c96fba13aab8188780de7fb4fa6f9dba",
+    "belowCleanupAlphaFraction": 0.13721397649969078
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5795,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-battery-backup-cabinet/applications-a-battery-backup-cabinet.webp",
+      "bytes": 18076,
+      "transferBytes": 18076,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009146663715991446,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9958818964648131
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009582343038225392,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9936527188351844
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006865539779130043,
+            "p95AbsoluteError": 0.023529411764705854,
+            "ssim": 0.9983405621879361
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0068548418601156935,
+            "p95AbsoluteError": 0.023529411764705854,
+            "ssim": 0.9983385989548519
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-battery-backup-cabinet/applications-a-battery-backup-cabinet.avif",
+      "bytes": 15443,
+      "transferBytes": 15443,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007952044454145294,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9971292606746419
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008406594961216811,
+          "p95AbsoluteError": 0.027450980392156765,
+          "ssim": 0.9948912418860412
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.006299211178724364,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9986103140224942
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.006259544737435204,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9986826241522264
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-battery-backup-cabinet/applications-a-battery-backup-cabinet.svg",
+      "bytes": 48125,
+      "transferBytes": 18672,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06571782753505441,
+          "p95AbsoluteError": 0.23921568627450973,
+          "ssim": 0.8115280816878264
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.06540962344533774,
+          "p95AbsoluteError": 0.2196078431372549,
+          "ssim": 0.7940007897090593
+        },
+        "alphaIntersectionOverUnion": 0.9874932759548144
+      },
+      "pathCount": 162,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.055129021110359853,
+            "p95AbsoluteError": 0.19215686274509802,
+            "ssim": 0.8637611359985167
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05522349936143039,
+            "p95AbsoluteError": 0.18039215686274507,
+            "ssim": 0.8491739711944872
+          },
+          "alphaIntersectionOverUnion": 0.9900858163210916
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12160,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.013563641264065765,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9916798106074196
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.013523077959706219,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9914776300538485
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-battery-backup-cabinet/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12160,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.013563641264065765,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9916798106074196
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.013523077959706219,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9914776300538485
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-battery-backup-cabinet/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

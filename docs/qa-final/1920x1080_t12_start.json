@@ -1,0 +1,177 @@
+{
+  "p": 0.735,
+  "boxes": [
+    {
+      "label": "a: Technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1381,
+      "y0": 23,
+      "x1": 1449,
+      "y1": 67
+    },
+    {
+      "label": "a: Impact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1479,
+      "y0": 23,
+      "x1": 1521,
+      "y1": 67
+    },
+    {
+      "label": "a: Team",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1551,
+      "y0": 23,
+      "x1": 1584,
+      "y1": 67
+    },
+    {
+      "label": "a: News",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1614,
+      "y0": 23,
+      "x1": 1647,
+      "y1": 67
+    },
+    {
+      "label": "a: Contact",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1677,
+      "y0": 23,
+      "x1": 1725,
+      "y1": 67
+    },
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 1755,
+      "y0": 23,
+      "x1": 1834,
+      "y1": 67
+    },
+    {
+      "label": "h2: Built from the cell up.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 77.76,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 162,
+      "x1": 749,
+      "y1": 322
+    },
+    {
+      "label": "p: From ceramic materials to integrated controls, progress happens throug",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 19,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 344,
+      "x1": 749,
+      "y1": 407
+    },
+    {
+      "label": "p: 100 W Existing integrated generator reported in the November 2026 comp",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 17,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 430,
+      "x1": 749,
+      "y1": 516
+    },
+    {
+      "label": "strong: 100 W",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 31,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 448,
+      "x1": 234,
+      "y1": 499
+    },
+    {
+      "label": "span: Existing integrated generator reported in the November 2026 company re",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 259,
+      "y0": 454,
+      "x1": 609,
+      "y1": 493
+    },
+    {
+      "label": "p: 1 kW Class of system to be developed through the $75,000 DAIR-funded p",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 17,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 516,
+      "x1": 749,
+      "y1": 602
+    },
+    {
+      "label": "strong: 1 kW",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 31,
+      "fontWeight": 450,
+      "x0": 134,
+      "y0": 534,
+      "x1": 234,
+      "y1": 585
+    },
+    {
+      "label": "span: Class of system to be developed through the $75,000 DAIR-funded projec",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 259,
+      "y0": 540,
+      "x1": 609,
+      "y1": 579
+    },
+    {
+      "label": "a: Read the development update",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 647,
+      "x1": 347,
+      "y1": 689
+    },
+    {
+      "label": "p: The laboratory is an illustration. It is not a photograph of Serenity\u2019",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 134,
+      "y0": 709,
+      "x1": 704,
+      "y1": 748
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 1920,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "activeScene": 11,
+  "loadedSVGs": 2,
+  "domElements": 805,
+  "contrastAudits": []
+}

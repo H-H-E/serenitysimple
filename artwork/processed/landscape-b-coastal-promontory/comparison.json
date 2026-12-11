@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 261,
+    "height": 168,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.176290822842547,
+    "translucentFraction": 0.8236407589855865,
+    "opaqueFraction": 6.841817186644773e-05,
+    "visibleBoundingBox": [
+      0,
+      0,
+      261,
+      168
+    ],
+    "sha256": "9377891ea17a641701cc8974838b2de1b21e6c440e0d71a72e7c64197e50abf3",
+    "belowCleanupAlphaFraction": 0.39358693669038497
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 9528,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-b-coastal-promontory/landscape-b-coastal-promontory.webp",
+      "bytes": 17446,
+      "transferBytes": 17446,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008422828475792189,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9924031172507292
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008338073415828658,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.9920749048080578
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005286705747591132,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.9988670201404337
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00527727242099589,
+            "p95AbsoluteError": 0.0235294117647058,
+            "ssim": 0.9989016204697974
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-b-coastal-promontory/landscape-b-coastal-promontory.avif",
+      "bytes": 14932,
+      "transferBytes": 14932,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006714431196062928,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9959707805453866
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.0066280662967613604,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9956535632827856
+        },
+        "alphaIntersectionOverUnion": 0.9997285138070121
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00427742964310581,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9993759525211906
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004183186218359051,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.999476523744819
+          },
+          "alphaIntersectionOverUnion": 0.9998827117053718
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-b-coastal-promontory/landscape-b-coastal-promontory.svg",
+      "bytes": 37260,
+      "transferBytes": 14481,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0487061661616541,
+          "p95AbsoluteError": 0.18431372549019603,
+          "ssim": 0.7687335607569971
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.04655330416542947,
+          "p95AbsoluteError": 0.180392156862745,
+          "ssim": 0.7687276453988388
+        },
+        "alphaIntersectionOverUnion": 0.9696114934747452
+      },
+      "pathCount": 103,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.041265593064258914,
+            "p95AbsoluteError": 0.14901960784313723,
+            "ssim": 0.8574857397539075
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.03880124879275879,
+            "p95AbsoluteError": 0.1450980392156862,
+            "ssim": 0.8592936522852087
+          },
+          "alphaIntersectionOverUnion": 0.9666628869486337
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 9934,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.01293175254597963,
+          "p95AbsoluteError": 0.05098039215686273,
+          "ssim": 0.9807424929342258
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012927293914982013,
+          "p95AbsoluteError": 0.05098039215686273,
+          "ssim": 0.9808508186030791
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/landscape-b-coastal-promontory/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 9934,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.01293175254597963,
+        "p95AbsoluteError": 0.05098039215686273,
+        "ssim": 0.9807424929342258
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012927293914982013,
+        "p95AbsoluteError": 0.05098039215686273,
+        "ssim": 0.9808508186030791
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/landscape-b-coastal-promontory/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

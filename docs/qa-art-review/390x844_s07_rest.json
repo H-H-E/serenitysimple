@@ -1,0 +1,217 @@
+{
+  "p": 0.40125,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 225,
+      "y0": 18,
+      "x1": 292,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 312,
+      "y0": 18,
+      "x1": 367,
+      "y1": 62
+    },
+    {
+      "label": "h2: The engineering ambition.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 43.466,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 100,
+      "x1": 366,
+      "y1": 191
+    },
+    {
+      "label": "p: Clear targets. A comparison you can inspect.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 207,
+      "x1": 366,
+      "y1": 230
+    },
+    {
+      "label": "button: Efficiency",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 249,
+      "x1": 87,
+      "y1": 293
+    },
+    {
+      "label": "button: Start-up",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 87,
+      "y0": 249,
+      "x1": 144,
+      "y1": 293
+    },
+    {
+      "label": "button: Volume",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 144,
+      "y0": 249,
+      "x1": 197,
+      "y1": 293
+    },
+    {
+      "label": "button: Fuel",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 197,
+      "y0": 249,
+      "x1": 235,
+      "y1": 293
+    },
+    {
+      "label": "button: Emissions",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 235,
+      "y0": 249,
+      "x1": 301,
+      "y1": 293
+    },
+    {
+      "label": "span: Diesel",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 340,
+      "x1": 119,
+      "y1": 354
+    },
+    {
+      "label": "b: 20\u201330%",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "x0": 254,
+      "y0": 338,
+      "x1": 366,
+      "y1": 357
+    },
+    {
+      "label": "span: Conventional SOFC",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 381,
+      "x1": 119,
+      "y1": 395
+    },
+    {
+      "label": "b: >60%",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "x0": 254,
+      "y0": 378,
+      "x1": 366,
+      "y1": 398
+    },
+    {
+      "label": "span: Serenity SOFC",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "x0": 24,
+      "y0": 422,
+      "x1": 119,
+      "y1": 436
+    },
+    {
+      "label": "b: >60% target",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "x0": 254,
+      "y0": 419,
+      "x1": 366,
+      "y1": 438
+    },
+    {
+      "label": "p: Electrical efficiency. Threshold bars end at 60%; \u201cgreater than\u201d value",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 467,
+      "x1": 366,
+      "y1": 500
+    },
+    {
+      "label": "p: Lower total cost of ownership is a design goal. No numeric TCO saving ",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 514,
+      "x1": 366,
+      "y1": 550
+    },
+    {
+      "label": "button: Read the complete comparison",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 562,
+      "x1": 218,
+      "y1": 604
+    },
+    {
+      "label": "p: Published company targets and estimates, not independent test results.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 616,
+      "x1": 366,
+      "y1": 649
+    },
+    {
+      "label": "a: Original comparison",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 611,
+      "x1": 359,
+      "y1": 652
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 6,
+  "loadedSVGs": 2,
+  "domElements": 751,
+  "contrastAudits": []
+}

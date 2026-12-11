@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "science-lab-specimen-holder-with-contacts",
+      "name": "Lab specimen holder with contacts",
+      "category": "scientific-materials",
+      "intendedScenes": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "electrochemistry",
+        "research",
+        "system"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Porous ceramic electrode tile; Dense ceramic electrolyte tile; Layered ceramic cross-section specimen; Honeycomb support specimen.\nRow2: Granular ceramic powder mound; Pressed circular button cell; Microstructure ceramic grain cluster; Electrode mesh square.\nRow3: Coated ceramic test coupon; Ceramic tube specimen; Sintering crucible; Alumina specimen boat.\nRow4: Small ceramic spacer ring; Cross-section microscope sample mount; Fine-mesh current collector; Stack of ceramic coupons.\nRow5: Porous scaffold cutaway; Material sample tray; Screen-printing stencil frame; Lab specimen holder with contacts.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-science.png",
+      "sourceSheetBox": [
+        834,
+        1137,
+        266,
+        233
+      ],
+      "sourceSheetSha256": "5b4d768e4db98c9d0664e14c31f8e7a535cccf4733a9e82792ed4ad3609a3f9e",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/science-lab-specimen-holder-with-contacts-3b0af4c06720.png",
+      "sourceSha256": "3b0af4c06720f197a8568a2da95ecb6c8b808cc938252b3c4d2e39d6aaddcf81",
+      "viewBox": [
+        0,
+        0,
+        266,
+        233
+      ],
+      "anchors": {
+        "center": [
+          133.0,
+          116.5
+        ],
+        "ground": [
+          133.0,
+          229
+        ]
+      },
+      "palette": [
+        "#eae6de",
+        "#626e70",
+        "#b7bbb8",
+        "#9b9b96",
+        "#899b9d",
+        "#8d9b9d",
+        "#8d9b9b"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        262,
+        229
+      ],
+      "file": "assets/universe/svg/science-lab-specimen-holder-with-contacts.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10256,
+      "compressedTransferBytes": 10256,
+      "svgPathCount": 0,
+      "sha256": "5e63682221c3ec86fc5e1e8ad69cc5828dac286f87c27467854b03e82e2b4acf",
+      "processing": {
+        "validation": {
+          "width": 266,
+          "height": 233,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.27896995708154504,
+          "translucentFraction": 0.7198360708638549,
+          "opaqueFraction": 0.0011939720546000193,
+          "visibleBoundingBox": [
+            0,
+            0,
+            266,
+            233
+          ],
+          "sha256": "3b0af4c06720f197a8568a2da95ecb6c8b808cc938252b3c4d2e39d6aaddcf81",
+          "belowCleanupAlphaFraction": 0.445399980638291
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 10315,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/science-lab-specimen-holder-with-contacts/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00416790566947729,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9981370105956135
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004146285486204659,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9982537436267422
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/science-lab-specimen-holder-with-contacts/science-lab-specimen-holder-with-contacts.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.010064126984126984,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.981154820303231
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.010023342670401494,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9814789251385597
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        175
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

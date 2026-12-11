@@ -1,0 +1,2432 @@
+{
+  "generatedAt": "2026-12-11T17:37:53.231Z",
+  "publicFiles": 403,
+  "totalBytes": 4916251,
+  "totalCompressedBytes": 4274890,
+  "javascriptBrotliBytes": 6726,
+  "javascriptGzipBytes": 7870,
+  "publicAssetBytes": 4733327,
+  "registeredAssetCount": 320,
+  "sourceArtworkExcluded": true,
+  "privateGalleryExcluded": true,
+  "files": [
+    {
+      "path": "assets/cache/005e6e1c7eda-machinery-a-fuel-conditioning-cartridge.webp",
+      "bytes": 10608,
+      "br": 10608,
+      "gzip": 10608
+    },
+    {
+      "path": "assets/cache/00ef96a1087a-infrastructure-a-gas-wellhead-assembly.webp",
+      "bytes": 12446,
+      "br": 12446,
+      "gzip": 12446
+    },
+    {
+      "path": "assets/cache/04593bbe2ec2-machinery-a-compact-reformer-vessel.webp",
+      "bytes": 13390,
+      "br": 13390,
+      "gzip": 13390
+    },
+    {
+      "path": "assets/cache/04f97a75fbd4-machinery-b-exhaust-muffler-assembly.webp",
+      "bytes": 13850,
+      "br": 13850,
+      "gzip": 13850
+    },
+    {
+      "path": "assets/cache/0504844feb6c-yifei.webp",
+      "bytes": 20582,
+      "br": 20582,
+      "gzip": 20582
+    },
+    {
+      "path": "assets/cache/06814fee671e-foreground-b-copper-busbar-corner-frame.webp",
+      "bytes": 7388,
+      "br": 7388,
+      "gzip": 7388
+    },
+    {
+      "path": "assets/cache/0686af60f96e-technical-perforated-mounting-rail.webp",
+      "bytes": 7612,
+      "br": 7612,
+      "gzip": 7612
+    },
+    {
+      "path": "assets/cache/07b152ceae81-machinery-a-ventilated-enclosure-side-panel.webp",
+      "bytes": 59686,
+      "br": 59686,
+      "gzip": 59686
+    },
+    {
+      "path": "assets/cache/083397d320be-applications-b-construction-site-office-container.webp",
+      "bytes": 8948,
+      "br": 8948,
+      "gzip": 8948
+    },
+    {
+      "path": "assets/cache/086c98d23f71-technical-analog-temperature-dial-without-text.webp",
+      "bytes": 13104,
+      "br": 13104,
+      "gzip": 13104
+    },
+    {
+      "path": "assets/cache/08f32bca2a14-landscape-twin-summit.svg",
+      "bytes": 14496,
+      "br": 5302,
+      "gzip": 5891
+    },
+    {
+      "path": "assets/cache/0945c29acdec-infrastructure-b-air-handling-rooftop-assembly.webp",
+      "bytes": 12648,
+      "br": 12648,
+      "gzip": 12648
+    },
+    {
+      "path": "assets/cache/0959afe9378c-applications-a-data-center-coolant-manifold.webp",
+      "bytes": 23390,
+      "br": 23390,
+      "gzip": 23390
+    },
+    {
+      "path": "assets/cache/0a58d3616894-applications-b-railside-signal-hut.webp",
+      "bytes": 13086,
+      "br": 13086,
+      "gzip": 13086
+    },
+    {
+      "path": "assets/cache/0a9b49331367-machinery-b-water-condensate-drain-trap.webp",
+      "bytes": 8890,
+      "br": 8890,
+      "gzip": 8890
+    },
+    {
+      "path": "assets/cache/0c850a4d53bc-infrastructure-b-pad-mounted-transformer.webp",
+      "bytes": 10746,
+      "br": 10746,
+      "gzip": 10746
+    },
+    {
+      "path": "assets/cache/0ee0a9b8d447-editorial-small-grant-document-folio-without-text.webp",
+      "bytes": 10090,
+      "br": 10090,
+      "gzip": 10090
+    },
+    {
+      "path": "assets/cache/0ef2cead9a74-foreground-b-portrait-plinth-left-support.webp",
+      "bytes": 7194,
+      "br": 7194,
+      "gzip": 7194
+    },
+    {
+      "path": "assets/cache/0f19d9573f7a-engineered-volume-diesel.svg",
+      "bytes": 886,
+      "br": 382,
+      "gzip": 460
+    },
+    {
+      "path": "assets/cache/121d3d22ea0f-environment-industrial-ventilation-silencer.webp",
+      "bytes": 11036,
+      "br": 11036,
+      "gzip": 11036
+    },
+    {
+      "path": "assets/cache/135ba302a868-technical-safety-goggles-side-view.webp",
+      "bytes": 8534,
+      "br": 8534,
+      "gzip": 8534
+    },
+    {
+      "path": "assets/cache/139d4e394349-machinery-a-lifted-enclosure-roof-panel.webp",
+      "bytes": 34568,
+      "br": 34568,
+      "gzip": 34568
+    },
+    {
+      "path": "assets/cache/13f1d8039a37-yvonne.webp",
+      "bytes": 15474,
+      "br": 15474,
+      "gzip": 15474
+    },
+    {
+      "path": "assets/cache/14671392f92f-infrastructure-a-piping-support-trestle.webp",
+      "bytes": 13180,
+      "br": 13180,
+      "gzip": 13180
+    },
+    {
+      "path": "assets/cache/148db447fed3-engineered-hydrogen-oxidation.svg",
+      "bytes": 665,
+      "br": 316,
+      "gzip": 390
+    },
+    {
+      "path": "assets/cache/15d9c8cf4163-science-stack-of-ceramic-coupons.webp",
+      "bytes": 10798,
+      "br": 10798,
+      "gzip": 10798
+    },
+    {
+      "path": "assets/cache/16b17a698d1f-editorial-contract-folder-without-text.webp",
+      "bytes": 7566,
+      "br": 7566,
+      "gzip": 7566
+    },
+    {
+      "path": "assets/cache/1759150914b0-editorial-engineering-award-pedestal.webp",
+      "bytes": 6996,
+      "br": 6996,
+      "gzip": 6996
+    },
+    {
+      "path": "assets/cache/1988a63d2a38-landscape-snow-peaks.svg",
+      "bytes": 7962,
+      "br": 3044,
+      "gzip": 3405
+    },
+    {
+      "path": "assets/cache/1a064a572bfa-landscape-shale-foothill.svg",
+      "bytes": 10509,
+      "br": 3914,
+      "gzip": 4361
+    },
+    {
+      "path": "assets/cache/1a40cdcaa6c1-landscape-b-isolated-flat-topped-mesa.webp",
+      "bytes": 9806,
+      "br": 9806,
+      "gzip": 9806
+    },
+    {
+      "path": "assets/cache/1ec8ca4c5fae-machinery-a-stack-compression-endplate.webp",
+      "bytes": 12062,
+      "br": 12062,
+      "gzip": 12062
+    },
+    {
+      "path": "assets/cache/1f2f1de69630-editorial-programmable-laboratory-furnace.webp",
+      "bytes": 12326,
+      "br": 12326,
+      "gzip": 12326
+    },
+    {
+      "path": "assets/cache/20929463d65a-technical-multi-pin-electrical-connector.webp",
+      "bytes": 14592,
+      "br": 14592,
+      "gzip": 14592
+    },
+    {
+      "path": "assets/cache/21c467117196-applications-b-rental-generator-trailer.webp",
+      "bytes": 10678,
+      "br": 10678,
+      "gzip": 10678
+    },
+    {
+      "path": "assets/cache/21e0d3e5fabc-applications-a-raised-server-room-floor-bay.webp",
+      "bytes": 10898,
+      "br": 10898,
+      "gzip": 10898
+    },
+    {
+      "path": "assets/cache/2368ae920c01-landscape-b-winding-upland-footpath.webp",
+      "bytes": 10780,
+      "br": 10780,
+      "gzip": 10780
+    },
+    {
+      "path": "assets/cache/25dfe6070845-infrastructure-b-modular-utility-enclosure.webp",
+      "bytes": 8364,
+      "br": 8364,
+      "gzip": 8364
+    },
+    {
+      "path": "assets/cache/279283294164-technical-emergency-stop-button.webp",
+      "bytes": 9622,
+      "br": 9622,
+      "gzip": 9622
+    },
+    {
+      "path": "assets/cache/27f41fb18258-infrastructure-b-raised-service-walkway.webp",
+      "bytes": 16710,
+      "br": 16710,
+      "gzip": 16710
+    },
+    {
+      "path": "assets/cache/288f8cf6e593-foreground-a-vertical-engraved-steel-column.webp",
+      "bytes": 7604,
+      "br": 7604,
+      "gzip": 7604
+    },
+    {
+      "path": "assets/cache/29e4a3325acf-science-screen-printing-stencil-frame.webp",
+      "bytes": 10874,
+      "br": 10874,
+      "gzip": 10874
+    },
+    {
+      "path": "assets/cache/2b047e2fb415-infrastructure-b-two-pole-distribution-structure.webp",
+      "bytes": 13042,
+      "br": 13042,
+      "gzip": 13042
+    },
+    {
+      "path": "assets/cache/2b292856b020-applications-b-remote-community-cluster-of-houses.webp",
+      "bytes": 71270,
+      "br": 71270,
+      "gzip": 71270
+    },
+    {
+      "path": "assets/cache/2be6282f459d-engineered-gas-conditioning-gate.svg",
+      "bytes": 1851,
+      "br": 477,
+      "gzip": 586
+    },
+    {
+      "path": "assets/cache/2beb5aac27c1-landscape-b-wide-asymmetric-mountain-ridge.webp",
+      "bytes": 10132,
+      "br": 10132,
+      "gzip": 10132
+    },
+    {
+      "path": "assets/cache/2e9b24717c49-science-porous-ceramic-electrode-tile.webp",
+      "bytes": 15976,
+      "br": 15976,
+      "gzip": 15976
+    },
+    {
+      "path": "assets/cache/2edaa519d07d-foreground-b-flat-laboratory-ceiling-beam.webp",
+      "bytes": 7698,
+      "br": 7698,
+      "gzip": 7698
+    },
+    {
+      "path": "assets/cache/30b17dea3973-machinery-a-anode-exhaust-manifold.webp",
+      "bytes": 10988,
+      "br": 10988,
+      "gzip": 10988
+    },
+    {
+      "path": "assets/cache/31b54a8db09d-landscape-b-layered-shale-bluff.webp",
+      "bytes": 13458,
+      "br": 13458,
+      "gzip": 13458
+    },
+    {
+      "path": "assets/cache/323414cc964b-machinery-b-diesel-engine-cylinder-block.webp",
+      "bytes": 18564,
+      "br": 18564,
+      "gzip": 18564
+    },
+    {
+      "path": "assets/cache/32c409452e03-serenity-wordmark-italic.v1.woff",
+      "bytes": 4564,
+      "br": 4564,
+      "gzip": 4564
+    },
+    {
+      "path": "assets/cache/32e99f20d1db-technical-valve-position-indicator.webp",
+      "bytes": 12478,
+      "br": 12478,
+      "gzip": 12478
+    },
+    {
+      "path": "assets/cache/3371b5c711e1-foreground-a-industrial-doorway-right-jamb.webp",
+      "bytes": 5770,
+      "br": 5770,
+      "gzip": 5770
+    },
+    {
+      "path": "assets/cache/3538c4b3c4e5-engineered-efficiency-threshold.svg",
+      "bytes": 2191,
+      "br": 482,
+      "gzip": 595
+    },
+    {
+      "path": "assets/cache/359cc03eaa37-foreground-b-ceramic-plate-closeup-left-edge.webp",
+      "bytes": 10568,
+      "br": 10568,
+      "gzip": 10568
+    },
+    {
+      "path": "assets/cache/36b20be8cfa4-environment-exhaust-treatment-housing.webp",
+      "bytes": 10854,
+      "br": 10854,
+      "gzip": 10854
+    },
+    {
+      "path": "assets/cache/388062d7c1cf-machinery-b-fuel-cell-ceramic-interconnect-plate.webp",
+      "bytes": 10574,
+      "br": 10574,
+      "gzip": 10574
+    },
+    {
+      "path": "assets/cache/3917b443efe6-applications-b-mine-conveyor-transfer-tower.webp",
+      "bytes": 20414,
+      "br": 20414,
+      "gzip": 20414
+    },
+    {
+      "path": "assets/cache/3a2427c38de3-machinery-a-flexible-thermal-expansion-coupling.webp",
+      "bytes": 12704,
+      "br": 12704,
+      "gzip": 12704
+    },
+    {
+      "path": "assets/cache/3ae3059e6044-engineered-volume-serenity-target.svg",
+      "bytes": 886,
+      "br": 364,
+      "gzip": 448
+    },
+    {
+      "path": "assets/cache/3be70bde6244-landscape-glacial-valley.svg",
+      "bytes": 17049,
+      "br": 6140,
+      "gzip": 6809
+    },
+    {
+      "path": "assets/cache/3c2d98128d5f-foreground-b-laboratory-partition-left-column.webp",
+      "bytes": 9908,
+      "br": 9908,
+      "gzip": 9908
+    },
+    {
+      "path": "assets/cache/3dc44da230a4-engineered-branching-network.svg",
+      "bytes": 2036,
+      "br": 460,
+      "gzip": 581
+    },
+    {
+      "path": "assets/cache/3defd97490e9-machinery-a-cathode-air-manifold.webp",
+      "bytes": 11520,
+      "br": 11520,
+      "gzip": 11520
+    },
+    {
+      "path": "assets/cache/3e5fb393e517-infrastructure-a-cathodic-protection-junction-box.webp",
+      "bytes": 9338,
+      "br": 9338,
+      "gzip": 9338
+    },
+    {
+      "path": "assets/cache/3f852dc791e9-pre-seed-funding-round-secondary.v1.webp",
+      "bytes": 18924,
+      "br": 18924,
+      "gzip": 18924
+    },
+    {
+      "path": "assets/cache/3fd050123206-ngif-accelerator-grant.small.v1.webp",
+      "bytes": 9362,
+      "br": 9362,
+      "gzip": 9362
+    },
+    {
+      "path": "assets/cache/40ee19d78d3d-applications-b-crushing-plant-hopper.webp",
+      "bytes": 16910,
+      "br": 16910,
+      "gzip": 16910
+    },
+    {
+      "path": "assets/cache/4216ec30a281-technical-cable-gland-assembly.webp",
+      "bytes": 9990,
+      "br": 9990,
+      "gzip": 9990
+    },
+    {
+      "path": "assets/cache/4278e952ed64-landscape-b-broken-basalt-escarpment.webp",
+      "bytes": 9814,
+      "br": 9814,
+      "gzip": 9814
+    },
+    {
+      "path": "assets/cache/429ddbf7cba4-engineered-power-scale-roadmap.svg",
+      "bytes": 1720,
+      "br": 439,
+      "gzip": 581
+    },
+    {
+      "path": "assets/cache/42a77a571d75-science-dense-ceramic-electrolyte-tile.svg",
+      "bytes": 10477,
+      "br": 2884,
+      "gzip": 3238
+    },
+    {
+      "path": "assets/cache/42cb2abf1fde-infrastructure-a-instrumentation-mast.webp",
+      "bytes": 8792,
+      "br": 8792,
+      "gzip": 8792
+    },
+    {
+      "path": "assets/cache/4388c8d8d9c8-landscape-b-eroded-river-canyon.webp",
+      "bytes": 11254,
+      "br": 11254,
+      "gzip": 11254
+    },
+    {
+      "path": "assets/cache/43eae08ddef4-machinery-b-diesel-alternator-assembly.webp",
+      "bytes": 18486,
+      "br": 18486,
+      "gzip": 18486
+    },
+    {
+      "path": "assets/cache/45285ddded9e-engineered-hydrogen-route.svg",
+      "bytes": 1066,
+      "br": 426,
+      "gzip": 496
+    },
+    {
+      "path": "assets/cache/45bd059b3204-infrastructure-b-compact-power-conversion-shelter.webp",
+      "bytes": 10642,
+      "br": 10642,
+      "gzip": 10642
+    },
+    {
+      "path": "assets/cache/45d68e355010-machinery-a-tubular-heat-recuperator.webp",
+      "bytes": 17256,
+      "br": 17256,
+      "gzip": 17256
+    },
+    {
+      "path": "assets/cache/4603223ac277-applications-a-battery-backup-cabinet.webp",
+      "bytes": 12160,
+      "br": 12160,
+      "gzip": 12160
+    },
+    {
+      "path": "assets/cache/4697d8a37a8f-engineered-rental-connectors.svg",
+      "bytes": 1542,
+      "br": 487,
+      "gzip": 576
+    },
+    {
+      "path": "assets/cache/469d8d707f56-foreground-a-low-creeping-shrub-border.webp",
+      "bytes": 10418,
+      "br": 10418,
+      "gzip": 10418
+    },
+    {
+      "path": "assets/cache/47eaf5b1529f-engineered-sofc-section.svg",
+      "bytes": 2391,
+      "br": 631,
+      "gzip": 741
+    },
+    {
+      "path": "assets/cache/47fcce827c99-science-coated-ceramic-test-coupon.svg",
+      "bytes": 14889,
+      "br": 4549,
+      "gzip": 5123
+    },
+    {
+      "path": "assets/cache/482459206048-foreground-a-right-edge-rocky-foreground-ledge.webp",
+      "bytes": 8736,
+      "br": 8736,
+      "gzip": 8736
+    },
+    {
+      "path": "assets/cache/4c5127fc07de-technical-graduated-cylinder-without-markings.webp",
+      "bytes": 4096,
+      "br": 4096,
+      "gzip": 4096
+    },
+    {
+      "path": "assets/cache/4c8e44fc5068-applications-a-airport-ground-support-charging-unit.webp",
+      "bytes": 15322,
+      "br": 15322,
+      "gzip": 15322
+    },
+    {
+      "path": "assets/cache/4ce9d96a6219-science-honeycomb-support-specimen.webp",
+      "bytes": 10698,
+      "br": 10698,
+      "gzip": 10698
+    },
+    {
+      "path": "assets/cache/4db027b0d4bd-machinery-b-air-duct-elbow.webp",
+      "bytes": 10392,
+      "br": 10392,
+      "gzip": 10392
+    },
+    {
+      "path": "assets/cache/4de852f0821e-machinery-a-air-inlet-filter-housing.webp",
+      "bytes": 12870,
+      "br": 12870,
+      "gzip": 12870
+    },
+    {
+      "path": "assets/cache/4e1e6057b645-engineered-heat-recuperator.svg",
+      "bytes": 1488,
+      "br": 448,
+      "gzip": 535
+    },
+    {
+      "path": "assets/cache/4ed09a1350a7-environment-riverbank-restoration-segment.webp",
+      "bytes": 13014,
+      "br": 13014,
+      "gzip": 13014
+    },
+    {
+      "path": "assets/cache/4fccb3ca9ca4-ngif-accelerator-grant-secondary.v1.webp",
+      "bytes": 25156,
+      "br": 25156,
+      "gzip": 25156
+    },
+    {
+      "path": "assets/cache/5080117ee464-foreground-b-rectangular-service-hatch-surround.webp",
+      "bytes": 6598,
+      "br": 6598,
+      "gzip": 6598
+    },
+    {
+      "path": "assets/cache/5138783ef194-science-ceramic-tube-specimen.svg",
+      "bytes": 11427,
+      "br": 3785,
+      "gzip": 4230
+    },
+    {
+      "path": "assets/cache/518b47ce4440-infrastructure-a-buried-pipeline-marker-post.webp",
+      "bytes": 5196,
+      "br": 5196,
+      "gzip": 5196
+    },
+    {
+      "path": "assets/cache/519a63cfc0d6-engineered-fuel-saving-grid.svg",
+      "bytes": 1392,
+      "br": 491,
+      "gzip": 611
+    },
+    {
+      "path": "assets/cache/52ea7f96e112-environment-sound-level-meter-without-labels.webp",
+      "bytes": 6472,
+      "br": 6472,
+      "gzip": 6472
+    },
+    {
+      "path": "assets/cache/53fd99db82b6-machinery-b-gasket-sealing-frame.webp",
+      "bytes": 10054,
+      "br": 10054,
+      "gzip": 10054
+    },
+    {
+      "path": "assets/cache/540873ec4134-applications-a-modular-data-center-exterior.webp",
+      "bytes": 13710,
+      "br": 13710,
+      "gzip": 13710
+    },
+    {
+      "path": "assets/cache/544343a5ac82-landscape-b-u-shaped-glacial-valley.webp",
+      "bytes": 6528,
+      "br": 6528,
+      "gzip": 6528
+    },
+    {
+      "path": "assets/cache/54a684a074a3-environment-fuel-volume-measuring-tank.webp",
+      "bytes": 16714,
+      "br": 16714,
+      "gzip": 16714
+    },
+    {
+      "path": "assets/cache/551ff4c003db-pre-seed-funding-round.v1.webp",
+      "bytes": 44514,
+      "br": 44514,
+      "gzip": 44514
+    },
+    {
+      "path": "assets/cache/55c11c9dae6e-infrastructure-a-communications-antenna-tower.webp",
+      "bytes": 17566,
+      "br": 17566,
+      "gzip": 17566
+    },
+    {
+      "path": "assets/cache/55eaaad4c90e-engineered-startup-timeline.svg",
+      "bytes": 2057,
+      "br": 473,
+      "gzip": 600
+    },
+    {
+      "path": "assets/cache/5600777ef498-infrastructure-a-compact-pumpjack.webp",
+      "bytes": 20904,
+      "br": 20904,
+      "gzip": 20904
+    },
+    {
+      "path": "assets/cache/56e2d3618e0b-environment-waste-heat-recovery-radiator.webp",
+      "bytes": 13790,
+      "br": 13790,
+      "gzip": 13790
+    },
+    {
+      "path": "assets/cache/5757b80af870-landscape-river-bend.webp",
+      "bytes": 8000,
+      "br": 8000,
+      "gzip": 8000
+    },
+    {
+      "path": "assets/cache/5825274ddd36-machinery-a-high-temperature-insulation-block.webp",
+      "bytes": 10772,
+      "br": 10772,
+      "gzip": 10772
+    },
+    {
+      "path": "assets/cache/5b078862cb86-editorial-airport-service-vehicle-silhouette.webp",
+      "bytes": 8660,
+      "br": 8660,
+      "gzip": 8660
+    },
+    {
+      "path": "assets/cache/5c29c1a17d39-universe.v1.css",
+      "bytes": 31554,
+      "br": 6400,
+      "gzip": 7423
+    },
+    {
+      "path": "assets/cache/5d6ff8fb4578-applications-a-portable-emergency-communications-shelter.webp",
+      "bytes": 11378,
+      "br": 11378,
+      "gzip": 11378
+    },
+    {
+      "path": "assets/cache/5d74e845fbf1-landscape-riverbank.svg",
+      "bytes": 23955,
+      "br": 8394,
+      "gzip": 9373
+    },
+    {
+      "path": "assets/cache/5d92dab710f0-science-material-sample-tray.webp",
+      "bytes": 15566,
+      "br": 15566,
+      "gzip": 15566
+    },
+    {
+      "path": "assets/cache/5e63682221c3-science-lab-specimen-holder-with-contacts.webp",
+      "bytes": 10256,
+      "br": 10256,
+      "gzip": 10256
+    },
+    {
+      "path": "assets/cache/5f59a6845151-applications-b-portable-site-power-distribution-board.webp",
+      "bytes": 14020,
+      "br": 14020,
+      "gzip": 14020
+    },
+    {
+      "path": "assets/cache/5f6b7e8b1eec-foreground-b-enclosure-sliding-panel-right.webp",
+      "bytes": 10124,
+      "br": 10124,
+      "gzip": 10124
+    },
+    {
+      "path": "assets/cache/5f863ada35c8-engineered-noise-distance.svg",
+      "bytes": 1111,
+      "br": 431,
+      "gzip": 534
+    },
+    {
+      "path": "assets/cache/60f951a4c176-engineered-oxygen-reduction.svg",
+      "bytes": 669,
+      "br": 323,
+      "gzip": 398
+    },
+    {
+      "path": "assets/cache/62a18727acd1-technical-coaxial-test-cable-loop.webp",
+      "bytes": 14164,
+      "br": 14164,
+      "gzip": 14164
+    },
+    {
+      "path": "assets/cache/63a60f15519f-environment-small-broadleaf-sapling.webp",
+      "bytes": 15624,
+      "br": 15624,
+      "gzip": 15624
+    },
+    {
+      "path": "assets/cache/63bc6e3f59db-infrastructure-a-field-control-cabinet.webp",
+      "bytes": 8862,
+      "br": 8862,
+      "gzip": 8862
+    },
+    {
+      "path": "assets/cache/640a4e80f36c-infrastructure-b-cable-tray-bridge.webp",
+      "bytes": 15580,
+      "br": 15580,
+      "gzip": 15580
+    },
+    {
+      "path": "assets/cache/6426c1a2046d-engineered-mine-distribution.svg",
+      "bytes": 1183,
+      "br": 410,
+      "gzip": 514
+    },
+    {
+      "path": "assets/cache/655b561040dd-environment-empty-transparent-window-fuel-gauge-housing.webp",
+      "bytes": 16662,
+      "br": 16662,
+      "gzip": 16662
+    },
+    {
+      "path": "assets/cache/65e3966c5b29-technical-single-laboratory-beaker.webp",
+      "bytes": 6800,
+      "br": 6800,
+      "gzip": 6800
+    },
+    {
+      "path": "assets/cache/667483b15568-foreground-a-overhanging-pine-branch.webp",
+      "bytes": 13996,
+      "br": 13996,
+      "gzip": 13996
+    },
+    {
+      "path": "assets/cache/667d717acc1f-michael-pastula-cto.small.v1.webp",
+      "bytes": 11426,
+      "br": 11426,
+      "gzip": 11426
+    },
+    {
+      "path": "assets/cache/66f9bc9b4807-machinery-a-dc-busbar-assembly.webp",
+      "bytes": 13860,
+      "br": 13860,
+      "gzip": 13860
+    },
+    {
+      "path": "assets/cache/6777a59ee7fe-foreground-a-handrail-perspective-edge.webp",
+      "bytes": 16090,
+      "br": 16090,
+      "gzip": 16090
+    },
+    {
+      "path": "assets/cache/677817b30a06-science-alumina-specimen-boat.webp",
+      "bytes": 7198,
+      "br": 7198,
+      "gzip": 7198
+    },
+    {
+      "path": "assets/cache/67819c391b85-landscape-access-embankment.svg",
+      "bytes": 21074,
+      "br": 7458,
+      "gzip": 8318
+    },
+    {
+      "path": "assets/cache/67bc5c304b95-foreground-b-ceramic-plate-closeup-right-edge.webp",
+      "bytes": 8770,
+      "br": 8770,
+      "gzip": 8770
+    },
+    {
+      "path": "assets/cache/68126ae2522e-machinery-a-electronic-control-unit.webp",
+      "bytes": 9526,
+      "br": 9526,
+      "gzip": 9526
+    },
+    {
+      "path": "assets/cache/684122bc31bb-foreground-b-portrait-plinth-right-support.svg",
+      "bytes": 10807,
+      "br": 4027,
+      "gzip": 4499
+    },
+    {
+      "path": "assets/cache/68c5b85f9139-foreground-b-open-louver-panel-edge.webp",
+      "bytes": 10268,
+      "br": 10268,
+      "gzip": 10268
+    },
+    {
+      "path": "assets/cache/6930e69e434f-environment-acoustic-measurement-microphone.webp",
+      "bytes": 15092,
+      "br": 15092,
+      "gzip": 15092
+    },
+    {
+      "path": "assets/cache/6975179007f1-machinery-b-inline-particulate-filter.webp",
+      "bytes": 11198,
+      "br": 11198,
+      "gzip": 11198
+    },
+    {
+      "path": "assets/cache/699b074c22b7-technical-industrial-toggle-switch.webp",
+      "bytes": 10504,
+      "br": 10504,
+      "gzip": 10504
+    },
+    {
+      "path": "assets/cache/6a697f4de680-applications-a-single-gas-gathering-wellpad.webp",
+      "bytes": 14518,
+      "br": 14518,
+      "gzip": 14518
+    },
+    {
+      "path": "assets/cache/6acd35bd35c0-applications-b-microgrid-energy-control-kiosk.webp",
+      "bytes": 11122,
+      "br": 11122,
+      "gzip": 11122
+    },
+    {
+      "path": "assets/cache/6b9863807207-foreground-b-insulated-pipe-cross-section-ring.webp",
+      "bytes": 13680,
+      "br": 13680,
+      "gzip": 13680
+    },
+    {
+      "path": "assets/cache/6bfb91969919-landscape-granite-outcrop.svg",
+      "bytes": 11395,
+      "br": 4310,
+      "gzip": 4760
+    },
+    {
+      "path": "assets/cache/6c0414b3ebab-foreground-b-layered-geological-section-border.webp",
+      "bytes": 8808,
+      "br": 8808,
+      "gzip": 8808
+    },
+    {
+      "path": "assets/cache/6d703f354c2f-landscape-forested-terrain.webp",
+      "bytes": 8044,
+      "br": 8044,
+      "gzip": 8044
+    },
+    {
+      "path": "assets/cache/6e471114351a-environment-carbon-emissions-sampling-probe.webp",
+      "bytes": 8598,
+      "br": 8598,
+      "gzip": 8598
+    },
+    {
+      "path": "assets/cache/6f0487b14fa0-machinery-b-braided-electrical-grounding-strap.webp",
+      "bytes": 7330,
+      "br": 7330,
+      "gzip": 7330
+    },
+    {
+      "path": "assets/cache/70133948d881-environment-diesel-fuel-drum.webp",
+      "bytes": 8900,
+      "br": 8900,
+      "gzip": 8900
+    },
+    {
+      "path": "assets/cache/70a1a5028db5-aleisha.webp",
+      "bytes": 37216,
+      "br": 37216,
+      "gzip": 37216
+    },
+    {
+      "path": "assets/cache/7126858f24cb-engineered-data-centre-bus.svg",
+      "bytes": 1684,
+      "br": 452,
+      "gzip": 541
+    },
+    {
+      "path": "assets/cache/71934dbe874d-landscape-b-parallel-geological-contour-island.webp",
+      "bytes": 8990,
+      "br": 8990,
+      "gzip": 8990
+    },
+    {
+      "path": "assets/cache/72221599a95b-foreground-a-large-flange-aperture-ring.webp",
+      "bytes": 12614,
+      "br": 12614,
+      "gzip": 12614
+    },
+    {
+      "path": "assets/cache/735cbcede7e7-foreground-b-steel-instrument-rack-side.webp",
+      "bytes": 16334,
+      "br": 16334,
+      "gzip": 16334
+    },
+    {
+      "path": "assets/cache/73d1d5e7fb3d-serenity-logo.v1.webp",
+      "bytes": 5046,
+      "br": 5046,
+      "gzip": 5046
+    },
+    {
+      "path": "assets/cache/73d9d70f4dc2-infrastructure-b-industrial-vent-stack.webp",
+      "bytes": 9272,
+      "br": 9272,
+      "gzip": 9272
+    },
+    {
+      "path": "assets/cache/7442ebeb3711-environment-weather-instrument-tripod.webp",
+      "bytes": 12892,
+      "br": 12892,
+      "gzip": 12892
+    },
+    {
+      "path": "assets/cache/7456649421b0-machinery-a-bolted-base-frame.webp",
+      "bytes": 43068,
+      "br": 43068,
+      "gzip": 43068
+    },
+    {
+      "path": "assets/cache/78034c3724b3-infrastructure-a-pipeline-right-angle-manifold.webp",
+      "bytes": 15668,
+      "br": 15668,
+      "gzip": 15668
+    },
+    {
+      "path": "assets/cache/795c02afff7b-engineered-net-hydrogen-reaction.svg",
+      "bytes": 678,
+      "br": 309,
+      "gzip": 370
+    },
+    {
+      "path": "assets/cache/7bcb1f936352-applications-a-open-data-center-structural-section.webp",
+      "bytes": 68660,
+      "br": 68660,
+      "gzip": 68660
+    },
+    {
+      "path": "assets/cache/7d5ff3bf8d7b-foreground-b-diagonal-structural-brace.webp",
+      "bytes": 7592,
+      "br": 7592,
+      "gzip": 7592
+    },
+    {
+      "path": "assets/cache/7d86299b78fb-applications-a-remote-gas-processing-site.webp",
+      "bytes": 64510,
+      "br": 64510,
+      "gzip": 64510
+    },
+    {
+      "path": "assets/cache/7ef88b49b981-michael-pastula-cto.v1.webp",
+      "bytes": 30492,
+      "br": 30492,
+      "gzip": 30492
+    },
+    {
+      "path": "assets/cache/80351cbaf440-engineered-air-manifold.svg",
+      "bytes": 1240,
+      "br": 387,
+      "gzip": 469
+    },
+    {
+      "path": "assets/cache/815139572f3a-editorial-ceramic-research-sample-display.svg",
+      "bytes": 17349,
+      "br": 6228,
+      "gzip": 6996
+    },
+    {
+      "path": "assets/cache/82cb80442eaa-machinery-b-fuel-distribution-header.webp",
+      "bytes": 10558,
+      "br": 10558,
+      "gzip": 10558
+    },
+    {
+      "path": "assets/cache/847f20b00a43-landscape-rocky-plateau.svg",
+      "bytes": 17980,
+      "br": 6423,
+      "gzip": 7136
+    },
+    {
+      "path": "assets/cache/84a592a79737-landscape-b-road-bridge-approach.webp",
+      "bytes": 12452,
+      "br": 12452,
+      "gzip": 12452
+    },
+    {
+      "path": "assets/cache/84c23bd81053-engineered-enclosure-aperture.svg",
+      "bytes": 673,
+      "br": 317,
+      "gzip": 389
+    },
+    {
+      "path": "assets/cache/85632cc40876-dair-aviation-funding.v1.webp",
+      "bytes": 29748,
+      "br": 29748,
+      "gzip": 29748
+    },
+    {
+      "path": "assets/cache/86e4d514fa44-foreground-a-steel-i-beam-corner-bracket.webp",
+      "bytes": 7802,
+      "br": 7802,
+      "gzip": 7802
+    },
+    {
+      "path": "assets/cache/876da11bba6d-foreground-a-angular-granite-foreground-spur.webp",
+      "bytes": 8468,
+      "br": 8468,
+      "gzip": 8468
+    },
+    {
+      "path": "assets/cache/878ad4d1e92d-machinery-a-insulated-hotbox-shell.webp",
+      "bytes": 11104,
+      "br": 11104,
+      "gzip": 11104
+    },
+    {
+      "path": "assets/cache/88336f414899-editorial-architectural-laboratory-workbench.webp",
+      "bytes": 45302,
+      "br": 45302,
+      "gzip": 45302
+    },
+    {
+      "path": "assets/cache/886111509e18-applications-a-fiber-optic-network-distribution-cabinet.webp",
+      "bytes": 13066,
+      "br": 13066,
+      "gzip": 13066
+    },
+    {
+      "path": "assets/cache/888178b83c3d-pre-seed-funding-round.small.v1.webp",
+      "bytes": 12024,
+      "br": 12024,
+      "gzip": 12024
+    },
+    {
+      "path": "assets/cache/8982a1333276-foreground-a-slender-left-edge-spruce-frame.webp",
+      "bytes": 11052,
+      "br": 11052,
+      "gzip": 11052
+    },
+    {
+      "path": "assets/cache/89aa980e5933-engineered-cell-stack-repetition.svg",
+      "bytes": 1238,
+      "br": 405,
+      "gzip": 483
+    },
+    {
+      "path": "assets/cache/8a9c742c350c-machinery-b-air-distribution-header.webp",
+      "bytes": 10682,
+      "br": 10682,
+      "gzip": 10682
+    },
+    {
+      "path": "assets/cache/8af94e4d6786-science-microstructure-ceramic-grain-cluster.webp",
+      "bytes": 18150,
+      "br": 18150,
+      "gzip": 18150
+    },
+    {
+      "path": "assets/cache/8b0cfdee6898-engineered-volume-comparison.svg",
+      "bytes": 2221,
+      "br": 571,
+      "gzip": 672
+    },
+    {
+      "path": "assets/cache/8b4aa97c976d-applications-a-data-center-overhead-cable-basket.webp",
+      "bytes": 12564,
+      "br": 12564,
+      "gzip": 12564
+    },
+    {
+      "path": "assets/cache/8b7179023e08-michael.webp",
+      "bytes": 22232,
+      "br": 22232,
+      "gzip": 22232
+    },
+    {
+      "path": "assets/cache/8bb1765a481d-infrastructure-b-concrete-machinery-foundation.webp",
+      "bytes": 7586,
+      "br": 7586,
+      "gzip": 7586
+    },
+    {
+      "path": "assets/cache/8bc5e3edc957-foreground-a-industrial-doorway-left-jamb.svg",
+      "bytes": 12184,
+      "br": 4688,
+      "gzip": 5233
+    },
+    {
+      "path": "assets/cache/8d4887b297a8-applications-b-village-distribution-pole.webp",
+      "bytes": 12462,
+      "br": 12462,
+      "gzip": 12462
+    },
+    {
+      "path": "assets/cache/8e5f66b54d39-hero-base.v1.webp",
+      "bytes": 73330,
+      "br": 73330,
+      "gzip": 73330
+    },
+    {
+      "path": "assets/cache/8e6752dc0371-technical-analog-pressure-gauge-without-text.webp",
+      "bytes": 14860,
+      "br": 14860,
+      "gzip": 14860
+    },
+    {
+      "path": "assets/cache/8ec21f787bfb-dair-aviation-funding.small.v1.webp",
+      "bytes": 10894,
+      "br": 10894,
+      "gzip": 10894
+    },
+    {
+      "path": "assets/cache/8ec984445cf0-alberta-innovates-grant.small.v1.webp",
+      "bytes": 5498,
+      "br": 5498,
+      "gzip": 5498
+    },
+    {
+      "path": "assets/cache/8ef6fc18d88d-infrastructure-b-corrugated-workshop-building.webp",
+      "bytes": 8782,
+      "br": 8782,
+      "gzip": 8782
+    },
+    {
+      "path": "assets/cache/8f695df08029-machinery-b-diesel-generator-enclosure.webp",
+      "bytes": 11756,
+      "br": 11756,
+      "gzip": 11756
+    },
+    {
+      "path": "assets/cache/8f98b667d78e-machinery-a-inverter-housing-with-fins.webp",
+      "bytes": 11228,
+      "br": 11228,
+      "gzip": 11228
+    },
+    {
+      "path": "assets/cache/904e05d4120e-applications-b-open-pit-mine-terrace.webp",
+      "bytes": 67476,
+      "br": 67476,
+      "gzip": 67476
+    },
+    {
+      "path": "assets/cache/90e52b133d38-machinery-a-power-electronics-module.webp",
+      "bytes": 17412,
+      "br": 17412,
+      "gzip": 17412
+    },
+    {
+      "path": "assets/cache/9192a44f6841-environment-group-of-five-vehicle-silhouettes.webp",
+      "bytes": 13628,
+      "br": 13628,
+      "gzip": 13628
+    },
+    {
+      "path": "assets/cache/91c91c5cb222-foreground-b-enclosure-sliding-panel-left.webp",
+      "bytes": 10170,
+      "br": 10170,
+      "gzip": 10170
+    },
+    {
+      "path": "assets/cache/922378d5de8a-editorial-three-stacked-research-journals.webp",
+      "bytes": 9510,
+      "br": 9510,
+      "gzip": 9510
+    },
+    {
+      "path": "assets/cache/92b3442faa56-landscape-b-birch-tree-cluster.webp",
+      "bytes": 21994,
+      "br": 21994,
+      "gzip": 21994
+    },
+    {
+      "path": "assets/cache/933eedfa7eee-infrastructure-a-vertical-knock-out-drum.webp",
+      "bytes": 11698,
+      "br": 11698,
+      "gzip": 11698
+    },
+    {
+      "path": "assets/cache/93c1d221156a-infrastructure-b-medium-voltage-switchgear-cabinet.webp",
+      "bytes": 8592,
+      "br": 8592,
+      "gzip": 8592
+    },
+    {
+      "path": "assets/cache/9478be6a2504-engineered-emissions-scenario.svg",
+      "bytes": 1053,
+      "br": 359,
+      "gzip": 477
+    },
+    {
+      "path": "assets/cache/94a41beed3ee-applications-b-mining-haul-truck.webp",
+      "bytes": 17514,
+      "br": 17514,
+      "gzip": 17514
+    },
+    {
+      "path": "assets/cache/950929af9b9d-science-fine-mesh-current-collector.webp",
+      "bytes": 15520,
+      "br": 15520,
+      "gzip": 15520
+    },
+    {
+      "path": "assets/cache/95681d9d6690-engineered-anode-layer.svg",
+      "bytes": 2543,
+      "br": 441,
+      "gzip": 531
+    },
+    {
+      "path": "assets/cache/95cc9e0f9265-engineered-volume-conventional-sofc.svg",
+      "bytes": 930,
+      "br": 393,
+      "gzip": 474
+    },
+    {
+      "path": "assets/cache/967e7ad64873-science-granular-ceramic-powder-mound.webp",
+      "bytes": 11036,
+      "br": 11036,
+      "gzip": 11036
+    },
+    {
+      "path": "assets/cache/976a87061aab-engineered-electrolyte-layer.svg",
+      "bytes": 903,
+      "br": 389,
+      "gzip": 453
+    },
+    {
+      "path": "assets/cache/984f444dccc3-foreground-a-left-edge-rocky-foreground-ledge.webp",
+      "bytes": 7324,
+      "br": 7324,
+      "gzip": 7324
+    },
+    {
+      "path": "assets/cache/997004067694-applications-a-small-pipeline-compressor-facility.webp",
+      "bytes": 14002,
+      "br": 14002,
+      "gzip": 14002
+    },
+    {
+      "path": "assets/cache/9972e5cb44ac-landscape-grassy-hillside.svg",
+      "bytes": 17966,
+      "br": 6444,
+      "gzip": 7101
+    },
+    {
+      "path": "assets/cache/9990f0909e0f-hero-base-mobile.v1.webp",
+      "bytes": 22904,
+      "br": 22904,
+      "gzip": 22904
+    },
+    {
+      "path": "assets/cache/9a3ce7386c6d-science-pressed-circular-button-cell.webp",
+      "bytes": 9470,
+      "br": 9470,
+      "gzip": 9470
+    },
+    {
+      "path": "assets/cache/9a7c0a34f874-foreground-a-horizontal-industrial-crossbeam.webp",
+      "bytes": 6334,
+      "br": 6334,
+      "gzip": 6334
+    },
+    {
+      "path": "assets/cache/9b3184110e1b-ngif-accelerator-grant.v1.webp",
+      "bytes": 27404,
+      "br": 27404,
+      "gzip": 27404
+    },
+    {
+      "path": "assets/cache/9d69c513c390-science-electrode-mesh-square.webp",
+      "bytes": 12394,
+      "br": 12394,
+      "gzip": 12394
+    },
+    {
+      "path": "assets/cache/9e904036504f-applications-a-server-rack-front-view.webp",
+      "bytes": 11626,
+      "br": 11626,
+      "gzip": 11626
+    },
+    {
+      "path": "assets/cache/9f04c54b1bb9-machinery-b-check-valve-assembly.webp",
+      "bytes": 11748,
+      "br": 11748,
+      "gzip": 11748
+    },
+    {
+      "path": "assets/cache/9f3fd824cd4c-applications-b-towable-industrial-lighting-mast.webp",
+      "bytes": 10796,
+      "br": 10796,
+      "gzip": 10796
+    },
+    {
+      "path": "assets/cache/9fe5df274fc4-engineered-heat-electricity-separation.svg",
+      "bytes": 1491,
+      "br": 460,
+      "gzip": 582
+    },
+    {
+      "path": "assets/cache/a0de27c9cef1-brygada-1918-italic-latin.woff2",
+      "bytes": 24392,
+      "br": 24392,
+      "gzip": 24392
+    },
+    {
+      "path": "assets/cache/a0f01e3352b9-editorial-aviation-terminal-silhouette.webp",
+      "bytes": 10254,
+      "br": 10254,
+      "gzip": 10254
+    },
+    {
+      "path": "assets/cache/a1e8126af172-infrastructure-a-gas-pressure-regulator-skid.webp",
+      "bytes": 20590,
+      "br": 20590,
+      "gzip": 20590
+    },
+    {
+      "path": "assets/cache/a21ea45d594a-technical-industrial-circuit-breaker.webp",
+      "bytes": 9410,
+      "br": 9410,
+      "gzip": 9410
+    },
+    {
+      "path": "assets/cache/a257c6d4256b-editorial-vernier-caliper-instrument.webp",
+      "bytes": 12458,
+      "br": 12458,
+      "gzip": 12458
+    },
+    {
+      "path": "assets/cache/a2b14e68501a-landscape-b-low-alpine-shrub-group.webp",
+      "bytes": 10022,
+      "br": 10022,
+      "gzip": 10022
+    },
+    {
+      "path": "assets/cache/a2efb223363f-editorial-laboratory-sample-shipping-crate.webp",
+      "bytes": 9952,
+      "br": 9952,
+      "gzip": 9952
+    },
+    {
+      "path": "assets/cache/a3854b7b202b-landscape-b-coastal-promontory.webp",
+      "bytes": 9934,
+      "br": 9934,
+      "gzip": 9934
+    },
+    {
+      "path": "assets/cache/a3d19df08877-engineered-percentage-axis.svg",
+      "bytes": 1666,
+      "br": 374,
+      "gzip": 459
+    },
+    {
+      "path": "assets/cache/a4846ce93d56-engineered-fuel-manifold.svg",
+      "bytes": 1280,
+      "br": 408,
+      "gzip": 481
+    },
+    {
+      "path": "assets/cache/a486380fbf95-applications-a-remote-telecommunications-station.webp",
+      "bytes": 14310,
+      "br": 14310,
+      "gzip": 14310
+    },
+    {
+      "path": "assets/cache/a4975e7a3610-foreground-b-laboratory-partition-right-column.webp",
+      "bytes": 11246,
+      "br": 11246,
+      "gzip": 11246
+    },
+    {
+      "path": "assets/cache/a4b3e15c0433-environment-fuel-cylinder-storage-rack.webp",
+      "bytes": 15742,
+      "br": 15742,
+      "gzip": 15742
+    },
+    {
+      "path": "assets/cache/a639d17883c4-science-cross-section-microscope-sample-mount.webp",
+      "bytes": 10114,
+      "br": 10114,
+      "gzip": 10114
+    },
+    {
+      "path": "assets/cache/a63b4cca3bb8-engineered-deployment-grid.svg",
+      "bytes": 760,
+      "br": 359,
+      "gzip": 459
+    },
+    {
+      "path": "assets/cache/a6fd26d49b51-applications-a-electric-airport-service-cart.webp",
+      "bytes": 16382,
+      "br": 16382,
+      "gzip": 16382
+    },
+    {
+      "path": "assets/cache/a84f87e1e567-machinery-b-liquid-cooling-radiator.webp",
+      "bytes": 14872,
+      "br": 14872,
+      "gzip": 14872
+    },
+    {
+      "path": "assets/cache/a89954649595-landscape-b-long-foreground-stone-bank.webp",
+      "bytes": 7814,
+      "br": 7814,
+      "gzip": 7814
+    },
+    {
+      "path": "assets/cache/aac7e7643458-infrastructure-b-steel-maintenance-stairs.webp",
+      "bytes": 18350,
+      "br": 18350,
+      "gzip": 18350
+    },
+    {
+      "path": "assets/cache/ab58f79d6940-foreground-a-slender-right-edge-spruce-frame.webp",
+      "bytes": 12066,
+      "br": 12066,
+      "gzip": 12066
+    },
+    {
+      "path": "assets/cache/ab83b1f4e001-pre-seed-funding-round-secondary.small.v1.webp",
+      "bytes": 8326,
+      "br": 8326,
+      "gzip": 8326
+    },
+    {
+      "path": "assets/cache/ad36a0a2d7ea-landscape-b-sparse-larch-stand.webp",
+      "bytes": 20000,
+      "br": 20000,
+      "gzip": 20000
+    },
+    {
+      "path": "assets/cache/ad7a605fe59c-infrastructure-a-flanged-pipe-bridge.webp",
+      "bytes": 15910,
+      "br": 15910,
+      "gzip": 15910
+    },
+    {
+      "path": "assets/cache/af4c2eee3da4-landscape-limestone-ridge.svg",
+      "bytes": 17263,
+      "br": 6206,
+      "gzip": 6882
+    },
+    {
+      "path": "assets/cache/af9b88cffcc0-applications-b-coastal-research-field-station.webp",
+      "bytes": 13500,
+      "br": 13500,
+      "gzip": 13500
+    },
+    {
+      "path": "assets/cache/b0f0c7a35e1c-science-sintering-crucible.webp",
+      "bytes": 10220,
+      "br": 10220,
+      "gzip": 10220
+    },
+    {
+      "path": "assets/cache/b10643080580-machinery-b-engine-piston-and-rod.webp",
+      "bytes": 8954,
+      "br": 8954,
+      "gzip": 8954
+    },
+    {
+      "path": "assets/cache/b45b3ff38403-technical-fuse-holder-assembly.webp",
+      "bytes": 8492,
+      "br": 8492,
+      "gzip": 8492
+    },
+    {
+      "path": "assets/cache/b49a2247592e-technical-insulated-lab-forceps.webp",
+      "bytes": 9078,
+      "br": 9078,
+      "gzip": 9078
+    },
+    {
+      "path": "assets/cache/b49f6c99e868-editorial-graduated-test-tube-rack.webp",
+      "bytes": 12126,
+      "br": 12126,
+      "gzip": 12126
+    },
+    {
+      "path": "assets/cache/b4f63853bf75-documents.v1.css",
+      "bytes": 8260,
+      "br": 2017,
+      "gzip": 2390
+    },
+    {
+      "path": "assets/cache/b63763ead4b1-environment-low-emission-exhaust-vent-concept.webp",
+      "bytes": 11424,
+      "br": 11424,
+      "gzip": 11424
+    },
+    {
+      "path": "assets/cache/b71e030083a9-landscape-b-ridge-of-spruce-silhouettes.webp",
+      "bytes": 9992,
+      "br": 9992,
+      "gzip": 9992
+    },
+    {
+      "path": "assets/cache/b7223a335169-foreground-b-drafting-desk-corner.webp",
+      "bytes": 9798,
+      "br": 9798,
+      "gzip": 9798
+    },
+    {
+      "path": "assets/cache/b7248b5c9d1e-infrastructure-a-horizontal-gas-separator-vessel.webp",
+      "bytes": 17514,
+      "br": 17514,
+      "gzip": 17514
+    },
+    {
+      "path": "assets/cache/b727a98c7fc0-applications-a-server-rack-rear-view.webp",
+      "bytes": 14222,
+      "br": 14222,
+      "gzip": 14222
+    },
+    {
+      "path": "assets/cache/b87be6a6324d-foreground-a-steel-flange-aperture-left-half.webp",
+      "bytes": 8858,
+      "br": 8858,
+      "gzip": 8858
+    },
+    {
+      "path": "assets/cache/b8dcdb8cf28c-machinery-a-centrifugal-air-blower.webp",
+      "bytes": 17076,
+      "br": 17076,
+      "gzip": 17076
+    },
+    {
+      "path": "assets/cache/b99edace29d2-infrastructure-b-underground-cable-access-chamber.webp",
+      "bytes": 10352,
+      "br": 10352,
+      "gzip": 10352
+    },
+    {
+      "path": "assets/cache/b9bab9669e2d-documents.v1.js",
+      "bytes": 1321,
+      "br": 543,
+      "gzip": 686
+    },
+    {
+      "path": "assets/cache/ba5757d36de4-editorial-simple-podium-microphone.webp",
+      "bytes": 7258,
+      "br": 7258,
+      "gzip": 7258
+    },
+    {
+      "path": "assets/cache/bb335eea9522-infrastructure-b-fuel-storage-bund-platform.webp",
+      "bytes": 11362,
+      "br": 11362,
+      "gzip": 11362
+    },
+    {
+      "path": "assets/cache/bb3be5e83135-infrastructure-a-double-storage-tank-platform.webp",
+      "bytes": 12338,
+      "br": 12338,
+      "gzip": 12338
+    },
+    {
+      "path": "assets/cache/bb77b72380e0-foreground-b-workbench-front-lip.webp",
+      "bytes": 7126,
+      "br": 7126,
+      "gzip": 7126
+    },
+    {
+      "path": "assets/cache/bc6c0c8a540c-universe.v1.js",
+      "bytes": 19522,
+      "br": 5829,
+      "gzip": 6734
+    },
+    {
+      "path": "assets/cache/bca9b3000b01-landscape-foreground-crag-right.svg",
+      "bytes": 6200,
+      "br": 2415,
+      "gzip": 2672
+    },
+    {
+      "path": "assets/cache/bd29e4840650-engineered-exhaust-collector.svg",
+      "bytes": 1258,
+      "br": 391,
+      "gzip": 459
+    },
+    {
+      "path": "assets/cache/bd372e5519ee-landscape-b-snow-lined-triangular-summit.webp",
+      "bytes": 8178,
+      "br": 8178,
+      "gzip": 8178
+    },
+    {
+      "path": "assets/cache/bd50bc8a7fcb-engineered-topographic-contours.svg",
+      "bytes": 1100,
+      "br": 388,
+      "gzip": 502
+    },
+    {
+      "path": "assets/cache/bdaa323523f8-landscape-foreground-crag-left.svg",
+      "bytes": 11863,
+      "br": 4343,
+      "gzip": 4825
+    },
+    {
+      "path": "assets/cache/bdb0ef5c4c04-infrastructure-b-site-service-pickup-truck.webp",
+      "bytes": 8024,
+      "br": 8024,
+      "gzip": 8024
+    },
+    {
+      "path": "assets/cache/bee8bce54f49-machinery-b-fuel-injection-pump.webp",
+      "bytes": 16088,
+      "br": 16088,
+      "gzip": 16088
+    },
+    {
+      "path": "assets/cache/c3063ed8599b-environment-mature-deciduous-tree.webp",
+      "bytes": 24886,
+      "br": 24886,
+      "gzip": 24886
+    },
+    {
+      "path": "assets/cache/c4434291acda-machinery-b-terminal-connector-pair.webp",
+      "bytes": 14992,
+      "br": 14992,
+      "gzip": 14992
+    },
+    {
+      "path": "assets/cache/c4f72174334f-landscape-b-meandering-stream-segment.webp",
+      "bytes": 14640,
+      "br": 14640,
+      "gzip": 14640
+    },
+    {
+      "path": "assets/cache/c566be7017ab-applications-b-small-community-utility-building.webp",
+      "bytes": 11398,
+      "br": 11398,
+      "gzip": 11398
+    },
+    {
+      "path": "assets/cache/c5961e7fcbaa-engineered-hydrocarbon-carbon-path.svg",
+      "bytes": 893,
+      "br": 361,
+      "gzip": 452
+    },
+    {
+      "path": "assets/cache/c5f2b879360c-applications-a-remote-runway-communications-mast.webp",
+      "bytes": 7584,
+      "br": 7584,
+      "gzip": 7584
+    },
+    {
+      "path": "assets/cache/c5fb1066e5ad-foreground-b-engraved-architectural-cornice.webp",
+      "bytes": 8934,
+      "br": 8934,
+      "gzip": 8934
+    },
+    {
+      "path": "assets/cache/c6104f34a93f-editorial-electrochemical-testing-workstation.webp",
+      "bytes": 14690,
+      "br": 14690,
+      "gzip": 14690
+    },
+    {
+      "path": "assets/cache/c6c6c5f1248b-foreground-a-close-pipeline-bend-framing-right.webp",
+      "bytes": 13448,
+      "br": 13448,
+      "gzip": 13448
+    },
+    {
+      "path": "assets/cache/c6fee55f6c4b-technical-small-instrument-calibration-weight.webp",
+      "bytes": 7964,
+      "br": 7964,
+      "gzip": 7964
+    },
+    {
+      "path": "assets/cache/c7aa4bac8a14-applications-b-exploration-camp-cabins.webp",
+      "bytes": 8130,
+      "br": 8130,
+      "gzip": 8130
+    },
+    {
+      "path": "assets/cache/c7b1b084a7d1-machinery-b-mechanical-flywheel.webp",
+      "bytes": 13686,
+      "br": 13686,
+      "gzip": 13686
+    },
+    {
+      "path": "assets/cache/c8824a7d8369-engineered-cathode-layer.svg",
+      "bytes": 2534,
+      "br": 436,
+      "gzip": 520
+    },
+    {
+      "path": "assets/cache/cb9cfcb89864-infrastructure-a-industrial-access-gate.webp",
+      "bytes": 16494,
+      "br": 16494,
+      "gzip": 16494
+    },
+    {
+      "path": "assets/cache/cbc078f2a68d-editorial-unrolled-technical-drawing-without-text.webp",
+      "bytes": 8430,
+      "br": 8430,
+      "gzip": 8430
+    },
+    {
+      "path": "assets/cache/cbc8b1b652e4-editorial-small-laboratory-microscope.webp",
+      "bytes": 15550,
+      "br": 15550,
+      "gzip": 15550
+    },
+    {
+      "path": "assets/cache/cbf920750d61-infrastructure-b-electrical-substation-bay.webp",
+      "bytes": 16420,
+      "br": 16420,
+      "gzip": 16420
+    },
+    {
+      "path": "assets/cache/cc1aced953e2-infrastructure-a-safety-bollard-group.webp",
+      "bytes": 10104,
+      "br": 10104,
+      "gzip": 10104
+    },
+    {
+      "path": "assets/cache/cd5916e459b7-boot.v1.js",
+      "bytes": 718,
+      "br": 354,
+      "gzip": 450
+    },
+    {
+      "path": "assets/cache/cf3306c56525-applications-a-small-edge-compute-shelter.webp",
+      "bytes": 11052,
+      "br": 11052,
+      "gzip": 11052
+    },
+    {
+      "path": "assets/cache/cf50a0af04da-foreground-a-close-pipeline-bend-framing-left.webp",
+      "bytes": 14512,
+      "br": 14512,
+      "gzip": 14512
+    },
+    {
+      "path": "assets/cache/cf5140cf5883-applications-b-mine-ventilation-headframe.webp",
+      "bytes": 11218,
+      "br": 11218,
+      "gzip": 11218
+    },
+    {
+      "path": "assets/cache/cfdf227f9a01-engineered-foundation-grid.svg",
+      "bytes": 687,
+      "br": 316,
+      "gzip": 380
+    },
+    {
+      "path": "assets/cache/d0fc9b50984c-engineered-electron-circuit.svg",
+      "bytes": 1444,
+      "br": 452,
+      "gzip": 551
+    },
+    {
+      "path": "assets/cache/d199ace33ca5-environment-natural-gas-meter-body.webp",
+      "bytes": 14526,
+      "br": 14526,
+      "gzip": 14526
+    },
+    {
+      "path": "assets/cache/d2d9b7bbe5fc-ngif-accelerator-grant-secondary.small.v1.webp",
+      "bytes": 10190,
+      "br": 10190,
+      "gzip": 10190
+    },
+    {
+      "path": "assets/cache/d3289797c8c2-applications-a-rack-power-distribution-unit.webp",
+      "bytes": 5380,
+      "br": 5380,
+      "gzip": 5380
+    },
+    {
+      "path": "assets/cache/d3c86adbb460-landscape-b-rough-sloped-scree-field.webp",
+      "bytes": 9654,
+      "br": 9654,
+      "gzip": 9654
+    },
+    {
+      "path": "assets/cache/d4a53227c282-infrastructure-a-small-remote-control-building.webp",
+      "bytes": 10008,
+      "br": 10008,
+      "gzip": 10008
+    },
+    {
+      "path": "assets/cache/d4dda5d248cd-landscape-conifer-ridge.webp",
+      "bytes": 7274,
+      "br": 7274,
+      "gzip": 7274
+    },
+    {
+      "path": "assets/cache/d6208e77d370-infrastructure-b-open-steel-service-gantry.webp",
+      "bytes": 19364,
+      "br": 19364,
+      "gzip": 19364
+    },
+    {
+      "path": "assets/cache/d68b6cf9dad3-engineered-research-test-boundary.svg",
+      "bytes": 1472,
+      "br": 473,
+      "gzip": 609
+    },
+    {
+      "path": "assets/cache/d76e776f3c74-infrastructure-a-metering-station-shelter.webp",
+      "bytes": 17340,
+      "br": 17340,
+      "gzip": 17340
+    },
+    {
+      "path": "assets/cache/d76eb7ee11fa-environment-industrial-spill-containment-tray.webp",
+      "bytes": 8668,
+      "br": 8668,
+      "gzip": 8668
+    },
+    {
+      "path": "assets/cache/d7dd09de6cd4-science-layered-ceramic-cross-section-specimen.webp",
+      "bytes": 15082,
+      "br": 15082,
+      "gzip": 15082
+    },
+    {
+      "path": "assets/cache/d802451c108c-science-small-ceramic-spacer-ring.webp",
+      "bytes": 10108,
+      "br": 10108,
+      "gzip": 10108
+    },
+    {
+      "path": "assets/cache/d80744faf5ab-landscape-terraced-escarpment.svg",
+      "bytes": 24924,
+      "br": 8744,
+      "gzip": 9743
+    },
+    {
+      "path": "assets/cache/d8b744b3925f-applications-b-rural-cold-storage-building.webp",
+      "bytes": 8002,
+      "br": 8002,
+      "gzip": 8002
+    },
+    {
+      "path": "assets/cache/d90988630dfc-editorial-interlocking-structural-collaboration-joint.webp",
+      "bytes": 12686,
+      "br": 12686,
+      "gzip": 12686
+    },
+    {
+      "path": "assets/cache/db2c67d817ff-engineered-dc-power-path.svg",
+      "bytes": 1455,
+      "br": 424,
+      "gzip": 535
+    },
+    {
+      "path": "assets/cache/db4c8f54862e-applications-b-remote-weather-monitoring-station.webp",
+      "bytes": 13628,
+      "br": 13628,
+      "gzip": 13628
+    },
+    {
+      "path": "assets/cache/dd41960b52dc-foreground-b-glass-free-observation-window-frame.webp",
+      "bytes": 9698,
+      "br": 9698,
+      "gzip": 9698
+    },
+    {
+      "path": "assets/cache/de66ba843ab1-infrastructure-a-large-industrial-valve-wheel.webp",
+      "bytes": 15382,
+      "br": 15382,
+      "gzip": 15382
+    },
+    {
+      "path": "assets/cache/df32696297a1-technical-ceramic-terminal-insulator.webp",
+      "bytes": 9052,
+      "br": 9052,
+      "gzip": 9052
+    },
+    {
+      "path": "assets/cache/dfda644da7e6-applications-b-small-river-crossing-utility-bridge.webp",
+      "bytes": 11990,
+      "br": 11990,
+      "gzip": 11990
+    },
+    {
+      "path": "assets/cache/e14266d5a0c6-editorial-closed-engineering-field-notebook.webp",
+      "bytes": 11386,
+      "br": 11386,
+      "gzip": 11386
+    },
+    {
+      "path": "assets/cache/e15554439bb6-engineered-blueprint-section.svg",
+      "bytes": 1014,
+      "br": 410,
+      "gzip": 518
+    },
+    {
+      "path": "assets/cache/e190fb3bd5d5-technical-lab-sample-vial.webp",
+      "bytes": 6066,
+      "br": 6066,
+      "gzip": 6066
+    },
+    {
+      "path": "assets/cache/e3d539b92688-commissioner-latin.woff2",
+      "bytes": 36700,
+      "br": 36700,
+      "gzip": 36700
+    },
+    {
+      "path": "assets/cache/e4c0070d6df1-editorial-analytical-balance.webp",
+      "bytes": 8690,
+      "br": 8690,
+      "gzip": 8690
+    },
+    {
+      "path": "assets/cache/e5f15ca62eaa-brygada-1918-latin.woff2",
+      "bytes": 23520,
+      "br": 23520,
+      "gzip": 23520
+    },
+    {
+      "path": "assets/cache/e722a898f9f4-technical-flowmeter-transparent-housing.webp",
+      "bytes": 6560,
+      "br": 6560,
+      "gzip": 6560
+    },
+    {
+      "path": "assets/cache/e80fc33e1458-infrastructure-a-pressure-gauge-instrument-stand.webp",
+      "bytes": 14572,
+      "br": 14572,
+      "gzip": 14572
+    },
+    {
+      "path": "assets/cache/e8edc29efef6-foreground-a-low-full-width-stone-shelf.webp",
+      "bytes": 6080,
+      "br": 6080,
+      "gzip": 6080
+    },
+    {
+      "path": "assets/cache/e96f8067b865-science-porous-scaffold-cutaway.webp",
+      "bytes": 12100,
+      "br": 12100,
+      "gzip": 12100
+    },
+    {
+      "path": "assets/cache/e9abafb13d43-landscape-mountain-saddle.svg",
+      "bytes": 8196,
+      "br": 3062,
+      "gzip": 3385
+    },
+    {
+      "path": "assets/cache/e9cfb3594caf-editorial-precision-micrometer.webp",
+      "bytes": 7924,
+      "br": 7924,
+      "gzip": 7924
+    },
+    {
+      "path": "assets/cache/ea5ec681f539-alberta-innovates-grant.v1.webp",
+      "bytes": 27198,
+      "br": 27198,
+      "gzip": 27198
+    },
+    {
+      "path": "assets/cache/ea7c7d090024-foreground-a-steel-flange-aperture-right-half.webp",
+      "bytes": 9076,
+      "br": 9076,
+      "gzip": 9076
+    },
+    {
+      "path": "assets/cache/ebeba5fae3a0-landscape-b-braided-river-delta.webp",
+      "bytes": 12104,
+      "br": 12104,
+      "gzip": 12104
+    },
+    {
+      "path": "assets/cache/ec5b8462e4df-machinery-a-conceptual-integrated-fuel-cell-enclosure.webp",
+      "bytes": 60894,
+      "br": 60894,
+      "gzip": 60894
+    },
+    {
+      "path": "assets/cache/ec65af560048-infrastructure-b-lattice-transmission-pylon.webp",
+      "bytes": 17408,
+      "br": 17408,
+      "gzip": 17408
+    },
+    {
+      "path": "assets/cache/ed683f1d0df7-machinery-b-high-temperature-sensor-probe.webp",
+      "bytes": 7808,
+      "br": 7808,
+      "gzip": 7808
+    },
+    {
+      "path": "assets/cache/f233c44d3f86-infrastructure-b-low-profile-railway-service-shed.webp",
+      "bytes": 13050,
+      "br": 13050,
+      "gzip": 13050
+    },
+    {
+      "path": "assets/cache/f35a5e16b3d8-landscape-alpine-conifers.webp",
+      "bytes": 11424,
+      "br": 11424,
+      "gzip": 11424
+    },
+    {
+      "path": "assets/cache/f4b99f910d24-landscape-b-gravel-service-road-junction.webp",
+      "bytes": 11168,
+      "br": 11168,
+      "gzip": 11168
+    },
+    {
+      "path": "assets/cache/f4def02a12d8-landscape-alpine-ridgeline.svg",
+      "bytes": 12391,
+      "br": 4660,
+      "gzip": 5206
+    },
+    {
+      "path": "assets/cache/f54a827cfc64-machinery-b-ceramic-flow-field-plate.webp",
+      "bytes": 10346,
+      "br": 10346,
+      "gzip": 10346
+    },
+    {
+      "path": "assets/cache/f5a242c8d0a2-applications-b-industrial-water-pump-station.webp",
+      "bytes": 12854,
+      "br": 12854,
+      "gzip": 12854
+    },
+    {
+      "path": "assets/cache/f5b82eac84c6-environment-compact-water-vessel.webp",
+      "bytes": 9454,
+      "br": 9454,
+      "gzip": 9454
+    },
+    {
+      "path": "assets/cache/f668e24d146b-foreground-a-cable-tray-perspective-foreground.webp",
+      "bytes": 16116,
+      "br": 16116,
+      "gzip": 16116
+    },
+    {
+      "path": "assets/cache/f6be788e5827-technical-electrical-connection-terminal-block.webp",
+      "bytes": 11874,
+      "br": 11874,
+      "gzip": 11874
+    },
+    {
+      "path": "assets/cache/f6fdb33c1b43-engineered-microgrid-bus.svg",
+      "bytes": 1409,
+      "br": 413,
+      "gzip": 501
+    },
+    {
+      "path": "assets/cache/fa050102bdf2-applications-a-computer-room-cooling-unit.webp",
+      "bytes": 13798,
+      "br": 13798,
+      "gzip": 13798
+    },
+    {
+      "path": "assets/cache/fbed48d7e6d4-infrastructure-b-louvered-equipment-room-wall.webp",
+      "bytes": 12238,
+      "br": 12238,
+      "gzip": 12238
+    },
+    {
+      "path": "assets/cache/fc4e40987a71-landscape-folded-mountain.webp",
+      "bytes": 8138,
+      "br": 8138,
+      "gzip": 8138
+    },
+    {
+      "path": "assets/cache/fc9d78048f05-machinery-a-conceptual-planar-ceramic-stack.webp",
+      "bytes": 61936,
+      "br": 61936,
+      "gzip": 61936
+    },
+    {
+      "path": "assets/cache/ff21d6817b6f-environment-single-vehicle-side-silhouette.webp",
+      "bytes": 9932,
+      "br": 9932,
+      "gzip": 9932
+    },
+    {
+      "path": "assets/fonts/brygada-1918-OFL.txt",
+      "bytes": 4395,
+      "br": 1428,
+      "gzip": 1981
+    },
+    {
+      "path": "assets/fonts/commissioner-OFL.txt",
+      "bytes": 4394,
+      "br": 1409,
+      "gzip": 1967
+    },
+    {
+      "path": "assets/fonts/newsreader-OFL.txt",
+      "bytes": 4393,
+      "br": 1412,
+      "gzip": 1971
+    },
+    {
+      "path": "assets/scenes/contact.desktop.svg",
+      "bytes": 1853,
+      "br": 455,
+      "gzip": 570
+    },
+    {
+      "path": "assets/scenes/contact.mobile.svg",
+      "bytes": 1868,
+      "br": 453,
+      "gzip": 567
+    },
+    {
+      "path": "assets/scenes/conversion.desktop.svg",
+      "bytes": 7250,
+      "br": 1038,
+      "gzip": 1276
+    },
+    {
+      "path": "assets/scenes/conversion.mobile.svg",
+      "bytes": 6785,
+      "br": 995,
+      "gzip": 1221
+    },
+    {
+      "path": "assets/scenes/data-centres.desktop.svg",
+      "bytes": 10369,
+      "br": 1350,
+      "gzip": 1650
+    },
+    {
+      "path": "assets/scenes/data-centres.mobile.svg",
+      "bytes": 6556,
+      "br": 961,
+      "gzip": 1201
+    },
+    {
+      "path": "assets/scenes/distributed.desktop.svg",
+      "bytes": 12694,
+      "br": 1659,
+      "gzip": 2052
+    },
+    {
+      "path": "assets/scenes/distributed.mobile.svg",
+      "bytes": 6997,
+      "br": 1071,
+      "gzip": 1354
+    },
+    {
+      "path": "assets/scenes/edge.desktop.svg",
+      "bytes": 1647,
+      "br": 591,
+      "gzip": 716
+    },
+    {
+      "path": "assets/scenes/edge.mobile.svg",
+      "bytes": 1666,
+      "br": 598,
+      "gzip": 718
+    },
+    {
+      "path": "assets/scenes/electrochemistry.desktop.svg",
+      "bytes": 15583,
+      "br": 1795,
+      "gzip": 2334
+    },
+    {
+      "path": "assets/scenes/electrochemistry.mobile.svg",
+      "bytes": 10326,
+      "br": 1109,
+      "gzip": 1547
+    },
+    {
+      "path": "assets/scenes/footprint.desktop.svg",
+      "bytes": 4795,
+      "br": 983,
+      "gzip": 1207
+    },
+    {
+      "path": "assets/scenes/footprint.mobile.svg",
+      "bytes": 5268,
+      "br": 1018,
+      "gzip": 1250
+    },
+    {
+      "path": "assets/scenes/fuel.desktop.svg",
+      "bytes": 12263,
+      "br": 1652,
+      "gzip": 2030
+    },
+    {
+      "path": "assets/scenes/fuel.mobile.svg",
+      "bytes": 6959,
+      "br": 1095,
+      "gzip": 1348
+    },
+    {
+      "path": "assets/scenes/future.desktop.svg",
+      "bytes": 12420,
+      "br": 1681,
+      "gzip": 2074
+    },
+    {
+      "path": "assets/scenes/future.mobile.svg",
+      "bytes": 6617,
+      "br": 1053,
+      "gzip": 1295
+    },
+    {
+      "path": "assets/scenes/impact.desktop.svg",
+      "bytes": 25963,
+      "br": 2507,
+      "gzip": 4455
+    },
+    {
+      "path": "assets/scenes/impact.mobile.svg",
+      "bytes": 22617,
+      "br": 2264,
+      "gzip": 3954
+    },
+    {
+      "path": "assets/scenes/momentum.desktop.svg",
+      "bytes": 11254,
+      "br": 1489,
+      "gzip": 1849
+    },
+    {
+      "path": "assets/scenes/momentum.mobile.svg",
+      "bytes": 5994,
+      "br": 910,
+      "gzip": 1156
+    },
+    {
+      "path": "assets/scenes/oil-gas.desktop.svg",
+      "bytes": 12160,
+      "br": 1635,
+      "gzip": 2005
+    },
+    {
+      "path": "assets/scenes/oil-gas.mobile.svg",
+      "bytes": 6571,
+      "br": 1062,
+      "gzip": 1294
+    },
+    {
+      "path": "assets/scenes/performance.desktop.svg",
+      "bytes": 1323,
+      "br": 410,
+      "gzip": 512
+    },
+    {
+      "path": "assets/scenes/performance.mobile.svg",
+      "bytes": 281,
+      "br": 188,
+      "gzip": 236
+    },
+    {
+      "path": "assets/scenes/research.desktop.svg",
+      "bytes": 11318,
+      "br": 1472,
+      "gzip": 1777
+    },
+    {
+      "path": "assets/scenes/research.mobile.svg",
+      "bytes": 6446,
+      "br": 984,
+      "gzip": 1228
+    },
+    {
+      "path": "assets/scenes/system.desktop.svg",
+      "bytes": 11071,
+      "br": 1580,
+      "gzip": 1904
+    },
+    {
+      "path": "assets/scenes/system.mobile.svg",
+      "bytes": 7991,
+      "br": 1259,
+      "gzip": 1539
+    },
+    {
+      "path": "assets/scenes/team.desktop.svg",
+      "bytes": 932,
+      "br": 368,
+      "gzip": 432
+    },
+    {
+      "path": "assets/scenes/team.mobile.svg",
+      "bytes": 929,
+      "br": 362,
+      "gzip": 425
+    },
+    {
+      "path": "careers/fabrication-materials/index.html",
+      "bytes": 9208,
+      "br": 2882,
+      "gzip": 3783
+    },
+    {
+      "path": "careers/index.html",
+      "bytes": 3667,
+      "br": 971,
+      "gzip": 1343
+    },
+    {
+      "path": "careers/lab-technician/index.html",
+      "bytes": 9168,
+      "br": 2899,
+      "gzip": 3771
+    },
+    {
+      "path": "careers/mechanical-engineering/index.html",
+      "bytes": 9342,
+      "br": 2896,
+      "gzip": 3785
+    },
+    {
+      "path": "index.html",
+      "bytes": 38867,
+      "br": 7796,
+      "gzip": 9574
+    },
+    {
+      "path": "it/index.html",
+      "bytes": 18011,
+      "br": 4606,
+      "gzip": 5347
+    },
+    {
+      "path": "it/news/alberta-innovates-grant/index.html",
+      "bytes": 6370,
+      "br": 1943,
+      "gzip": 2330
+    },
+    {
+      "path": "it/news/dair-aviation-funding/index.html",
+      "bytes": 7649,
+      "br": 2197,
+      "gzip": 2936
+    },
+    {
+      "path": "it/news/michael-pastula-cto/index.html",
+      "bytes": 6578,
+      "br": 2055,
+      "gzip": 2418
+    },
+    {
+      "path": "it/news/ngif-accelerator-grant/index.html",
+      "bytes": 8993,
+      "br": 2736,
+      "gzip": 3140
+    },
+    {
+      "path": "it/news/pre-seed-funding-round/index.html",
+      "bytes": 12786,
+      "br": 4012,
+      "gzip": 4570
+    },
+    {
+      "path": "news/alberta-innovates-grant/index.html",
+      "bytes": 5959,
+      "br": 1647,
+      "gzip": 2233
+    },
+    {
+      "path": "news/dair-aviation-funding/index.html",
+      "bytes": 7621,
+      "br": 2160,
+      "gzip": 2912
+    },
+    {
+      "path": "news/index.html",
+      "bytes": 11646,
+      "br": 2562,
+      "gzip": 3298
+    },
+    {
+      "path": "news/michael-pastula-cto/index.html",
+      "bytes": 6182,
+      "br": 1705,
+      "gzip": 2282
+    },
+    {
+      "path": "news/ngif-accelerator-grant/index.html",
+      "bytes": 8984,
+      "br": 2367,
+      "gzip": 3105
+    },
+    {
+      "path": "news/pre-seed-funding-round/index.html",
+      "bytes": 11867,
+      "br": 3351,
+      "gzip": 4343
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 26,
+      "br": 30,
+      "gzip": 46
+    }
+  ]
+}

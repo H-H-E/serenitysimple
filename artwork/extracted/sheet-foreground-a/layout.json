@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    279,
+    555,
+    837,
+    1122
+  ],
+  "gridY": [
+    0,
+    266,
+    537,
+    814,
+    1088,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "foreground-a-left-edge-rocky-foreground-ledge",
+      "box": [
+        15,
+        44,
+        256,
+        212
+      ]
+    },
+    {
+      "id": "foreground-a-right-edge-rocky-foreground-ledge",
+      "box": [
+        297,
+        91,
+        255,
+        165
+      ]
+    },
+    {
+      "id": "foreground-a-low-full-width-stone-shelf",
+      "box": [
+        569,
+        176,
+        265,
+        81
+      ]
+    },
+    {
+      "id": "foreground-a-slender-left-edge-spruce-frame",
+      "box": [
+        868,
+        13,
+        212,
+        248
+      ]
+    },
+    {
+      "id": "foreground-a-slender-right-edge-spruce-frame",
+      "box": [
+        49,
+        301,
+        225,
+        231
+      ]
+    },
+    {
+      "id": "foreground-a-overhanging-pine-branch",
+      "box": [
+        292,
+        331,
+        257,
+        175
+      ]
+    },
+    {
+      "id": "foreground-a-angular-granite-foreground-spur",
+      "box": [
+        562,
+        352,
+        270,
+        170
+      ]
+    },
+    {
+      "id": "foreground-a-low-creeping-shrub-border",
+      "box": [
+        847,
+        403,
+        264,
+        116
+      ]
+    },
+    {
+      "id": "foreground-a-steel-flange-aperture-left-half",
+      "box": [
+        35,
+        577,
+        181,
+        232
+      ]
+    },
+    {
+      "id": "foreground-a-steel-flange-aperture-right-half",
+      "box": [
+        347,
+        576,
+        179,
+        233
+      ]
+    },
+    {
+      "id": "foreground-a-close-pipeline-bend-framing-left",
+      "box": [
+        570,
+        582,
+        248,
+        219
+      ]
+    },
+    {
+      "id": "foreground-a-close-pipeline-bend-framing-right",
+      "box": [
+        857,
+        582,
+        249,
+        219
+      ]
+    },
+    {
+      "id": "foreground-a-large-flange-aperture-ring",
+      "box": [
+        16,
+        850,
+        260,
+        232
+      ]
+    },
+    {
+      "id": "foreground-a-vertical-engraved-steel-column",
+      "box": [
+        353,
+        842,
+        136,
+        241
+      ]
+    },
+    {
+      "id": "foreground-a-horizontal-industrial-crossbeam",
+      "box": [
+        563,
+        907,
+        268,
+        112
+      ]
+    },
+    {
+      "id": "foreground-a-steel-i-beam-corner-bracket",
+      "box": [
+        859,
+        858,
+        238,
+        206
+      ]
+    },
+    {
+      "id": "foreground-a-cable-tray-perspective-foreground",
+      "box": [
+        15,
+        1144,
+        261,
+        233
+      ]
+    },
+    {
+      "id": "foreground-a-handrail-perspective-edge",
+      "box": [
+        304,
+        1161,
+        243,
+        211
+      ]
+    },
+    {
+      "id": "foreground-a-industrial-doorway-left-jamb",
+      "box": [
+        610,
+        1112,
+        189,
+        272
+      ]
+    },
+    {
+      "id": "foreground-a-industrial-doorway-right-jamb",
+      "box": [
+        867,
+        1112,
+        204,
+        272
+      ]
+    }
+  ]
+}

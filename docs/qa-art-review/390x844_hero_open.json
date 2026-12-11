@@ -1,0 +1,57 @@
+{
+  "p": 0,
+  "boxes": [
+    {
+      "label": "h1: Power, made local.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 62.456,
+      "fontWeight": 450,
+      "x0": 20,
+      "y0": 109,
+      "x1": 370,
+      "y1": 239
+    },
+    {
+      "label": "p: Serenity Power is developing compact fuel-cell systems that turn suita",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 15,
+      "fontWeight": 400,
+      "x0": 26,
+      "y0": 256,
+      "x1": 364,
+      "y1": 328
+    },
+    {
+      "label": "a: Follow the energy",
+      "color": "rgb(244, 241, 233)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 46,
+      "y0": 351,
+      "x1": 214,
+      "y1": 398
+    },
+    {
+      "label": "a: The technology",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 231,
+      "y0": 353,
+      "x1": 344,
+      "y1": 395
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 390,
+  "viewport": [
+    390,
+    844
+  ],
+  "activeScene": 0,
+  "loadedSVGs": 3,
+  "domElements": 770,
+  "contrastAudits": []
+}

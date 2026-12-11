@@ -1,0 +1,100 @@
+{
+  "input": {
+    "width": 320,
+    "height": 100,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.08103125,
+    "translucentFraction": 0.918875,
+    "opaqueFraction": 9.375e-05,
+    "visibleBoundingBox": [
+      0,
+      0,
+      320,
+      100
+    ],
+    "sha256": "66e54e8145a0b059792cc9e6551c771a35400f0596c5c365b7ba28404eda2f3d"
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 6259,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      316,
+      96
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-shale-foothill/landscape-shale-foothill.webp",
+      "bytes": 10874,
+      "transferBytes": 10874,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.017069926261102732,
+          "p95AbsoluteError": 0.06274509803921569,
+          "ssim": 0.948626570753996
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.017386294911870357,
+          "p95AbsoluteError": 0.06274509803921569,
+          "ssim": 0.9499975658298999
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-shale-foothill/landscape-shale-foothill.avif",
+      "bytes": 5655,
+      "transferBytes": 5655,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.016656465633447727,
+          "p95AbsoluteError": 0.06274509803921569,
+          "ssim": 0.9505344298676465
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01698663300325704,
+          "p95AbsoluteError": 0.06274509803921569,
+          "ssim": 0.9518891087509957
+        },
+        "alphaIntersectionOverUnion": 0.9998225219629071
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-shale-foothill/landscape-shale-foothill.svg",
+      "bytes": 10509,
+      "transferBytes": 4432,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03756894805488156,
+          "p95AbsoluteError": 0.1529411764705882,
+          "ssim": 0.7546495313106907
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.03626021014128431,
+          "p95AbsoluteError": 0.16862745098039214,
+          "ssim": 0.7745535158979021
+        },
+        "alphaIntersectionOverUnion": 0.9722174288179465
+      },
+      "pathCount": 19,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among candidates passing SSIM and alpha IoU thresholds.",
+  "status": "passed"
+}

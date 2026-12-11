@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1374,
+    1145
+  ],
+  "gridX": [
+    0,
+    346,
+    686,
+    1027,
+    1374
+  ],
+  "gridY": [
+    0,
+    224,
+    444,
+    666,
+    889,
+    1145
+  ],
+  "assets": [
+    {
+      "id": "landscape-alpine-ridgeline",
+      "box": [
+        14,
+        91,
+        327,
+        125
+      ]
+    },
+    {
+      "id": "landscape-twin-summit",
+      "box": [
+        363,
+        67,
+        317,
+        153
+      ]
+    },
+    {
+      "id": "landscape-limestone-ridge",
+      "box": [
+        701,
+        95,
+        313,
+        118
+      ]
+    },
+    {
+      "id": "landscape-shale-foothill",
+      "box": [
+        1038,
+        119,
+        320,
+        100
+      ]
+    },
+    {
+      "id": "landscape-glacial-valley",
+      "box": [
+        16,
+        317,
+        317,
+        123
+      ]
+    },
+    {
+      "id": "landscape-rocky-plateau",
+      "box": [
+        351,
+        283,
+        330,
+        152
+      ]
+    },
+    {
+      "id": "landscape-forested-terrain",
+      "box": [
+        699,
+        277,
+        320,
+        157
+      ]
+    },
+    {
+      "id": "landscape-riverbank",
+      "box": [
+        1038,
+        330,
+        320,
+        105
+      ]
+    },
+    {
+      "id": "landscape-terraced-escarpment",
+      "box": [
+        14,
+        497,
+        319,
+        160
+      ]
+    },
+    {
+      "id": "landscape-river-bend",
+      "box": [
+        365,
+        541,
+        305,
+        121
+      ]
+    },
+    {
+      "id": "landscape-folded-mountain",
+      "box": [
+        695,
+        499,
+        322,
+        159
+      ]
+    },
+    {
+      "id": "landscape-access-embankment",
+      "box": [
+        1037,
+        512,
+        321,
+        148
+      ]
+    },
+    {
+      "id": "landscape-snow-peaks",
+      "box": [
+        13,
+        758,
+        323,
+        106
+      ]
+    },
+    {
+      "id": "landscape-conifer-ridge",
+      "box": [
+        353,
+        748,
+        323,
+        120
+      ]
+    },
+    {
+      "id": "landscape-granite-outcrop",
+      "box": [
+        694,
+        724,
+        328,
+        145
+      ]
+    },
+    {
+      "id": "landscape-grassy-hillside",
+      "box": [
+        1038,
+        743,
+        322,
+        123
+      ]
+    },
+    {
+      "id": "landscape-foreground-crag-left",
+      "box": [
+        14,
+        947,
+        314,
+        154
+      ]
+    },
+    {
+      "id": "landscape-foreground-crag-right",
+      "box": [
+        370,
+        983,
+        298,
+        118
+      ]
+    },
+    {
+      "id": "landscape-mountain-saddle",
+      "box": [
+        696,
+        990,
+        323,
+        102
+      ]
+    },
+    {
+      "id": "landscape-alpine-conifers",
+      "box": [
+        1050,
+        937,
+        308,
+        164
+      ]
+    }
+  ]
+}

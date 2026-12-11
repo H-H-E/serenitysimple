@@ -1,0 +1,248 @@
+{
+  "checks": [
+    {
+      "name": "sixteen-semantic-scenes",
+      "passed": true,
+      "details": 16
+    },
+    {
+      "name": "form-controls-labeled",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all-images-have-alt",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "unique-document-ids",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "keyboard-first-focus-skip-link",
+      "passed": true,
+      "details": {
+        "tag": "A",
+        "text": "Skip to content",
+        "href": "#main-content"
+      }
+    },
+    {
+      "name": "keyboard-never-focuses-hidden-content",
+      "passed": true,
+      "details": [
+        {
+          "tag": "A",
+          "text": "Follow the energy",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "The technology",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "BODY",
+          "text": "Skip to contentTechnologyImpactTeamNewsContac",
+          "hidden": false,
+          "inViewport": false
+        },
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "Follow the energy",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "The technology",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "BODY",
+          "text": "Skip to contentTechnologyImpactTeamNewsContac",
+          "hidden": false,
+          "inViewport": false
+        },
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "Follow the energy",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "The technology",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "BODY",
+          "text": "Skip to contentTechnologyImpactTeamNewsContac",
+          "hidden": false,
+          "inViewport": false
+        },
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "Follow the energy",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "The technology",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "BODY",
+          "text": "Skip to contentTechnologyImpactTeamNewsContac",
+          "hidden": false,
+          "inViewport": false
+        },
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "Follow the energy",
+          "hidden": false,
+          "inViewport": true
+        },
+        {
+          "tag": "A",
+          "text": "The technology",
+          "hidden": false,
+          "inViewport": true
+        }
+      ]
+    },
+    {
+      "name": "deep-links-open-readable-content",
+      "passed": true,
+      "details": {
+        "technology": {
+          "exists": true,
+          "top": 100,
+          "bottom": 648.640625,
+          "visible": true,
+          "scene": 6
+        },
+        "impact": {
+          "exists": true,
+          "top": 100,
+          "bottom": 506.171875,
+          "visible": true,
+          "scene": 7
+        },
+        "team": {
+          "exists": true,
+          "top": 100,
+          "bottom": 737.375,
+          "visible": true,
+          "scene": 12
+        },
+        "news": {
+          "exists": true,
+          "top": 100,
+          "bottom": 551.1875,
+          "visible": true,
+          "scene": 13
+        },
+        "contact": {
+          "exists": true,
+          "top": 135.03125,
+          "bottom": 559.078125,
+          "visible": true,
+          "scene": 15
+        }
+      }
+    },
+    {
+      "name": "comparison-controls-preserve-source-values",
+      "passed": true,
+      "details": {
+        "efficiency": "Diesel\n20\u201330%\nConventional SOFC\n>60%\nSerenity SOFC\n>60% target",
+        "startup": "Diesel\nSeconds\nConventional SOFC\n3 hours\nSerenity SOFC\n<15 min target",
+        "volume": "Diesel\n15 m\u00b3\nConventional SOFC\n20 m\u00b3\nSerenity SOFC\n1 m\u00b3 target",
+        "fuel": "Diesel\nDiesel only\nConventional SOFC\nLimited\nSerenity SOFC\nNatural gas, H\u2082, biogas",
+        "emissions": "Diesel\nHigh CO\u2082 / NO\u2093 / SO\u2093\nConventional SOFC\nLow\nSerenity SOFC\nLow"
+      }
+    },
+    {
+      "name": "accessible-comparison-dialog",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "comparison-dialog-keyboard-close",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "contact-prepares-mailto-without-sending",
+      "passed": true,
+      "details": "mailto:contact@serenitypower.ca?subject=Serenity%20Power%20Inquiry%20%E2%80%94%20Review%20only&body=Name%3A%20QA%20Review%0AEmail%3A%20review%40example.com%0ACompany%3A%20Review%20only%0AIndustry%3A%20Other%0A%0ATest%20draft.%20Do%20not%20send."
+    },
+    {
+      "name": "reading-complete-content",
+      "passed": true,
+      "details": {
+        "chapters": 16,
+        "table": true,
+        "scrollWidth": 390,
+        "width": 390
+      }
+    },
+    {
+      "name": "reduced-motion-complete-content",
+      "passed": true,
+      "details": {
+        "chapters": 16,
+        "table": true,
+        "scrollWidth": 390,
+        "width": 390
+      }
+    },
+    {
+      "name": "javascript-disabled-complete-reading",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "javascript-disabled-form-no-url-leak",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "issues": [],
+  "captures": [],
+  "runtimeErrors": [],
+  "limitations": []
+}

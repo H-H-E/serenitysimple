@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "machinery-b-fuel-cell-ceramic-interconnect-plate",
+      "name": "Fuel-cell ceramic interconnect plate",
+      "category": "fuel-cell-machinery",
+      "intendedScenes": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "conversion",
+        "system",
+        "research"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Diesel generator enclosure; Diesel engine cylinder block; Diesel alternator assembly; Exhaust muffler assembly.\nRow2: Liquid cooling radiator; Fuel injection pump; Mechanical flywheel; Engine piston and rod.\nRow3: Fuel-cell ceramic interconnect plate; Gasket sealing frame; Ceramic flow-field plate; Fuel distribution header.\nRow4: Air distribution header; High-temperature sensor probe; Terminal connector pair; Braided electrical grounding strap.\nRow5: Air duct elbow; Check-valve assembly; Inline particulate filter; Water condensate drain trap.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-machinery-b.png",
+      "sourceSheetBox": [
+        20,
+        649,
+        271,
+        175
+      ],
+      "sourceSheetSha256": "d2ff14de5e440638de64b718d60145e0baab68add3029b6974ecd6b0b61c15fb",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/machinery-b-fuel-cell-ceramic-interconnect-plate-f4aac913c838.png",
+      "sourceSha256": "f4aac913c8384ec9ce289aff7ed4d02435ae789053e10ae90e3b72e0dfe12d2a",
+      "viewBox": [
+        0,
+        0,
+        271,
+        175
+      ],
+      "anchors": {
+        "center": [
+          135.5,
+          87.5
+        ],
+        "ground": [
+          135.5,
+          171
+        ]
+      },
+      "palette": [
+        "#5f6f71",
+        "#eeede6",
+        "#c8cac5",
+        "#9ca5a4",
+        "#9fa5ac",
+        "#a2a5a2",
+        "#9fa5a5"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        267,
+        171
+      ],
+      "file": "assets/universe/svg/machinery-b-fuel-cell-ceramic-interconnect-plate.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 10574,
+      "compressedTransferBytes": 10574,
+      "svgPathCount": 0,
+      "sha256": "388062d7c1cf656326ba48346070c68a8ab46eabf3f8c1670f71a0e0b5a0d1ac",
+      "processing": {
+        "validation": {
+          "width": 271,
+          "height": 175,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.06817079599367422,
+          "translucentFraction": 0.9309014232999473,
+          "opaqueFraction": 0.0009277807063784924,
+          "visibleBoundingBox": [
+            0,
+            0,
+            271,
+            175
+          ],
+          "sha256": "f4aac913c8384ec9ce289aff7ed4d02435ae789053e10ae90e3b72e0dfe12d2a",
+          "belowCleanupAlphaFraction": 0.43196626251976805
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 17253,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00472223345237293,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9996288197351382
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004701929339891741,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.999611912925373
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/machinery-b-fuel-cell-ceramic-interconnect-plate/machinery-b-fuel-cell-ceramic-interconnect-plate.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.012566246136697571,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9935574864912763
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01249364138420226,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9932231278653761
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        129
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

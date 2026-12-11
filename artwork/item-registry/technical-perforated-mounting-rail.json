@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "technical-perforated-mounting-rail",
+      "name": "Perforated mounting rail",
+      "category": "technical-symbols",
+      "intendedScenes": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "depthPlane": "technical-details",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "performance",
+        "research",
+        "data-centres"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Analog pressure gauge without text; Analog temperature dial without text; Flowmeter transparent housing; Industrial toggle switch.\nRow2: Emergency stop button; Multi-pin electrical connector; Coaxial test cable loop; Ceramic terminal insulator.\nRow3: Industrial circuit breaker; Fuse holder assembly; Valve position indicator; Small instrument calibration weight.\nRow4: Single laboratory beaker; Graduated cylinder without markings; Insulated lab forceps; Safety goggles side view.\nRow5: Lab sample vial; Perforated mounting rail; Cable gland assembly; Electrical connection terminal block.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-technical.png",
+      "sourceSheetBox": [
+        265,
+        1167,
+        282,
+        196
+      ],
+      "sourceSheetSha256": "97544817549988e2bbf9d58b10c192c8621e0b850c9efeeb3da9b55e08ce2c80",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/technical-perforated-mounting-rail-c5914a769c13.png",
+      "sourceSha256": "c5914a769c13b9a8865ea5cbe93a1d2647ba1cbcdbe530a3e662b158b09319f6",
+      "viewBox": [
+        0,
+        0,
+        282,
+        196
+      ],
+      "anchors": {
+        "center": [
+          141.0,
+          98.0
+        ],
+        "ground": [
+          141.0,
+          192
+        ]
+      },
+      "palette": [
+        "#f1ece3",
+        "#324349",
+        "#a5adac",
+        "#768183",
+        "#698185",
+        "#708181",
+        "#708184"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        278,
+        192
+      ],
+      "file": "assets/universe/svg/technical-perforated-mounting-rail.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 7612,
+      "compressedTransferBytes": 7612,
+      "svgPathCount": 0,
+      "sha256": "0686af60f96e473229cb6491c514a4c286cd7f65c6bdacd6a596df0f0afaff88",
+      "processing": {
+        "validation": {
+          "width": 282,
+          "height": 196,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.5530286582718194,
+          "translucentFraction": 0.44574106238239974,
+          "opaqueFraction": 0.0012302793457808655,
+          "visibleBoundingBox": [
+            0,
+            0,
+            282,
+            196
+          ],
+          "sha256": "c5914a769c13b9a8865ea5cbe93a1d2647ba1cbcdbe530a3e662b158b09319f6",
+          "belowCleanupAlphaFraction": 0.6513786365610074
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 5436,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/technical-perforated-mounting-rail/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0025279872632813804,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9997123491198532
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0025138260432378086,
+            "p95AbsoluteError": 0.01176470588235301,
+            "ssim": 0.9997022333276554
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/technical-perforated-mounting-rail/technical-perforated-mounting-rail.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.0075475149292330845,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9942139372566345
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007501716274039592,
+          "p95AbsoluteError": 0.04313725490196074,
+          "ssim": 0.9939913514306145
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        139
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

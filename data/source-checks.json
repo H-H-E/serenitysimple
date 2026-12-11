@@ -1,0 +1,569 @@
+[
+  {
+    "url": "https://www.serenitypower.ca/",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/careers",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/careers",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/dair-aviation-funding",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/dair-aviation-funding",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/serenity-dair-funding.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/serenity-dair-funding.webp",
+    "contentType": "image/webp",
+    "bytes": 189118,
+    "sha256": "e6e721b985fb29fe5372e3015deb6de5d9bb0657f8a74c324dea4a0d94c96702",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/michael-pastula-cto",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/michael-pastula-cto",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/michael-pastula-cto.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/michael-pastula-cto.webp",
+    "contentType": "image/webp",
+    "bytes": 131112,
+    "sha256": "094d4bbd9a79580b50231b9c955ab0763bf090b963e3a9b27e23209e430feb5d",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+    "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bytes": 3956799,
+    "sha256": "8fe4df3397c0a23ac79711db7fc5346dc54994b42cf78650ca3289ddd20db7d1",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/pre-seed-funding-round",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/pre-seed-funding-round",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/serenity-pre-seed-round.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/serenity-pre-seed-round.webp",
+    "contentType": "image/webp",
+    "bytes": 247908,
+    "sha256": "50ef8d2d0be84c2d8468383631e22849de6ed906acd57cbcaf3436c7c72120d6",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+    "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bytes": 8435976,
+    "sha256": "6bff2f063ed56e902bc9c35fe9961edbcf9272e4c4ac40723bbff106bbd01025",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/serenity-team-shot.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/serenity-team-shot.webp",
+    "contentType": "image/webp",
+    "bytes": 63418,
+    "sha256": "28b0813da3bc426dee9ac881098805d25c1000c334d556dbbc4ab97230b1f09b",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/ngif-accelerator-grant",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/ngif-accelerator-grant.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant.webp",
+    "contentType": "image/webp",
+    "bytes": 139572,
+    "sha256": "89f842226aabbfb352c06f6dee3941dc6417235adaab9d8f78ba8f710ec32a3e",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+    "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bytes": 3844114,
+    "sha256": "56e05ed89d52c9ba1975b7a2da567c22ad906854e04b3f17845c4dee9beec81f",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/ngif-serenity-grant-cheque.jpeg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/ngif-serenity-grant-cheque.jpeg",
+    "contentType": "image/jpeg",
+    "bytes": 240161,
+    "sha256": "72561b57d6c056b978c9e4caa78ceac199f8d2f11fec89d806f5879dfcddcd8f",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/alberta-innovates-grant",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/alberta-innovates-grant",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/AB_Serenity.jpeg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/AB_Serenity.jpeg",
+    "contentType": "image/jpeg",
+    "bytes": 549957,
+    "sha256": "cd87dfa3a44b6d65c15fbcedd688c96a28b69e412e05595bce64ac2ccd689ca7",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+    "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bytes": 8909,
+    "sha256": "a0f6829374c1b55a93b30eae57498d1b5651719e0f879e25c4ce5e3311c8471d",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://altitudeaccelerator.ca/aleisha-cerny-of-serenity-power-a-founders-quest-for-better-answers-in-clean-energy/",
+    "status": 202,
+    "resolvedUrl": "https://altitudeaccelerator.ca/aleisha-cerny-of-serenity-power-a-founders-quest-for-better-answers-in-clean-energy/",
+    "contentType": "text/html",
+    "bytes": 255,
+    "sha256": "cf7c701ddafcc9c5de61545443b9f4450aef7f631e4a98e5c88cb222e934aba7",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://upnext.world/why-replacing-diesel-cant-wait/",
+    "status": 200,
+    "resolvedUrl": "https://upnext.world/why-replacing-diesel-cant-wait/",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 39162,
+    "sha256": "8b982875a8f07eff5923bae97cb3b2f1ac3bf54be6ba58c24ff5468eabfb5f22",
+    "title": "Why Replacing Diesel Can’t Wait",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://www.calgaryeconomicdevelopment.com/newsroom/startup-serenity-power-moves-to-calgary-to-scale-clean-energy-solutions/",
+    "status": 200,
+    "resolvedUrl": "https://www.calgaryeconomicdevelopment.com/news/startup-serenity-power-moves-to-calgary-to-scale-clean-energy-solutions/",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 50866,
+    "sha256": "0a6eda7f603ae3c0fa8ad7d7787303407ad6a36176d79d9d63acca8e3a9eea3c",
+    "title": "Startup Serenity Power moves to Calgary to scale clean energy solutions  | CED",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/",
+    "status": 200,
+    "resolvedUrl": "https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 121218,
+    "sha256": "40ec9e20abd8fa1b5ccd6bb181ec784be0a99b73139d743b79c5036b0f02dd0c",
+    "title": "Serenity Power wins $100K Women+ Pitch Prize at Elevate | BetaKit",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://www.blackventures.org/blackleaders/aleisha-cerny",
+    "status": 200,
+    "resolvedUrl": "https://www.blackventures.org/blackleaders/aleisha-cerny",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 82988,
+    "sha256": "2b66e3b533dfc8537852917cb35148bb247156c9e71a252940ea52b67bb5e716",
+    "title": "Aleisha Cerny: Winning $100K at StartupFest and the Future of Fuel Cells",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://news.engineering.utoronto.ca/this-u-of-t-engineering-startup-aims-to-provide-clean-distributed-power-with-compact-fuel-cells/",
+    "status": 200,
+    "resolvedUrl": "https://news.engineering.utoronto.ca/this-u-of-t-engineering-startup-aims-to-provide-clean-distributed-power-with-compact-fuel-cells/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 219930,
+    "sha256": "2c2a93c186f3b6f92cacd4ce2be1f5f100bcc8169f9b45dee91f4eb741ad840b",
+    "title": "This U of T Engineering startup aims to provide clean distributed power with compact fuel cells - U of T Engineering News",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://www.cbc.ca/news/canada/calgary/bakx-careers-in-energy-sidhu-oilpatch-alberta-9.7230589",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://betakit.com/serenity-power-announces-1-million-pre-seed-investment/",
+    "status": 200,
+    "resolvedUrl": "https://betakit.com/serenity-power-announces-1-million-pre-seed-investment/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 118092,
+    "sha256": "3b0ae09df4db74da320c156ea0ed5728a723f9d0b4007940989d46cdab3669b7",
+    "title": "Serenity Power announces $1 million pre-seed investment | BetaKit",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://www.serenitypower.ca/team/aleisha-reese-cerny.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/team/aleisha-reese-cerny.webp",
+    "contentType": "image/webp",
+    "bytes": 37216,
+    "sha256": "70a1a5028db5eac21e2dcdd19fcf899b0cfaa3fee327c8b10a039ad16865199d",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/team/yvonne-liu.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/team/yvonne-liu.webp",
+    "contentType": "image/webp",
+    "bytes": 15474,
+    "sha256": "13f1d8039a372c10b92bbf5c72c37c86986dbab2e72cbb03a2bfd90a755166c4",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/team/michael-pastula.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/team/michael-pastula.webp",
+    "contentType": "image/webp",
+    "bytes": 22232,
+    "sha256": "8b7179023e08d33fc719cd376ae3e12560720a8259e5c320bb143ba8066d8147",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/team/yifei-yan.webp",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/team/yifei-yan.webp",
+    "contentType": "image/webp",
+    "bytes": 20582,
+    "sha256": "0504844feb6c9de9dfd3575978f22e7e2587afccb5c60b768abce57aee4dae8c",
+    "title": null,
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://www.serenitypower.ca/careers/lab-technician",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/careers/lab-technician",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://docs.google.com/document/d/1NTCNj6DSlz4n02GYWuDysDkhw29Q-fB6GpDkONL94gw/edit",
+    "status": 401,
+    "error": "HTTP Error 401: Unauthorized",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/careers/fabrication-materials",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/careers/fabrication-materials",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://docs.google.com/document/d/1dOUwI_JoaLV9_bfLyL3WoAz6zwtuGWm8I-busCPn1XY/edit",
+    "status": 401,
+    "error": "HTTP Error 401: Unauthorized",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/careers/mechanical-engineering",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/careers/mechanical-engineering",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5107,
+    "sha256": "ef26962e6e547b8b8137fb1f71df12b7d7400bdcfff38f059edb31451e478d3a",
+    "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+    "checkedAt": "2026-12-11",
+    "note": "HTML source inspected; SPA routes also confirmed in routing table"
+  },
+  {
+    "url": "https://docs.google.com/document/d/10704GOSm-nhPf0wo57v0SE9tZLPoFS3tLqcDCl44K1w/edit",
+    "status": 401,
+    "error": "HTTP Error 401: Unauthorized",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.linkedin.com/company/105534097/",
+    "status": 200,
+    "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fcompany%2F105534097%2F",
+    "contentType": "text/html",
+    "bytes": 398448,
+    "sha256": "bce23e792d8149c00a31f744b9abbb4013fff3c2190d3af31d76fd868eb7c63c",
+    "title": "LinkedIn Login, Sign in | LinkedIn",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://www.dairhub.com",
+    "status": 200,
+    "resolvedUrl": "https://www.dairhub.com",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 723726,
+    "sha256": "1491a9467e6cc02524c692a256c28fc566e53e63563930ed6f72d3262634e3e5",
+    "title": "DAIR - Downsview Aerospace Innovation &amp; Research",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://www.netl.doe.gov/carbon-management/sofc/operating-principle",
+    "status": 200,
+    "resolvedUrl": "https://www.netl.doe.gov/carbon-management/sofc/operating-principle",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 35400,
+    "sha256": "2785d9330fed14e0265e9622f82f3d25b6293fadb568497f2b06b4b9d91ad235",
+    "title": "SOFC OPERATING PRINCIPLE | netl.doe.gov",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://keslerlab.mie.utoronto.ca/background/",
+    "status": 200,
+    "resolvedUrl": "https://keslerlab.mie.utoronto.ca/background/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 36585,
+    "sha256": "bbc4f24acfb2a509e44e20d2a7cd79ca76a8a3f53bb2a20eba518ab74e5255f3",
+    "title": "Fuel Cell Materials and Manufacturing Laboratory  Background",
+    "checkedAt": "2026-12-11",
+    "note": null
+  },
+  {
+    "url": "https://www.serenitypower.ca/assets/SERENITY%20POWER%20LOGOS_1749350946307-BcHuiog3.png",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/assets/SERENITY%20POWER%20LOGOS_1749350946307-BcHuiog3.png",
+    "contentType": "image/png",
+    "bytes": 72195,
+    "sha256": "b314d36dc9217c129cd5c9feb5f3d15e591174408ce3b62fae8c9f67fdc1bdba",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/hero/homepage-bg-1600.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/hero/homepage-bg-1600.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 157508,
+    "sha256": "aeedaf6116006298bbc240c0b12bc1c9212524ac54988c1c0e917c814b580961",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/hero/homepage-bg-960.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/hero/homepage-bg-960.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 55049,
+    "sha256": "6285a698e2c563cd3ee4787fdae245048862de9a9bc4240b834652d275089373",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/hero/homepage-bg-2400.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/hero/homepage-bg-2400.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 351929,
+    "sha256": "518b577f95a7e90d9d6c8c00313af92c139433e7985a4c3dfa1323e688f11f9f",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/hero/homepage-bg-blur.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/hero/homepage-bg-blur.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 354,
+    "sha256": "12fa98c77d715bd4bdef8fce2d873a190bed4cc300fb5960fad944ca287bcbc3",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/altitude-accelerator-founder-quest.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/altitude-accelerator-founder-quest.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 272803,
+    "sha256": "66e0830f31eeb2181bed31d3521bca49519987df0ab0c49522cadb8430226745",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/upnext-aleisha-cerny.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/upnext-aleisha-cerny.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 127131,
+    "sha256": "bdb710fd5f38ef6b5d78bf33b7f91a1ed5948a74dcf65c8cbc33628d763920ba",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/calgary-economic-development.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/calgary-economic-development.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 129682,
+    "sha256": "9a22630c0713063cf305fa779ae049829f544c90f52360250e5cc495e97bbbde",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/betakit-elevate.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/betakit-elevate.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 99755,
+    "sha256": "e0cf7b8c5049a184b3f02089a4fe1fed34ba2a27318869a6728b58016603bce0",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/aleisha-cerny-startupfest.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/aleisha-cerny-startupfest.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 153180,
+    "sha256": "8371846fa686cd3f1cc8a364afdda4c19d14a0f7d50274e6fb02f9a835cca798",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/news/utoronto-fuel-cells.jpg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/news/utoronto-fuel-cells.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 236477,
+    "sha256": "57ff2ea6d8bdc0a38641508385d0ee61287507470f4059cb36f078343a7dfcb5",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://i.cbc.ca/ais/bac7ab00-ecf2-4244-b3a0-99a35f37ac0b,1781121333418/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://cdn.betakit.com/wp-content/uploads/2026/04/image1-3.png",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/favicon.svg",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/favicon.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 819,
+    "sha256": "54152e0cbceb1d7b3a6f0b3bc59ccb564a572e57607c86b0eefc14db59bb96c1",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/favicon-32x32.png",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/favicon-32x32.png",
+    "contentType": "image/png",
+    "bytes": 997,
+    "sha256": "0fbb2ae315f634d7b914b4596a3072868beaa23b9c7ba45e80745fefcd458b60",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/favicon-16x16.png",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/favicon-16x16.png",
+    "contentType": "image/png",
+    "bytes": 1024,
+    "sha256": "e89d06339ff5cb1ec14d9aebec9b0641f37fdab0bc8930305ce5afed1555a8af",
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "url": "https://www.serenitypower.ca/apple-touch-icon.png",
+    "status": 200,
+    "resolvedUrl": "https://www.serenitypower.ca/apple-touch-icon.png",
+    "contentType": "image/png",
+    "bytes": 55382,
+    "sha256": "7c55e9c0533eca457afbc61583ec45a5ea6ed61fe07d8e536ac21ade259c172c",
+    "checkedAt": "2026-12-11"
+  }
+]

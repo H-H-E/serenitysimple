@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 258,
+    "height": 234,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.12972901344994367,
+    "translucentFraction": 0.8681673623534089,
+    "opaqueFraction": 0.0021036241966474523,
+    "visibleBoundingBox": [
+      0,
+      0,
+      258,
+      234
+    ],
+    "sha256": "c451712556541e7ce0eae579c52ffb4e0ce8c4acd1cf2106c4b5158f52490986",
+    "belowCleanupAlphaFraction": 0.31097197376267144
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 10942,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-high-temperature-insulation-block/machinery-a-high-temperature-insulation-block.webp",
+      "bytes": 19286,
+      "transferBytes": 19286,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007335695160592561,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9869773937927884
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00798415834895543,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9856913943987956
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004607586825579904,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9965756129874446
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004585928489042676,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9966205167008771
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-high-temperature-insulation-block/machinery-a-high-temperature-insulation-block.avif",
+      "bytes": 18038,
+      "transferBytes": 18038,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.0054869395802668326,
+          "p95AbsoluteError": 0.019607843137254832,
+          "ssim": 0.9952699013306162
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006160519376813646,
+          "p95AbsoluteError": 0.0196078431372549,
+          "ssim": 0.9939342163526901
+        },
+        "alphaIntersectionOverUnion": 0.9998780814903319
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.003902153018069973,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.9985040338776201
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.003854991669870562,
+            "p95AbsoluteError": 0.015686274509803866,
+            "ssim": 0.998565565816997
+          },
+          "alphaIntersectionOverUnion": 0.9999277561046092
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-high-temperature-insulation-block/machinery-a-high-temperature-insulation-block.svg",
+      "bytes": 80159,
+      "transferBytes": 27503,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.041516216018419996,
+          "p95AbsoluteError": 0.207843137254902,
+          "ssim": 0.8090713030175302
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05875515161120876,
+          "p95AbsoluteError": 0.22745098039215694,
+          "ssim": 0.6340946766065957
+        },
+        "alphaIntersectionOverUnion": 0.9854846074355339
+      },
+      "pathCount": 42,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.036722222222222226,
+            "p95AbsoluteError": 0.1843137254901961,
+            "ssim": 0.8427526755513417
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.05053646033576829,
+            "p95AbsoluteError": 0.18039215686274512,
+            "ssim": 0.7834268851279154
+          },
+          "alphaIntersectionOverUnion": 0.9836554860716316
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10772,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012598201711623874,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9530421200736593
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012538330986169789,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9531850914516344
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-high-temperature-insulation-block/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10772,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012598201711623874,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9530421200736593
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012538330986169789,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9531850914516344
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-high-temperature-insulation-block/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "input": {
+    "width": 298,
+    "height": 118,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.3234273689000114,
+    "translucentFraction": 0.6734159936298487,
+    "opaqueFraction": 0.0031566374701399156,
+    "visibleBoundingBox": [
+      0,
+      0,
+      298,
+      118
+    ],
+    "sha256": "016806fe67a6ed0722b52aa8be251af01725c013ecea1b8c246fce6f4971478e",
+    "belowCleanupAlphaFraction": 0.537709020589239
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 6,
+    "removedPixels": 7535,
+    "removedComponents": 0,
+    "sourceCropBox": [
+      4,
+      4,
+      294,
+      114
+    ]
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/landscape-foreground-crag-right/landscape-foreground-crag-right.webp",
+      "bytes": 7450,
+      "transferBytes": 7450,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.022565615587927957,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.9412390589325876
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.02183735939516872,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.939666951370279
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/landscape-foreground-crag-right/landscape-foreground-crag-right.avif",
+      "bytes": 3609,
+      "transferBytes": 3609,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.022540086463007356,
+          "p95AbsoluteError": 0.15294117647058825,
+          "ssim": 0.9426361919353516
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.021744339951236504,
+          "p95AbsoluteError": 0.15294117647058825,
+          "ssim": 0.9415956681852455
+        },
+        "alphaIntersectionOverUnion": 0.9994270435446906
+      },
+      "pathCount": 0,
+      "qualityEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/landscape-foreground-crag-right/landscape-foreground-crag-right.svg",
+      "bytes": 6200,
+      "transferBytes": 2714,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03790804597701149,
+          "p95AbsoluteError": 0.2509803921568627,
+          "ssim": 0.8134593662880957
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.025803552769070013,
+          "p95AbsoluteError": 0.18823529411764706,
+          "ssim": 0.8745175921791657
+        },
+        "alphaIntersectionOverUnion": 0.965992251399053
+      },
+      "pathCount": 6,
+      "tracer": "vtracer",
+      "qualityEligible": true
+    }
+  ],
+  "selectedFormat": "svg",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "svg",
+  "selectionRule": "Smallest compressed transfer among requested formats passing recorded SSIM and alpha IoU thresholds. An explicit format request may prefer vector scalability over absolute smallest transfer.",
+  "status": "passed"
+}

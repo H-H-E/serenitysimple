@@ -1,0 +1,177 @@
+{
+  "p": 0.86,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: From research to reality.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 153
+    },
+    {
+      "label": "a: November 5, 2026 \u00b7 Company release $75,000 DAIR funding for aviation e",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 174,
+      "x1": 351,
+      "y1": 262
+    },
+    {
+      "label": "time: November 5, 2026 \u00b7 Company release",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 185,
+      "x1": 326,
+      "y1": 196
+    },
+    {
+      "label": "strong: $75,000",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 22,
+      "fontWeight": 440,
+      "x0": 24,
+      "y0": 203,
+      "x1": 326,
+      "y1": 230
+    },
+    {
+      "label": "span: DAIR funding for aviation electrification and remote power.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 237,
+      "x1": 326,
+      "y1": 252
+    },
+    {
+      "label": "a: May 11, 2026 \u00b7 Company release Engineering leadership Michael Pastula ",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 262,
+      "x1": 351,
+      "y1": 350
+    },
+    {
+      "label": "time: May 11, 2026 \u00b7 Company release",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 273,
+      "x1": 326,
+      "y1": 284
+    },
+    {
+      "label": "strong: Engineering leadership",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 22,
+      "fontWeight": 440,
+      "x0": 24,
+      "y0": 291,
+      "x1": 326,
+      "y1": 318
+    },
+    {
+      "label": "span: Michael Pastula appointed Chief Technology Officer.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 325,
+      "x1": 326,
+      "y1": 340
+    },
+    {
+      "label": "a: April 27, 2026 \u00b7 Company release $1.165M CAD Oversubscribed pre-seed r",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 350,
+      "x1": 351,
+      "y1": 438
+    },
+    {
+      "label": "time: April 27, 2026 \u00b7 Company release",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 9,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 361,
+      "x1": 326,
+      "y1": 372
+    },
+    {
+      "label": "strong: $1.165M CAD",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 22,
+      "fontWeight": 440,
+      "x0": 24,
+      "y0": 379,
+      "x1": 326,
+      "y1": 406
+    },
+    {
+      "label": "span: Oversubscribed pre-seed round led by Avatar Ventures.",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 413,
+      "x1": 326,
+      "y1": 428
+    },
+    {
+      "label": "a: All announcements & coverage",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 456,
+      "x1": 225,
+      "y1": 498
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 13,
+  "loadedSVGs": 2,
+  "domElements": 825,
+  "contrastAudits": []
+}

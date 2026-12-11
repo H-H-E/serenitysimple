@@ -1,0 +1,87 @@
+{
+  "p": 0.49999375,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 565,
+      "y0": 23,
+      "x1": 644,
+      "y1": 67
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 669,
+      "y0": 23,
+      "x1": 730,
+      "y1": 67
+    },
+    {
+      "label": "h2: Power where the work is.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 54,
+      "fontWeight": 450,
+      "x0": 54,
+      "y0": 140,
+      "x1": 668,
+      "y1": 251
+    },
+    {
+      "label": "p: Remote oil and gas sites need dependable electricity for instrumentati",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 17,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 273,
+      "x1": 664,
+      "y1": 357
+    },
+    {
+      "label": "p: Serenity\u2019s NGIF-supported development is directed toward natural gas o",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 375,
+      "x1": 634,
+      "y1": 422
+    },
+    {
+      "label": "a: The NGIF announcement",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 444,
+      "x1": 234,
+      "y1": 486
+    },
+    {
+      "label": "p: Potential application. The landscape represents a conceptual site, not",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 54,
+      "y0": 506,
+      "x1": 634,
+      "y1": 523
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 768,
+  "viewport": [
+    768,
+    1024
+  ],
+  "activeScene": 8,
+  "loadedSVGs": 2,
+  "domElements": 830,
+  "contrastAudits": []
+}

@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 253,
+    "height": 155,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.14009945174040545,
+    "translucentFraction": 0.8560754813209231,
+    "opaqueFraction": 0.003825066938671427,
+    "visibleBoundingBox": [
+      0,
+      0,
+      253,
+      155
+    ],
+    "sha256": "c7a26dcbc0570485c475628150695106e98af5c4dc205beb365ac4f49082e63b",
+    "belowCleanupAlphaFraction": 0.33471885758000763
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 7634,
+    "removedComponents": 2
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-b-industrial-water-pump-station/applications-b-industrial-water-pump-station.webp",
+      "bytes": 19354,
+      "transferBytes": 19354,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.009141593311216278,
+          "p95AbsoluteError": 0.03137254901960784,
+          "ssim": 0.993547700115373
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.00865408477981698,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9919399815654674
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005479587003883679,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9987029427234164
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.00546481007862082,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9986470560067191
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-b-industrial-water-pump-station/applications-b-industrial-water-pump-station.avif",
+      "bytes": 15671,
+      "transferBytes": 15671,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00791940525625865,
+          "p95AbsoluteError": 0.02745098039215685,
+          "ssim": 0.9963069996715631
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007404029570517484,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9948979431213628
+        },
+        "alphaIntersectionOverUnion": 0.9996333116036505
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004972719522591646,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9991879995058037
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0048227716207255855,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992866383668215
+          },
+          "alphaIntersectionOverUnion": 0.9997687326549491
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-b-industrial-water-pump-station/applications-b-industrial-water-pump-station.svg",
+      "bytes": 29635,
+      "transferBytes": 11782,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06326454046279144,
+          "p95AbsoluteError": 0.23529411764705882,
+          "ssim": 0.7398850090528056
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.05159953632521903,
+          "p95AbsoluteError": 0.16862745098039217,
+          "ssim": 0.7624673275978917
+        },
+        "alphaIntersectionOverUnion": 0.9399417802972269
+      },
+      "pathCount": 104,
+      "tracer": "vtracer",
+      "qualityEligible": false,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05280003788955196,
+            "p95AbsoluteError": 0.18823529411764706,
+            "ssim": 0.841777829021815
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.044601307189542486,
+            "p95AbsoluteError": 0.14117647058823535,
+            "ssim": 0.8485552249252122
+          },
+          "alphaIntersectionOverUnion": 0.9455440131219246
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12854,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012194112333280195,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9855767123311996
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.012167118337850046,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.98453459407457
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-b-industrial-water-pump-station/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12854,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012194112333280195,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.9855767123311996
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.012167118337850046,
+        "p95AbsoluteError": 0.0431372549019608,
+        "ssim": 0.98453459407457
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-b-industrial-water-pump-station/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

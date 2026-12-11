@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 276,
+    "height": 168,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.16403554175293306,
+    "translucentFraction": 0.8340665976535542,
+    "opaqueFraction": 0.0018978605935127675,
+    "visibleBoundingBox": [
+      0,
+      0,
+      276,
+      168
+    ],
+    "sha256": "f33c36ed4b902063244387629f5af2667616502710230366584e177d24225c97",
+    "belowCleanupAlphaFraction": 0.3495514147688061
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 8604,
+    "removedComponents": 2
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/applications-a-raised-server-room-floor-bay/applications-a-raised-server-room-floor-bay.webp",
+      "bytes": 19750,
+      "transferBytes": 19750,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.008080369829091055,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9943112391981773
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007790954546069634,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9928856817897439
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004839953075247191,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9989550074378887
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004840719193660369,
+            "p95AbsoluteError": 0.019607843137254832,
+            "ssim": 0.9988806556571073
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/applications-a-raised-server-room-floor-bay/applications-a-raised-server-room-floor-bay.avif",
+      "bytes": 16008,
+      "transferBytes": 16008,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.007063723234865603,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9960133402143799
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006739970545384014,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9947441579206046
+        },
+        "alphaIntersectionOverUnion": 0.9996897835378464
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00449203955086308,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9992674664974112
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004396083219612631,
+            "p95AbsoluteError": 0.01568627450980392,
+            "ssim": 0.9992742914405824
+          },
+          "alphaIntersectionOverUnion": 0.9998826979472141
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/applications-a-raised-server-room-floor-bay/applications-a-raised-server-room-floor-bay.svg",
+      "bytes": 25380,
+      "transferBytes": 9639,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.06279801373045192,
+          "p95AbsoluteError": 0.2705882352941177,
+          "ssim": 0.7514378684340692
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.050645842072738916,
+          "p95AbsoluteError": 0.19607843137254904,
+          "ssim": 0.7788498301668791
+        },
+        "alphaIntersectionOverUnion": 0.9613778013526058
+      },
+      "pathCount": 45,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05277205583087936,
+            "p95AbsoluteError": 0.21568627450980388,
+            "ssim": 0.8278413012560318
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04175632646220881,
+            "p95AbsoluteError": 0.16078431372549018,
+            "ssim": 0.8577129314085152
+          },
+          "alphaIntersectionOverUnion": 0.96175110007898
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 10898,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.012070234651237542,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9874802188513103
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.01207318118504232,
+          "p95AbsoluteError": 0.04705882352941171,
+          "ssim": 0.9861215801888383
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/applications-a-raised-server-room-floor-bay/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 10898,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.012070234651237542,
+        "p95AbsoluteError": 0.04313725490196085,
+        "ssim": 0.9874802188513103
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.01207318118504232,
+        "p95AbsoluteError": 0.04705882352941171,
+        "ssim": 0.9861215801888383
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/applications-a-raised-server-room-floor-bay/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

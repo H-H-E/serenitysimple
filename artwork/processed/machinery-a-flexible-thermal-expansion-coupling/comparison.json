@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 248,
+    "height": 187,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.16141969984474727,
+    "translucentFraction": 0.8373512161462826,
+    "opaqueFraction": 0.001229084008970157,
+    "visibleBoundingBox": [
+      0,
+      0,
+      248,
+      187
+    ],
+    "sha256": "c5f67ecfb4b43fbb7e8e0881f24a1379ae554997f4027a3f747dee7cd8cb51e0",
+    "belowCleanupAlphaFraction": 0.28467310677936863
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 5716,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/machinery-a-flexible-thermal-expansion-coupling.webp",
+      "bytes": 20340,
+      "transferBytes": 20340,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00819307597686881,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9968577600879828
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.008419359348592522,
+          "p95AbsoluteError": 0.027450980392156876,
+          "ssim": 0.9955528939079186
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.005784333005571943,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9993904815737494
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0057618138700908095,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9993624123076686
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/machinery-a-flexible-thermal-expansion-coupling.avif",
+      "bytes": 17195,
+      "transferBytes": 17195,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.006706280350102205,
+          "p95AbsoluteError": 0.023529411764705854,
+          "ssim": 0.9978566809089544
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006941188872766058,
+          "p95AbsoluteError": 0.023529411764705882,
+          "ssim": 0.9966024479164703
+        },
+        "alphaIntersectionOverUnion": 0.9998774021515923
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004986368982204485,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9995831399307584
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0049225904717836,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9996188662708693
+          },
+          "alphaIntersectionOverUnion": 0.9999160792212152
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/machinery-a-flexible-thermal-expansion-coupling.svg",
+      "bytes": 58175,
+      "transferBytes": 21658,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.067696808468658,
+          "p95AbsoluteError": 0.26274509803921564,
+          "ssim": 0.8283468371990608
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.059103959564390414,
+          "p95AbsoluteError": 0.21568627450980388,
+          "ssim": 0.8535501474869002
+        },
+        "alphaIntersectionOverUnion": 0.9838072550734253
+      },
+      "pathCount": 185,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.05522902809107911,
+            "p95AbsoluteError": 0.19999999999999996,
+            "ssim": 0.8916350878177923
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.04759573524591744,
+            "p95AbsoluteError": 0.1647058823529412,
+            "ssim": 0.9091125532183758
+          },
+          "alphaIntersectionOverUnion": 0.9812252964426877
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 12704,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.014047006882223087,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9927037247674103
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.014005626974851752,
+          "p95AbsoluteError": 0.04705882352941182,
+          "ssim": 0.9923554086856545
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 12704,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.014047006882223087,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.9927037247674103
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.014005626974851752,
+        "p95AbsoluteError": 0.04705882352941182,
+        "ssim": 0.9923554086856545
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/machinery-a-flexible-thermal-expansion-coupling/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

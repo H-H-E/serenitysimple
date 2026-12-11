@@ -1,0 +1,18 @@
+{
+  "name": "serenity-cinematic-universe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 8124 --bind 0.0.0.0",
+    "build": "node tools/build-production.mjs",
+    "preview": "python -m http.server 8124 --bind 0.0.0.0 --directory dist",
+    "qa": "python tools/qa/review.py",
+    "assets:gallery": "python tools/assets/gallery.py --help",
+    "generate": "python tools/build-site.py && python tools/build-content.py && python tools/build-scenes.py"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "description": "Static, source-qualified industrial atlas for Serenity Power. No runtime dependencies."
+}

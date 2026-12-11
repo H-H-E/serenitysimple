@@ -1,0 +1,203 @@
+{
+  "sheetSize": [
+    1122,
+    1402
+  ],
+  "gridX": [
+    0,
+    284,
+    561,
+    835,
+    1122
+  ],
+  "gridY": [
+    0,
+    305,
+    586,
+    874,
+    1122,
+    1402
+  ],
+  "assets": [
+    {
+      "id": "infrastructure-b-electrical-substation-bay",
+      "box": [
+        16,
+        84,
+        264,
+        196
+      ]
+    },
+    {
+      "id": "infrastructure-b-lattice-transmission-pylon",
+      "box": [
+        303,
+        28,
+        241,
+        272
+      ]
+    },
+    {
+      "id": "infrastructure-b-two-pole-distribution-structure",
+      "box": [
+        614,
+        40,
+        191,
+        258
+      ]
+    },
+    {
+      "id": "infrastructure-b-pad-mounted-transformer",
+      "box": [
+        855,
+        95,
+        248,
+        186
+      ]
+    },
+    {
+      "id": "infrastructure-b-medium-voltage-switchgear-cabinet",
+      "box": [
+        17,
+        372,
+        259,
+        198
+      ]
+    },
+    {
+      "id": "infrastructure-b-cable-tray-bridge",
+      "box": [
+        291,
+        351,
+        267,
+        226
+      ]
+    },
+    {
+      "id": "infrastructure-b-underground-cable-access-chamber",
+      "box": [
+        569,
+        357,
+        258,
+        224
+      ]
+    },
+    {
+      "id": "infrastructure-b-compact-power-conversion-shelter",
+      "box": [
+        845,
+        365,
+        265,
+        207
+      ]
+    },
+    {
+      "id": "infrastructure-b-industrial-vent-stack",
+      "box": [
+        42,
+        612,
+        165,
+        262
+      ]
+    },
+    {
+      "id": "infrastructure-b-louvered-equipment-room-wall",
+      "box": [
+        298,
+        638,
+        246,
+        230
+      ]
+    },
+    {
+      "id": "infrastructure-b-open-steel-service-gantry",
+      "box": [
+        566,
+        629,
+        261,
+        239
+      ]
+    },
+    {
+      "id": "infrastructure-b-steel-maintenance-stairs",
+      "box": [
+        848,
+        647,
+        257,
+        227
+      ]
+    },
+    {
+      "id": "infrastructure-b-raised-service-walkway",
+      "box": [
+        12,
+        874,
+        269,
+        243
+      ]
+    },
+    {
+      "id": "infrastructure-b-concrete-machinery-foundation",
+      "box": [
+        292,
+        960,
+        266,
+        132
+      ]
+    },
+    {
+      "id": "infrastructure-b-modular-utility-enclosure",
+      "box": [
+        573,
+        935,
+        254,
+        165
+      ]
+    },
+    {
+      "id": "infrastructure-b-site-service-pickup-truck",
+      "box": [
+        843,
+        953,
+        269,
+        132
+      ]
+    },
+    {
+      "id": "infrastructure-b-fuel-storage-bund-platform",
+      "box": [
+        10,
+        1174,
+        269,
+        194
+      ]
+    },
+    {
+      "id": "infrastructure-b-air-handling-rooftop-assembly",
+      "box": [
+        291,
+        1180,
+        261,
+        184
+      ]
+    },
+    {
+      "id": "infrastructure-b-corrugated-workshop-building",
+      "box": [
+        564,
+        1180,
+        268,
+        180
+      ]
+    },
+    {
+      "id": "infrastructure-b-low-profile-railway-service-shed",
+      "box": [
+        847,
+        1188,
+        267,
+        186
+      ]
+    }
+  ]
+}

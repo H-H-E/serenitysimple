@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "foreground-b-copper-busbar-corner-frame",
+      "name": "Copper busbar corner frame",
+      "category": "foreground-framing",
+      "intendedScenes": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "depthPlane": "near-camera-transition",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "system",
+        "electrochemistry",
+        "research",
+        "team",
+        "momentum"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Enclosure sliding panel left; Enclosure sliding panel right; Open louver panel edge; Ceramic plate closeup left edge.\nRow2: Ceramic plate closeup right edge; Copper busbar corner frame; Insulated pipe cross-section ring; Rectangular service hatch surround.\nRow3: Laboratory partition left column; Laboratory partition right column; Workbench front lip; Steel instrument rack side.\nRow4: Glass-free observation window frame; Drafting desk corner; Layered geological section border; Engraved architectural cornice.\nRow5: Flat laboratory ceiling beam; Diagonal structural brace; Portrait plinth left support; Portrait plinth right support.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-foreground-b.png",
+      "sourceSheetBox": [
+        306,
+        333,
+        226,
+        224
+      ],
+      "sourceSheetSha256": "8c5c1a56736f60691726c33830f4d386a32ffd7286331bf356508cb791dae81c",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/foreground-b-copper-busbar-corner-frame-89af51b22ce2.png",
+      "sourceSha256": "89af51b22ce2d3c2baee7d4b335b00b3a9d7843e107150a0f704a7611742d884",
+      "viewBox": [
+        0,
+        0,
+        226,
+        224
+      ],
+      "anchors": {
+        "center": [
+          113.0,
+          112.0
+        ],
+        "ground": [
+          113.0,
+          220
+        ]
+      },
+      "palette": [
+        "#9c8779",
+        "#535454",
+        "#e3ded7",
+        "#c0b4ab",
+        "#aab4af",
+        "#a2b4b6",
+        "#aab4b4"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        222,
+        220
+      ],
+      "file": "assets/universe/svg/foreground-b-copper-busbar-corner-frame.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 7388,
+      "compressedTransferBytes": 7388,
+      "svgPathCount": 0,
+      "sha256": "06814fee671ead6139f7777332cbe86db860f81604458534654b0de486fe9c97",
+      "processing": {
+        "validation": {
+          "width": 226,
+          "height": 224,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.3538440265486726,
+          "translucentFraction": 0.6449312579013906,
+          "opaqueFraction": 0.001224715549936789,
+          "visibleBoundingBox": [
+            0,
+            0,
+            226,
+            224
+          ],
+          "sha256": "89af51b22ce2d3c2baee7d4b335b00b3a9d7843e107150a0f704a7611742d884",
+          "belowCleanupAlphaFraction": 0.4944295195954488
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 7117,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/foreground-b-copper-busbar-corner-frame/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.00524501761927739,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9989358504289306
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.005243204515213989,
+            "p95AbsoluteError": 0.02352941176470591,
+            "ssim": 0.9988913582722838
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/foreground-b-copper-busbar-corner-frame/foreground-b-copper-busbar-corner-frame.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.009495180563808015,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9937271606704396
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.009484089258599063,
+          "p95AbsoluteError": 0.0431372549019608,
+          "ssim": 0.9933610419975204
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        198
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

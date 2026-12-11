@@ -1,0 +1,107 @@
+{
+  "p": 0.1725,
+  "boxes": [
+    {
+      "label": "button: Reading view",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 210,
+      "y0": 18,
+      "x1": 277,
+      "y1": 62
+    },
+    {
+      "label": "button: Index +",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "x0": 297,
+      "y0": 18,
+      "x1": 352,
+      "y1": 62
+    },
+    {
+      "label": "h2: A different way to make power.",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 32,
+      "fontWeight": 450,
+      "x0": 24,
+      "y0": 86,
+      "x1": 351,
+      "y1": 153
+    },
+    {
+      "label": "p: Conventional generators convert combustion into motion, then electrici",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 166,
+      "x1": 351,
+      "y1": 222
+    },
+    {
+      "label": "b: Combustion",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 24,
+      "y0": 237,
+      "x1": 156,
+      "y1": 251
+    },
+    {
+      "label": "span: Fuel \u2192 heat \u2192 motion \u2192 electricity",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 259,
+      "x1": 156,
+      "y1": 270
+    },
+    {
+      "label": "b: Electrochemistry",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 12,
+      "fontWeight": 550,
+      "x0": 176,
+      "y0": 237,
+      "x1": 302,
+      "y1": 251
+    },
+    {
+      "label": "span: Fuel + oxidant \u2192 electricity + heat",
+      "color": "rgb(29, 48, 52)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 176,
+      "y0": 259,
+      "x1": 302,
+      "y1": 270
+    },
+    {
+      "label": "p: Conceptual comparison. Illustrations explain operating principles, not",
+      "color": "rgb(75, 96, 101)",
+      "fontSize": 8.5,
+      "fontWeight": 400,
+      "x0": 24,
+      "y0": 282,
+      "x1": 351,
+      "y1": 309
+    }
+  ],
+  "overflow": [],
+  "brokenImages": [],
+  "horizontalOverflow": false,
+  "scrollWidth": 375,
+  "viewport": [
+    375,
+    667
+  ],
+  "activeScene": 2,
+  "loadedSVGs": 2,
+  "domElements": 844,
+  "contrastAudits": []
+}

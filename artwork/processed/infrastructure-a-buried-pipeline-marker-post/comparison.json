@@ -1,0 +1,199 @@
+{
+  "input": {
+    "width": 107,
+    "height": 217,
+    "sourceMode": "RGBA",
+    "sourceFormat": "PNG",
+    "hasAlphaChannel": true,
+    "transparentFraction": 0.033334768939230805,
+    "translucentFraction": 0.9657177311684396,
+    "opaqueFraction": 0.0009474998923295577,
+    "visibleBoundingBox": [
+      0,
+      0,
+      107,
+      217
+    ],
+    "sha256": "c012aef4586534eb3d9871eabc540f79c369d75fdd18e074269daf82fca1b4d3",
+    "belowCleanupAlphaFraction": 0.5531245962358413
+  },
+  "cleanup": {
+    "alphaFloor": 32,
+    "minComponentPixels": 2,
+    "removedPixels": 12069,
+    "removedComponents": 0
+  },
+  "candidates": [
+    {
+      "format": "webp",
+      "path": "artwork/processed/infrastructure-a-buried-pipeline-marker-post/infrastructure-a-buried-pipeline-marker-post.webp",
+      "bytes": 6132,
+      "transferBytes": 6132,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.00633631404526437,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9954550172197802
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.006789177333077739,
+          "p95AbsoluteError": 0.02352941176470591,
+          "ssim": 0.9943497124453661
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004130601189424719,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.9986730522092955
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0041230642407113,
+            "p95AbsoluteError": 0.019607843137254943,
+            "ssim": 0.998663106919404
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "avif",
+      "path": "artwork/processed/infrastructure-a-buried-pipeline-marker-post/infrastructure-a-buried-pipeline-marker-post.avif",
+      "bytes": 5332,
+      "transferBytes": 5332,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.005438356630965116,
+          "p95AbsoluteError": 0.019607843137254916,
+          "ssim": 0.9976041479320955
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.005913851823515056,
+          "p95AbsoluteError": 0.019607843137254943,
+          "ssim": 0.9964723853259597
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "pathCount": 0,
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.0035532002590826124,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992666983983239
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.0035030324442089146,
+            "p95AbsoluteError": 0.015686274509803977,
+            "ssim": 0.9992944950695433
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": true
+    },
+    {
+      "format": "svg",
+      "path": "artwork/processed/infrastructure-a-buried-pipeline-marker-post/infrastructure-a-buried-pipeline-marker-post.svg",
+      "bytes": 7920,
+      "transferBytes": 3450,
+      "quality": {
+        "ivory": {
+          "meanAbsoluteError": 0.03444975618626508,
+          "p95AbsoluteError": 0.17254901960784313,
+          "ssim": 0.8857654487693257
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.031165934366913284,
+          "p95AbsoluteError": 0.14901960784313728,
+          "ssim": 0.8773482581044075
+        },
+        "alphaIntersectionOverUnion": 0.9529320987654321
+      },
+      "pathCount": 22,
+      "tracer": "vtracer",
+      "qualityEligible": true,
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.02959712653830301,
+            "p95AbsoluteError": 0.14509803921568631,
+            "ssim": 0.9228092453526232
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.02782994759465348,
+            "p95AbsoluteError": 0.14901960784313725,
+            "ssim": 0.9023795568248255
+          },
+          "alphaIntersectionOverUnion": 0.9402033087502492
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "displayScaleEligible": false
+    }
+  ],
+  "selectedFormat": "webp",
+  "qualityThresholds": {
+    "minimumSsim": 0.7,
+    "minimumAlphaIoU": 0.95
+  },
+  "requestedFormat": "auto",
+  "selectionRule": "150px representative display SSIM >=0.86 on ivory and midnight, silhouette IoU >=0.95; smallest SVG/WebP transfer (AVIF retained as measured alternate for compatibility), SVG allowed up to35% premium for resolution independence. SVG raw size also <=max(12KB,1.2xWebP) to protect total library budget. Native-size details intentionally simplify in vector artwork.",
+  "status": "passed",
+  "rasterDeliveryTrials": [
+    {
+      "quality": 72,
+      "bytes": 5196,
+      "metrics": {
+        "ivory": {
+          "meanAbsoluteError": 0.007660130718954248,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9908923144282259
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.007627979137783059,
+          "p95AbsoluteError": 0.039215686274509776,
+          "ssim": 0.9906549221225471
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "path": "artwork/processed/infrastructure-a-buried-pipeline-marker-post/delivery-q72.webp"
+    }
+  ],
+  "selectedRasterDelivery": {
+    "quality": 72,
+    "bytes": 5196,
+    "metrics": {
+      "ivory": {
+        "meanAbsoluteError": 0.007660130718954248,
+        "p95AbsoluteError": 0.039215686274509776,
+        "ssim": 0.9908923144282259
+      },
+      "midnight": {
+        "meanAbsoluteError": 0.007627979137783059,
+        "p95AbsoluteError": 0.039215686274509776,
+        "ssim": 0.9906549221225471
+      },
+      "alphaIntersectionOverUnion": 1.0
+    },
+    "path": "artwork/processed/infrastructure-a-buried-pipeline-marker-post/delivery-q72.webp"
+  },
+  "rasterDeliveryThresholds": {
+    "nativeSSIM": 0.94,
+    "alphaIoU": 0.95
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "editorial-airport-service-vehicle-silhouette",
+      "name": "Airport service vehicle silhouette",
+      "category": "editorial-milestones",
+      "intendedScenes": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "depthPlane": "midground",
+      "physicalOrConceptualScale": "Conceptual illustration, proportioned within family; no dimensional specification implied.",
+      "animationCapabilities": [
+        "translate",
+        "scale",
+        "parent-depth-transform"
+      ],
+      "reuseOpportunities": [
+        "research",
+        "team",
+        "momentum",
+        "contact"
+      ],
+      "dependencies": [],
+      "generationPrompt": "Create ONE transparent production asset sheet, portrait aspect ratio 4:5, exactly 4 columns and exactly 5 rows (20 objects total). Each object must sit alone centered in its equal-sized invisible grid cell with generous completely transparent gutters; no object may cross a cell edge. Read the list row by row, left to right. No grid lines, cell outlines, numbers or labels. Each object is distinct, finely detailed but vector-ready, clean closed contours, truly transparent RGBA background. Match the accompanying master illustration: contemporary Swiss/Japanese architectural engraving, fine precise graphite outlines, flat ivory #f4f1e9 planes, mineral-white #e2e5df, muted blue #587078, midnight #102b35, restrained copper #af633d accents. Upper-left light, orthographic three-quarter architectural camera. No gradients, shadows, grain, glow, typography, logos or watermarks. Strong closed silhouettes; crisp separated 3–7 flat colours; sparse fine parallel hatching. All machinery is conceptual, not an actual proprietary product.\nRow1: Closed engineering field notebook; Unrolled technical drawing without text; Vernier caliper instrument; Precision micrometer.\nRow2: Small laboratory microscope; Analytical balance; Programmable laboratory furnace; Electrochemical testing workstation.\nRow3: Ceramic research sample display; Architectural laboratory workbench; Aviation terminal silhouette; Airport service vehicle silhouette.\nRow4: Small grant-document folio without text; Contract folder without text; Three stacked research journals; Engineering award pedestal.\nRow5: Simple podium microphone; Laboratory sample shipping crate; Interlocking structural collaboration joint; Graduated test-tube rack.\nRender all20 completely, no omitted object, no decorative filler. Preserve appropriate industrial construction details. Use the attached image only as a style/palette reference; do not include its landscape background. Flat clean transparency everywhere outside the isolated objects.",
+      "referenceImage": "artwork/reference/master-composition.png",
+      "sourceSheet": "artwork/sources/sheet-editorial.png",
+      "sourceSheetBox": [
+        847,
+        674,
+        261,
+        150
+      ],
+      "sourceSheetSha256": "acfa8e0198b39d0af06d426d68407e6559ea9176ee6415b2797b2f1a070986f0",
+      "provenance": {
+        "method": "generated-asset-sheet; individual extraction; palette quantization; vector tracing",
+        "provider": "OpenAI built-in image generation (not Nano Banana)",
+        "reviewStatus": "sheet visually inspected; automated crop/quality gates"
+      },
+      "sourceImage": "artwork/source-crops/editorial-airport-service-vehicle-silhouette-fb3bfc37d005.png",
+      "sourceSha256": "fb3bfc37d005fce004889de7353499f693988c6d6534e10fe669d8b46fd0f09d",
+      "viewBox": [
+        0,
+        0,
+        261,
+        150
+      ],
+      "anchors": {
+        "center": [
+          130.5,
+          75.0
+        ],
+        "ground": [
+          130.5,
+          146
+        ]
+      },
+      "palette": [
+        "#cbcac4",
+        "#445457",
+        "#6c7f82",
+        "#787f7f",
+        "#997f6f",
+        "#787f75",
+        "#787f78"
+      ],
+      "boundingBox": [
+        4,
+        4,
+        257,
+        146
+      ],
+      "file": "assets/universe/svg/editorial-airport-service-vehicle-silhouette.webp",
+      "fileFormat": "webp",
+      "optimizedBytes": 8660,
+      "compressedTransferBytes": 8660,
+      "svgPathCount": 0,
+      "sha256": "5b078862cb867ade0a91fef85c2d454040da4ea5a5b85893510be9dcd7d62bb9",
+      "processing": {
+        "validation": {
+          "width": 261,
+          "height": 150,
+          "sourceMode": "RGBA",
+          "sourceFormat": "PNG",
+          "hasAlphaChannel": true,
+          "transparentFraction": 0.1958109833971903,
+          "translucentFraction": 0.8032694763729247,
+          "opaqueFraction": 0.0009195402298850574,
+          "visibleBoundingBox": [
+            0,
+            0,
+            261,
+            150
+          ],
+          "sha256": "fb3bfc37d005fce004889de7353499f693988c6d6534e10fe669d8b46fd0f09d",
+          "belowCleanupAlphaFraction": 0.3889910600255428
+        },
+        "cleanup": {
+          "alphaFloor": 32,
+          "minComponentPixels": 2,
+          "removedPixels": 7563,
+          "removedComponents": 0
+        },
+        "colors": 7,
+        "precision": 1,
+        "tolerance": 0.5,
+        "photograph": false,
+        "comparison": "artwork/processed/editorial-airport-service-vehicle-silhouette/comparison.json"
+      },
+      "displayScaleQA": {
+        "maxEdgePx": 150,
+        "metrics": {
+          "ivory": {
+            "meanAbsoluteError": 0.004703855702487714,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.9988275163872382
+          },
+          "midnight": {
+            "meanAbsoluteError": 0.004688858489132086,
+            "p95AbsoluteError": 0.019607843137254888,
+            "ssim": 0.998697936197497
+          },
+          "alphaIntersectionOverUnion": 1.0
+        },
+        "thresholdSSIM": 0.86,
+        "thresholdAlphaIoU": 0.95
+      },
+      "vectorCandidate": "artwork/processed/editorial-airport-service-vehicle-silhouette/editorial-airport-service-vehicle-silhouette.svg",
+      "referenceImages": [
+        "artwork/reference/master-composition.png",
+        "artwork/sources/sheet-landscape-a.png"
+      ],
+      "rasterDeliveryQuality": 72,
+      "nativeRasterQA": {
+        "ivory": {
+          "meanAbsoluteError": 0.01120585393577721,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9880542849756571
+        },
+        "midnight": {
+          "meanAbsoluteError": 0.011183063370275645,
+          "p95AbsoluteError": 0.04313725490196085,
+          "ssim": 0.9859077749956889
+        },
+        "alphaIntersectionOverUnion": 1.0
+      },
+      "rasterPixelDimensions": [
+        200,
+        115
+      ],
+      "productionResolutionPolicy": "Maximum 200 px for secondary objects displayed at roughly 150 px or less; original and SVG retained",
+      "productionRole": "secondary-detail"
+    }
+  ]
+}

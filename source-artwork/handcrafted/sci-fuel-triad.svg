@@ -1,0 +1,11 @@
+<svg viewBox="0 0 300 90" xmlns="http://www.w3.org/2000/svg">
+      <rect x="6" y="10" width="88" height="70" rx="2" fill="#FAF8F2" stroke="#1B232A" stroke-width="1.4"/>
+      <rect x="106" y="10" width="88" height="70" rx="2" fill="#FAF8F2" stroke="#1B232A" stroke-width="1.4"/>
+      <rect x="206" y="10" width="88" height="70" rx="2" fill="#FAF8F2" stroke="#1B232A" stroke-width="1.4"/>
+      <text x="50" y="42" text-anchor="middle" fill="#1B232A" font-family="Brygada 1918,serif" font-size="20">CH₄</text>
+      <text x="50" y="64" text-anchor="middle" fill="#647683" font-family="Commissioner,sans-serif" font-size="10">Natural Gas</text>
+      <text x="150" y="42" text-anchor="middle" fill="#1B232A" font-family="Brygada 1918,serif" font-size="20">H₂</text>
+      <text x="150" y="64" text-anchor="middle" fill="#647683" font-family="Commissioner,sans-serif" font-size="10">Hydrogen</text>
+      <text x="250" y="42" text-anchor="middle" fill="#1B232A" font-family="Brygada 1918,serif" font-size="16">CH₄/CO₂</text>
+      <text x="250" y="64" text-anchor="middle" fill="#647683" font-family="Commissioner,sans-serif" font-size="10">Biogas / RNG</text>
+    </svg>

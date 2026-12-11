@@ -1,0 +1,73 @@
+{
+  "constitutionVersion": "1.0.0",
+  "title": "Serenity Power — Cinematic Vector Universe Visual Constitution",
+  "aesthetic": "A cinematic industrial atlas of energy: contemporary Swiss graphic design, architectural engraving, scientific illustration, and Japanese editorial minimalism.",
+  "palette": {
+    "surfaces": {
+      "warmIvory": "#F4F1E8",
+      "mineralWhite": "#FAF8F2",
+      "parchment": "#E6E0D1",
+      "limestoneRule": "#C4BCAC",
+      "midnightBlue": "#0E1B26",
+      "deepGraphite": "#1B232A",
+      "slateMidnight": "#172A3A",
+      "technicalDarkRule": "#2D4456"
+    },
+    "atmospherics": {
+      "mutedAtmosphericBlue": "#3D6A85",
+      "ceruleanMist": "#739DB5",
+      "iceHaze": "#B5CFDD",
+      "borealPine": "#233A3F",
+      "slateHorizon": "#2C4554"
+    },
+    "accents": {
+      "copperAmberLight": "#C4742E",
+      "copperAmberDark": "#E39B52",
+      "electricalBlueLight": "#2A6EA6",
+      "electricalBlueDark": "#76BCE3",
+      "ceramicWarm": "#D8CDB8",
+      "industrialSteel": "#647683"
+    },
+    "forbiddenTokens": ["#000000", "#FFFFFF"]
+  },
+  "quantizationPalette": [
+    "#0E1B26",
+    "#1B232A",
+    "#233A3F",
+    "#3D6A85",
+    "#739DB5",
+    "#B5CFDD",
+    "#C4BCAC",
+    "#E6E0D1",
+    "#F4F1E8",
+    "#C4742E",
+    "#E39B52"
+  ],
+  "strokeWeights": {
+    "constructionHairline": 0.75,
+    "technicalDetail": 1.25,
+    "primarySilhouette": 1.75,
+    "activeEnergyPathway": 2.2
+  },
+  "lighting": {
+    "direction": "Upper-left dawn directional light at 35 deg elevation",
+    "shadows": "Stepped flat geometric shadow planes in #1B232A or #172A3A; zero Gaussian blur, zero baked drop shadows"
+  },
+  "perspective": {
+    "landscapes": "Orthographic-horizon 16:9 panoramic layering with receding atmospheric contrast",
+    "machineryAndArchitecture": "30-degree three-quarter isometric architectural projection",
+    "scientificDiagrams": "Orthographic cross-section with exact horizontal/vertical laminar stratigraphy"
+  },
+  "svgConstraints": {
+    "maxColorsPerComponent": 7,
+    "targetBytesSvg": 28672,
+    "maxPathsSvg": 350,
+    "minSsimForSvg": 0.90,
+    "prohibitedInGeneration": [
+      "baked typography or labels",
+      "photographic film grain or paper noise",
+      "soft radial glows or airbrush gradients",
+      "watermarks or decorative badges"
+    ]
+  }
+}

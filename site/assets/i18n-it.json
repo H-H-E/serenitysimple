@@ -1,0 +1,207 @@
+{
+  "nav": [
+    "Tecnologia",
+    "Impatto",
+    "Team",
+    "Notizie",
+    "Contatti"
+  ],
+  "language": "Lingua",
+  "english": "Inglese",
+  "italian": "Italiano",
+  "menu": "Apri il menu di navigazione",
+  "skip": "Vai al contenuto",
+  "documentTitle": "SerenityPower | Celle a combustibile a ossidi solidi avanzate per l'energia industriale",
+  "metaDescription": "Serenity Power sviluppa tecnologie avanzate a celle a combustibile a ossidi solidi (SOFC), con obiettivi di alta efficienza, minori emissioni e flessibilità dei combustibili per il settore oil & gas, le attività industriali e le applicazioni di energia distribuita.",
+  "hero": {
+    "title": "Elettrifichiamo il",
+    "future": "Futuro",
+    "intro": "Celle a combustibile avanzate a ossidi solidi (SOFC), con",
+    "efficiency": "un’efficienza del 60%",
+    "rest": ", minori emissioni e flessibilità nell’utilizzo dei combustibili, per applicazioni nei settori oil & gas, data center e industriale.",
+    "startup": "Obiettivo di avvio in meno di 15 minuti",
+    "platform": "Piattaforma SOFC compatta",
+    "cost": "Obiettivo di riduzione del costo totale di proprietà (TCO)",
+    "learn": "Scopri di più"
+  },
+  "technology": {
+    "eyebrow": "TECNOLOGIA RIVOLUZIONARIA",
+    "title": "Sistemi energetici",
+    "accent": "di nuova generazione",
+    "intro": "Le nostre celle a combustibile avanzate a ossidi solidi (SOFC) sono in fase di sviluppo per la generazione elettrochimica di energia ad alta efficienza in contesti remoti e industriali.",
+    "metrics": [
+      [
+        "MIN — OBIETTIVO DI AVVIO",
+        "Obiettivo di sviluppo per un avvio più rapido del sistema SOFC"
+      ],
+      [
+        "M³ — OBIETTIVO DI VOLUME",
+        "Obiettivo progettuale per un sistema compatto da 300 kW"
+      ],
+      [
+        "OBIETTIVO DI RIDUZIONE DEI COSTI",
+        "Progettato per ridurre il costo totale di proprietà (TCO)"
+      ]
+    ],
+    "comparison": "Confronto tra tecnologie",
+    "feature": "Caratteristica",
+    "diesel": "Diesel",
+    "conventional": "SOFC convenzionale",
+    "serenity": "SOFC Serenity",
+    "rows": [
+      [
+        "Efficienza",
+        "20-30%",
+        ">60%",
+        "obiettivo >60%"
+      ],
+      [
+        "Tempo di avvio",
+        "Secondi",
+        "3 ore",
+        "obiettivo < 15 min"
+      ],
+      [
+        "Volume del sistema (obiettivo 300 kW)",
+        "15 m³",
+        "20 m³",
+        "obiettivo 1 m³"
+      ],
+      [
+        "Flessibilità del combustibile",
+        "Solo diesel",
+        "Limitata",
+        "Gas naturale, H₂, biogas"
+      ],
+      [
+        "Emissioni",
+        "CO2/NOx/SOx elevate",
+        "Basse",
+        "Basse"
+      ]
+    ],
+    "note": "Le prestazioni indicate sono obiettivi di sviluppo e stime comparative; i risultati dipendono da combustibile, profilo di carico e condizioni operative."
+  },
+  "impact": {
+    "eyebrow": "IMPATTO AMBIENTALE",
+    "title": "Percorso energetico",
+    "accent": "a minori emissioni",
+    "intro": "Progettato per ridurre le emissioni e il consumo di combustibile rispetto ai sistemi di combustione convenzionali nelle applicazioni idonee, mantenendo al contempo la possibilità di adottare combustibili a minore intensità di carbonio.",
+    "metrics": [
+      [
+        "TONNELLATE METRICHE DI CO₂",
+        "Modellate per unità all'anno"
+      ],
+      [
+        "DECIBEL",
+        "Obiettivo di funzionamento silenzioso a 1 m"
+      ],
+      [
+        "% RISPARMIO DI COMBUSTIBILE",
+        "Modellato rispetto ai generatori diesel"
+      ],
+      [
+        "PROFILO NOx/SOx",
+        "Inferiore ai generatori a combustione"
+      ]
+    ],
+    "low": "Basso",
+    "scenario": "Scenario di distribuzione modellato",
+    "scale": "Alla scala di distribuzione modellata (1.000 unità):",
+    "avoided": "Tonnellate stimate di CO₂ evitate ogni anno",
+    "cars": "Numero equivalente stimato di auto tolte dalle strade"
+  },
+  "leadership": {
+    "eyebrow": "LEADERSHIP",
+    "title": "Il team",
+    "accent": "Costruire Serenity",
+    "intro": "Scopri il team che guida Serenity Power dalla ricerca sulle celle a combustibile allo sviluppo di sistemi energetici industriali pronti per l’impiego sul campo.",
+    "headRd": "Responsabile R&S"
+  },
+  "news": {
+    "eyebrow": "STAMPA E AGGIORNAMENTI",
+    "title": "Le",
+    "accent": "notizie",
+    "intro": "Segui gli ultimi traguardi di Serenity Power e la copertura esterna del nostro lavoro sull'energia distribuita a minori emissioni.",
+    "imageUnavailable": "Immagine dell'articolo non disponibile",
+    "readRelease": "Leggi il comunicato",
+    "readMore": "Leggi di più su",
+    "readArticle": "Leggi l'articolo completo",
+    "openRelease": "Apri il comunicato",
+    "back": "Torna alle notizie",
+    "paginationLabel": "Paginazione delle notizie",
+    "previous": "Precedente",
+    "next": "Successiva",
+    "previousPage": "Vai alla pagina precedente delle notizie",
+    "nextPage": "Vai alla pagina successiva delle notizie",
+    "pageStatus": "Pagina {current} di {total}"
+  },
+  "contact": {
+    "eyebrow": "CONTATTACI",
+    "title": "Iniziamo la",
+    "accent": "conversazione",
+    "intro": "Raccontaci le tue esigenze energetiche e prepareremo un’e-mail precompilata che potrai rivedere e inviare direttamente dalla tua applicazione di posta preferita.",
+    "heading": "Contatti",
+    "role": "CEO e cofondatrice",
+    "marketsHeading": "Mercati di riferimento",
+    "markets": [
+      "Operazioni petrolio e gas",
+      "Data center e infrastrutture cloud",
+      "Servizi remoti e microreti",
+      "Fornitori di energia a noleggio",
+      "Operazioni minerarie e industriali"
+    ],
+    "fullName": "Nome completo",
+    "namePlaceholder": "Il tuo nome",
+    "email": "Indirizzo email",
+    "company": "Azienda",
+    "companyPlaceholder": "Nome della tua azienda",
+    "industry": "Settore",
+    "selectIndustry": "Seleziona il settore",
+    "industries": {
+      "oil-gas": "Petrolio e gas",
+      "data-centers": "Data center",
+      "utilities": "Servizi remoti",
+      "mining": "Miniere e industria",
+      "other": "Altro"
+    },
+    "message": "Messaggio",
+    "messagePlaceholder": "Parlaci delle esigenze del tuo progetto...",
+    "preparing": "Preparazione dell'email...",
+    "send": "Invia richiesta",
+    "note": "Apre il programma email con i tuoi dati precompilati.",
+    "toastTitle": "Apertura dell'app email",
+    "toastBody": "Abbiamo preparato una bozza con i dettagli della tua richiesta da rivedere e inviare.",
+    "fallback": "Se l'app email non si è aperta, copia la richiesta preparata e inviala a contact@serenitypower.ca.",
+    "copyDetails": "Copia i dettagli dell'email",
+    "copiedLabel": "Copiati",
+    "copiedTitle": "Dettagli email copiati",
+    "copiedBody": "Incollali in qualsiasi app email e inviali a contact@serenitypower.ca.",
+    "copyFailedTitle": "Copia non disponibile",
+    "copyFailedBody": "Seleziona il testo della richiesta preparata e copialo manualmente.",
+    "subject": "Richiesta a Serenity Power da",
+    "labels": [
+      "Nome",
+      "Email",
+      "Azienda",
+      "Settore",
+      "Messaggio"
+    ],
+    "unspecified": "Non specificato"
+  },
+  "footer": {
+    "rights": "© 2026 Serenity Power Inc. Tutti i diritti riservati.",
+    "tagline": "Elettrifichiamo l'industria petrolifera e del gas con celle a combustibile a ossido solido avanzate"
+  },
+  "notFound": {
+    "title": "Pagina 404 non trovata",
+    "body": "La pagina richiesta non è al momento disponibile."
+  },
+  "press": {
+    "companyRelease": "Comunicato aziendale",
+    "mediaContact": "Contatti stampa",
+    "aboutSerenity": "Informazioni su Serenity Power",
+    "aboutNgif": "Informazioni su NGIF Accelerator",
+    "aboutAvatar": "Informazioni su Avatar Ventures Leadership Fund"
+  }
+}

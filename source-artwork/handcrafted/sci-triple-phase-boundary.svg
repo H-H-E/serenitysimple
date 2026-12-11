@@ -1,0 +1,8 @@
+<svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="90" cy="90" r="82" fill="#0E1B26" stroke="#E39B52" stroke-width="1.6"/>
+      <path d="M8 90A82 82 0 0 0 90 172V90Z" fill="#D8CDB8"/>
+      <path d="M90 8A82 82 0 0 0 8 90H90Z" fill="#3D6A85"/>
+      <path d="M90 8A82 82 0 0 1 172 90H90Z" fill="#233A3F"/>
+      <circle cx="90" cy="90" r="8" fill="#E39B52"/>
+      <text x="90" y="156" text-anchor="middle" fill="#F4F1E8" font-family="Commissioner,sans-serif" font-size="9">TRIPLE-PHASE BOUNDARY</text>
+    </svg>

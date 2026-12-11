@@ -1,0 +1,21 @@
+{
+  "name": "serenity-power-cinematic-vector-universe",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Serenity Power — Cinematic Vector Universe website, 2.5D parallax engine, asset vectorization pipeline, and Playwright QA suite",
+  "scripts": {
+    "dev": "python3 -m http.server 8124 --directory site",
+    "gallery": "python3 -m http.server 8125 --directory .",
+    "pipeline:vectorize": "node tools/pipeline/vectorize.mjs",
+    "pipeline:bundles": "node tools/pipeline/build-bundles.mjs",
+    "pipeline:verify": "node tools/pipeline/verify-dist.mjs",
+    "qa": "node tools/qa/run-qa.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "playwright": "^1.52.0",
+    "sharp": "^0.33.5",
+    "svgo": "^3.3.2"
+  }
+}

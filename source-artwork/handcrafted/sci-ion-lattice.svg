@@ -1,0 +1,6 @@
+<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="160" height="70" fill="#D8CDB8" stroke="#1B232A" stroke-width="1.5"/>
+      <path d="M150 45H30" stroke="#C4742E" stroke-width="2.2" stroke-dasharray="6 4"/>
+      <polygon points="30,45 42,39 42,51" fill="#C4742E"/>
+      <circle cx="90" cy="45" r="11" fill="#0E1B26"/><text x="90" y="49" text-anchor="middle" fill="#E39B52" font-family="Commissioner,sans-serif" font-size="10">O²⁻</text>
+    </svg>

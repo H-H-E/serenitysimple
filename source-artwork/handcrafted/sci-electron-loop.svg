@@ -1,0 +1,7 @@
+<svg viewBox="0 0 240 72" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16 58V16H224V58" fill="none" stroke="#76BCE3" stroke-width="2.4"/>
+      <circle cx="72" cy="16" r="4" fill="#76BCE3"/>
+      <circle cx="168" cy="16" r="4" fill="#76BCE3"/>
+      <polygon points="128,16 116,10 116,22" fill="#76BCE3"/>
+      <text x="120" y="44" text-anchor="middle" fill="#76BCE3" font-family="Commissioner,sans-serif" font-size="11">EXTERNAL CONDUCTOR e⁻</text>
+    </svg>

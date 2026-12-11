@@ -1,0 +1,6 @@
+<svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg">
+      <path d="M26 128A104 104 0 0 1 234 128" fill="none" stroke="#2D4456" stroke-width="14" stroke-linecap="round"/>
+      <path d="M26 128A104 104 0 0 1 198 52" fill="none" stroke="#E39B52" stroke-width="14" stroke-linecap="round"/>
+      <text x="130" y="110" text-anchor="middle" fill="#F4F1E8" font-family="Brygada 1918,serif" font-size="42">77%</text>
+      <text x="130" y="142" text-anchor="middle" fill="#B5CFDD" font-family="Commissioner,sans-serif" font-size="10">MODELED FUEL SAVINGS VS DIESEL</text>
+    </svg>

@@ -1,0 +1,7 @@
+<svg id="wipe-s02-s03-pipeline-column" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <rect x="520" y="0" width="560" height="900" fill="#0E1B26"/>
+      <rect x="548" y="0" width="504" height="900" fill="#172A3A" stroke="#739DB5" stroke-width="2"/>
+      <rect x="640" y="0" width="96" height="900" fill="#3D6A85" stroke="#1B232A" stroke-width="2"/>
+      <rect x="860" y="0" width="76" height="900" fill="#C4742E" stroke="#1B232A" stroke-width="2"/>
+      <rect x="592" y="120" width="192" height="28" fill="#B5CFDD" stroke="#1B232A" stroke-width="2"/><rect x="820" y="160" width="156" height="24" fill="#E39B52" stroke="#1B232A" stroke-width="2"/><rect x="592" y="320" width="192" height="28" fill="#B5CFDD" stroke="#1B232A" stroke-width="2"/><rect x="820" y="360" width="156" height="24" fill="#E39B52" stroke="#1B232A" stroke-width="2"/><rect x="592" y="520" width="192" height="28" fill="#B5CFDD" stroke="#1B232A" stroke-width="2"/><rect x="820" y="560" width="156" height="24" fill="#E39B52" stroke="#1B232A" stroke-width="2"/><rect x="592" y="720" width="192" height="28" fill="#B5CFDD" stroke="#1B232A" stroke-width="2"/><rect x="820" y="760" width="156" height="24" fill="#E39B52" stroke="#1B232A" stroke-width="2"/>
+    </svg>

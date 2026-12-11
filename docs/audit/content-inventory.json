@@ -1,0 +1,1570 @@
+{
+  "auditDate": "2026-12-11",
+  "liveDomain": "https://www.serenitypower.ca",
+  "canonicalUrl": "https://serenitypower.ca",
+  "routes": [
+    {
+      "path": "/",
+      "title": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+      "status": 200
+    },
+    {
+      "path": "/careers",
+      "title": "Serenity Power / Careers",
+      "status": 200
+    },
+    {
+      "path": "/careers/lab-technician",
+      "title": "Lab Technician Co-op – Serenity Power",
+      "status": 200
+    },
+    {
+      "path": "/careers/fabrication-materials",
+      "title": "Fabrication & Materials R&D Co-op – Serenity Power",
+      "status": 200
+    },
+    {
+      "path": "/careers/mechanical-engineering",
+      "title": "Mechanical R&D Engineering Co-op – Serenity Power",
+      "status": 200
+    },
+    {
+      "path": "/news/dair-aviation-funding",
+      "title": "Serenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification",
+      "status": 200
+    },
+    {
+      "path": "/news/michael-pastula-cto",
+      "title": "Serenity Power Announces Michael Pastula as Chief Technology Officer",
+      "status": 200
+    },
+    {
+      "path": "/news/pre-seed-funding-round",
+      "title": "Serenity Power Closes Oversubscribed $1.16 M Pre-Seed Round for Lower-Emission Industrial Power",
+      "status": 200
+    },
+    {
+      "path": "/news/ngif-accelerator-grant",
+      "title": "Serenity Power Awarded $231,792 Industry Grant from NGIF Accelerator to Advance Lower-Emission, Compact Fuel Cell Technology for the Energy Sector",
+      "status": 200
+    },
+    {
+      "path": "/news/alberta-innovates-grant",
+      "title": "Serenity Power Secures $300,000 from Alberta Innovates to Advance Lower-Emission, Portable Energy Technology",
+      "status": 200
+    }
+  ],
+  "identity": {
+    "legalName": "Serenity Power Inc.",
+    "locations": [
+      "Toronto, ON",
+      "Calgary, AB (University of Calgary / Innovate Calgary)"
+    ],
+    "founded": 2024,
+    "origin": "University of Toronto fuel-cell research (Prof. Olivera Kesler group)",
+    "tagline": "Electrifying the Oil & Gas Industry Using Advanced Solid Oxide Fuel Cells",
+    "logoAsset": "https://www.serenitypower.ca/assets/SERENITY%20POWER%20LOGOS_1749350946307-BcHuiog3.png",
+    "faviconUrl": "https://www.serenitypower.ca/favicon.svg",
+    "linkedin": "https://www.linkedin.com/company/105534097/",
+    "twitterHandle": "@SerenityPowerInc",
+    "email": "contact@serenitypower.ca",
+    "languages": [
+      "en",
+      "it"
+    ]
+  },
+  "hero": {
+    "eyebrow": "SERENITY POWER INC.",
+    "headline": "Electrifying the Future",
+    "subheadline": "Advanced Solid Oxide Fuel Cells delivering 60% efficiency, lower emissions, and fuel flexibility for oil & gas, data centers, and industrial operations.",
+    "proofBadges": [
+      {
+        "id": "hero-startup",
+        "label": "Sub-15 Min Startup Target",
+        "status": "development_target"
+      },
+      {
+        "id": "hero-platform",
+        "label": "Compact SOFC Platform",
+        "status": "platform_positioning"
+      },
+      {
+        "id": "hero-cost",
+        "label": "Lower TCO Design Goal",
+        "status": "design_goal"
+      }
+    ],
+    "cta": "Learn More"
+  },
+  "technology": {
+    "eyebrow": "REVOLUTIONARY TECHNOLOGY",
+    "headline": "Next Generation Power Systems",
+    "intro": "Our advanced Solid Oxide Fuel Cells are being developed for high-efficiency electrochemical power generation in remote and industrial settings.",
+    "settledMetricCards": [
+      {
+        "id": "tech-startup",
+        "value": "< 15",
+        "label": "MIN STARTUP TARGET",
+        "description": "Development target for faster SOFC startup",
+        "status": "development_target"
+      },
+      {
+        "id": "tech-volume",
+        "value": "1",
+        "label": "M³ VOLUME TARGET",
+        "description": "Compact 300kW system design target",
+        "status": "design_target"
+      },
+      {
+        "id": "tech-tco",
+        "value": "TCO",
+        "label": "LOWER COST TARGET",
+        "description": "Designed to reduce total cost of ownership",
+        "status": "design_goal"
+      }
+    ],
+    "comparisonTable": {
+      "heading": "Technology Comparison",
+      "columns": [
+        "Feature",
+        "Diesel",
+        "Conventional SOFC",
+        "Serenity SOFC"
+      ],
+      "rows": [
+        [
+          "Efficiency",
+          "20-30%",
+          ">60%",
+          ">60% target"
+        ],
+        [
+          "Start-up Time",
+          "Seconds",
+          "3 Hours",
+          "< 15 min target"
+        ],
+        [
+          "System Volume (300kW target)",
+          "15 m³",
+          "20 m³",
+          "1 m³ target"
+        ],
+        [
+          "Fuel Flexibility",
+          "Diesel Only",
+          "Limited",
+          "Natural Gas, H₂, Biogas"
+        ],
+        [
+          "Emissions",
+          "High CO2/NOx/SOx",
+          "Low",
+          "Low"
+        ]
+      ],
+      "footnote": "Performance figures shown as development targets and comparison estimates; project-specific results depend on fuel, load profile, and operating conditions."
+    },
+    "architectureNotesFromReleases": [
+      "Metal-supported solid oxide fuel cell (MS-SOFC) technology",
+      "100W integrated fuel cell generator prototype in development and field-testing",
+      "1 kW-class hydrogen-enabled portable SOFC charging and power station (DAIR / RXN HUB collaboration)",
+      "Longer-term roadmap toward compact 300 kW industrial platform (1 m³ volume target, < 15 min startup target, >60% efficiency target)",
+      "Fuels: Natural Gas, H₂ (Hydrogen), Biogas / RNG"
+    ]
+  },
+  "impact": {
+    "eyebrow": "ENVIRONMENTAL IMPACT",
+    "headline": "Lower-Emission Energy Pathway",
+    "intro": "Designed to reduce emissions and fuel use versus conventional combustion in suitable applications, while preserving a pathway to lower-carbon fuels.",
+    "settledMetrics": [
+      {
+        "id": "imp-co2",
+        "value": "8",
+        "label": "METRIC TONS CO₂",
+        "description": "Modeled per unit yearly",
+        "status": "modeled_projection"
+      },
+      {
+        "id": "imp-db",
+        "value": "< 40",
+        "label": "DECIBELS",
+        "description": "Quiet operation target @ 1m",
+        "status": "development_target"
+      },
+      {
+        "id": "imp-fuel",
+        "value": "77",
+        "label": "% FUEL SAVINGS",
+        "description": "Modeled vs diesel generators",
+        "status": "modeled_projection"
+      },
+      {
+        "id": "imp-nox",
+        "value": "Low",
+        "label": "NOx/SOx PROFILE",
+        "description": "Lower than combustion generators",
+        "status": "comparative_claim"
+      }
+    ],
+    "modeledScaleScenario": {
+      "heading": "Modeled Deployment Scenario",
+      "scaleQualifier": "At modeled deployment scale (1,000 units):",
+      "unitCount": 1000,
+      "co2AvoidedAnnuallyTons": 8000,
+      "co2AvoidedLabel": "Estimated tons CO₂ avoided annually",
+      "equivalentCarsRemoved": 1700,
+      "equivalentCarsLabel": "Estimated equivalent cars removed from roads",
+      "status": "modeled_projection"
+    }
+  },
+  "leadership": {
+    "eyebrow": "LEADERSHIP",
+    "headline": "The Team Building Serenity",
+    "intro": "Meet the leadership team guiding Serenity Power from fuel-cell research to field-ready industrial power systems.",
+    "members": [
+      {
+        "id": "team-aleisha",
+        "name": "Aleisha Reese Cerny",
+        "role": "CEO",
+        "fullTitle": "Chief Executive Officer & Co-Founder",
+        "liveImageUrl": "https://www.serenitypower.ca/team/aleisha-reese-cerny.webp",
+        "localAsset": "assets/team/aleisha.webp"
+      },
+      {
+        "id": "team-yvonne",
+        "name": "Yvonne Liu",
+        "role": "COO",
+        "fullTitle": "Chief Operating Officer & Co-Founder",
+        "liveImageUrl": "https://www.serenitypower.ca/team/yvonne-liu.webp",
+        "localAsset": "assets/team/yvonne.webp"
+      },
+      {
+        "id": "team-michael",
+        "name": "Michael Pastula",
+        "role": "CTO",
+        "fullTitle": "Chief Technology Officer",
+        "liveImageUrl": "https://www.serenitypower.ca/team/michael-pastula.webp",
+        "localAsset": "assets/team/michael.webp"
+      },
+      {
+        "id": "team-yifei",
+        "name": "Yifei Yan",
+        "role": "Head of R&D",
+        "fullTitle": "Head of Research & Development & Co-Founder",
+        "liveImageUrl": "https://www.serenitypower.ca/team/yifei-yan.webp",
+        "localAsset": "assets/team/yifei.webp"
+      }
+    ]
+  },
+  "targetMarkets": [
+    {
+      "id": "mkt-oil-gas",
+      "name": "Oil & Gas Operations",
+      "contactIndustryOption": "Oil & Gas"
+    },
+    {
+      "id": "mkt-data-centers",
+      "name": "Data Centers & Cloud Infrastructure",
+      "contactIndustryOption": "Data Centers"
+    },
+    {
+      "id": "mkt-utilities",
+      "name": "Remote Utilities & Microgrids",
+      "contactIndustryOption": "Remote Utilities"
+    },
+    {
+      "id": "mkt-rental",
+      "name": "Rental Power Providers",
+      "contactIndustryOption": "Other"
+    },
+    {
+      "id": "mkt-mining",
+      "name": "Mining & Industrial Operations",
+      "contactIndustryOption": "Mining & Industrial"
+    }
+  ],
+  "newsAndFunding": {
+    "companyReleases": [
+      {
+        "id": "rel-104",
+        "slug": "dair-aviation-funding",
+        "type": "Company Release",
+        "publication": "Company Release",
+        "date": "November 5, 2026",
+        "publishAt": "2026-11-05T09:00:00-05:00",
+        "headline": "Serenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification",
+        "summary": "Serenity Power has been awarded $75,000 through DAIR to develop a 1 kW-class solid oxide fuel cell charging and power station for airport and remote applications, in collaboration with RXN HUB.",
+        "route": "/news/dair-aviation-funding",
+        "liveUrl": "https://www.serenitypower.ca/news/dair-aviation-funding",
+        "downloadUrl": null,
+        "imageUrl": "https://www.serenitypower.ca/news/serenity-dair-funding.webp",
+        "secondaryImage": null,
+        "content": [
+          "Toronto, Ontario | November 3, 2026 — Serenity Power Inc. is pleased to announce that it has been awarded $75,000 in funding through the Downsview Aerospace Innovation & Research (DAIR) program to advance the development of a compact, hydrogen-enabled solid oxide fuel cell (SOFC) charging and resilient power station for electrified airport operations and remote, off-grid applications.",
+          "The project will be undertaken in collaboration with Serenity Power's ecosystem partner, Reaction Hub (RXN HUB), based in Kingston, Ontario, bringing together expertise in chemistry, clean energy innovation, technology development, and commercialization.",
+          "Building on its existing 100W integrated fuel cell generator, Serenity Power will develop a scalable 1 kW-class system integrating fuel processing, thermal management, power electronics, controls, safety systems, and charging capabilities. The portable station will be designed to operate on hydrogen, renewable natural gas, biogas, or conventional natural gas, targeting over 60% electrical efficiency.",
+          "The technology will support the charging of electric airport ground-support equipment and service vehicles while providing reliable electricity for communications, sensors, lighting, and other critical infrastructure where grid access is limited or unavailable. Beyond aviation, the system has potential applications in remote industrial operations, emergency response, construction, and off-grid communities.",
+          "\"The beauty of our technology is that power is needed everywhere, and we're solving a challenge that spans so many different industries,\" said Aleisha Cerny, CEO and Co-Founder of Serenity Power. \"Whether it's powering a remote gas pipeline, charging electric equipment at an airport, or providing reliable electricity to an off-grid community, the fundamental need is the same: clean, efficient, dependable power. We're building a technology that can adapt to these different applications rather than a solution limited to one industry. This funding, alongside our partnership with RXN HUB, is an exciting opportunity to demonstrate that versatility.\"",
+          "The project represents an important milestone in Serenity Power's roadmap to scale its proprietary SOFC technology from 100W to kilowatt-class systems, opening new opportunities across aviation, mobility and transportation, and distributed energy markets.",
+          "About Serenity Power Inc.: Serenity Power is a Canadian energy technology startup with operations in Ontario and Alberta developing compact, high-efficiency solid oxide fuel cell generators to replace conventional combustion-based power systems. Its fuel-flexible technology delivers reliable, lower-emission electricity for remote industrial operations, critical infrastructure, and off-grid applications, using existing fuels today while enabling a transition toward hydrogen.",
+          "About Downsview Aerospace Innovation & Research (DAIR): Downsview Aerospace Innovation & Research (DAIR) is a Canadian aerospace innovation hub dedicated to advancing research, development, collaboration, and commercialization within the aerospace industry. Through initiatives such as the DAIR Green Fund, DAIR supports small and medium-sized enterprises developing innovative technologies that improve energy efficiency, reduce emissions, and accelerate the industry's transition toward net-zero operations.",
+          "The DAIR Green Fund supports projects focused on sustainable aviation, hydrogen, electrification, cleaner technologies, and advanced manufacturing, helping strengthen Canada's aerospace ecosystem while driving environmental and economic benefits.",
+          "DAIR website: www.dairhub.com",
+          "Media Contact: Aleisha Cerny, CEO, Serenity Power, contact@serenitypower.ca"
+        ]
+      },
+      {
+        "id": "rel-103",
+        "slug": "michael-pastula-cto",
+        "type": "Company Release",
+        "publication": "Company Release",
+        "date": "May 11, 2026",
+        "publishAt": "2026-05-11T09:00:00-07:00",
+        "headline": "Serenity Power Announces Michael Pastula as Chief Technology Officer",
+        "summary": "Serenity Power appointed Michael Pastula as Chief Technology Officer to lead technology and product development as the company accelerates toward commercialization.",
+        "route": "/news/michael-pastula-cto",
+        "liveUrl": "https://www.serenitypower.ca/news/michael-pastula-cto",
+        "downloadUrl": "https://www.serenitypower.ca/press/serenity-power-michael-pastula-cto-press-release.docx",
+        "imageUrl": "https://www.serenitypower.ca/news/michael-pastula-cto.webp",
+        "secondaryImage": null,
+        "content": [
+          "Toronto, ON and Calgary, AB — Serenity Power is pleased to announce the appointment of Michael Pastula as Chief Technology Officer (CTO), leading the company’s technology and product development initiatives as it accelerates toward commercialization.",
+          "Michael brings extensive experience in fuel cells, mechanical engineering, system development, and scalable product design. In his role as CTO, he will oversee the development and scale-up of Serenity Power’s Solid Oxide Fuel Cell (SOFC) platform, guiding the company from prototype development through commercialization of scalable lower-emission energy systems.",
+          "“Michael has already played a critical role in advancing our technology development, and we are thrilled to officially welcome him into this executive leadership position,” said Aleisha Reese Cerny, CEO and Co-founder of Serenity Power. “His technical expertise, leadership, and product development experience will be instrumental as we continue to build scalable lower-emission energy systems designed to reduce emissions from industrial operations and remote power generation.”",
+          "As CTO, Michael will lead Serenity Power’s end-to-end technical roadmap, including stack and system architecture, manufacturability, supplier integration, and technical team growth.",
+          "Michael commented, “I am excited to join and contribute to Serenity’s advanced metal-supported solid oxide technology. Reliable local electrical power needs are intensifying everywhere, and Serenity’s SOFC products are an important and needed future solution.” He also added that Serenity’s approach, starting with low kW product markets, reduces commercialization barriers and accelerates time to market.",
+          "Michael’s appointment supports Serenity Power as the company continues building next-generation fuel-flexible SOFC systems for reliable, efficient, and low-emission power solutions in industrial and off-grid applications.",
+          "About Serenity Power: Serenity Power is a Canadian energy technology company developing advanced Solid Oxide Fuel Cell (SOFC) systems to provide affordable, reliable, and low-emission power solutions for industrial, remote, and energy-intensive applications. The company is focused on supporting lower-emission distributed energy infrastructure through fuel-flexible, high-efficiency power generation technologies.",
+          "Media Contact: Aleisha Cerny, CEO, Serenity Power, contact@serenitypower.ca"
+        ]
+      },
+      {
+        "id": "rel-102",
+        "slug": "pre-seed-funding-round",
+        "type": "Company Release",
+        "publication": "Company Release",
+        "date": "April 27, 2026",
+        "publishAt": "2026-04-27T00:00:00-07:00",
+        "headline": "Serenity Power Closes Oversubscribed $1.16 M Pre-Seed Round for Lower-Emission Industrial Power",
+        "summary": "Serenity Power closed an oversubscribed $1,165,000 CAD pre-seed round led by Avatar Ventures, bringing its secured capital to $2 million CAD to accelerate prototype development and initial commercial pilots.",
+        "route": "/news/pre-seed-funding-round",
+        "liveUrl": "https://www.serenitypower.ca/news/pre-seed-funding-round",
+        "downloadUrl": "https://www.serenitypower.ca/press/serenity-power-pre-seed-press-release.docx",
+        "imageUrl": "https://www.serenitypower.ca/news/serenity-pre-seed-round.webp",
+        "secondaryImage": {
+          "src": "/news/serenity-team-shot.webp",
+          "alt": "Three Serenity Power team members standing together in an office.",
+          "caption": "Serenity Power is advancing compact, fuel-flexible solid oxide fuel cell systems for industrial power.",
+          "afterParagraph": 5
+        },
+        "content": [
+          "Toronto, ON — April 27, 2026 — Serenity Power, a Canadian climate-tech startup developing compact solid oxide fuel cell (SOFC) power systems, today announced the closing of its oversubscribed $1,165,000 CAD pre-seed funding round. The round was led by Avatar Ventures (“Avatar”) with participation from Antimo, rpv, Front Row Ventures, Rep Matters, The Firehood, and others.",
+          "Combined with previously secured non-dilutive funding, Serenity Power has now secured $2 million CAD in capital to accelerate the development of its first prototype systems and execute initial commercial pilots.",
+          "Serenity Power is engineering compact, affordable, fuel-flexible fuel cell systems that generate lower-emission electricity using natural gas, hydrogen, methane, or blended fuels — enabling industries to replace diesel and conventional combustion generators with lower-emission power.",
+          "Combustion generators remain a primary energy source for remote industrial operations, particularly across remote communities, oil and gas fields, construction sites, and off-grid infrastructure. These generators are costly, inefficient, and responsible for emissions and air pollutants. Serenity Power’s systems are designed to provide reliable, distributed electricity with lower carbon intensity, helping energy producers, operators and distributors reduce local emissions without waiting for full grid electrification or the green hydrogen economy.",
+          "The female-founded company was launched in 2024 by co-founders who met in the engineering program at the University of Toronto. Recognizing the opportunity to reduce emissions from industrial power generation, the team set out to commercialize next-generation fuel cell systems.",
+          "Serenity Power’s technology integrates advanced solid oxide fuel cells with an innovative reforming catalyst and intelligent system control, enabling simple and highly efficient power generation at the point-of-use. Serenity is focused on remote oil and gas sites, where legacy thermoelectric units, gas combustion, and diesel generation are still the norm, and is set to scale further across microgrids, utilities, data centres, and distributed power systems.",
+          "Since exiting stealth mode in 2025, Serenity Power has rapidly built momentum across the energy ecosystem and established a presence in Calgary, Alberta—Canada’s energy hub. The company has also secured non-dilutive funding from organizations including Alberta Innovates, Mitacs, Innovation Asset Collective, Innovate Calgary, and NGIF Accelerator following extensive technical due diligence.",
+          "“By supporting the development of Serenity Power’s fuel cells, we are one step closer to increasing the efficiency of power sources used across the natural gas industry,” said John Adams, CEO of NGIF Accelerator. “Through our Industry Grants program, NGIF Accelerator helps de-risk emerging technologies through field trials and pilot projects, accelerating industry validation, customer adoption, and commercialization.”",
+          "Serenity marked a defining year in 2025, capturing major industry recognition across the innovation and climate-tech landscape. The team won the Catalyzing Canada Award at MaRS Climate Impact, earned the $100K Women in Tech Investment Prize at the Elevate Festival, and secured the $100K Black Entrepreneur Prize by Rep Matters Angel Syndicate at Startupfest. Serenity also took home Best Commercial Readiness at the Houston Climate & Energy Week Pilotathon, recognition of the company’s commercialization potential.",
+          "The company has also secured multiple letters of intent for pilot deployments with energy and infrastructure organizations, indicating early market interest in decentralized, low-emissions power solutions.",
+          "“Industries like oil and gas still rely heavily on conventional combustion to power remote operations, on both the small scale (watts) and larger scales (kilowatts),” said Aleisha Reese Cerny, CEO and co-founder of Serenity Power. “Our mission is to replace those generators with lower-emission, fuel-flexible systems that can use the fuels already available on site, while providing a pathway to lower-emission power as fuel options evolve. In a moment when climate progress can feel uncertain, this investment is a powerful vote of confidence in climate-tech innovation. Today’s announcement is not only a milestone for Serenity, it’s a win for Canada’s climate-tech ecosystem. With the support of investors like Avatar, we can build our first system and deploy pilots with industry partners actively seeking scalable solutions to reduce emissions from operations. We couldn’t be more excited about what this means for the future of energy!”",
+          "“Serenity Power is a compelling example of how hardware innovation can be commercialized rapidly by targeting early adopters with urgent, real-world needs,” said Bryan Trudel, Partner of Avatar Ventures Leadership Fund. “We are excited by the problem that Serenity is solving, distributed lower-emission power, and are inspired by the team’s passion and dedication. Avatar is thrilled to lead this transaction and fill a critical gap in the early-stage hardware ecosystem, by providing Serenity Power with the necessary risk capital to achieve their near-term milestones, setting them up for long-term success.”",
+          "Proceeds from the pre-seed round will be used to build Serenity Power’s first working prototype, advance system engineering and integration, and execute initial field demonstrations with industry partners. The company is also expanding its engineering team and preparing for its next stage of commercialization.",
+          "Serenity Power is grateful to the key organizations that have supported its growth and early development, including the Clean Energy Zone, Science Discovery Zone, University of Toronto, ventureLAB, RXN HUB, and Altitude Accelerator. Serenity is active in both Toronto and Calgary, anchoring the company within Canada’s energy innovation ecosystem and supporting close collaboration with major industrial partners across North America and Europe.",
+          "About Avatar Ventures Leadership Fund: Anchored by a $750K lead investment from Cenovus Energy Inc. and supported by family offices and investors across Canada, the $2.5 million Avatar Ventures Leadership Fund provides early-stage risk capital to the most promising companies emerging from Avatar Studio, and a select few external start-ups. Its goal is to bridge the funding gap for promising energy transition technologies and support Canada's energy-transition leadership.",
+          "About Serenity Power: Serenity Power is a Canadian climate-tech startup developing compact, fuel-flexible solid oxide fuel cell (SOFC) systems that generate reliable, low-emission electricity for distributed and industrial applications. The company’s technology enables industries to replace conventional combustion with efficient power systems that can run on natural gas, hydrogen, methane, or blended fuels. Serenity Power’s initial focus is reducing emissions in remote oil and gas operations, with future applications across utilities, microgrids, data centres, and distributed energy infrastructure.",
+          "Media Contact: Aleisha Cerny, CEO, Serenity Power, https://serenitypower.ca"
+        ]
+      },
+      {
+        "id": "rel-100",
+        "slug": "ngif-accelerator-grant",
+        "type": "Company Release",
+        "publication": "Company Release",
+        "date": "April 23, 2026",
+        "publishAt": "2026-04-23T15:00:00-07:00",
+        "headline": "Serenity Power Awarded $231,792 Industry Grant from NGIF Accelerator to Advance Lower-Emission, Compact Fuel Cell Technology for the Energy Sector",
+        "summary": "NGIF Accelerator awarded Serenity Power $231,792.53 to advance prototype development and field testing for its compact solid oxide fuel cell systems serving natural gas operations, remote sites, and industrial applications.",
+        "route": "/news/ngif-accelerator-grant",
+        "liveUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant",
+        "downloadUrl": "https://www.serenitypower.ca/press/serenity-power-ngif-accelerator-press-release.docx",
+        "imageUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant.webp",
+        "secondaryImage": {
+          "src": "/news/ngif-serenity-grant-cheque.jpeg",
+          "alt": "NGIF Accelerator and Serenity Power representatives holding an industry grant cheque for $231,792.",
+          "caption": "Serenity Power receives a $231,792 Industry Grants Program award from NGIF Accelerator.",
+          "afterParagraph": 3
+        },
+        "content": [
+          "TORONTO, ON and CALGARY, AB (April 23, 2026) — Serenity Power, a cleantech startup developing compact, fuel-flexible solid oxide fuel cell (SOFC) systems, today announced it has been awarded a $231,792.53 grant from NGIF Accelerator through its Industry Grants Program. The funding will accelerate the development and field testing of Serenity Power's next-generation fuel cell technology, a lower-emission, dependable alternative to diesel, natural gas generators and thermoelectric units for the energy sector.",
+          "Serenity Power's compact SOFC systems produce electricity and heat exactly where they are needed and can run on natural gas, hydrogen, or a blend of both. They are purpose-built to deliver reliable, low-emission power at natural gas stations, remote monitoring sites, industrial facilities, and other locations where traditional power sources are costly, carbon-intensive, or unreliable.",
+          "The NGIF Accelerator grant will fund the build and real-world testing of Serenity Power's 100W prototype within the next year. Learnings from the field trials will inform the development of larger 1kW systems designed for industrial operators and remote communities, with a longer-term roadmap toward utility-scale deployments that help reduce emissions, lower operating costs, and modernize energy infrastructure across the sector.",
+          "\"This industry grant is an important milestone for Serenity Power, and NGIF Accelerator's support goes well beyond the funding itself,\" said Aleisha Cerny, CEO of Serenity Power. \"NGIF has opened doors to corporate leaders and decision-makers who genuinely care about methane mitigation, energy efficiency, and climate action, which are the very customers we are building for. Those direct connections have helped us understand industry pain points, sharpened our technical roadmap, and inspired our decision to set up operations in Calgary. NGIF's commitment to companies reducing emissions has been invaluable as we work to bring lower-emission, more reliable power to the energy sector.\"",
+          "Through the Industry Grants Program, NGIF Accelerator de-risks emerging technologies by funding pilot projects and field trials that drive industry validation, customer adoption, and commercialization. Participation in the program has connected Serenity Power with a network of natural gas operators, utilities, and climate-focused partners actively seeking lower-emission solutions.",
+          "\"By supporting the development of Serenity Power's fuel cells, we are one step closer to increasing the efficiency of power sources used across the natural gas industry,\" said John Adams, CEO of NGIF Accelerator. \"Using natural gas that is already on-site, technologies like this can help operators cut emissions and increase energy efficiency.\"",
+          "With the support of NGIF Accelerator and its industry partners, Serenity Power is advancing a new class of lower-emission, compact power solutions that the energy sector can deploy today while building toward the low-carbon infrastructure of tomorrow.",
+          "About Serenity Power: Serenity Power is a Canadian cleantech startup developing compact, fuel-flexible solid oxide fuel cell systems that deliver high-efficiency, low-emission power for oil and gas, utilities, remote communities, and energy-intensive industries. By enabling reliable on-site power generation from natural gas, hydrogen, or blends of both, Serenity Power helps operators reduce emissions, cut operating costs, and modernize energy infrastructure.",
+          "About NGIF Accelerator: NGIF Accelerator is the not-for-profit arm of NGIF Capital and operates all of the latter organization's technology and innovation programs. The NGIF Accelerator mandate is to de-risk and accelerate technology development by supporting startups through their pilot projects, field trials, and industry validation. It coordinates with federal and provincial governments to co-fund projects to advance market commercialization. NGIF Accelerator currently operates the Industry Grants program and administers the NGIF Emissions Testing Centre program.",
+          "Media Contact: Aleisha Cerny, CEO, Serenity Power, https://serenitypower.ca"
+        ]
+      },
+      {
+        "id": "rel-101",
+        "slug": "alberta-innovates-grant",
+        "type": "Company Release",
+        "publication": "Company Release",
+        "date": "April 20, 2026",
+        "publishAt": "2026-04-20T00:00:00-06:00",
+        "headline": "Serenity Power Secures $300,000 from Alberta Innovates to Advance Lower-Emission, Portable Energy Technology",
+        "summary": "Alberta Innovates awarded Serenity Power $300,000 to accelerate prototype development for its compact, fuel-flexible solid oxide fuel cell power system.",
+        "route": "/news/alberta-innovates-grant",
+        "liveUrl": "https://www.serenitypower.ca/news/alberta-innovates-grant",
+        "downloadUrl": "https://www.serenitypower.ca/press/serenity-power-alberta-innovates-press-release.docx",
+        "imageUrl": "https://www.serenitypower.ca/news/AB_Serenity.jpeg",
+        "secondaryImage": null,
+        "content": [
+          "TORONTO, ON and CALGARY, AB — April 20, 2026 — Serenity Power, a Canadian low-emission energy startup developing next-generation power systems, has secured $300,000 in funding from Alberta Innovates to accelerate the development of its first minimum viable product.",
+          "The funding will support the design, build, and testing of Serenity Power's compact, fuel-flexible power system, enabling efficient, low-emission power generation for off-grid and industrial applications.",
+          "Serenity Power's technology utilizes solid oxide fuel cells to convert fuels such as hydrogen, natural gas, and blended fuels into lower-emission electricity through electrochemical processes, offering a high-efficiency alternative to conventional combustion generators.",
+          "\"Support from Alberta Innovates is an important step for Serenity Power as we move from lab-scale to real-world deployment,\" said Aleisha Reese Cerny, CEO and Co-founder of Serenity Power. \"This funding enables us to accelerate our prototype development and bring an integrated, lower-emission power solution to industries that need reliable energy options, including Alberta's energy sector.\"",
+          "The project aligns with Alberta's broader strategy to advance hydrogen and low-emission energy technologies that reduce emissions, create jobs, and strengthen the province's energy transition.",
+          "By advancing its MVP, Serenity Power aims to test a portable solution that can replace conventional combustion systems in remote and high-emitting environments while supporting operational reliability.",
+          "About Serenity Power: Serenity Power is a low-emission energy company developing advanced solid oxide fuel cell systems for efficient, fuel-flexible power generation. Established in 2024, the company is focused on delivering power solutions that reduce emissions and enable reliable, low-carbon energy across industrial and off-grid applications."
+        ]
+      }
+    ],
+    "externalCoverage": [
+      {
+        "id": "cov-1",
+        "type": "External Coverage",
+        "publication": "Altitude Accelerator",
+        "date": "March 27, 2026",
+        "sortDate": "2026-03-27T15:33:39Z",
+        "headline": "A Founder’s Quest for Better Answers in Clean Energy",
+        "summary": "Altitude Accelerator profiles CEO Aleisha Cerny’s path from engineering research to entrepreneurship, following Serenity Power’s pivot toward compact, fuel-flexible systems for resilient, lower-emission power generation.",
+        "articleUrl": "https://altitudeaccelerator.ca/aleisha-cerny-of-serenity-power-a-founders-quest-for-better-answers-in-clean-energy/",
+        "imageUrl": "https://www.serenitypower.ca/news/altitude-accelerator-founder-quest.jpg"
+      },
+      {
+        "id": "cov-2",
+        "type": "External Coverage",
+        "publication": "UpNext",
+        "date": "February 2026",
+        "sortDate": "2026-02-02T13:29:37Z",
+        "headline": "Why Replacing Diesel Can't Wait — Aleisha Cerny, CEO Interview",
+        "summary": "Replacing diesel doesn't mean waiting for perfect solutions. Serenity Power is cutting emissions now with flexible fuel cells that work with today's infrastructure. Founder Aleisha Cerny explains why urgency and pragmatism matter in the energy transition.",
+        "articleUrl": "https://upnext.world/why-replacing-diesel-cant-wait/",
+        "imageUrl": "https://www.serenitypower.ca/news/upnext-aleisha-cerny.jpg"
+      },
+      {
+        "id": "cov-3",
+        "type": "External Coverage",
+        "publication": "Calgary Economic Development",
+        "date": "November 2025",
+        "sortDate": "2025-11-04T08:00:00-07:00",
+        "headline": "Startup Serenity Power Moves to Calgary to Scale Clean Energy Solutions",
+        "summary": "A startup advancing fuel cell technology is planting roots in Calgary. Serenity Power — a company developing compact solid oxide fuel cell systems — has chosen the Blue Sky City as its launchpad for growth.",
+        "articleUrl": "https://www.calgaryeconomicdevelopment.com/newsroom/startup-serenity-power-moves-to-calgary-to-scale-clean-energy-solutions/",
+        "imageUrl": "https://www.serenitypower.ca/news/calgary-economic-development.jpg"
+      },
+      {
+        "id": "cov-4",
+        "type": "External Coverage",
+        "publication": "BetaKit",
+        "date": "October 2025",
+        "sortDate": "2025-10-10T14:43:51-04:00",
+        "headline": "Serenity Power Wins $100K Women+ Pitch Prize at Elevate",
+        "summary": "Serenity Power received $100,000 from angel investors at The Firehood as part of the Elevate Women+ Pitch Prize, recognizing the company's innovative approach to clean distributed power generation with solid oxide fuel cell technology.",
+        "articleUrl": "https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/",
+        "imageUrl": "https://www.serenitypower.ca/news/betakit-elevate.jpg"
+      },
+      {
+        "id": "cov-5",
+        "type": "External Coverage",
+        "publication": "Black Business Ventures Association",
+        "date": "July 2025",
+        "sortDate": "2025-07-01T00:00:00Z",
+        "headline": "Aleisha Cerny: Winning $100K at StartupFest and the Future of Fuel Cells",
+        "summary": "Serenity Power, an energy startup developing next-generation Solid Oxide Fuel Cell technology, won $100,000 at Startupfest in Montreal. CEO and co-founder Aleisha Cerny reflects on the win and her journey building an emerging clean-tech company.",
+        "articleUrl": "https://www.blackventures.org/blackleaders/aleisha-cerny",
+        "imageUrl": "https://www.serenitypower.ca/news/aleisha-cerny-startupfest.jpg"
+      },
+      {
+        "id": "cov-6",
+        "type": "External Coverage",
+        "publication": "U of T Engineering News",
+        "date": "2025",
+        "sortDate": "2025-01-01T00:00:00Z",
+        "headline": "This U of T Engineering Startup Aims to Provide Clean Distributed Power With Compact Fuel Cells",
+        "summary": "Serenity Power is based on improved solid oxide fuel cell technology spun out of research by Professor Olivera Kesler and her team at the University of Toronto's Faculty of Engineering, aiming to provide distributed power with compact, efficient fuel cells.",
+        "articleUrl": "https://news.engineering.utoronto.ca/this-u-of-t-engineering-startup-aims-to-provide-clean-distributed-power-with-compact-fuel-cells/",
+        "imageUrl": "https://www.serenitypower.ca/news/utoronto-fuel-cells.jpg"
+      },
+      {
+        "id": "cov-7",
+        "type": "External Coverage",
+        "publication": "CBC News",
+        "date": "June 11, 2026",
+        "sortDate": "2026-06-11T08:00:00.000Z",
+        "headline": "Young Canadians are struggling to find jobs. The oilpatch needs 72,000 workers",
+        "summary": "CBC News profiles Serenity Power co-founder Aleisha Cerny alongside other young Canadians drawn to Alberta’s oil and gas sector by opportunities, transferable skills, and job security as the industry forecasts 72,000 workers will be needed by 2035.",
+        "articleUrl": "https://www.cbc.ca/news/canada/calgary/bakx-careers-in-energy-sidhu-oilpatch-alberta-9.7230589",
+        "imageUrl": "https://i.cbc.ca/ais/bac7ab00-ecf2-4244-b3a0-99a35f37ac0b,1781121333418/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620"
+      },
+      {
+        "id": "cov-8",
+        "type": "External Coverage",
+        "publication": "BetaKit",
+        "date": "April 27, 2026",
+        "sortDate": "2026-04-27T11:55:48-04:00",
+        "headline": "Serenity Power announces $1 million pre-seed investment",
+        "summary": "BetaKit reports on Serenity Power’s oversubscribed $1.16 million CAD pre-seed round led by Avatar Ventures to validate its remote-power technology, accelerate its first working prototype and field demonstrations, and expand the team.",
+        "articleUrl": "https://betakit.com/serenity-power-announces-1-million-pre-seed-investment/",
+        "imageUrl": "https://cdn.betakit.com/wp-content/uploads/2026/04/image1-3.png"
+      }
+    ],
+    "verifiedFundingSummary": {
+      "totalCapitalSecured": "$2 million CAD",
+      "preSeedRound": {
+        "amount": "$1,165,000 CAD ($1.16 M)",
+        "date": "April 27, 2026",
+        "lead": "Avatar Ventures",
+        "coInvestors": [
+          "Antimo",
+          "rpv",
+          "Front Row Ventures",
+          "Rep Matters",
+          "The Firehood"
+        ]
+      },
+      "grantsAndPrizes": [
+        {
+          "source": "DAIR Green Fund",
+          "amount": "$75,000",
+          "date": "November 5, 2026",
+          "partner": "RXN HUB",
+          "url": "/news/dair-aviation-funding"
+        },
+        {
+          "source": "NGIF Accelerator Industry Grants Program",
+          "amount": "$231,792.53 ($231,792)",
+          "date": "April 23, 2026",
+          "url": "/news/ngif-accelerator-grant"
+        },
+        {
+          "source": "Alberta Innovates",
+          "amount": "$300,000",
+          "date": "April 20, 2026",
+          "url": "/news/alberta-innovates-grant"
+        },
+        {
+          "source": "Elevate Women+ Pitch Prize (The Firehood)",
+          "amount": "$100,000",
+          "date": "October 2025",
+          "url": "https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/"
+        },
+        {
+          "source": "Startupfest Black Entrepreneur Prize (Rep Matters)",
+          "amount": "$100,000",
+          "date": "July 2025",
+          "url": "https://www.blackventures.org/blackleaders/aleisha-cerny"
+        }
+      ],
+      "awardsAndEcosystem": {
+        "awards2025": [
+          "Catalyzing Canada Award (MaRS Climate Impact)",
+          "Women in Tech Pitch Competition ($100K, Elevate)",
+          "Black Entrepreneur Prize ($100K, Rep Matters at Startupfest)",
+          "Best Commercial Readiness (Houston Climate & Energy Week Pilotathon)"
+        ],
+        "ecosystemPartners": [
+          "University of Toronto (Prof. Olivera Kesler group)",
+          "Innovate Calgary",
+          "Alberta Innovates",
+          "NGIF Accelerator",
+          "DAIR",
+          "RXN HUB",
+          "Mitacs",
+          "Innovation Asset Collective",
+          "Clean Energy Zone",
+          "Science Discovery Zone",
+          "ventureLAB",
+          "Altitude Accelerator"
+        ]
+      }
+    }
+  },
+  "careers": {
+    "overviewUrl": "https://www.serenitypower.ca/careers",
+    "roles": [
+      {
+        "slug": "lab-technician",
+        "route": "/careers/lab-technician",
+        "liveUrl": "https://www.serenitypower.ca/careers/lab-technician",
+        "title": "Lab Technician Co-op – Serenity Power",
+        "metadata": [
+          "Calgary, Alberta · Research & Development · Co-op · On-site",
+          "Location: Calgary, AB. This position is on-site at Serenity Power's R&D laboratory at the University of Calgary (Innovate Calgary), Monday to Friday.",
+          "Type: Co-op work term, full-time (40 hours per week)",
+          "Term: 8, 12 or 16 months. Start date: January 2027 (flexible)"
+        ],
+        "sections": [
+          {
+            "heading": "About Serenity Power",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Serenity Power is a Calgary climate technology company building compact solid oxide fuel cell (SOFC) power systems to replace diesel and gas combustion generators. Our systems pair SOFC stacks with intelligent controls to make electricity on site from natural gas, hydrogen, methane or blended fuels, with far lower emissions and a path to zero."
+              },
+              {
+                "type": "text",
+                "text": "We build for the places that run on generators today: remote communities, oil and gas operations, construction sites and off-grid infrastructure. Founded in 2024 by University of Toronto engineers and supported by partners including Alberta Innovates, Mitacs and Innovate Calgary, we are building our first working prototype and preparing for field demonstrations with industry partners."
+              },
+              {
+                "type": "text",
+                "text": "We are a small, hands-on team, so co-op students do real work on real hardware from their first week. Safety is fundamental to how we work: every team member completes safety orientation and role-specific training before working in the lab or shop."
+              }
+            ]
+          },
+          {
+            "heading": "The Role",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "We are looking for a Lab Technician co-op student who enjoys careful, hands-on wet-lab work. You will prepare and process the ceramic powders, slurries and inks that become our fuel cells, run the characterization and electrochemical tests that tell us whether they work, and keep our lab running safely and smoothly."
+              },
+              {
+                "type": "text",
+                "text": "You will be paired with a Serenity scientist or engineer who acts as your mentor and day-to-day supervisor, and you will work as a full member of the materials R&D team. We do not expect you to know every instrument on day one: training on our equipment and techniques is provided. An 8- to 16-month term gives you time to own a defined piece of work and see it through to results the team will use."
+              }
+            ]
+          },
+          {
+            "heading": "Key Responsibilities",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Materials Preparation & Processing"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Weigh, mix, mill and process powders, and formulate slurries, pastes and inks for cell fabrication",
+                  "Prepare cell layers and samples by methods such as tape casting, screen printing, pressing and coating",
+                  "Operate high-temperature furnaces for calcining, sintering and heat treatment, following set programs and safety procedures"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Characterization & Testing"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Prepare samples and run characterization such as XRD, SEM, particle size analysis, TGA/DSC, density and porosity measurements",
+                  "Assemble and run electrochemical tests on button cells and small cells, such as polarization curves and impedance (EIS), and keep accurate test records",
+                  "Analyze results, prepare figures and summarize findings in short reports and team meetings"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Lab Operations"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Maintain chemical inventory, safety data sheets, labelling and waste handling to WHMIS requirements",
+                  "Keep equipment clean, calibrated and maintained, and help set up new instruments",
+                  "Keep the lab organized, track consumables and help order supplies"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Safety & Documentation"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Complete Serenity's safety orientation and the training required for the lab areas you work in, and follow SOPs, hazard assessments and PPE requirements",
+                  "Keep complete, organized lab notebooks, data files and sample records",
+                  "Help write and update standard operating procedures, and report hazards, near misses and incidents promptly"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Collaboration & Communication"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Communicate progress, results and problems clearly to your mentor and the R&D team",
+                  "Handle confidential information responsibly, and raise new ideas or potential inventions with your mentor so Serenity's IP is protected",
+                  "Present your work to the technical team at the end of your term"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Qualifications",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Required"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Currently enrolled in an undergraduate program in Chemistry, Chemical Engineering, Materials Engineering, Nanotechnology Engineering or a closely related field, and eligible for a co-op work term through your institution",
+                  "Coursework in at least some of: inorganic or physical chemistry, materials science, electrochemistry, reaction kinetics, surface chemistry",
+                  "Hands-on wet-lab experience from coursework, research or work, with careful technique and attention to safety",
+                  "Working proficiency with Excel or Python for data analysis",
+                  "Available for an 8-, 12- or 16-month term"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Nice to Have"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Previous co-op, research or lab experience, especially with ceramics, powders, inks or coatings",
+                  "Characterization experience such as XRD, SEM, TGA/DSC or particle size analysis",
+                  "Electrochemical testing experience (EIS, polarization curves) with batteries, fuel cells or electrolyzers",
+                  "WHMIS or other lab safety training",
+                  "Interest in clean energy and decarbonizing off-grid and industrial power"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "What We Offer",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Competitive co-op compensation",
+                  "One-to-one mentorship from a Serenity scientist or engineer",
+                  "Hands-on experience building first-of-a-kind fuel cell hardware, from lab bench to prototype",
+                  "A small, mission-driven team where your work is seen and used",
+                  "A chance to make a measurable impact on clean, reliable power"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Great candidates don't always check every box. If you are excited about this role and Serenity's mission, we would love to hear from you."
+              }
+            ]
+          },
+          {
+            "heading": "How to Apply",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Submit your resume, a short cover letter and your transcript to contact@serenitypower.ca. In your cover letter, tell us about a hands-on project (academic, personal or professional) you are proud of."
+              },
+              {
+                "type": "text",
+                "text": "Serenity Power is an equal opportunity employer committed to accommodating candidates throughout the recruitment process. Please let us know of any accommodation needs."
+              }
+            ]
+          }
+        ],
+        "applyEmail": "contact@serenitypower.ca"
+      },
+      {
+        "slug": "fabrication-materials",
+        "route": "/careers/fabrication-materials",
+        "liveUrl": "https://www.serenitypower.ca/careers/fabrication-materials",
+        "title": "Fabrication & Materials R&D Co-op – Serenity Power",
+        "metadata": [
+          "Calgary, Alberta · Research & Development · Co-op · On-site",
+          "Location: Calgary, AB. This position is on-site at Serenity Power's R&D laboratory and fabrication space at the University of Calgary (Innovate Calgary), Monday to Friday.",
+          "Type: Co-op work term, full-time (40 hours per week)",
+          "Term: 8, 12 or 16 months. Start date: January 2027 (flexible)"
+        ],
+        "sections": [
+          {
+            "heading": "About Serenity Power",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Serenity Power is a Calgary climate technology company building compact solid oxide fuel cell (SOFC) power systems to replace diesel and gas combustion generators. Our systems pair SOFC stacks with intelligent controls to make electricity on site from natural gas, hydrogen, methane or blended fuels, with far lower emissions and a path to zero."
+              },
+              {
+                "type": "text",
+                "text": "We build for the places that run on generators today: remote communities, oil and gas operations, construction sites and off-grid infrastructure. Founded in 2024 by University of Toronto engineers and supported by partners including Alberta Innovates, Mitacs and Innovate Calgary, we are building our first working prototype and preparing for field demonstrations with industry partners."
+              },
+              {
+                "type": "text",
+                "text": "We are a small, hands-on team, so co-op students do real work on real hardware from their first week. Safety is fundamental to how we work: every team member completes safety orientation and role-specific training before working in the lab or shop."
+              }
+            ]
+          },
+          {
+            "heading": "The Role",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "We are looking for a Fabrication & Materials R&D co-op student who wants to bridge materials science and physical hardware. You will help turn fuel cell materials into working cells and stacks: processing materials, building and testing cells and stack assemblies, and making the custom fixtures and tooling that let us do it repeatedly."
+              },
+              {
+                "type": "text",
+                "text": "You will be paired with a Serenity engineer or scientist who acts as your mentor and day-to-day supervisor, and you will work as a full member of the R&D team. Training on our specialized equipment, machining tools and experimental techniques is provided. An 8- to 16-month term gives you time to own a defined piece of work and see it through to results the team will use."
+              }
+            ]
+          },
+          {
+            "heading": "Key Responsibilities",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Cell & Stack Fabrication"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Fabricate SOFC cells and components, and assemble, test and tear down stack assemblies as designs move from bench scale toward prototype",
+                  "Process materials for seals, interconnects, coatings and current collectors, and help develop and document repeatable manufacturing steps",
+                  "Operate high-temperature furnaces for sintering, sealing and conditioning, following set programs and safety procedures"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Tooling, Fixtures & Prototyping"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Design and build custom test fixtures, jigs and prototype components using machining (milling, turning), 3D printing and precision cutting",
+                  "Help maintain and improve fabrication equipment and workspaces"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Testing & Analysis"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Plan and run structured experiments, including literature reviews to guide them",
+                  "Run cell and stack performance tests and post-test analysis, including thermal, structural and surface characterization",
+                  "Analyze physical and chemical data, prepare figures and write clear technical reports"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Safety & Documentation"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Complete Serenity's safety orientation and the training required for the lab and shop areas you work in, and follow SOPs, hazard assessments and PPE requirements",
+                  "Keep complete, organized lab notebooks, build records and test data",
+                  "Help write and update standard operating procedures, track inventory, and report hazards, near misses and incidents promptly"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Collaboration & Communication"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Attend R&D meetings and report clearly on your progress, results and problems",
+                  "Handle confidential information responsibly, and raise new ideas or potential inventions with your mentor so Serenity's IP is protected",
+                  "Present your work to the technical team at the end of your term"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Qualifications",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Required"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Currently enrolled in an undergraduate program in Materials, Chemical, Mechanical or Nanotechnology Engineering, Chemistry or a closely related field, and eligible for a co-op work term through your institution",
+                  "Coursework in at least some of: materials science, inorganic and surface chemistry, electrochemistry, reaction kinetics, heat and mass transfer, solid mechanics",
+                  "Comfortable with hands-on lab and shop work, and keen to learn new equipment and techniques",
+                  "Working proficiency with Excel or Python for data analysis",
+                  "Available for an 8-, 12- or 16-month term"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Nice to Have"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Previous co-op, research or lab experience in materials processing, ceramics, batteries, fuel cells or electrolyzers",
+                  "Machining (mill, lathe), 3D printing or precision cutting experience",
+                  "CAD experience (SolidWorks, Fusion 360 or similar)",
+                  "Characterization experience such as XRD, SEM or TGA/DSC",
+                  "Interest in clean energy and decarbonizing off-grid and industrial power"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "What We Offer",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Competitive co-op compensation",
+                  "One-to-one mentorship from a Serenity engineer or scientist",
+                  "Hands-on experience building first-of-a-kind fuel cell hardware, from lab bench to prototype",
+                  "A small, mission-driven team where your work is seen and used",
+                  "A chance to make a measurable impact on clean, reliable power"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Great candidates don't always check every box. If you are excited about this role and Serenity's mission, we would love to hear from you."
+              }
+            ]
+          },
+          {
+            "heading": "How to Apply",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Submit your resume, a short cover letter and your transcript to contact@serenitypower.ca. In your cover letter, tell us about a hands-on project (academic, personal or professional) you are proud of."
+              },
+              {
+                "type": "text",
+                "text": "Serenity Power is an equal opportunity employer committed to accommodating candidates throughout the recruitment process. Please let us know of any accommodation needs."
+              }
+            ]
+          }
+        ],
+        "applyEmail": "contact@serenitypower.ca"
+      },
+      {
+        "slug": "mechanical-engineering",
+        "route": "/careers/mechanical-engineering",
+        "liveUrl": "https://www.serenitypower.ca/careers/mechanical-engineering",
+        "title": "Mechanical R&D Engineering Co-op – Serenity Power",
+        "metadata": [
+          "Calgary, Alberta · Engineering · Co-op · On-site",
+          "Location: Calgary, AB. This position is on-site at Serenity Power's Calgary R&D facilities, Monday to Friday.",
+          "Type: Co-op work term, full-time (40 hours per week)",
+          "Term: 8, 12 or 16 months. Start date: January 2027 (flexible)"
+        ],
+        "sections": [
+          {
+            "heading": "About Serenity Power",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Serenity Power is a Calgary climate technology company building compact solid oxide fuel cell (SOFC) power systems to replace diesel and gas combustion generators. Our systems pair SOFC stacks with intelligent controls to make electricity on site from natural gas, hydrogen, methane or blended fuels, with far lower emissions and a path to zero."
+              },
+              {
+                "type": "text",
+                "text": "We build for the places that run on generators today: remote communities, oil and gas operations, construction sites and off-grid infrastructure. Founded in 2024 by University of Toronto engineers and supported by partners including Alberta Innovates, Mitacs and Innovate Calgary, we are building our first working prototype and preparing for field demonstrations with industry partners."
+              },
+              {
+                "type": "text",
+                "text": "We are a small, hands-on team, so co-op students do real work on real hardware from their first week. Safety is fundamental to how we work: every team member completes safety orientation and role-specific training before working in the lab or shop."
+              }
+            ]
+          },
+          {
+            "heading": "The Role",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "We are looking for a Mechanical R&D Engineering co-op student who wants to see their CAD models become real hardware. You will design, fabricate, source and package the mechanical systems around our SOFC stacks, from frames, enclosures and weldments to test fixtures and gas routing, and help assemble and test them."
+              },
+              {
+                "type": "text",
+                "text": "You will be paired with a Serenity engineer who acts as your mentor and day-to-day supervisor, and you will work as a full member of the engineering team alongside our controls, materials and systems engineers. An 8- to 16-month term gives you time to own a defined piece of hardware and see it from design through build and test."
+              }
+            ]
+          },
+          {
+            "heading": "Key Responsibilities",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Mechanical Design"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Design parametric 3D models, frames, actuators and large assemblies in SolidWorks or Fusion 360, with a focus on design for manufacturing and assembly, cost and performance",
+                  "Design supports, enclosures and weldments for high-temperature environments, including joint preparation and material selection"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Drawings, Specifications & Procurement"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Produce detailed production drawings with GD&T (ASME Y14.5), bills of materials and technical specifications for in-house fabrication and external suppliers",
+                  "Select materials and manufacturing methods across CNC machining, 3D printing, sheet metal, welding and injection molding, and work with vendors on quotes and parts"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Prototyping & Fabrication"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Operate, troubleshoot and optimize 3D printers for rapid prototypes, functional parts, jigs and test fixtures",
+                  "Assemble physical prototypes and support hands-on shop fabrication"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Electro-Mechanical Integration"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Work with controls and instrumentation engineers to integrate sensors, actuators, wire harnesses, cable management and gas routing from electrical schematics and P&IDs",
+                  "Design for thermal management and serviceability in system packaging"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Testing, Safety & Risk"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Conduct risk assessments to applicable safety standards, and run durability, performance and hardware integrity tests",
+                  "Complete Serenity's safety orientation and role-specific training, and follow SOPs, hazard assessments and PPE requirements",
+                  "Keep design files, drawings and test records organized and current"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Collaboration & Communication"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Collaborate across electrical, software, materials and safety teams through every project phase",
+                  "Communicate progress, results and problems clearly, and handle confidential information responsibly so Serenity's IP is protected",
+                  "Present your work to the technical team periodically at the end of your term"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Qualifications",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Required"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Currently enrolled in an undergraduate program in Mechanical, Mechatronics, Manufacturing or Materials Engineering or a related program, and eligible for a co-op work term through your institution",
+                  "Experience with 3D CAD (SolidWorks or Fusion 360) through coursework, design teams, projects or work",
+                  "Familiarity with engineering drawings, and with at least some manufacturing processes such as CNC machining, 3D printing, sheet metal or welding",
+                  "Comfortable with hands-on shop and lab work, and keen to learn new tools and techniques",
+                  "Available for an 8-, 12- or 16-month term"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Nice to Have"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Previous co-op or student design team experience (robotics, Formula, solar car, aerospace and similar)",
+                  "GD&T (ASME Y14.5), BOMs and large assembly design",
+                  "Weldment and sheet metal design, or hands-on welding and fabrication",
+                  "Basic electrical integration: wiring, enclosures, harness routing",
+                  "Risk assessments, safety standards or durability testing",
+                  "Interest in clean energy and decarbonizing off-grid and industrial power"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "What We Offer",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Competitive co-op compensation",
+                  "One-to-one mentorship from a Serenity engineer",
+                  "Hands-on experience designing and building first-of-a-kind fuel cell systems, from CAD to tested hardware",
+                  "A small, mission-driven team where your work is seen and used",
+                  "A chance to make a measurable impact on clean, reliable power"
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Great candidates don't always check every box. If you are excited about this role and Serenity's mission, we would love to hear from you."
+              }
+            ]
+          },
+          {
+            "heading": "How to Apply",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Submit your resume, a short cover letter and a project portfolio (if you have one) to contact@serenitypower.ca. In your cover letter, tell us about a hands-on technical project (academic, personal, design team or professional) you are proud of."
+              },
+              {
+                "type": "text",
+                "text": "Serenity Power is an equal opportunity employer committed to accommodating candidates throughout the recruitment process. Please let us know of any accommodation needs."
+              }
+            ]
+          }
+        ],
+        "applyEmail": "contact@serenitypower.ca"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "headline": "Start the Conversation",
+    "intro": "Tell us about your power needs and we'll open a pre-filled email draft so you can review and send it from your preferred mail app.",
+    "contactName": "Aleisha Reese Cerny",
+    "contactRole": "CEO & Co-Founder",
+    "email": "contact@serenitypower.ca",
+    "website": "https://serenitypower.ca/",
+    "mechanism": "Client-side pre-filled email draft + mailto: launcher + copy-to-clipboard",
+    "fields": [
+      "Full Name",
+      "Email Address",
+      "Company",
+      "Industry Focus (Oil & Gas, Data Centers, Remote Utilities, Mining & Industrial, Other)",
+      "Message"
+    ]
+  },
+  "i18n": {
+    "en": {
+      "nav": [
+        "Technology",
+        "Impact",
+        "Team",
+        "News",
+        "Contact"
+      ],
+      "language": "Language",
+      "english": "English",
+      "italian": "Italian",
+      "menu": "Open navigation menu",
+      "skip": "Skip to content",
+      "documentTitle": "SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power",
+      "metaDescription": "Serenity Power develops advanced Solid Oxide Fuel Cell technology with high-efficiency targets, lower emissions, and fuel flexibility for oil & gas, industrial operations, and distributed power applications.",
+      "hero": {
+        "title": "Electrifying the",
+        "future": "Future",
+        "intro": "Advanced Solid Oxide Fuel Cells delivering",
+        "efficiency": "60% efficiency",
+        "rest": ", lower emissions, and fuel flexibility for oil & gas, data centers, and industrial operations.",
+        "startup": "Sub-15 Min Startup Target",
+        "platform": "Compact SOFC Platform",
+        "cost": "Lower TCO Design Goal",
+        "learn": "Learn More"
+      },
+      "technology": {
+        "eyebrow": "REVOLUTIONARY TECHNOLOGY",
+        "title": "Next Generation",
+        "accent": "Power Systems",
+        "intro": "Our advanced Solid Oxide Fuel Cells are being developed for high-efficiency electrochemical power generation in remote and industrial settings.",
+        "metrics": [
+          [
+            "MIN STARTUP TARGET",
+            "Development target for faster SOFC startup"
+          ],
+          [
+            "M³ VOLUME TARGET",
+            "Compact 300kW system design target"
+          ],
+          [
+            "LOWER COST TARGET",
+            "Designed to reduce total cost of ownership"
+          ]
+        ],
+        "comparison": "Technology Comparison",
+        "feature": "Feature",
+        "diesel": "Diesel",
+        "conventional": "Conventional SOFC",
+        "serenity": "Serenity SOFC",
+        "rows": [
+          [
+            "Efficiency",
+            "20-30%",
+            ">60%",
+            ">60% target"
+          ],
+          [
+            "Start-up Time",
+            "Seconds",
+            "3 Hours",
+            "< 15 min target"
+          ],
+          [
+            "System Volume (300kW target)",
+            "15 m³",
+            "20 m³",
+            "1 m³ target"
+          ],
+          [
+            "Fuel Flexibility",
+            "Diesel Only",
+            "Limited",
+            "Natural Gas, H₂, Biogas"
+          ],
+          [
+            "Emissions",
+            "High CO2/NOx/SOx",
+            "Low",
+            "Low"
+          ]
+        ],
+        "note": "Performance figures shown as development targets and comparison estimates; project-specific results depend on fuel, load profile, and operating conditions."
+      },
+      "impact": {
+        "eyebrow": "ENVIRONMENTAL IMPACT",
+        "title": "Lower-Emission",
+        "accent": "Energy Pathway",
+        "intro": "Designed to reduce emissions and fuel use versus conventional combustion in suitable applications, while preserving a pathway to lower-carbon fuels.",
+        "metrics": [
+          [
+            "METRIC TONS CO₂",
+            "Modeled per unit yearly"
+          ],
+          [
+            "DECIBELS",
+            "Quiet operation target @ 1m"
+          ],
+          [
+            "% FUEL SAVINGS",
+            "Modeled vs diesel generators"
+          ],
+          [
+            "NOx/SOx PROFILE",
+            "Lower than combustion generators"
+          ]
+        ],
+        "low": "Low",
+        "scenario": "Modeled Deployment Scenario",
+        "scale": "At modeled deployment scale (1,000 units):",
+        "avoided": "Estimated tons CO₂ avoided annually",
+        "cars": "Estimated equivalent cars removed from roads"
+      },
+      "leadership": {
+        "eyebrow": "LEADERSHIP",
+        "title": "The Team",
+        "accent": "Building Serenity",
+        "intro": "Meet the leadership team guiding Serenity Power from fuel-cell research to field-ready industrial power systems.",
+        "headRd": "Head of R&D"
+      },
+      "news": {
+        "eyebrow": "PRESS & UPDATES",
+        "title": "In the",
+        "accent": "News",
+        "intro": "Follow Serenity Power's latest milestones alongside external coverage of our work on lower-emission distributed power.",
+        "imageUnavailable": "Article image unavailable",
+        "readRelease": "Read Press Release",
+        "readMore": "Read more about",
+        "readArticle": "Read Full Article",
+        "openRelease": "Open Press Release",
+        "back": "Back to news",
+        "paginationLabel": "News pagination",
+        "previous": "Previous",
+        "next": "Next",
+        "previousPage": "Go to previous news page",
+        "nextPage": "Go to next news page",
+        "pageStatus": "Page {current} of {total}"
+      },
+      "contact": {
+        "eyebrow": "GET IN TOUCH",
+        "title": "Start the",
+        "accent": "Conversation",
+        "intro": "Tell us about your power needs and we'll open a pre-filled email draft so you can review and send it from your preferred mail app.",
+        "heading": "Get in Touch",
+        "role": "CEO & Co-Founder",
+        "marketsHeading": "Target Markets",
+        "markets": [
+          "Oil & Gas Operations",
+          "Data Centers & Cloud Infrastructure",
+          "Remote Utilities & Microgrids",
+          "Rental Power Providers",
+          "Mining & Industrial Operations"
+        ],
+        "fullName": "Full Name",
+        "namePlaceholder": "Your name",
+        "email": "Email Address",
+        "company": "Company",
+        "companyPlaceholder": "Your company name",
+        "industry": "Industry Focus",
+        "selectIndustry": "Select industry",
+        "industries": {
+          "oil-gas": "Oil & Gas",
+          "data-centers": "Data Centers",
+          "utilities": "Remote Utilities",
+          "mining": "Mining & Industrial",
+          "other": "Other"
+        },
+        "message": "Message",
+        "messagePlaceholder": "Tell us about your project requirements...",
+        "preparing": "Preparing Email...",
+        "send": "Send Inquiry",
+        "note": "Opens your email app with your details pre-filled.",
+        "toastTitle": "Opening your email app",
+        "toastBody": "We prepared a draft with your inquiry details so you can review and send it.",
+        "fallback": "If no email app opened, copy the prepared inquiry and send it to contact@serenitypower.ca.",
+        "copyDetails": "Copy email details",
+        "copiedLabel": "Copied",
+        "copiedTitle": "Email details copied",
+        "copiedBody": "Paste them into any email app and send to contact@serenitypower.ca.",
+        "copyFailedTitle": "Copy unavailable",
+        "copyFailedBody": "Select the prepared inquiry text and copy it manually.",
+        "subject": "Serenity Power inquiry from",
+        "labels": [
+          "Name",
+          "Email",
+          "Company",
+          "Industry Focus",
+          "Message"
+        ],
+        "unspecified": "Not specified"
+      },
+      "footer": {
+        "rights": "© 2026 Serenity Power Inc. All rights reserved.",
+        "tagline": "Electrifying the Oil & Gas Industry Using Advanced Solid Oxide Fuel Cells"
+      },
+      "notFound": {
+        "title": "404 Page Not Found",
+        "body": "The page you requested isn't available right now."
+      },
+      "press": {
+        "companyRelease": "Company Release",
+        "mediaContact": "Media Contact",
+        "aboutSerenity": "About Serenity Power",
+        "aboutNgif": "About NGIF Accelerator",
+        "aboutAvatar": "About Avatar Ventures Leadership Fund"
+      }
+    },
+    "it": {
+      "nav": [
+        "Tecnologia",
+        "Impatto",
+        "Team",
+        "Notizie",
+        "Contatti"
+      ],
+      "language": "Lingua",
+      "english": "Inglese",
+      "italian": "Italiano",
+      "menu": "Apri il menu di navigazione",
+      "skip": "Vai al contenuto",
+      "documentTitle": "SerenityPower | Celle a combustibile a ossidi solidi avanzate per l'energia industriale",
+      "metaDescription": "Serenity Power sviluppa tecnologie avanzate a celle a combustibile a ossidi solidi (SOFC), con obiettivi di alta efficienza, minori emissioni e flessibilità dei combustibili per il settore oil & gas, le attività industriali e le applicazioni di energia distribuita.",
+      "hero": {
+        "title": "Elettrifichiamo il",
+        "future": "Futuro",
+        "intro": "Celle a combustibile avanzate a ossidi solidi (SOFC), con",
+        "efficiency": "un’efficienza del 60%",
+        "rest": ", minori emissioni e flessibilità nell’utilizzo dei combustibili, per applicazioni nei settori oil & gas, data center e industriale.",
+        "startup": "Obiettivo di avvio in meno di 15 minuti",
+        "platform": "Piattaforma SOFC compatta",
+        "cost": "Obiettivo di riduzione del costo totale di proprietà (TCO)",
+        "learn": "Scopri di più"
+      },
+      "technology": {
+        "eyebrow": "TECNOLOGIA RIVOLUZIONARIA",
+        "title": "Sistemi energetici",
+        "accent": "di nuova generazione",
+        "intro": "Le nostre celle a combustibile avanzate a ossidi solidi (SOFC) sono in fase di sviluppo per la generazione elettrochimica di energia ad alta efficienza in contesti remoti e industriali.",
+        "metrics": [
+          [
+            "MIN — OBIETTIVO DI AVVIO",
+            "Obiettivo di sviluppo per un avvio più rapido del sistema SOFC"
+          ],
+          [
+            "M³ — OBIETTIVO DI VOLUME",
+            "Obiettivo progettuale per un sistema compatto da 300 kW"
+          ],
+          [
+            "OBIETTIVO DI RIDUZIONE DEI COSTI",
+            "Progettato per ridurre il costo totale di proprietà (TCO)"
+          ]
+        ],
+        "comparison": "Confronto tra tecnologie",
+        "feature": "Caratteristica",
+        "diesel": "Diesel",
+        "conventional": "SOFC convenzionale",
+        "serenity": "SOFC Serenity",
+        "rows": [
+          [
+            "Efficienza",
+            "20-30%",
+            ">60%",
+            "obiettivo >60%"
+          ],
+          [
+            "Tempo di avvio",
+            "Secondi",
+            "3 ore",
+            "obiettivo < 15 min"
+          ],
+          [
+            "Volume del sistema (obiettivo 300 kW)",
+            "15 m³",
+            "20 m³",
+            "obiettivo 1 m³"
+          ],
+          [
+            "Flessibilità del combustibile",
+            "Solo diesel",
+            "Limitata",
+            "Gas naturale, H₂, biogas"
+          ],
+          [
+            "Emissioni",
+            "CO2/NOx/SOx elevate",
+            "Basse",
+            "Basse"
+          ]
+        ],
+        "note": "Le prestazioni indicate sono obiettivi di sviluppo e stime comparative; i risultati dipendono da combustibile, profilo di carico e condizioni operative."
+      },
+      "impact": {
+        "eyebrow": "IMPATTO AMBIENTALE",
+        "title": "Percorso energetico",
+        "accent": "a minori emissioni",
+        "intro": "Progettato per ridurre le emissioni e il consumo di combustibile rispetto ai sistemi di combustione convenzionali nelle applicazioni idonee, mantenendo al contempo la possibilità di adottare combustibili a minore intensità di carbonio.",
+        "metrics": [
+          [
+            "TONNELLATE METRICHE DI CO₂",
+            "Modellate per unità all'anno"
+          ],
+          [
+            "DECIBEL",
+            "Obiettivo di funzionamento silenzioso a 1 m"
+          ],
+          [
+            "% RISPARMIO DI COMBUSTIBILE",
+            "Modellato rispetto ai generatori diesel"
+          ],
+          [
+            "PROFILO NOx/SOx",
+            "Inferiore ai generatori a combustione"
+          ]
+        ],
+        "low": "Basso",
+        "scenario": "Scenario di distribuzione modellato",
+        "scale": "Alla scala di distribuzione modellata (1.000 unità):",
+        "avoided": "Tonnellate stimate di CO₂ evitate ogni anno",
+        "cars": "Numero equivalente stimato di auto tolte dalle strade"
+      },
+      "leadership": {
+        "eyebrow": "LEADERSHIP",
+        "title": "Il team",
+        "accent": "Costruire Serenity",
+        "intro": "Scopri il team che guida Serenity Power dalla ricerca sulle celle a combustibile allo sviluppo di sistemi energetici industriali pronti per l’impiego sul campo.",
+        "headRd": "Responsabile R&S"
+      },
+      "news": {
+        "eyebrow": "STAMPA E AGGIORNAMENTI",
+        "title": "Le",
+        "accent": "notizie",
+        "intro": "Segui gli ultimi traguardi di Serenity Power e la copertura esterna del nostro lavoro sull'energia distribuita a minori emissioni.",
+        "imageUnavailable": "Immagine dell'articolo non disponibile",
+        "readRelease": "Leggi il comunicato",
+        "readMore": "Leggi di più su",
+        "readArticle": "Leggi l'articolo completo",
+        "openRelease": "Apri il comunicato",
+        "back": "Torna alle notizie",
+        "paginationLabel": "Paginazione delle notizie",
+        "previous": "Precedente",
+        "next": "Successiva",
+        "previousPage": "Vai alla pagina precedente delle notizie",
+        "nextPage": "Vai alla pagina successiva delle notizie",
+        "pageStatus": "Pagina {current} di {total}"
+      },
+      "contact": {
+        "eyebrow": "CONTATTACI",
+        "title": "Iniziamo la",
+        "accent": "conversazione",
+        "intro": "Raccontaci le tue esigenze energetiche e prepareremo un’e-mail precompilata che potrai rivedere e inviare direttamente dalla tua applicazione di posta preferita.",
+        "heading": "Contatti",
+        "role": "CEO e cofondatrice",
+        "marketsHeading": "Mercati di riferimento",
+        "markets": [
+          "Operazioni petrolio e gas",
+          "Data center e infrastrutture cloud",
+          "Servizi remoti e microreti",
+          "Fornitori di energia a noleggio",
+          "Operazioni minerarie e industriali"
+        ],
+        "fullName": "Nome completo",
+        "namePlaceholder": "Il tuo nome",
+        "email": "Indirizzo email",
+        "company": "Azienda",
+        "companyPlaceholder": "Nome della tua azienda",
+        "industry": "Settore",
+        "selectIndustry": "Seleziona il settore",
+        "industries": {
+          "oil-gas": "Petrolio e gas",
+          "data-centers": "Data center",
+          "utilities": "Servizi remoti",
+          "mining": "Miniere e industria",
+          "other": "Altro"
+        },
+        "message": "Messaggio",
+        "messagePlaceholder": "Parlaci delle esigenze del tuo progetto...",
+        "preparing": "Preparazione dell'email...",
+        "send": "Invia richiesta",
+        "note": "Apre il programma email con i tuoi dati precompilati.",
+        "toastTitle": "Apertura dell'app email",
+        "toastBody": "Abbiamo preparato una bozza con i dettagli della tua richiesta da rivedere e inviare.",
+        "fallback": "Se l'app email non si è aperta, copia la richiesta preparata e inviala a contact@serenitypower.ca.",
+        "copyDetails": "Copia i dettagli dell'email",
+        "copiedLabel": "Copiati",
+        "copiedTitle": "Dettagli email copiati",
+        "copiedBody": "Incollali in qualsiasi app email e inviali a contact@serenitypower.ca.",
+        "copyFailedTitle": "Copia non disponibile",
+        "copyFailedBody": "Seleziona il testo della richiesta preparata e copialo manualmente.",
+        "subject": "Richiesta a Serenity Power da",
+        "labels": [
+          "Nome",
+          "Email",
+          "Azienda",
+          "Settore",
+          "Messaggio"
+        ],
+        "unspecified": "Non specificato"
+      },
+      "footer": {
+        "rights": "© 2026 Serenity Power Inc. Tutti i diritti riservati.",
+        "tagline": "Elettrifichiamo l'industria petrolifera e del gas con celle a combustibile a ossido solido avanzate"
+      },
+      "notFound": {
+        "title": "Pagina 404 non trovata",
+        "body": "La pagina richiesta non è al momento disponibile."
+      },
+      "press": {
+        "companyRelease": "Comunicato aziendale",
+        "mediaContact": "Contatti stampa",
+        "aboutSerenity": "Informazioni su Serenity Power",
+        "aboutNgif": "Informazioni su NGIF Accelerator",
+        "aboutAvatar": "Informazioni su Avatar Ventures Leadership Fund"
+      }
+    }
+  }
+}

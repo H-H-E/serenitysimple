@@ -1,0 +1,1201 @@
+{
+  "generatedAt": "2026-12-11T20:20:32.379Z",
+  "totalFramesCaptured": 101,
+  "webkitFramesCaptured": 9,
+  "runtimeErrorFrames": 0,
+  "contrastFailureFrames": 0,
+  "headerOverlapFrames": 0,
+  "maxActiveSvgNodesPerScene": 18,
+  "performance": {
+    "desktop-1440": {
+      "viewport": "1440x900",
+      "throttledSlow4G": false,
+      "requestCount": 14,
+      "wireKB": 303.41,
+      "loadMs": 1101,
+      "lcpMs": 244,
+      "cls": 0,
+      "simulatedClickMs": 35,
+      "resources": [
+        {
+          "path": "/",
+          "kb": 11.81,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/brygada-1918-latin.woff2",
+          "kb": 22.97,
+          "status": 200
+        },
+        {
+          "path": "/assets/styles.css",
+          "kb": 6.93,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/commissioner-latin.woff2",
+          "kb": 35.84,
+          "status": 200
+        },
+        {
+          "path": "/assets/app.js",
+          "kb": 9.99,
+          "status": 200
+        },
+        {
+          "path": "/assets/scenes.json",
+          "kb": 2.87,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/brygada-1918-italic-latin.woff2",
+          "kb": 23.82,
+          "status": 200
+        },
+        {
+          "path": "/assets/bundles/shared-symbols.svg",
+          "kb": 15.62,
+          "status": 200
+        },
+        {
+          "path": "/assets/bundles/scene-01.svg",
+          "kb": 22.54,
+          "status": 200
+        },
+        {
+          "path": "/assets/plates/plate-s01-dawn-alpine-1600.webp",
+          "kb": 59.76,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/serenity-wordmark-italic.v1.woff",
+          "kb": 4.46,
+          "status": 200
+        },
+        {
+          "path": "/assets/plates/plate-s01-dawn-alpine-800.webp",
+          "kb": 21.2,
+          "status": 200
+        },
+        {
+          "path": "/assets/plates/plate-s02-gas-pad-terrain-800.webp",
+          "kb": 30.56,
+          "status": 200
+        },
+        {
+          "path": "/assets/plates/plate-s03-combustion-vs-sofc-800.webp",
+          "kb": 35.04,
+          "status": 200
+        }
+      ]
+    },
+    "mobile-390-slow4g": {
+      "viewport": "390x844",
+      "throttledSlow4G": true,
+      "requestCount": 11,
+      "wireKB": 178.05,
+      "loadMs": 2283,
+      "lcpMs": 1416,
+      "cls": 0,
+      "simulatedClickMs": 34,
+      "resources": [
+        {
+          "path": "/",
+          "kb": 11.81,
+          "status": 200
+        },
+        {
+          "path": "/assets/styles.css",
+          "kb": 6.93,
+          "status": 200
+        },
+        {
+          "path": "/assets/app.js",
+          "kb": 9.99,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/brygada-1918-latin.woff2",
+          "kb": 22.97,
+          "status": 200
+        },
+        {
+          "path": "/assets/scenes.json",
+          "kb": 2.87,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/commissioner-latin.woff2",
+          "kb": 35.84,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/brygada-1918-italic-latin.woff2",
+          "kb": 23.82,
+          "status": 200
+        },
+        {
+          "path": "/assets/bundles/shared-symbols.svg",
+          "kb": 15.62,
+          "status": 200
+        },
+        {
+          "path": "/assets/bundles/scene-01.svg",
+          "kb": 22.54,
+          "status": 200
+        },
+        {
+          "path": "/assets/plates/plate-s01-dawn-alpine-800.webp",
+          "kb": 21.2,
+          "status": 200
+        },
+        {
+          "path": "/assets/fonts/serenity-wordmark-italic.v1.woff",
+          "kb": 4.46,
+          "status": 200
+        }
+      ]
+    }
+  },
+  "functional": {
+    "reducedMotionWipeDisabled": true,
+    "readingMode": {
+      "totalSecs": 16,
+      "visibleSecs": 16,
+      "tableVisible": true,
+      "overflowPx": 0
+    },
+    "noJsFallback": {
+      "loaderHidden": true,
+      "visibleSecs": 16,
+      "h1Text": "Power from gas already on site.",
+      "overflowPx": 0
+    },
+    "interactiveFlow": {
+      "errs": [],
+      "firstFocusClass": "skip-link",
+      "stageConvSelected": "true",
+      "readoutIncludesCeramic": true,
+      "coverPressed": "false",
+      "panel100Visible": true,
+      "sectorIncludesDAIR": true,
+      "visibleFundingCards": 7,
+      "i18n": {
+        "itLang": "it",
+        "itNavText": "Tecnologia",
+        "enLang": "en"
+      },
+      "inquiryDraft": {
+        "draftVisible": true,
+        "mailtoValid": true,
+        "includesCompany": true
+      }
+    },
+    "routes": [
+      {
+        "route": "/",
+        "status": 200,
+        "h1": "Power from gas already on site.",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/careers",
+        "status": 200,
+        "h1": "Build the future of power with us.",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/careers/mechanical-engineering",
+        "status": 200,
+        "h1": "Mechanical R&D Engineering Co-op",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/careers/fabrication-materials",
+        "status": 200,
+        "h1": "Fabrication & Materials R&D Co-op",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/careers/lab-technician",
+        "status": 200,
+        "h1": "Lab Technician Co-op",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/news/pre-seed-funding-round",
+        "status": 200,
+        "h1": "Serenity Power Closes Oversubscribed $1.16 M Pre-Seed Round for Lower-Emission Industrial Power",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/news/dair-aviation-funding",
+        "status": 200,
+        "h1": "Serenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/news/ngif-accelerator-grant",
+        "status": 200,
+        "h1": "Serenity Power Awarded $231,792 Industry Grant from NGIF Accelerator to Advance Lower-Emission, Compact Fuel Cell Technology for the Energy Sector",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/news/michael-pastula-cto",
+        "status": 200,
+        "h1": "Serenity Power Announces Michael Pastula as Chief Technology Officer",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      },
+      {
+        "route": "/news/alberta-innovates-grant",
+        "status": 200,
+        "h1": "Serenity Power Secures $300,000 from Alberta Innovates to Advance Lower-Emission, Portable Energy Technology",
+        "overflowPx": 0,
+        "brokenImgs": 0,
+        "errs": [],
+        "httpErrs": []
+      }
+    ]
+  },
+  "runtimeFailures": [],
+  "headerOverlaps": [],
+  "contrastFailures": [],
+  "allFramesSummary": [
+    {
+      "label": "1440-scene-01",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": true,
+      "contrastChecked": 7
+    },
+    {
+      "label": "1440-scene-02",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1440-scene-03",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 5,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 16
+    },
+    {
+      "label": "1440-scene-04",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 22
+    },
+    {
+      "label": "1440-scene-05",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1440-scene-06",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 9,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1440-scene-07",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 43
+    },
+    {
+      "label": "1440-scene-08",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 10,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1440-scene-09",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 5,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1440-scene-10",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1440-scene-11",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 3,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 22
+    },
+    {
+      "label": "1440-scene-12",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 4,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 18
+    },
+    {
+      "label": "1440-scene-13",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 28
+    },
+    {
+      "label": "1440-scene-14",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 44
+    },
+    {
+      "label": "1440-scene-15",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 3,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1440-scene-16",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 35
+    },
+    {
+      "label": "1366-scene-01",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": true,
+      "contrastChecked": 7
+    },
+    {
+      "label": "1366-scene-03",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 5,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 16
+    },
+    {
+      "label": "1366-scene-04",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 22
+    },
+    {
+      "label": "1366-scene-05",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1366-scene-07",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 43
+    },
+    {
+      "label": "1366-scene-08",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 10,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 16
+    },
+    {
+      "label": "1366-scene-10",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 17
+    },
+    {
+      "label": "1366-scene-13",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 28
+    },
+    {
+      "label": "1366-scene-14",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 40
+    },
+    {
+      "label": "1366-scene-16",
+      "viewport": "1366x768",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 35
+    },
+    {
+      "label": "1920-scene-01",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "1920-scene-04",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "1920-scene-07",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "1920-scene-08",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "svgNodes": 10,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "1920-scene-10",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "1920-scene-13",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "1920-scene-16",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "768-scene-01",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "768-scene-04",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "768-scene-07",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "768-scene-08",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "svgNodes": 10,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "768-scene-10",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "768-scene-13",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "768-scene-16",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "390-scene-01",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": true,
+      "contrastChecked": 7
+    },
+    {
+      "label": "390-scene-02",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 9
+    },
+    {
+      "label": "390-scene-03",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 5,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 8
+    },
+    {
+      "label": "390-scene-04",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 13
+    },
+    {
+      "label": "390-scene-05",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 9
+    },
+    {
+      "label": "390-scene-06",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 9,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 9
+    },
+    {
+      "label": "390-scene-07",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 34
+    },
+    {
+      "label": "390-scene-08",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 10,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 8
+    },
+    {
+      "label": "390-scene-09",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 5,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 9
+    },
+    {
+      "label": "390-scene-10",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 9
+    },
+    {
+      "label": "390-scene-11",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 3,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 14
+    },
+    {
+      "label": "390-scene-12",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 4,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 9
+    },
+    {
+      "label": "390-scene-13",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 14
+    },
+    {
+      "label": "390-scene-14",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 18
+    },
+    {
+      "label": "390-scene-15",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 3,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 9
+    },
+    {
+      "label": "390-scene-16",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": true,
+      "contrastChecked": 21
+    },
+    {
+      "label": "375-scene-01",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "375-scene-04",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "375-scene-07",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "375-scene-10",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "375-scene-13",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "375-scene-16",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-01-aperture-zoom-pre",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-01-aperture-zoom-t01",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 18,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-01-aperture-zoom-t25",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 18,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-01-aperture-zoom-t50",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 18,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-01-aperture-zoom-t95",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 18,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-02-vertical-column-wipe-pre",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 7,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-02-vertical-column-wipe-t01",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 12,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-02-vertical-column-wipe-t25",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 12,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-02-vertical-column-wipe-t50",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 12,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-02-vertical-column-wipe-t95",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 12,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-04-parting-doors-pre",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-04-parting-doors-t01",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-04-parting-doors-t25",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-04-parting-doors-t50",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-04-parting-doors-t95",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-06-horizontal-ledge-tilt-pre",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 9,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-06-horizontal-ledge-tilt-t01",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-06-horizontal-ledge-tilt-t25",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-06-horizontal-ledge-tilt-t50",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-06-horizontal-ledge-tilt-t95",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-08-ridge-wipe-pre",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 10,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-08-ridge-wipe-t01",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-08-ridge-wipe-t25",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-08-ridge-wipe-t50",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-08-ridge-wipe-t95",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-12-parting-doors-pre",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 4,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-12-parting-doors-t01",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 4,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-12-parting-doors-t25",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 4,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-12-parting-doors-t50",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "trans-scene-12-parting-doors-t95",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-390-scene-01",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-390-scene-04",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 15,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-390-scene-07",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-390-scene-08",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 10,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-390-scene-13",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-390-scene-16",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-375-scene-01",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 11,
+      "headerOverlapPx": null,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-375-scene-07",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    },
+    {
+      "label": "webkit-375-scene-16",
+      "viewport": "375x667",
+      "overflowPx": 0,
+      "svgNodes": 2,
+      "headerOverlapPx": 0,
+      "contrastPassed": null,
+      "contrastChecked": 0
+    }
+  ]
+}

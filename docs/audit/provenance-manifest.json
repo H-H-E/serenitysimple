@@ -1,0 +1,111 @@
+{
+  "manifestVersion": "1.0.0",
+  "verificationPolicy": "Every factual number, target, model assumption, milestone, and conceptual illustration is strictly categorized so targets and modeled estimates are never misrepresented as demonstrated field performance or active commercial deployments.",
+  "claims": [
+    {
+      "id": "claim-efficiency-target",
+      "statement": ">60% electrical efficiency target",
+      "category": "development_target",
+      "qualifierRequired": "Always state as a development target (>60% target) in technical specs and comparisons; hero summary must reference target/design objective clearly.",
+      "sourceUrl": "https://www.serenitypower.ca/#technology"
+    },
+    {
+      "id": "claim-startup-target",
+      "statement": "< 15 min start-up time target (vs ~3 hours conventional SOFC)",
+      "category": "development_target",
+      "qualifierRequired": "Explicitly labeled 'Development target for faster SOFC startup'.",
+      "sourceUrl": "https://www.serenitypower.ca/#technology"
+    },
+    {
+      "id": "claim-volume-target",
+      "statement": "1 m³ compact system volume target at 300 kW scale (vs 15 m³ diesel, 20 m³ conventional SOFC)",
+      "category": "development_target",
+      "qualifierRequired": "Explicitly identified as 'Compact 300kW system design target'.",
+      "sourceUrl": "https://www.serenitypower.ca/#technology"
+    },
+    {
+      "id": "claim-tco-goal",
+      "statement": "Lower total cost of ownership (TCO) design goal",
+      "category": "aspirational_design_goal",
+      "qualifierRequired": "Qualitative design goal only; zero fabricated dollar/kWh TCO figures.",
+      "sourceUrl": "https://www.serenitypower.ca/#technology"
+    },
+    {
+      "id": "claim-fuel-flexibility",
+      "statement": "Fuel compatibility under development: Natural Gas, H₂ (Hydrogen), Biogas / RNG",
+      "category": "development_capability",
+      "qualifierRequired": "Explicitly note that suitability depends on gas composition, pressure, conditioning, load profile, and operating conditions.",
+      "sourceUrl": "https://www.serenitypower.ca/news/dair-aviation-funding"
+    },
+    {
+      "id": "claim-100w-prototype",
+      "statement": "Existing 100W integrated fuel cell generator prototype preparing for field testing",
+      "category": "verified_company_milestone",
+      "qualifierRequired": "Stated as current 100W prototype / field testing stage funded by NGIF Accelerator & Alberta Innovates; distinct from 300 kW platform targets.",
+      "sourceUrl": "https://www.serenitypower.ca/news/ngif-accelerator-grant"
+    },
+    {
+      "id": "claim-1kw-dair",
+      "statement": "1 kW-class hydrogen-enabled SOFC charging & power station in collaboration with RXN HUB",
+      "category": "verified_funded_project",
+      "qualifierRequired": "Funded via $75,000 DAIR Green Fund grant (Nov 5, 2026) for airport GSE & remote applications.",
+      "sourceUrl": "https://www.serenitypower.ca/news/dair-aviation-funding"
+    },
+    {
+      "id": "claim-modeled-fuel-savings",
+      "statement": "77% estimated fuel savings modeled against conventional diesel generators",
+      "category": "modeled_projection",
+      "qualifierRequired": "Explicitly labeled 'Modeled vs diesel generators' for same electrical load; note that baseline run hours and exact diesel parameters are not published with the headline figure.",
+      "sourceUrl": "https://www.serenitypower.ca/#impact"
+    },
+    {
+      "id": "claim-modeled-co2-unit",
+      "statement": "8 metric tons CO₂ avoided annually modeled per unit (300 kW design case)",
+      "category": "modeled_projection",
+      "qualifierRequired": "Labeled 'Modeled per unit yearly'; explicitly not zero-emission when operating on hydrocarbon fuels.",
+      "sourceUrl": "https://www.serenitypower.ca/#impact"
+    },
+    {
+      "id": "claim-acoustic-target",
+      "statement": "< 40 dB quiet operation target at 1 metre",
+      "category": "development_target",
+      "qualifierRequired": "Labeled 'Quiet operation target @ 1m'.",
+      "sourceUrl": "https://www.serenitypower.ca/#impact"
+    },
+    {
+      "id": "claim-1000-unit-scenario",
+      "statement": "Modeled 1,000-unit scale scenario: 8,000 estimated tons CO₂ avoided annually (~1,700 equivalent cars removed)",
+      "category": "modeled_projection",
+      "qualifierRequired": "Explicitly framed as a hypothetical modeled scale calculation ('If 1,000 units operated under the same assumptions'), NOT deployed units.",
+      "sourceUrl": "https://www.serenitypower.ca/#impact"
+    },
+    {
+      "id": "claim-nox-sox",
+      "statement": "Low NOx/SOx profile — lower than combustion generators",
+      "category": "comparative_scientific_property",
+      "qualifierRequired": "Electrochemical conversion avoids high-temperature flame combustion; never claim zero total emissions across all fuels.",
+      "sourceUrl": "https://www.serenitypower.ca/#impact"
+    },
+    {
+      "id": "claim-capital-funding",
+      "statement": "$2 million CAD secured cumulative capital ($1,165,000 CAD pre-seed led by Avatar Ventures; $300,000 Alberta Innovates; $231,792.53 NGIF Accelerator; $75,000 DAIR; $100K Elevate; $100K Startupfest)",
+      "category": "verified_fact",
+      "qualifierRequired": "Exact dates, amounts, and direct press links preserved.",
+      "sourceUrl": "https://www.serenitypower.ca/news/pre-seed-funding-round"
+    },
+    {
+      "id": "claim-datacenter-applicability",
+      "statement": "Data centers & cloud infrastructure listed as a target market for distributed / auxiliary / modular power",
+      "category": "target_market_positioning",
+      "qualifierRequired": "Must NOT imply Serenity currently supplies hyperscale data centers or satisfies gigawatt-scale baseload demand.",
+      "sourceUrl": "https://www.serenitypower.ca/#contact"
+    },
+    {
+      "id": "claim-conceptual-artwork",
+      "statement": "Exploded fuel-cell cutaway, laboratory environment, and industrial site illustrations",
+      "category": "conceptual_illustration",
+      "qualifierRequired": "Must explicitly state 'Conceptual illustration' / 'Not a proprietary manufacturing drawing or documentary facility photograph'.",
+      "sourceUrl": "editorial_design_requirement"
+    }
+  ]
+}

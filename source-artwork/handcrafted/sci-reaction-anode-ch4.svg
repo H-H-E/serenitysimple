@@ -1,0 +1,5 @@
+<svg viewBox="0 0 320 76" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="316" height="72" rx="2" fill="#172A3A" stroke="#E39B52" stroke-width="1.2"/>
+      <text x="16" y="25" fill="#E39B52" font-family="Commissioner,sans-serif" font-size="10" letter-spacing="1.4">ANODE OXIDATION (METHANE)</text>
+      <text x="16" y="54" fill="#F4F1E8" font-family="Brygada 1918,serif" font-size="18.5">CH₄ + 4O²⁻ → CO₂ + 2H₂O + 8e⁻</text>
+    </svg>

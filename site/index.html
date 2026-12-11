@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0E1B26">
+  <title data-i18n="documentTitle">SerenityPower | Advanced Solid Oxide Fuel Cells for Industrial Power</title>
+  <meta name="description" content="Serenity Power develops advanced Metal-Supported Solid Oxide Fuel Cell (SOFC) systems targeting &gt;60% electrical efficiency, lower emissions, and fuel flexibility for oil &amp; gas, remote utilities, data centers, and industrial operations.">
+  <meta name="keywords" content="solid oxide fuel cell, SOFC, MS-SOFC, low-emission power, fuel cell technology, oil and gas power, distributed power, Serenity Power">
+  <meta name="author" content="Serenity Power Inc.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://serenitypower.ca">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Serenity Power Inc.">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:url" content="https://serenitypower.ca">
+  <meta property="og:title" content="Serenity Power | Advanced Solid Oxide Fuel Cells for Industrial Power">
+  <meta property="og:description" content="Advanced SOFC technology targeting &gt;60% efficiency, &lt;15 min startup, and fuel flexibility for remote industrial power.">
+  <meta property="og:image" content="https://serenitypower.ca/hero/homepage-bg-1600.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@SerenityPowerInc">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="assets/fonts/brygada-1918-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    if (!/static=1|reading=1/.test(location.search)) {
+      document.documentElement.classList.add('js-boot');
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#technology" data-i18n="skip">Skip to content</a>
+  <div class="energy-progress-bar" aria-hidden="true"></div>
+
+  <div id="stage-loader" aria-hidden="true">
+    <div class="loader-mark">
+      <svg viewBox="0 0 180 46" width="120" height="31">
+        <use href="#sym-serenity-emblem"></use>
+      </svg>
+      <span>SERENITY POWER</span>
+    </div>
+  </div>
+
+  <!-- Top corner chrome: invisible at p = 0 on cinematic arrival, revealed once scrolling starts -->
+  <header class="site-header" id="site-header" data-theme="midnight">
+    <a class="brand-lockup" href="#horizon" data-jump="scene-01" aria-label="Serenity Power Logo, return to start">
+      <svg viewBox="0 0 180 46" class="brand-wave" aria-hidden="true">
+        <path d="M52 14c17-3 33 1 48 6 16 5 33 10 50 7 9-2 17-6 23-12-7 11-17 17-31 19-16 2-32-2-48-8-14-5-28-9-41-5-7 2-12 6-15 11 2-8 7-15 14-18z" fill="#76BCE3"/>
+        <path d="M167 4c-9 10-21 16-35 18-13 2-26-1-38-5 14 7 29 9 43 7 15-3 26-10 34-21z" fill="#E39B52"/>
+        <path d="M12 31c15-10 34-8 52-1 9 4 17 8 25 13-10-4-19-8-29-11-16-5-32-6-48-1z" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">SERENITY <small>POWER</small></span>
+    </a>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#technology" data-jump="scene-04" data-i18n="nav.0">Technology</a>
+      <a href="#comparison" data-jump="scene-07">Comparison</a>
+      <a href="#impact" data-jump="scene-08" data-i18n="nav.1">Impact</a>
+      <a href="#applications" data-jump="scene-11">Applications</a>
+      <a href="#team" data-jump="scene-13" data-i18n="nav.2">Team</a>
+      <a href="#news" data-jump="scene-14" data-i18n="nav.3">News</a>
+      <a href="/careers">Careers</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn-pill" id="reading-toggle" aria-pressed="false" title="Switch between 2.5D Atlas and Document Reading Mode">Reading mode</button>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true" aria-label="English">EN</button>
+        <button type="button" id="lang-it" aria-pressed="false" aria-label="Italian">IT</button>
+      </div>
+      <a class="btn-pill solid" href="#contact" data-jump="scene-16" data-i18n="nav.4">Contact</a>
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <!-- Fixed 2.5D Multi-Plane Parallax Stage -->
+  <div class="fixed-stage" id="fixed-stage" aria-hidden="true">
+    <div class="stage-canvas-wrap" id="stage-canvas-wrap">
+      <!-- Populated dynamically from scenes.json + lazy SVG bundles -->
+    </div>
+    <div class="scene-wipe-overlay" id="scene-wipe-overlay"></div>
+  </div>
+
+  <!-- Right scene indicator rail -->
+  <nav class="scene-rail" id="scene-rail" aria-label="Scene navigation"></nav>
+
+  <!-- Subtle bottom telemetry bar (hidden at p = 0) -->
+  <div class="stage-footer-status" id="stage-footer-status" aria-live="polite">
+    <span id="stage-scene-name">Energy at the edge of civilization</span>
+  </div>
+
+  <!-- Inline shared symbol container injected on boot -->
+  <div id="svg-sprite-host" hidden aria-hidden="true"></div>
+
+  <!-- Scroll height driver for 16 scenes -->
+  <div class="scroll-spacer" id="scroll-spacer" aria-hidden="true"></div>
+
+  <!-- Semantic Content (Functions BOTH as HUD pockets in Cinematic Mode AND full Document in Reading / No-JS Mode) -->
+  <main id="main-content" class="atlas-main">
+
+    <!-- SCENE 1: Energy at the edge of civilization -->
+    <section class="atlas-scene is-visible" id="horizon" data-scene="scene-01" data-theme="midnight" aria-labelledby="s01-h1">
+      <div class="copy-pocket pocket-upper-center scene-1-light-pocket">
+        <span class="qualifier-tag">SERENITY POWER INC.</span>
+        <h1 id="s01-h1" data-i18n-html="hero.h1">Power from gas <em>already on site.</em></h1>
+        <p class="lead" data-i18n="hero.lead">Serenity Power is developing advanced Metal-Supported Solid Oxide Fuel Cells targeting 60% electrical efficiency, lower emissions, and fuel flexibility for oil &amp; gas, remote utilities, data centers, and industrial operations.</p>
+        <div class="hero-proof-strip" aria-label="Company positioning highlights">
+          <span data-i18n="hero.startup">Sub-15 Min Startup Target</span>
+          <span data-i18n="hero.platform">Compact SOFC Platform</span>
+          <span data-i18n="hero.cost">Lower TCO Design Goal</span>
+          <span><strong>$2M CAD</strong> secured</span>
+          <span><strong>100 W</strong> pilot in prep</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn-action primary" href="#technology" data-jump="scene-04" data-i18n="hero.learn">Explore the system →</a>
+          <a class="btn-action" href="#comparison" data-jump="scene-07">Performance targets</a>
+          <a class="btn-action" href="#contact" data-jump="scene-16">Contact team</a>
+        </div>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s01-dawn-alpine-800.webp" alt="Remote Canadian industrial mountain site at dawn" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 2: The energy already there -->
+    <section class="atlas-scene" id="site-gas" data-scene="scene-02" data-theme="ivory" aria-labelledby="s02-h2">
+      <div class="copy-pocket pocket-upper-left">
+        <span class="qualifier-tag">REMOTE GAS INFRASTRUCTURE</span>
+        <h2 id="s02-h2">The energy already there.</h2>
+        <p class="lead">Remote oil, gas, and industrial pads already move fuel across great distances, yet critical monitoring and site hardware still need steady local electricity. Fuel suitability depends on gas composition, pressure, conditioning, and duty cycle; not every field gas stream is suitable without evaluation.</p>
+        <p class="fine-disclaimer">Conceptual gas routing diagram. Site qualification determines fuel conditioning requirements.</p>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s02-gas-pad-terrain-800.webp" alt="Remote gas plateau and conditioning piping" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 3: From combustion to electrochemistry -->
+    <section class="atlas-scene" id="combustion-vs-sofc" data-scene="scene-03" data-theme="ivory" aria-labelledby="s03-h2">
+      <div class="copy-pocket pocket-upper-center">
+        <span class="qualifier-tag">FUNDAMENTAL SHIFT</span>
+        <h2 id="s03-h2">From combustion to electrochemistry.</h2>
+        <p class="lead">Conventional engines burn fuel through pistons, vibration, and thermal exhaust losses. Solid oxide fuel cells convert chemical energy directly into electricity inside a solid-state ceramic stack with higher target efficiency and lower NOx and SOx emissions.</p>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s03-combustion-vs-sofc-800.webp" alt="Comparison between reciprocating combustion engine and integrated SOFC housing" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 4: Inside the system -->
+    <section class="atlas-scene" id="technology" data-scene="scene-04" data-theme="ivory" aria-labelledby="s04-h2">
+      <div class="copy-pocket pocket-left">
+        <span class="qualifier-tag" data-i18n="technology.eyebrow">NEXT GENERATION POWER SYSTEMS</span>
+        <h2 id="s04-h2">Inside a conceptual fuel-cell system.</h2>
+        <p class="lead" data-i18n="technology.intro">Our Metal-Supported Solid Oxide Fuel Cell (MS-SOFC) architecture pairs fuel conditioning, a high-temperature ceramic cell stack, thermal integration, and power electronics for compact distributed generation.</p>
+
+        <div class="inspector-tabs" role="tablist" aria-label="System layer inspector">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-stage="gas">01 Fuel Handling</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-stage="conversion">02 Ceramic Stack</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-stage="output">03 Thermal &amp; Output</button>
+          <button type="button" class="tab-btn" id="inspector-cover-btn" aria-pressed="true">Cover: Open</button>
+        </div>
+
+        <p id="inspector-readout" class="lead"><strong>01 Fuel Handling:</strong> Desulfurization, pressure regulation, and pre-reforming condition natural gas, biogas/RNG, or hydrogen before entering the anode.</p>
+
+        <div class="metric-grid">
+          <div class="metric-box"><strong>&lt; 15 min</strong><span data-i18n="technology.metrics.0.0">MIN STARTUP TARGET</span><small>Metal-supported thermal shock tolerance</small></div>
+          <div class="metric-box"><strong>1 m³</strong><span data-i18n="technology.metrics.1.0">M³ VOLUME TARGET</span><small>Compact 300 kW platform design target</small></div>
+          <div class="metric-box"><strong>Lower TCO</strong><span data-i18n="technology.metrics.2.0">LOWER COST TARGET</span><small>Designed to reduce total cost of ownership</small></div>
+        </div>
+        <p class="fine-disclaimer">Exploded assembly is a conceptual illustration of integrated SOFC subsystems, not a proprietary manufacturing blueprint. Serenity is currently integrating its initial 100 W monitoring system prior to multi-kW platform scale-up.</p>
+      </div>
+    </section>
+
+    <!-- SCENE 5: The electrochemical world -->
+    <section class="atlas-scene" id="electrochemistry" data-scene="scene-05" data-theme="midnight" aria-labelledby="s05-h2">
+      <div class="copy-pocket pocket-left">
+        <span class="qualifier-tag">SOLID OXIDE ELECTROCHEMISTRY</span>
+        <h2 id="s05-h2">Ions cross ceramics. Electrons do work outside.</h2>
+        <p class="lead">Inside an SOFC, ambient oxygen is reduced at the porous cathode to oxygen ions (<code>O²⁻</code>), which migrate across the dense yttria-stabilized zirconia (YSZ) ceramic electrolyte. Because the electrolyte blocks electrons and gas mixing, liberated electrons (<code>e⁻</code>) flow separately through the external electrical load.</p>
+        <div class="metric-grid">
+          <div class="metric-box"><strong>O₂ + 4e⁻ → 2O²⁻</strong><span>Cathode Reduction</span></div>
+          <div class="metric-box"><strong>H₂ + O²⁻ → H₂O + 2e⁻</strong><span>Anode (Hydrogen)</span></div>
+          <div class="metric-box"><strong>CH₄ + 4O²⁻ → CO₂ + 2H₂O + 8e⁻</strong><span>Anode (Methane)</span></div>
+        </div>
+        <p class="fine-disclaimer">Porous ferritic metal supports strengthen the thin ceramic layers against rapid thermal cycling without implying zero emissions when operating on hydrocarbon fuels.</p>
+      </div>
+    </section>
+
+    <!-- SCENE 6: A smaller footprint -->
+    <section class="atlas-scene" id="footprint" data-scene="scene-06" data-theme="ivory" aria-labelledby="s06-h2">
+      <div class="copy-pocket pocket-left">
+        <span class="qualifier-tag">SPATIAL &amp; VOLUMETRIC TARGET</span>
+        <h2 id="s06-h2">A 1 m³ design target at 300 kW scale.</h2>
+        <p class="lead">By mounting ultra-thin electrochemical layers onto durable porous metal substrates, Serenity targets dramatic volumetric power density improvements for future multi-kilowatt platforms.</p>
+        <div class="metric-grid">
+          <div class="metric-box"><strong>1 m³</strong><span>Serenity 300 kW Target</span><small>Future platform design objective</small></div>
+          <div class="metric-box"><strong>15 m³</strong><span>Diesel Generator</span><small>15× larger enclosure baseline</small></div>
+          <div class="metric-box"><strong>20 m³</strong><span>Conventional SOFC</span><small>20× larger ceramic stack frame</small></div>
+        </div>
+        <p class="fine-disclaimer">1 m³ is a development target for a future compact 300 kW system, not measured volume of the current 100 W prototype or 1 kW station.</p>
+      </div>
+    </section>
+
+    <!-- SCENE 7: The performance comparison -->
+    <section class="atlas-scene" id="comparison" data-scene="scene-07" data-theme="ivory" aria-labelledby="s07-h2">
+      <div class="copy-pocket pocket-wide">
+        <span class="qualifier-tag" data-i18n="technology.comparison">TECHNOLOGY COMPARISON</span>
+        <h2 id="s07-h2">Benchmarked against conventional power.</h2>
+        <p class="lead">Compare Serenity Power's development targets alongside diesel combustion, conventional ceramic SOFCs, and today's 100 W remote field monitoring baseline.</p>
+
+        <div class="comp-tabs" role="tablist" aria-label="Comparison platform scale">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-comp="300kw">300 kW Platform Target Comparison</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-comp="100w">100 W Field Monitoring Pilot Context</button>
+        </div>
+
+        <div class="comparison-layout">
+          <div class="comparison-main">
+            <div class="table-scroll" id="comp-panel-300kw">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th scope="col" data-i18n="technology.feature">Feature</th>
+                    <th scope="col" data-i18n="technology.diesel">Diesel</th>
+                    <th scope="col" data-i18n="technology.conventional">Conventional SOFC</th>
+                    <th scope="col" class="col-highlight" data-i18n="technology.serenity">Serenity SOFC</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Efficiency</th><td>20–30%</td><td>&gt;60%</td><td class="col-highlight">&gt;60% target</td></tr>
+                  <tr><th scope="row">Start-up Time</th><td>Seconds</td><td>3 Hours</td><td class="col-highlight">&lt; 15 min target</td></tr>
+                  <tr><th scope="row">System Volume (300 kW target)</th><td>15 m³</td><td>20 m³</td><td class="col-highlight">1 m³ target</td></tr>
+                  <tr><th scope="row">Fuel Flexibility</th><td>Diesel Only</td><td>Limited</td><td class="col-highlight">Natural Gas, H₂, Biogas</td></tr>
+                  <tr><th scope="row">Emissions</th><td>High CO₂ / NOx / SOx</td><td>Low</td><td class="col-highlight">Low</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-scroll" id="comp-panel-100w" hidden>
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Field Monitoring Criteria</th>
+                    <th scope="col">TEG (Thermoelectric)</th>
+                    <th scope="col">Winter Solar + Battery</th>
+                    <th scope="col" class="col-highlight">Serenity 100 W Pilot Focus</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Electrical Efficiency</th><td>~2–5%</td><td>Weather-dependent</td><td class="col-highlight">High-efficiency MS-SOFC target</td></tr>
+                  <tr><th scope="row">Cold-Weather Uptime (-40 °C)</th><td>Continuous</td><td>Oversized battery bank</td><td class="col-highlight">Continuous on suitable site gas</td></tr>
+                  <tr><th scope="row">Fuel &amp; Logistics</th><td>High gas burn per watt</td><td>Zero fuel; heavy enclosure</td><td class="col-highlight">Low fuel draw from site gas</td></tr>
+                  <tr><th scope="row">Current Stage</th><td>Commercial</td><td>Commercial</td><td class="col-highlight">NGIF &amp; Alberta Innovates funded prototype</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <aside class="comparison-charts" aria-label="Target performance visualizations">
+            <svg class="scene7-chart" viewBox="0 0 460 190" role="img" aria-label="Electrical efficiency target bar comparison"><use href="#cmp-efficiency-bars"></use></svg>
+            <svg class="scene7-chart" viewBox="0 0 460 150" role="img" aria-label="Warmup startup timeline target comparison"><use href="#cmp-startup-scale"></use></svg>
+          </aside>
+        </div>
+
+        <p class="fine-disclaimer" data-i18n="technology.note">Performance figures shown as development targets and comparison estimates; project-specific results depend on fuel, load profile, and operating conditions.</p>
+      </div>
+    </section>
+
+    <!-- SCENE 8: A lower-emission pathway -->
+    <section class="atlas-scene" id="impact" data-scene="scene-08" data-theme="midnight" aria-labelledby="s08-h2">
+      <div class="copy-pocket pocket-upper-left">
+        <span class="qualifier-tag" data-i18n="impact.eyebrow">ENVIRONMENTAL IMPACT</span>
+        <h2 id="s08-h2">Lower-emission energy pathway.</h2>
+        <p class="lead" data-i18n="impact.intro">Designed to reduce emissions and fuel use versus conventional diesel combustion in suitable applications, while preserving a multi-fuel pathway toward renewable natural gas and hydrogen.</p>
+        <div class="metric-grid">
+          <div class="metric-box"><strong>77%</strong><span>Modeled Fuel Savings</span><small>Modeled vs diesel generators</small></div>
+          <div class="metric-box"><strong>8 t</strong><span>Modeled CO₂ / Unit / Yr</span><small>300 kW modeled design case</small></div>
+          <div class="metric-box"><strong>&lt; 40 dB</strong><span>Acoustic Target @ 1 m</span><small>Quiet solid-state operation</small></div>
+          <div class="metric-box"><strong>Low</strong><span>NOx / SOx Profile</span><small>Lower than flame combustion</small></div>
+        </div>
+        <div class="metric-box" style="margin-top:8px">
+          <span>Modeled Deployment Scenario (1,000 Units — Projected Scale, Not Deployed)</span>
+          <small>If 1,000 units operated under the same assumptions: <strong>8,000</strong> estimated metric tons CO₂ avoided annually (~<strong>1,700</strong> equivalent cars removed from roads).</small>
+        </div>
+        <p class="fine-disclaimer">Modeled comparisons assume equal electrical load against diesel baselines; operating on hydrocarbon fuels produces CO₂ and is not zero-emission.</p>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s08-environmental-valley-800.webp" alt="Canadian mountain valley dawn atmospheric atlas" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 9: Oil and gas -->
+    <section class="atlas-scene" id="oil-and-gas" data-scene="scene-09" data-theme="ivory" aria-labelledby="s09-h2">
+      <div class="copy-pocket pocket-upper-left">
+        <span class="qualifier-tag">INITIAL BEACHHEAD MARKET</span>
+        <h2 id="s09-h2">Oil &amp; gas field operations.</h2>
+        <p class="lead">Electrifying remote wellheads, telemetry, SCADA instrumentation, and cathodic protection where suitable pipeline or associated gas is present. NGIF Accelerator ($231,792.53) and Alberta Innovates ($300,000) grants directly support 100 W prototype build and energy-sector field trials.</p>
+        <div class="cta-row">
+          <a class="btn-action primary" href="#contact" data-prefill="100 W Field Monitoring Pilot" data-sector="Oil &amp; Gas" data-jump="scene-16">Qualify a field site →</a>
+        </div>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s09-oilgas-basin-800.webp" alt="Alberta remote oil and gas operations pad" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 10: Data centers -->
+    <section class="atlas-scene" id="data-centers" data-scene="scene-10" data-theme="midnight" aria-labelledby="s10-h2">
+      <div class="copy-pocket pocket-upper-right">
+        <span class="qualifier-tag">LONGER-TERM TARGET SECTOR</span>
+        <h2 id="s10-h2">Data centers &amp; cloud infrastructure.</h2>
+        <p class="lead">As Serenity's modular multi-kilowatt roadmap matures, compact fuel-cell modules could serve suitable auxiliary, backup, or modular edge computing loads where natural gas or biogas interconnects exist alongside grid power.</p>
+        <p class="fine-disclaimer">Target market horizon only: Serenity is currently advancing 100 W and 1 kW systems and does not currently supply hyperscale or gigawatt data center baseload.</p>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s10-datacenter-hall-800.webp" alt="Architectural cross-section of modular data center infrastructure" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 11: Distributed industrial power -->
+    <section class="atlas-scene" id="applications" data-scene="scene-11" data-theme="ivory" aria-labelledby="s11-h2">
+      <div class="copy-pocket pocket-left">
+        <span class="qualifier-tag">MULTI-SECTOR HORIZON</span>
+        <h2 id="s11-h2">Distributed industrial &amp; remote power.</h2>
+        <p class="lead">A modular fuel-cell platform engineered for off-grid reliability across four complementary industrial environments.</p>
+        <div class="sector-tabs" role="tablist" aria-label="Industrial application sectors">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-sector-tab="utilities">Utilities &amp; Microgrids</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sector-tab="rental">Rental Power</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sector-tab="mining">Mining &amp; Industrial</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sector-tab="aviation">Aviation GSE (1 kW DAIR)</button>
+        </div>
+        <p id="sector-detail" class="lead"><strong>Remote Utilities &amp; Microgrids:</strong> Steady local power for northern communities and grid-edge substations where diesel transport is costly.</p>
+        <p class="fine-disclaimer">Each application beyond the initial 100 W monitoring system and 1 kW DAIR/RXN HUB project depends on platform scale-up and site validation.</p>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s11-distributed-panorama-800.webp" alt="Distributed utilities, telecommunications, and mining headframe" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 12: From research to reality -->
+    <section class="atlas-scene" id="progress" data-scene="scene-12" data-theme="ivory" aria-labelledby="s12-h2">
+      <div class="copy-pocket pocket-left">
+        <span class="qualifier-tag">R&amp;D TO FIELD EVALUATION</span>
+        <h2 id="s12-h2">From University of Toronto research to Calgary hardware.</h2>
+        <p class="lead">Founded in 2024 out of Prof. Olivera Kesler's SOFC group at U of T and operating R&amp;D laboratories at Innovate Calgary / University of Calgary, Serenity has secured <strong>$2 million CAD</strong> in cumulative equity and non-dilutive capital.</p>
+        <div class="metric-grid">
+          <div class="metric-box"><strong>100 W</strong><span>Prototype &amp; Field Trials</span><small>NGIF &amp; Alberta Innovates funded</small></div>
+          <div class="metric-box"><strong>1 kW</strong><span>Portable Charging Station</span><small>$75K DAIR + RXN HUB project</small></div>
+          <div class="metric-box"><strong>100 kW+</strong><span>Future Industrial Roadmap</span><small>Modular multi-kW architecture</small></div>
+        </div>
+        <div class="cta-row">
+          <a class="btn-action primary" href="/careers">Explore Calgary Co-op Roles (3) →</a>
+        </div>
+        <p class="fine-disclaimer">Laboratory illustration is conceptual and not documentary photography of Serenity's physical facilities.</p>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s12-research-lab-800.webp" alt="Conceptual SOFC laboratory workbench illustration" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 13: The people building it -->
+    <section class="atlas-scene" id="team" data-scene="scene-13" data-theme="ivory" aria-labelledby="s13-h2">
+      <div class="copy-pocket pocket-wide">
+        <span class="qualifier-tag" data-i18n="leadership.eyebrow">LEADERSHIP</span>
+        <h2 id="s13-h2">The team building Serenity.</h2>
+        <p class="lead" data-i18n="leadership.intro">Meet the leadership team guiding Serenity Power from fuel-cell research to field-ready industrial power systems across Toronto and Calgary.</p>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-portrait-wrap"><img src="assets/team/aleisha.webp" width="440" height="550" loading="lazy" decoding="async" alt="Aleisha Reese Cerny, CEO"></div>
+            <h3>Aleisha Reese Cerny</h3>
+            <p class="team-role">CEO &amp; Co-Founder</p>
+            <p class="team-bio">U of T mechanical and industrial engineering master's graduate leading commercialization and field pilots.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-portrait-wrap"><img src="assets/team/yvonne.webp" width="440" height="550" loading="lazy" decoding="async" alt="Yvonne Liu, COO"></div>
+            <h3>Yvonne Liu</h3>
+            <p class="team-role">COO &amp; Co-Founder</p>
+            <p class="team-bio">Chemical engineering graduate and U of T fuel-cell research alumna overseeing operations and laboratory scale-up.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-portrait-wrap"><img src="assets/team/michael.webp" width="440" height="550" loading="lazy" decoding="async" alt="Michael Pastula, CTO"></div>
+            <h3>Michael Pastula</h3>
+            <p class="team-role">Chief Technology Officer</p>
+            <p class="team-bio">Fuel-cell and mechanical engineer with deep SOFC and protonic ceramic stack, module, and product commercialization experience.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-portrait-wrap"><img src="assets/team/yifei.webp" width="440" height="550" loading="lazy" decoding="async" alt="Yifei Yan, Head of R&amp;D"></div>
+            <h3>Yifei Yan</h3>
+            <p class="team-role">Head of R&amp;D &amp; Co-Founder</p>
+            <p class="team-bio">PhD in mechanical and industrial engineering from U of T leading metal-supported cell and electrode R&amp;D.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 14: Momentum & News Archive -->
+    <section class="atlas-scene" id="news" data-scene="scene-14" data-theme="ivory" aria-labelledby="s14-h2">
+      <div class="copy-pocket pocket-wide">
+        <span class="qualifier-tag" data-i18n="news.eyebrow">PRESS &amp; UPDATES</span>
+        <h2 id="s14-h2">Momentum &amp; verified milestones.</h2>
+        <p class="lead" data-i18n="news.intro">Follow Serenity Power's company releases alongside independent external coverage and $2M CAD in secured capital and grants.</p>
+
+        <div class="news-filters" role="group" aria-label="Filter announcements and coverage">
+          <button type="button" class="tab-btn is-active" data-news-filter="all">All Items (13)</button>
+          <button type="button" class="tab-btn" data-news-filter="release">Company Releases (5)</button>
+          <button type="button" class="tab-btn" data-news-filter="press">External Press (8)</button>
+          <button type="button" class="tab-btn" data-news-filter="funding">Funding &amp; Grants (7)</button>
+        </div>
+
+        <div class="news-archive-grid" id="news-archive-grid">
+          <!-- Populated cleanly at init + filtered via JS; static featured fallback inside for no-JS -->
+          <article class="news-card is-featured" data-cat="release funding">
+            <div class="news-meta"><span>Company Release</span><time datetime="2026-11-05">Nov 5, 2026</time></div>
+            <h3>Serenity Power Awarded $75,000 in DAIR Funding to Advance Fuel Cell Technology for Aviation Electrification</h3>
+            <p>Collaborating with RXN HUB to build a 1 kW-class hydrogen-enabled SOFC charging and power station for airport GSE and remote applications.</p>
+            <div class="news-actions"><a class="text-action-link" href="/news/dair-aviation-funding">Read press release →</a></div>
+          </article>
+          <article class="news-card" data-cat="press">
+            <div class="news-meta"><span>CBC News</span><time datetime="2026-06-11">Jun 11, 2026</time></div>
+            <h3>Young Canadians are struggling to find jobs. The oilpatch needs 72,000 workers</h3>
+            <p>Profiles co-founder Aleisha Cerny alongside young professionals entering Alberta's energy sector.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://www.cbc.ca/news/canada/calgary/bakx-careers-in-energy-sidhu-oilpatch-alberta-9.7230589" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+          <article class="news-card" data-cat="release">
+            <div class="news-meta"><span>Company Release</span><time datetime="2026-05-11">May 11, 2026</time></div>
+            <h3>Serenity Power Announces Michael Pastula as Chief Technology Officer</h3>
+            <p>Veteran fuel-cell engineer leads Serenity's SOFC technical roadmap and low-kW commercialization push.</p>
+            <div class="news-actions"><a class="text-action-link" href="/news/michael-pastula-cto">Read press release →</a></div>
+          </article>
+          <article class="news-card" data-cat="release funding">
+            <div class="news-meta"><span>Company Release</span><time datetime="2026-04-27">Apr 27, 2026</time></div>
+            <h3>Serenity Power Closes Oversubscribed $1.16 M Pre-Seed Round ($1,165,000 CAD)</h3>
+            <p>Led by Avatar Ventures with Antimo, rpv, Front Row Ventures, Rep Matters, and The Firehood — bringing total capital to $2M CAD.</p>
+            <div class="news-actions"><a class="text-action-link" href="/news/pre-seed-funding-round">Read press release →</a></div>
+          </article>
+          <article class="news-card" data-cat="press funding">
+            <div class="news-meta"><span>BetaKit</span><time datetime="2026-04-27">Apr 27, 2026</time></div>
+            <h3>Serenity Power announces $1 million pre-seed investment</h3>
+            <p>Covers the oversubscribed $1.16M CAD pre-seed round and remote-power prototype roadmap.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://betakit.com/serenity-power-announces-1-million-pre-seed-investment/" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+          <article class="news-card" data-cat="release funding">
+            <div class="news-meta"><span>Company Release</span><time datetime="2026-04-23">Apr 23, 2026</time></div>
+            <h3>Serenity Power Awarded $231,792 Industry Grant from NGIF Accelerator</h3>
+            <p>$231,792.53 Industry Grants Program award to build and field-test the 100 W prototype in the energy sector.</p>
+            <div class="news-actions"><a class="text-action-link" href="/news/ngif-accelerator-grant">Read press release →</a></div>
+          </article>
+          <article class="news-card" data-cat="release funding">
+            <div class="news-meta"><span>Company Release</span><time datetime="2026-04-20">Apr 20, 2026</time></div>
+            <h3>Serenity Power Secures $300,000 from Alberta Innovates</h3>
+            <p>Funding to accelerate design, build, and testing of compact portable SOFC power generation systems.</p>
+            <div class="news-actions"><a class="text-action-link" href="/news/alberta-innovates-grant">Read press release →</a></div>
+          </article>
+          <article class="news-card" data-cat="press">
+            <div class="news-meta"><span>Altitude Accelerator</span><time datetime="2026-03-27">Mar 27, 2026</time></div>
+            <h3>A Founder’s Quest for Better Answers in Clean Energy</h3>
+            <p>Profiles CEO Aleisha Cerny's journey from U of T research to resilient distributed energy hardware.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://altitudeaccelerator.ca/aleisha-cerny-of-serenity-power-a-founders-quest-for-better-answers-in-clean-energy/" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+          <article class="news-card" data-cat="press">
+            <div class="news-meta"><span>UpNext</span><time datetime="2026-02">Feb 2026</time></div>
+            <h3>Why Replacing Diesel Can't Wait — Aleisha Cerny Interview</h3>
+            <p>Why fuel-flexible SOFC systems compatible with existing site gas accelerate industrial decarbonization.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://upnext.world/why-replacing-diesel-cant-wait/" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+          <article class="news-card" data-cat="press">
+            <div class="news-meta"><span>Calgary Economic Dev.</span><time datetime="2025-11">Nov 2025</time></div>
+            <h3>Startup Serenity Power Moves to Calgary to Scale Clean Energy Solutions</h3>
+            <p>Serenity establishes Calgary R&amp;D operations within Alberta's energy ecosystem.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://www.calgaryeconomicdevelopment.com/newsroom/startup-serenity-power-moves-to-calgary-to-scale-clean-energy-solutions/" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+          <article class="news-card" data-cat="press funding">
+            <div class="news-meta"><span>BetaKit</span><time datetime="2025-10">Oct 2025</time></div>
+            <h3>Serenity Power Wins $100K Women+ Pitch Prize at Elevate</h3>
+            <p>Awarded $100,000 by angel investors at The Firehood for compact SOFC innovation.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://betakit.com/serenity-power-wins-100k-women-pitch-prize-at-elevate/" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+          <article class="news-card" data-cat="press funding">
+            <div class="news-meta"><span>BBVA</span><time datetime="2025-07">Jul 2025</time></div>
+            <h3>Aleisha Cerny: Winning $100K at StartupFest and the Future of Fuel Cells</h3>
+            <p>Highlights Serenity Power's $100,000 Black Entrepreneur Prize win by Rep Matters in Montreal.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://www.blackventures.org/blackleaders/aleisha-cerny" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+          <article class="news-card" data-cat="press">
+            <div class="news-meta"><span>U of T Engineering News</span><time datetime="2025">2025</time></div>
+            <h3>This U of T Engineering Startup Aims to Provide Clean Distributed Power With Compact Fuel Cells</h3>
+            <p>Spinout story from Prof. Olivera Kesler's fuel-cell research group at the University of Toronto.</p>
+            <div class="news-actions"><a class="text-action-link" href="https://news.engineering.utoronto.ca/this-u-of-t-engineering-startup-aims-to-provide-clean-distributed-power-with-compact-fuel-cells/" target="_blank" rel="noopener noreferrer">Read full article ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 15: A distributed future -->
+    <section class="atlas-scene" id="future" data-scene="scene-15" data-theme="midnight" aria-labelledby="s15-h2">
+      <div class="copy-pocket pocket-upper-center">
+        <span class="qualifier-tag">LONG-TERM INFRASTRUCTURE VISION</span>
+        <h2 id="s15-h2">A distributed energy network in development.</h2>
+        <p class="lead">Connecting remote wellpads, northern microgrids, industrial sites, and future modular facilities along a shared low-emission power pathway as platform validation progresses from 100 W field pilots to multi-kW systems.</p>
+        <p class="fine-disclaimer">Conceptual future horizon; represents Serenity Power's long-term vision rather than active commercial deployments.</p>
+      </div>
+      <div class="doc-visual-fallback" aria-hidden="true">
+        <img src="assets/plates/plate-s15-continental-atlas-800.webp" alt="Interconnected Canadian energy infrastructure atlas" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SCENE 16: Start the conversation -->
+    <section class="atlas-scene" id="contact" data-scene="scene-16" data-theme="midnight" aria-labelledby="s16-h2">
+      <div class="copy-pocket pocket-wide">
+        <div class="contact-grid">
+          <div>
+            <span class="qualifier-tag" data-i18n="contact.eyebrow">GET IN TOUCH</span>
+            <h2 id="s16-h2" data-i18n="contact.title">Start the conversation.</h2>
+            <p class="lead" data-i18n="contact.intro">Tell us about your power needs and we'll open a pre-filled email draft so you can review and send it from your preferred mail app.</p>
+
+            <div class="metric-box" style="margin:12px 0">
+              <span>Direct Contact</span>
+              <p style="margin:4px 0"><strong>Aleisha Reese Cerny</strong> · CEO &amp; Co-Founder · Toronto &amp; Calgary</p>
+              <a class="text-action-link" href="mailto:contact@serenitypower.ca" style="color:var(--amber)">contact@serenitypower.ca</a>
+            </div>
+
+            <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:12px 0 6px">Target Markets</p>
+            <ul style="margin:0 0 12px;padding-left:18px;font-size:13px">
+              <li>Oil &amp; Gas Operations</li>
+              <li>Data Centers &amp; Cloud Infrastructure</li>
+              <li>Remote Utilities &amp; Microgrids</li>
+              <li>Rental Power Providers</li>
+              <li>Mining &amp; Industrial Operations</li>
+            </ul>
+
+            <div class="cta-row">
+              <button type="button" class="btn-action" data-prefill="Investor / Strategic Partner">For Investors</button>
+              <button type="button" class="btn-action" data-prefill="100 W Field Monitoring Pilot">For Industrial Operators</button>
+              <button type="button" class="btn-action" data-prefill="Careers / Collaborators">Collaborators</button>
+              <a class="btn-action" href="https://www.linkedin.com/company/105534097/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <div>
+            <noscript>
+              <p><a class="btn-action primary" href="mailto:contact@serenitypower.ca?subject=Serenity%20Power%20Inquiry">Email contact@serenitypower.ca directly →</a></p>
+            </noscript>
+            <form class="inquiry-form" id="inquiry-form">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="inq-name" data-i18n="contact.fullName">Full Name</label>
+                  <input id="inq-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+                </div>
+                <div class="field">
+                  <label for="inq-email" data-i18n="contact.email">Email Address</label>
+                  <input id="inq-email" name="email" type="email" autocomplete="email" placeholder="your.email@company.com" required>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="inq-company" data-i18n="contact.company">Company</label>
+                  <input id="inq-company" name="company" type="text" autocomplete="organization" placeholder="Your company name">
+                </div>
+                <div class="field">
+                  <label for="inq-industry" data-i18n="contact.industry">Industry Focus</label>
+                  <select id="inq-industry" name="industry">
+                    <option value="">Select industry</option>
+                    <option value="Oil & Gas">Oil &amp; Gas</option>
+                    <option value="Data Centers">Data Centers</option>
+                    <option value="Remote Utilities">Remote Utilities</option>
+                    <option value="Mining & Industrial">Mining &amp; Industrial</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="inq-focus">Inquiry Topic</label>
+                <select id="inq-focus" name="focus">
+                  <option value="Investor / Strategic Partner">Investor / Strategic Partner</option>
+                  <option value="100 W Field Monitoring Pilot">100 W Field Monitoring Pilot</option>
+                  <option value="1 kW+ Industrial / Microgrid">1 kW+ Industrial / Microgrid</option>
+                  <option value="Careers / Collaborators">Careers / Collaborators</option>
+                  <option value="Press / General">Press / General</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="inq-message" data-i18n="contact.message">Message</label>
+                <textarea id="inq-message" name="message" placeholder="Tell us about your project requirements..." required></textarea>
+              </div>
+              <div class="cta-row">
+                <button type="submit" class="btn-action primary" data-i18n="contact.send">Send Inquiry →</button>
+                <span style="font-size:12px;opacity:.85" data-i18n="contact.note">Opens your email app with your details pre-filled.</span>
+              </div>
+            </form>
+
+            <div class="draft-box" id="draft-ready-box" hidden>
+              <strong id="draft-status">Pre-filled email draft ready</strong>
+              <pre id="draft-preview"></pre>
+              <div class="cta-row">
+                <a class="btn-action primary" id="draft-mailto" href="mailto:contact@serenitypower.ca">Open Email App →</a>
+                <a class="btn-action" id="draft-gmail" href="#" target="_blank" rel="noopener noreferrer">Open in Gmail ↗</a>
+                <button type="button" class="btn-action" id="draft-copy">Copy Email Details</button>
+              </div>
+            </div>
+
+            <footer style="margin-top:18px;padding-top:12px;border-top:1px solid var(--rule-dark);font-size:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;opacity:.9">
+              <span data-i18n="footer.rights">© 2026 Serenity Power Inc. All rights reserved.</span>
+              <span data-i18n="footer.tagline">Electrifying the Oil &amp; Gas Industry Using Advanced Solid Oxide Fuel Cells</span>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mobile Navigation Drawer Dialog -->
+  <dialog class="editorial-dialog" id="mobile-nav-dialog" aria-label="Mobile navigation">
+    <div class="dialog-head">
+      <strong>Serenity Power</strong>
+      <button type="button" class="btn-pill" id="mobile-nav-close">Close ×</button>
+    </div>
+    <nav style="display:flex;flex-direction:column;gap:8px" aria-label="Mobile links">
+      <a class="btn-action" href="#horizon" data-jump="scene-01">01 Horizon</a>
+      <a class="btn-action" href="#technology" data-jump="scene-04">04 System Architecture</a>
+      <a class="btn-action" href="#electrochemistry" data-jump="scene-05">05 Electrochemistry</a>
+      <a class="btn-action" href="#comparison" data-jump="scene-07">07 Comparison</a>
+      <a class="btn-action" href="#impact" data-jump="scene-08">08 Impact &amp; 1,000-Unit Model</a>
+      <a class="btn-action" href="#applications" data-jump="scene-11">11 Applications</a>
+      <a class="btn-action" href="#team" data-jump="scene-13">13 Leadership Team</a>
+      <a class="btn-action" href="#news" data-jump="scene-14">14 News Archive</a>
+      <a class="btn-action" href="/careers">Careers (Calgary Co-op)</a>
+      <a class="btn-action primary" href="#contact" data-jump="scene-16">16 Contact &amp; Inquiry</a>
+      <button type="button" class="btn-action" id="mobile-reading-btn">Reading Mode View</button>
+    </nav>
+  </dialog>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

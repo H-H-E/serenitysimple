@@ -1,0 +1,11 @@
+<svg viewBox="0 0 780 370" xmlns="http://www.w3.org/2000/svg">
+        <line x1="20" y1="322" x2="760" y2="322" stroke="#C4BCAC" stroke-width="1"/>
+        <g transform="translate(74, 224)" fill="#1B232A"><circle cx="9" cy="6" r="5.5"/><path d="M3 16c0-3 2-5 6-5s6 2 6 5l2 22h-4l-1 28h-3v-24h-2v24h-3l-1-28H1z"/></g>
+        <polygon points="140.0,206.0 176.4,227.0 140.0,248.0 103.6,227.0" fill="#E39B52" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/><polygon points="103.6,227.0 140.0,248.0 140.0,290.0 103.6,269.0" fill="#C4742E" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/><polygon points="140.0,248.0 176.4,227.0 176.4,269.0 140.0,290.0" fill="#8E4F1B" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="360.0,102.8 449.7,154.6 360.0,206.4 270.3,154.6" fill="#E6E0D1" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/><polygon points="270.3,154.6 360.0,206.4 360.0,310.0 270.3,258.2" fill="#C4BCAC" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/><polygon points="360.0,206.4 449.7,154.6 449.7,258.2 360.0,310.0" fill="#8B9AA5" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="620.0,92.0 718.7,149.0 620.0,206.0 521.3,149.0" fill="#B5CFDD" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/><polygon points="521.3,149.0 620.0,206.0 620.0,320.0 521.3,263.0" fill="#739DB5" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/><polygon points="620.0,206.0 718.7,149.0 718.7,263.0 620.0,320.0" fill="#3D6A85" stroke="#1B232A" stroke-width="1.5" stroke-linejoin="round"/>
+        <text x="140" y="346" text-anchor="middle" fill="#C4742E" font-family="Commissioner,sans-serif" font-size="12" font-weight="700">1 m³ TARGET (300 kW)</text>
+        <text x="360" y="346" text-anchor="middle" fill="#1B232A" font-family="Commissioner,sans-serif" font-size="12" font-weight="600">15 m³ DIESEL</text>
+        <text x="620" y="346" text-anchor="middle" fill="#3D6A85" font-family="Commissioner,sans-serif" font-size="12" font-weight="600">20 m³ CONV. SOFC</text>
+        <text x="83" y="310" text-anchor="middle" fill="#647683" font-family="Commissioner,sans-serif" font-size="10">1.75 m</text>
+      </svg>

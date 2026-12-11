@@ -1,0 +1,3858 @@
+{
+  "count": 244,
+  "assets": [
+    {
+      "id": "iso-geo-far-ridge-west",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-far-ridge-west.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-far-ridge-west.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-far-ridge-west) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-far-ridge-east",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-far-ridge-east.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-far-ridge-east.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-far-ridge-east) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-alpine-crest-midnight",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-alpine-crest-midnight.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-alpine-crest-midnight.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-alpine-crest-midnight) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-alpine-crest-slate",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-alpine-crest-slate.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-alpine-crest-slate.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-alpine-crest-slate) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-glacial-saddle",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-glacial-saddle.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-glacial-saddle.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-glacial-saddle) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-boreal-horizon-band",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-boreal-horizon-band.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-boreal-horizon-band.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-boreal-horizon-band) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-dawn-ridge-silhouette",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-dawn-ridge-silhouette.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-dawn-ridge-silhouette.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-dawn-ridge-silhouette) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-foothills-east",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-foothills-east.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-foothills-east.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-foothills-east) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "02-distant-terrain",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-strata-limestone",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-strata-limestone.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-strata-limestone.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-strata-limestone) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-strata-shale",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-strata-shale.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-strata-shale.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-strata-shale) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-strata-sandstone",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-strata-sandstone.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-strata-sandstone.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-strata-sandstone) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-strata-bedrock",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-strata-bedrock.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-strata-bedrock.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-strata-bedrock) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-contour-plateau-north",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-contour-plateau-north.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-contour-plateau-north.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-contour-plateau-north) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-contour-plateau-south",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-contour-plateau-south.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-contour-plateau-south.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-contour-plateau-south) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-valley-basin-cut",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-valley-basin-cut.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-valley-basin-cut.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-valley-basin-cut) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-escarpment-wall",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-escarpment-wall.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-escarpment-wall.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-escarpment-wall) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-spruce-cluster-west",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-spruce-cluster-west.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-spruce-cluster-west.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-spruce-cluster-west) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-spruce-cluster-east",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-spruce-cluster-east.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-spruce-cluster-east.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-spruce-cluster-east) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-pine-stand-dense",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-pine-stand-dense.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-pine-stand-dense.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-pine-stand-dense) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-tundra-ridge-scrub",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-tundra-ridge-scrub.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-tundra-ridge-scrub.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-tundra-ridge-scrub) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-snowcap-facet-left",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-snowcap-facet-left.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-snowcap-facet-left.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-snowcap-facet-left) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-snowcap-facet-right",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-snowcap-facet-right.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-snowcap-facet-right.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-snowcap-facet-right) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-glacial-river-bend",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-glacial-river-bend.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-glacial-river-bend.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-glacial-river-bend) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-lake-reflection-band",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-lake-reflection-band.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-lake-reflection-band.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-lake-reflection-band) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-mist-veil-upper",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-mist-veil-upper.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-mist-veil-upper.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-mist-veil-upper) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-mist-veil-horizon",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-mist-veil-horizon.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-mist-veil-horizon.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-mist-veil-horizon) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-cloud-stratum-dawn",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-cloud-stratum-dawn.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-cloud-stratum-dawn.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-cloud-stratum-dawn) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-cloud-stratum-high",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-cloud-stratum-high.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-cloud-stratum-high.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-cloud-stratum-high) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-granite-outcrop-a",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-granite-outcrop-a.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-granite-outcrop-a.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-granite-outcrop-a) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-geo-granite-outcrop-b",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/iso-generated/iso-geo-granite-outcrop-b.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-geo-granite-outcrop-b.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-geo-granite-outcrop-b) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-15"
+      ],
+      "depthPlane": "04-primary-env",
+      "scale": "panoramic-layer"
+    },
+    {
+      "id": "iso-infra-wellhead-xmas-tree-a",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-wellhead-xmas-tree-a.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-wellhead-xmas-tree-a.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-wellhead-xmas-tree-a) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-wellhead-xmas-tree-b",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-wellhead-xmas-tree-b.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-wellhead-xmas-tree-b.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-wellhead-xmas-tree-b) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-separator-vertical-hp",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-separator-vertical-hp.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-separator-vertical-hp.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-separator-vertical-hp) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-separator-horizontal",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-separator-horizontal.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-separator-horizontal.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-separator-horizontal) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-gas-scrub-tower",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-gas-scrub-tower.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-gas-scrub-tower.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-gas-scrub-tower) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-meter-house-insulated",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-meter-house-insulated.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-meter-house-insulated.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-meter-house-insulated) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-flare-stack-conceptual",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-flare-stack-conceptual.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-flare-stack-conceptual.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-flare-stack-conceptual) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-pressure-skid-unit",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-pressure-skid-unit.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-pressure-skid-unit.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-pressure-skid-unit) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-bullet-storage-tank",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-bullet-storage-tank.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-bullet-storage-tank.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-bullet-storage-tank) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-overhead-pipe-rack",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-overhead-pipe-rack.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-overhead-pipe-rack.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-overhead-pipe-rack) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-gravel-pad-berm",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-gravel-pad-berm.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-gravel-pad-berm.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-gravel-pad-berm) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-gas-regulator-station",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-gas-regulator-station.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-gas-regulator-station.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-gas-regulator-station) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-compressor-shelter",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-compressor-shelter.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-compressor-shelter.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-compressor-shelter) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-valve-vault-chamber",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-valve-vault-chamber.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-valve-vault-chamber.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-valve-vault-chamber) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-pig-launcher-barrel",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-pig-launcher-barrel.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-pig-launcher-barrel.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-pig-launcher-barrel) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-pipeline-bridge-span",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-pipeline-bridge-span.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-pipeline-bridge-span.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-pipeline-bridge-span) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-inline-filter-skid",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-inline-filter-skid.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-inline-filter-skid.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-inline-filter-skid) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-pressure-gauge-tree",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-pressure-gauge-tree.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-pressure-gauge-tree.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-pressure-gauge-tree) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-conduit-trench-bank",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-conduit-trench-bank.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-conduit-trench-bank.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-conduit-trench-bank) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-hv-lattice-pylon",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-hv-lattice-pylon.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-hv-lattice-pylon.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-hv-lattice-pylon) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-wood-utility-pole",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-wood-utility-pole.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-wood-utility-pole.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-wood-utility-pole) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-step-up-transformer",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-step-up-transformer.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-step-up-transformer.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-step-up-transformer) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-switchgear-bay",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-switchgear-bay.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-switchgear-bay.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-switchgear-bay) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-substation-busbar",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-substation-busbar.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-substation-busbar.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-substation-busbar) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-utility-junction-cabinet",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-utility-junction-cabinet.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-utility-junction-cabinet.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-utility-junction-cabinet) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-scada-radio-mast",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-scada-radio-mast.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-scada-radio-mast.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-scada-radio-mast) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-security-fence-bay",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-security-fence-bay.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-security-fence-bay.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-security-fence-bay) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-road-culvert-crossing",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-road-culvert-crossing.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-road-culvert-crossing.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-road-culvert-crossing) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-equipment-shelter-steel",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-equipment-shelter-steel.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-equipment-shelter-steel.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-equipment-shelter-steel) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-control-room-cabin",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-control-room-cabin.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-control-room-cabin.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-control-room-cabin) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-prefab-bay-module",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-prefab-bay-module.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-prefab-bay-module.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-prefab-bay-module) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-acoustic-powerhouse",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-acoustic-powerhouse.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-acoustic-powerhouse.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-acoustic-powerhouse) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-concrete-plinth-pad",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-concrete-plinth-pad.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-concrete-plinth-pad.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-concrete-plinth-pad) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-rooftop-hvac-skid",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-rooftop-hvac-skid.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-rooftop-hvac-skid.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-rooftop-hvac-skid) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-gantry-crane-frame",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-gantry-crane-frame.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-gantry-crane-frame.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-gantry-crane-frame) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-winter-service-truck",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-winter-service-truck.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-winter-service-truck.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-winter-service-truck) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-fuel-tanker-iso",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-fuel-tanker-iso.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-fuel-tanker-iso.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-fuel-tanker-iso) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-flatbed-skid-carrier",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-flatbed-skid-carrier.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-flatbed-skid-carrier.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-flatbed-skid-carrier) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-infra-anemometer-weather-mast",
+      "category": "industrial-infrastructure",
+      "sourceImage": "source-artwork/iso-generated/iso-infra-anemometer-weather-mast.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-infra-anemometer-weather-mast.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-infra-anemometer-weather-mast) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "03-distant-infra",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-enclosure-shell-base",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-enclosure-shell-base.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-enclosure-shell-base.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-enclosure-shell-base) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-louver-door-left",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-louver-door-left.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-louver-door-left.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-louver-door-left) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-louver-door-right",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-louver-door-right.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-louver-door-right.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-louver-door-right) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-thermal-hood-top",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-thermal-hood-top.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-thermal-hood-top.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-thermal-hood-top) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-skid-frame-heavy",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-skid-frame-heavy.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-skid-frame-heavy.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-skid-frame-heavy) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-lifting-lug-bracket",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-lifting-lug-bracket.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-lifting-lug-bracket.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-lifting-lug-bracket) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-viewport-bezel",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-viewport-bezel.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-viewport-bezel.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-viewport-bezel) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-intake-plenum-box",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-intake-plenum-box.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-intake-plenum-box.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-intake-plenum-box) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-exhaust-diffuser-hood",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-exhaust-diffuser-hood.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-exhaust-diffuser-hood.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-exhaust-diffuser-hood) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-acoustic-baffle-panel",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-acoustic-baffle-panel.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-acoustic-baffle-panel.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-acoustic-baffle-panel) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-vibration-isolators",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-vibration-isolators.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-vibration-isolators.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-vibration-isolators) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-stack-block-core",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-stack-block-core.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-stack-block-core.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-stack-block-core) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-corrugated-interconnect",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-corrugated-interconnect.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-corrugated-interconnect.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-corrugated-interconnect) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-trilayer-cell-disc",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-trilayer-cell-disc.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-trilayer-cell-disc.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-trilayer-cell-disc) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-compression-tie-rods",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-compression-tie-rods.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-compression-tie-rods.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-compression-tie-rods) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-end-plate-busbar",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-end-plate-busbar.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-end-plate-busbar.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-end-plate-busbar) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-glass-ceramic-gasket",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-glass-ceramic-gasket.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-glass-ceramic-gasket.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-glass-ceramic-gasket) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-manifold-distrib-header",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-manifold-distrib-header.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-manifold-distrib-header.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-manifold-distrib-header) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-planar-stack-cassette",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-planar-stack-cassette.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-planar-stack-cassette.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-planar-stack-cassette) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-multi-stack-rack",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-multi-stack-rack.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-multi-stack-rack.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-multi-stack-rack) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-current-collector-mesh",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-current-collector-mesh.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-current-collector-mesh.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-current-collector-mesh) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-desulfurizer-cartridge",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-desulfurizer-cartridge.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-desulfurizer-cartridge.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-desulfurizer-cartridge) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-pre-reformer-cylinder",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-pre-reformer-cylinder.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-pre-reformer-cylinder.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-pre-reformer-cylinder) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-proportional-valve",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-proportional-valve.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-proportional-valve.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-proportional-valve) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-mass-flow-controller",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-mass-flow-controller.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-mass-flow-controller.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-mass-flow-controller) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-air-blower-volute",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-air-blower-volute.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-air-blower-volute.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-air-blower-volute) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-plate-recuperator",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-plate-recuperator.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-plate-recuperator.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-plate-recuperator) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-catalytic-tail-burner",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-catalytic-tail-burner.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-catalytic-tail-burner.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-catalytic-tail-burner) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-steam-condenser-core",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-steam-condenser-core.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-steam-condenser-core.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-steam-condenser-core) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-pressure-transducer",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-pressure-transducer.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-pressure-transducer.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-pressure-transducer) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-dcdc-boost-module",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-dcdc-boost-module.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-dcdc-boost-module.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-dcdc-boost-module) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-grid-tie-inverter",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-grid-tie-inverter.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-grid-tie-inverter.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-grid-tie-inverter) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-busbar-bridge-copper",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-busbar-bridge-copper.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-busbar-bridge-copper.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-busbar-bridge-copper) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-plc-controller-box",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-plc-controller-box.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-plc-controller-box.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-plc-controller-box) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-breaker-panel-module",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-breaker-panel-module.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-breaker-panel-module.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-breaker-panel-module) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-start-assist-battery",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-start-assist-battery.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-start-assist-battery.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-start-assist-battery) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-diesel-piston-crank",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-diesel-piston-crank.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-diesel-piston-crank.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-diesel-piston-crank) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-diesel-turbo-scroll",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-diesel-turbo-scroll.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-diesel-turbo-scroll.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-diesel-turbo-scroll) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-mech-diesel-radiator-muffler",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/iso-generated/iso-mech-diesel-radiator-muffler.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-mech-diesel-radiator-muffler.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-mech-diesel-radiator-muffler) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04",
+        "scene-06"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-sci-porous-metal-substrate-a",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-porous-metal-substrate-a.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-porous-metal-substrate-a.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-porous-metal-substrate-a) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-porous-metal-substrate-b",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-porous-metal-substrate-b.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-porous-metal-substrate-b.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-porous-metal-substrate-b) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-ni-ysz-cermet-grains",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-ni-ysz-cermet-grains.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-ni-ysz-cermet-grains.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-ni-ysz-cermet-grains) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-dense-ysz-crystal-a",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-dense-ysz-crystal-a.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-dense-ysz-crystal-a.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-dense-ysz-crystal-a) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-dense-ysz-crystal-b",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-dense-ysz-crystal-b.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-dense-ysz-crystal-b.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-dense-ysz-crystal-b) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-cathode-perovskite-pores",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-cathode-perovskite-pores.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-cathode-perovskite-pores.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-cathode-perovskite-pores) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-sintered-ceramic-surface",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-sintered-ceramic-surface.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-sintered-ceramic-surface.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-sintered-ceramic-surface) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-thermal-barrier-film",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-thermal-barrier-film.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-thermal-barrier-film.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-thermal-barrier-film) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-gas-diffusion-pores",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-gas-diffusion-pores.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-gas-diffusion-pores.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-gas-diffusion-pores) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-button-cell-wafer",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-button-cell-wafer.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-button-cell-wafer.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-button-cell-wafer) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-micrograph-plate-sem",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-micrograph-plate-sem.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-micrograph-plate-sem.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-micrograph-plate-sem) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-sintering-profile-curve",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-sintering-profile-curve.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-sintering-profile-curve.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-sintering-profile-curve) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-tape-cast-green-sheet",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-tape-cast-green-sheet.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-tape-cast-green-sheet.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-tape-cast-green-sheet) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-screen-printed-electrode",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-screen-printed-electrode.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-screen-printed-electrode.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-screen-printed-electrode) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-metallic-foil-coupon",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-metallic-foil-coupon.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-metallic-foil-coupon.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-metallic-foil-coupon) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-eis-nyquist-curve",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-eis-nyquist-curve.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-eis-nyquist-curve.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-eis-nyquist-curve) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-xrd-diffractometer-rig",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-xrd-diffractometer-rig.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-xrd-diffractometer-rig.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-xrd-diffractometer-rig) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-glovebox-isolator-unit",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-glovebox-isolator-unit.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-glovebox-isolator-unit.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-glovebox-isolator-unit) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-potentiostat-bench-rig",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-potentiostat-bench-rig.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-potentiostat-bench-rig.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-potentiostat-bench-rig) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-sci-ceramic-crucible-tray",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/iso-generated/iso-sci-ceramic-crucible-tray.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sci-ceramic-crucible-tray.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sci-ceramic-crucible-tray) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-05",
+        "scene-12"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "microscopic"
+    },
+    {
+      "id": "iso-app-og-pumpjack-skid",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-pumpjack-skid.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-pumpjack-skid.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-pumpjack-skid) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-og-scada-rtu",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-scada-rtu.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-scada-rtu.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-scada-rtu) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-og-compressor-pad",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-compressor-pad.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-compressor-pad.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-compressor-pad) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-og-pipeline-telemetry",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-pipeline-telemetry.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-pipeline-telemetry.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-pipeline-telemetry) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-og-winter-shack",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-winter-shack.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-winter-shack.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-winter-shack) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-og-separator-battery",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-separator-battery.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-separator-battery.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-separator-battery) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-og-valve-actuator",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-valve-actuator.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-valve-actuator.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-valve-actuator) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-og-metering-skid",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-og-metering-skid.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-og-metering-skid.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-og-metering-skid) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-server-rack-a",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-server-rack-a.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-server-rack-a.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-server-rack-a) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-server-rack-b",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-server-rack-b.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-server-rack-b.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-server-rack-b) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-hot-cold-aisle",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-hot-cold-aisle.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-hot-cold-aisle.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-hot-cold-aisle) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-crah-cooling-bay",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-crah-cooling-bay.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-crah-cooling-bay.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-crah-cooling-bay) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-overhead-busway",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-overhead-busway.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-overhead-busway.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-overhead-busway) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-ups-switchgear",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-ups-switchgear.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-ups-switchgear.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-ups-switchgear) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-edge-container",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-edge-container.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-edge-container.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-edge-container) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-raised-floor-bay",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-raised-floor-bay.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-raised-floor-bay.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-raised-floor-bay) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-dc-fiber-ladder",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-dc-fiber-ladder.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-dc-fiber-ladder.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-dc-fiber-ladder) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-community-clinic",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-community-clinic.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-community-clinic.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-community-clinic) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-water-station",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-water-station.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-water-station.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-water-station) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-controller-hut",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-controller-hut.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-controller-hut.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-controller-hut) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-timber-cabin-a",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-timber-cabin-a.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-timber-cabin-a.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-timber-cabin-a) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-timber-cabin-b",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-timber-cabin-b.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-timber-cabin-b.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-timber-cabin-b) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-substation-pole",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-substation-pole.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-substation-pole.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-substation-pole) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-comms-tower",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-comms-tower.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-comms-tower.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-comms-tower) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-battery-enclosure",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-battery-enclosure.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-battery-enclosure.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-battery-enclosure) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-heated-conduit",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-heated-conduit.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-heated-conduit.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-heated-conduit) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mg-arctic-depot",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mg-arctic-depot.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mg-arctic-depot.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mg-arctic-depot) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-power-trailer",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-power-trailer.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-power-trailer.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-power-trailer) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-1kw-dair-charger",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-1kw-dair-charger.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-1kw-dair-charger.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-1kw-dair-charger) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-mobile-light-tower",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-mobile-light-tower.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-mobile-light-tower.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-mobile-light-tower) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-spider-distrib-box",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-spider-distrib-box.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-spider-distrib-box.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-spider-distrib-box) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-command-trailer",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-command-trailer.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-command-trailer.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-command-trailer) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-iso-power-cube",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-iso-power-cube.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-iso-power-cube.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-iso-power-cube) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-camlock-reel",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-camlock-reel.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-camlock-reel.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-camlock-reel) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-airport-gse-tug",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-airport-gse-tug.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-airport-gse-tug.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-airport-gse-tug) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-rp-field-shelter",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-rp-field-shelter.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-rp-field-shelter.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-rp-field-shelter) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mn-shaft-headframe",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mn-shaft-headframe.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mn-shaft-headframe.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mn-shaft-headframe) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mn-ore-conveyor",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mn-ore-conveyor.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mn-ore-conveyor.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mn-ore-conveyor) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mn-crusher-house",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mn-crusher-house.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mn-crusher-house.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mn-crusher-house) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mn-exploration-camp",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mn-exploration-camp.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mn-exploration-camp.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mn-exploration-camp) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mn-ventilation-stack",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mn-ventilation-stack.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mn-ventilation-stack.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mn-ventilation-stack) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mn-core-shack-lab",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mn-core-shack-lab.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mn-core-shack-lab.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mn-core-shack-lab) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-app-mn-tailings-pump",
+      "category": "industrial-applications",
+      "sourceImage": "source-artwork/iso-generated/iso-app-mn-tailings-pump.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-app-mn-tailings-pump.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-app-mn-tailings-pump) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "05-central-subject",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-manifold-tee-copper",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-manifold-tee-copper.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-manifold-tee-copper.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-manifold-tee-copper) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-flanged-elbow-90",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-flanged-elbow-90.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-flanged-elbow-90.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-flanged-elbow-90) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-riser-portal-bus",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-riser-portal-bus.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-riser-portal-bus.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-riser-portal-bus) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-busbar-bridge-iso",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-busbar-bridge-iso.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-busbar-bridge-iso.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-busbar-bridge-iso) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-header-distrib-3way",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-header-distrib-3way.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-header-distrib-3way.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-header-distrib-3way) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-junction-terminal-dc",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-junction-terminal-dc.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-junction-terminal-dc.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-junction-terminal-dc) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-valve-tree-feed",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-valve-tree-feed.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-valve-tree-feed.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-valve-tree-feed) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-flow-splitter-hub-microgrid",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/iso-generated/iso-flow-splitter-hub-microgrid.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-flow-splitter-hub-microgrid.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-flow-splitter-hub-microgrid) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-04",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "07-energy-pathways",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-scale-1m3-target-iso",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-scale-1m3-target-iso.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-scale-1m3-target-iso.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-scale-1m3-target-iso) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-scale-15m3-diesel-iso",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-scale-15m3-diesel-iso.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-scale-15m3-diesel-iso.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-scale-15m3-diesel-iso) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-scale-20m3-sofc-iso",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-scale-20m3-sofc-iso.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-scale-20m3-sofc-iso.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-scale-20m3-sofc-iso) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-engineer-175cm-scale",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-engineer-175cm-scale.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-engineer-175cm-scale.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-engineer-175cm-scale) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-car-silhouette-1700",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-car-silhouette-1700.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-car-silhouette-1700.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-car-silhouette-1700) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-acoustic-baffle-shield",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-acoustic-baffle-shield.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-acoustic-baffle-shield.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-acoustic-baffle-shield) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-conifer-carbon-sink",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-conifer-carbon-sink.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-conifer-carbon-sink.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-conifer-carbon-sink) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-diesel-drum-contrast",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-diesel-drum-contrast.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-diesel-drum-contrast.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-diesel-drum-contrast) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-clean-air-plume-badge",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-clean-air-plume-badge.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-clean-air-plume-badge.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-clean-air-plume-badge) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-combustion-exhaust-badge",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-combustion-exhaust-badge.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-combustion-exhaust-badge.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-combustion-exhaust-badge) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-decibel-40db-dial",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-decibel-40db-dial.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-decibel-40db-dial.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-decibel-40db-dial) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-efficiency-ratio-balance",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-efficiency-ratio-balance.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-efficiency-ratio-balance.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-efficiency-ratio-balance) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-cluster-1000-unit-emblem",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-cluster-1000-unit-emblem.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-cluster-1000-unit-emblem.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-cluster-1000-unit-emblem) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-cold-weather-minus40",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-cold-weather-minus40.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-cold-weather-minus40.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-cold-weather-minus40) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-hydrocarbon-flex-node",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-hydrocarbon-flex-node.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-hydrocarbon-flex-node.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-hydrocarbon-flex-node) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "iso-env-atlas-env-medallion",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/iso-generated/iso-env-atlas-env-medallion.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-env-atlas-env-medallion.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-env-atlas-env-medallion) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "30deg-isometric"
+    },
+    {
+      "id": "wipe-s02-s03-pipeline-column",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s02-s03-pipeline-column.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s02-s03-pipeline-column.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s02-s03-pipeline-column) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-02",
+        "scene-03"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s03-s04-enclosure-aperture",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s03-s04-enclosure-aperture.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s03-s04-enclosure-aperture.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s03-s04-enclosure-aperture) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-03",
+        "scene-04"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s04-s05-bulkhead-left",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s04-s05-bulkhead-left.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s04-s05-bulkhead-left.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s04-s05-bulkhead-left) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-04",
+        "scene-05"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s04-s05-bulkhead-right",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s04-s05-bulkhead-right.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s04-s05-bulkhead-right.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s04-s05-bulkhead-right) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-04",
+        "scene-05"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s06-s07-drafting-ledge",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s06-s07-drafting-ledge.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s06-s07-drafting-ledge.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s06-s07-drafting-ledge) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s08-s09-mountain-wipe",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s08-s09-mountain-wipe.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s08-s09-mountain-wipe.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s08-s09-mountain-wipe) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-08",
+        "scene-09"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s09-s10-structural-ibeam",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s09-s10-structural-ibeam.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s09-s10-structural-ibeam.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s09-s10-structural-ibeam) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-09",
+        "scene-10"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s12-s13-lab-partition-left",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s12-s13-lab-partition-left.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s12-s13-lab-partition-left.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s12-s13-lab-partition-left) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "wipe-s12-s13-lab-partition-right",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/wipe-s12-s13-lab-partition-right.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/wipe-s12-s13-lab-partition-right.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (wipe-s12-s13-lab-partition-right) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13"
+      ],
+      "depthPlane": "10-transition-geometry",
+      "scale": "16:9-transition-wipe"
+    },
+    {
+      "id": "iso-fg-pipe-flange-bl",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-pipe-flange-bl.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-pipe-flange-bl.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-pipe-flange-bl) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-steel-truss-tr",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-steel-truss-tr.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-steel-truss-tr.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-steel-truss-tr) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-survey-tripod-br",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-survey-tripod-br.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-survey-tripod-br.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-survey-tripod-br) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-plinth-corner-bl",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-plinth-corner-bl.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-plinth-corner-bl.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-plinth-corner-bl) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-conduit-elbow-tl",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-conduit-elbow-tl.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-conduit-elbow-tl.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-conduit-elbow-tl) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-louver-edge-tr",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-louver-edge-tr.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-louver-edge-tr.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-louver-edge-tr) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-tsquare-drafting-bl",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-tsquare-drafting-bl.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-tsquare-drafting-bl.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-tsquare-drafting-bl) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-bollard-post-br",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-bollard-post-br.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-bollard-post-br.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-bollard-post-br) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-valve-wheel-tl",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-valve-wheel-tl.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-valve-wheel-tl.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-valve-wheel-tl) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-pine-bough-left",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-pine-bough-left.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-pine-bough-left.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-pine-bough-left) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-pine-bough-right",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-pine-bough-right.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-pine-bough-right.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-pine-bough-right) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-cliff-ledge-left",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-cliff-ledge-left.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-cliff-ledge-left.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-cliff-ledge-left) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-cliff-ledge-right",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-cliff-ledge-right.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-cliff-ledge-right.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-cliff-ledge-right) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-tundra-tuft-bl",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-tundra-tuft-bl.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-tundra-tuft-bl.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-tundra-tuft-bl) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-utility-crossarm-tr",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-utility-crossarm-tr.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-utility-crossarm-tr.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-utility-crossarm-tr) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-fg-cairn-marker-br",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/iso-generated/iso-fg-cairn-marker-br.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-fg-cairn-marker-br.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-fg-cairn-marker-br) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-09",
+        "scene-11",
+        "scene-15"
+      ],
+      "depthPlane": "09-foreground-framing",
+      "scale": "near-lens-frame"
+    },
+    {
+      "id": "iso-ed-uoft-kesler-crest",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-uoft-kesler-crest.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-uoft-kesler-crest.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-uoft-kesler-crest) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-dair-aviation-wing",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-dair-aviation-wing.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-dair-aviation-wing.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-dair-aviation-wing) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-rxn-hub-vessel",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-rxn-hub-vessel.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-rxn-hub-vessel.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-rxn-hub-vessel) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-avatar-preseed-ledger",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-avatar-preseed-ledger.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-avatar-preseed-ledger.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-avatar-preseed-ledger) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-ngif-gas-grant",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-ngif-gas-grant.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-ngif-gas-grant.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-ngif-gas-grant) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-alberta-innovates-crest",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-alberta-innovates-crest.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-alberta-innovates-crest.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-alberta-innovates-crest) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-elevate-pitch-prize",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-elevate-pitch-prize.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-elevate-pitch-prize.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-elevate-pitch-prize) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-startupfest-montreal",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-startupfest-montreal.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-startupfest-montreal.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-startupfest-montreal) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-mars-climate-compass",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-mars-climate-compass.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-mars-climate-compass.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-mars-climate-compass) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-houston-energy-week",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-houston-energy-week.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-houston-energy-week.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-houston-energy-week) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-calgary-skyline-arch",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-calgary-skyline-arch.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-calgary-skyline-arch.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-calgary-skyline-arch) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-pastula-cto-caliper",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-pastula-cto-caliper.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-pastula-cto-caliper.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-pastula-cto-caliper) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-europe-pilot-compass",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-europe-pilot-compass.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-europe-pilot-compass.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-europe-pilot-compass) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-press-dispatch-stamp",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-press-dispatch-stamp.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-press-dispatch-stamp.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-press-dispatch-stamp) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-portrait-frame-ivory",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-portrait-frame-ivory.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-portrait-frame-ivory.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-portrait-frame-ivory) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-ed-portrait-frame-graphite",
+      "category": "editorial-milestones",
+      "sourceImage": "source-artwork/iso-generated/iso-ed-portrait-frame-graphite.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-ed-portrait-frame-graphite.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-ed-portrait-frame-graphite) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-12",
+        "scene-13",
+        "scene-14"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "editorial-vignette"
+    },
+    {
+      "id": "iso-sym-datum-corner-sw",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-datum-corner-sw.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-datum-corner-sw.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-datum-corner-sw) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    },
+    {
+      "id": "iso-sym-flange-weld-glyph",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-flange-weld-glyph.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-flange-weld-glyph.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-flange-weld-glyph) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    },
+    {
+      "id": "iso-sym-pressure-dial-icon",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-pressure-dial-icon.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-pressure-dial-icon.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-pressure-dial-icon) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    },
+    {
+      "id": "iso-sym-elevation-stamp",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-elevation-stamp.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-elevation-stamp.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-elevation-stamp) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    },
+    {
+      "id": "iso-sym-hatching-swatch",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-hatching-swatch.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-hatching-swatch.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-hatching-swatch) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    },
+    {
+      "id": "iso-sym-scale-bar-metric",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-scale-bar-metric.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-scale-bar-metric.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-scale-bar-metric) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    },
+    {
+      "id": "iso-sym-azimuth-bracket",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-azimuth-bracket.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-azimuth-bracket.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-azimuth-bracket) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    },
+    {
+      "id": "iso-sym-contour-legend-key",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/iso-generated/iso-sym-contour-legend-key.svg",
+      "handcraftedSvg": "source-artwork/iso-generated/iso-sym-contour-legend-key.svg",
+      "prompt": "30-deg isometric CAD & Swiss architectural engraving (iso-sym-contour-legend-key) calibrated to master-style-reference",
+      "referenceImage": "source-artwork/references/master-style-reference.png",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-12",
+        "scene-16"
+      ],
+      "depthPlane": "06-technical-details",
+      "scale": "technical-symbol"
+    }
+  ]
+}

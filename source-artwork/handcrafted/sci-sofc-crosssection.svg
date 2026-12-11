@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 440" xmlns="http://www.w3.org/2000/svg">
+      <!-- External Load Electron Circuit (STRICTLY EXTERNAL TO ELECTROLYTE) -->
+      <path d="M180 86V38H580V86" fill="none" stroke="#76BCE3" stroke-width="2.4" stroke-linejoin="round"/>
+      <rect x="334" y="20" width="92" height="36" rx="3" fill="#0E1B26" stroke="#76BCE3" stroke-width="1.8"/>
+      <text x="380" y="42" text-anchor="middle" fill="#F4F1E8" font-family="Commissioner,sans-serif" font-size="11" font-weight="600">LOAD (e⁻)</text>
+      <!-- Porous Metal Support Substrate -->
+      <rect x="110" y="86" width="66" height="260" fill="#3D6A85" stroke="#B5CFDD" stroke-width="1.5"/>
+      <g fill="#0E1B26" opacity="0.65"><circle cx="128" cy="120" r="5"/><circle cx="152" cy="146" r="6"/><circle cx="132" cy="182" r="5"/><circle cx="156" cy="218" r="5"/><circle cx="128" cy="256" r="6"/><circle cx="154" cy="292" r="5"/><circle cx="134" cy="322" r="4"/></g>
+      <!-- Porous Anode (Ni-YSZ cermet) -->
+      <rect x="176" y="86" width="118" height="260" fill="#233A3F" stroke="#E39B52" stroke-width="1.5"/>
+      <!-- Dense Ceramic YSZ Electrolyte (O2- ion conductor ONLY, blocks electrons and gas mixing) -->
+      <rect x="294" y="86" width="172" height="260" fill="#D8CDB8" stroke="#1B232A" stroke-width="1.8"/>
+      <path d="M294 150H466M294 216H466M294 282H466" stroke="#B5A68E" stroke-width="0.9" stroke-dasharray="4 4"/>
+      <!-- Porous Cathode -->
+      <rect x="466" y="86" width="128" height="260" fill="#172A3A" stroke="#76BCE3" stroke-width="1.5"/>
+      <!-- Oxygen Ion O2- Migration Pathways (Cathode -> Electrolyte -> Anode) -->
+      <g stroke="#E39B52" stroke-width="2" fill="none">
+        <path d="M492 146H268"/><polygon points="268,146 278,141 278,151" fill="#E39B52"/>
+        <path d="M492 216H268"/><polygon points="268,216 278,211 278,221" fill="#E39B52"/>
+        <path d="M492 286H268"/><polygon points="268,286 278,281 278,291" fill="#E39B52"/>
+      </g>
+      <circle cx="380" cy="146" r="14" fill="#0E1B26" stroke="#E39B52" stroke-width="1.4"/>
+      <text x="380" y="150" text-anchor="middle" fill="#E39B52" font-family="Commissioner,sans-serif" font-size="11" font-weight="600">O²⁻</text>
+      <circle cx="380" cy="216" r="14" fill="#0E1B26" stroke="#E39B52" stroke-width="1.4"/>
+      <text x="380" y="220" text-anchor="middle" fill="#E39B52" font-family="Commissioner,sans-serif" font-size="11" font-weight="600">O²⁻</text>
+      <circle cx="380" cy="286" r="14" fill="#0E1B26" stroke="#E39B52" stroke-width="1.4"/>
+      <text x="380" y="290" text-anchor="middle" fill="#E39B52" font-family="Commissioner,sans-serif" font-size="11" font-weight="600">O²⁻</text>
+      <!-- Gas Side Flow Channels -->
+      <path d="M36 146H104M36 286H104" stroke="#E39B52" stroke-width="2.2" fill="none"/>
+      <polygon points="104,146 94,141 94,151" fill="#E39B52"/>
+      <polygon points="104,286 94,281 94,291" fill="#E39B52"/>
+      <text x="34" y="132" fill="#E39B52" font-family="Commissioner,sans-serif" font-size="11" font-weight="600">H₂ / CH₄</text>
+      <text x="34" y="272" fill="#B5CFDD" font-family="Commissioner,sans-serif" font-size="10">H₂O / CO₂</text>
+      <!-- Air / O2 Side Flow -->
+      <path d="M722 146H600M722 286H600" stroke="#76BCE3" stroke-width="2" fill="none"/>
+      <polygon points="600,146 610,141 610,151" fill="#76BCE3"/>
+      <polygon points="722,286 712,281 712,291" fill="#76BCE3"/>
+      <text x="634" y="132" fill="#76BCE3" font-family="Commissioner,sans-serif" font-size="11" font-weight="600">O₂ (AIR)</text>
+      <!-- Layer Labels -->
+      <text x="143" y="372" text-anchor="middle" fill="#B5CFDD" font-family="Commissioner,sans-serif" font-size="10">METAL SUPPORT</text>
+      <text x="235" y="372" text-anchor="middle" fill="#E39B52" font-family="Commissioner,sans-serif" font-size="10" font-weight="600">ANODE</text>
+      <text x="380" y="372" text-anchor="middle" fill="#F4F1E8" font-family="Commissioner,sans-serif" font-size="10" font-weight="600">YSZ ELECTROLYTE</text>
+      <text x="530" y="372" text-anchor="middle" fill="#76BCE3" font-family="Commissioner,sans-serif" font-size="10" font-weight="600">CATHODE</text>
+    </svg>

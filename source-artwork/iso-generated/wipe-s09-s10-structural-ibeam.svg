@@ -1,0 +1,7 @@
+<svg id="wipe-s09-s10-structural-ibeam" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <rect x="520" y="0" width="560" height="900" fill="#0E1B26"/>
+      <rect x="550" y="0" width="52" height="900" fill="#3D6A85"/>
+      <rect x="998" y="0" width="52" height="900" fill="#3D6A85"/>
+      <rect x="756" y="0" width="88" height="900" fill="#172A3A" stroke="#76BCE3" stroke-width="2"/>
+      <line x1="800" y1="0" x2="800" y2="900" stroke="#E39B52" stroke-width="3"/>
+    </svg>

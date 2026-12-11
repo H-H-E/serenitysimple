@@ -1,0 +1,64 @@
+{
+  "assets": [
+    {
+      "id": "pilot-s01-scene-base",
+      "category": "landscape-geological",
+      "sourceImage": "source-artwork/pilot/pilot_s01_scene_base.png",
+      "prompt": "Scene 1 dawn Canadian alpine industrial base plate",
+      "intendedScenes": ["scene-01"],
+      "depthPlane": "02-distant-terrain",
+      "isFullPlate": true
+    },
+    {
+      "id": "pilot-s01-near-ridge",
+      "category": "foreground-framing",
+      "sourceImage": "source-artwork/pilot/pilot_s01_near_ridge.png",
+      "extractedPng": "source-artwork/pilot/extracted/pilot_s01_near_ridge.png",
+      "prompt": "Foreground alpine rock ridge and spruce framing",
+      "referenceImage": "source-artwork/pilot/pilot_s01_scene_base.png",
+      "intendedScenes": ["scene-01"],
+      "depthPlane": "09-foreground-framing",
+      "maxColors": 5,
+      "speckle": 6,
+      "forceSvg": true,
+      "maxSvgBytes": 65000,
+      "maxSvgPaths": 500
+    },
+    {
+      "id": "pilot-mech-01-housing",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/pilot/pilot_sheet_machinery.png",
+      "extractedPng": "source-artwork/pilot/extracted/pilot_mech_01.png",
+      "prompt": "Compact louvered fuel-cell housing cabinet (cell 1)",
+      "intendedScenes": ["scene-03", "scene-04"],
+      "depthPlane": "05-central-subject",
+      "forceSvg": true,
+      "maxSvgBytes": 45000,
+      "maxSvgPaths": 450
+    },
+    {
+      "id": "pilot-mech-02-scrubber",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/pilot/pilot_sheet_machinery.png",
+      "extractedPng": "source-artwork/pilot/extracted/pilot_mech_02.png",
+      "prompt": "Cylindrical gas desulfurization scrubber tank (cell 2)",
+      "intendedScenes": ["scene-02", "scene-04"],
+      "depthPlane": "05-central-subject",
+      "forceSvg": true,
+      "maxSvgBytes": 45000,
+      "maxSvgPaths": 450
+    },
+    {
+      "id": "pilot-mech-04-stack",
+      "category": "fuel-cell-machinery",
+      "sourceImage": "source-artwork/pilot/pilot_sheet_machinery.png",
+      "extractedPng": "source-artwork/pilot/extracted/pilot_mech_04.png",
+      "prompt": "Planar ceramic solid oxide fuel cell stack module (cell 4)",
+      "intendedScenes": ["scene-04", "scene-05"],
+      "depthPlane": "05-central-subject",
+      "forceSvg": true,
+      "maxSvgBytes": 55000,
+      "maxSvgPaths": 500
+    }
+  ]
+}

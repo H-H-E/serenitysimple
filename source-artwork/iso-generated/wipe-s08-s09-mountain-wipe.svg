@@ -1,0 +1,5 @@
+<svg id="wipe-s08-s09-mountain-wipe" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 900V220L240 160L490 290L760 240L1020 430L1320 560L1600 720V900Z" fill="#0E1B26"/>
+      <path d="M0 900V360L320 310L640 420L980 540L1420 790V900Z" fill="#172A3A"/>
+      <path d="M0 220l240 -60 250 130 270 -50 260 190 300 130 280 160" fill="none" stroke="#739DB5" stroke-width="2.5"/>
+    </svg>

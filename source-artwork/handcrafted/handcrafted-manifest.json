@@ -1,0 +1,862 @@
+{
+  "count": 44,
+  "assets": [
+    {
+      "id": "sym-serenity-emblem",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-serenity-emblem.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-serenity-emblem.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-serenity-emblem)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-16"
+      ],
+      "scale": "brand-vector",
+      "depthPlane": "05-central-subject",
+      "animationCapabilities": [
+        "stroke-draw",
+        "opacity-fade"
+      ]
+    },
+    {
+      "id": "sym-serenity-wordmark",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-serenity-wordmark.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-serenity-wordmark.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-serenity-wordmark)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-16"
+      ],
+      "scale": "brand-lockup",
+      "depthPlane": "05-central-subject",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sym-reg-crosshair",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-reg-crosshair.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-reg-crosshair.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-reg-crosshair)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-04",
+        "scene-07",
+        "scene-12"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sym-coord-grid",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-coord-grid.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-coord-grid.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-coord-grid)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-04",
+        "scene-06",
+        "scene-07",
+        "scene-10",
+        "scene-12"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "04-primary-env",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sym-topo-tile",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-topo-tile.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-topo-tile.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-topo-tile)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-08",
+        "scene-15",
+        "scene-16"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "02-distant-terrain",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sym-elev-ticks",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-elev-ticks.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-elev-ticks.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-elev-ticks)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07",
+        "scene-08"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sym-compass-datum",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-compass-datum.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-compass-datum.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-compass-datum)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-09",
+        "scene-15"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sym-status-pulse",
+      "category": "decorative-technical-symbols",
+      "sourceImage": "source-artwork/handcrafted/sym-status-pulse.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sym-status-pulse.svg",
+      "prompt": "Mathematically engineered SVG schematic (sym-status-pulse)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-09",
+        "scene-11",
+        "scene-12"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-sofc-crosssection",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-sofc-crosssection.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-sofc-crosssection.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-sofc-crosssection)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05"
+      ],
+      "scale": "microscopic-cross-section",
+      "depthPlane": "05-central-subject",
+      "animationCapabilities": [
+        "ion-migrate",
+        "electron-loop",
+        "gas-flow"
+      ]
+    },
+    {
+      "id": "sci-reaction-cathode",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-reaction-cathode.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-reaction-cathode.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-reaction-cathode)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-reaction-anode-h2",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-reaction-anode-h2.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-reaction-anode-h2.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-reaction-anode-h2)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-reaction-anode-ch4",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-reaction-anode-ch4.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-reaction-anode-ch4.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-reaction-anode-ch4)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-ion-lattice",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-ion-lattice.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-ion-lattice.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-ion-lattice)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-electron-loop",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-electron-loop.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-electron-loop.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-electron-loop)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05",
+        "scene-04"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-gas-diffusion",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-gas-diffusion.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-gas-diffusion.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-gas-diffusion)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05",
+        "scene-02"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-exhaust-plume",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-exhaust-plume.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-exhaust-plume.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-exhaust-plume)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05",
+        "scene-08"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-fuel-triad",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-fuel-triad.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-fuel-triad.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-fuel-triad)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-04",
+        "scene-07"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-metal-support-thermal",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-metal-support-thermal.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-metal-support-thermal.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-metal-support-thermal)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-04",
+        "scene-05",
+        "scene-12"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "sci-triple-phase-boundary",
+      "category": "scientific-microscopic",
+      "sourceImage": "source-artwork/handcrafted/sci-triple-phase-boundary.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/sci-triple-phase-boundary.svg",
+      "prompt": "Mathematically engineered SVG schematic (sci-triple-phase-boundary)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-05"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-thread-main",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-thread-main.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-thread-main.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-thread-main)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-gas-chevron-h",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-gas-chevron-h.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-gas-chevron-h.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-gas-chevron-h)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-gas-chevron-iso",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-gas-chevron-iso.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-gas-chevron-iso.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-gas-chevron-iso)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-ion-stream",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-ion-stream.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-ion-stream.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-ion-stream)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-elec-bus-h",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-elec-bus-h.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-elec-bus-h.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-elec-bus-h)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-elec-bus-iso",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-elec-bus-iso.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-elec-bus-iso.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-elec-bus-iso)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-branch-hub",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-branch-hub.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-branch-hub.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-branch-hub)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-microgrid-tree",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-microgrid-tree.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-microgrid-tree.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-microgrid-tree)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-scada-arc",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-scada-arc.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-scada-arc.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-scada-arc)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-thermal-loop",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-thermal-loop.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-thermal-loop.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-thermal-loop)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-aperture-guide",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-aperture-guide.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-aperture-guide.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-aperture-guide)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-vertical-riser",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-vertical-riser.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-vertical-riser.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-vertical-riser)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-converter-tap",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-converter-tap.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-converter-tap.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-converter-tap)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-dc-waveform",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-dc-waveform.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-dc-waveform.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-dc-waveform)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-network-mesh",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-network-mesh.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-network-mesh.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-network-mesh)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "flow-horizon-arc",
+      "category": "energy-pathways",
+      "sourceImage": "source-artwork/handcrafted/flow-horizon-arc.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/flow-horizon-arc.svg",
+      "prompt": "Mathematically engineered SVG schematic (flow-horizon-arc)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-01",
+        "scene-02",
+        "scene-04",
+        "scene-05",
+        "scene-11",
+        "scene-15"
+      ],
+      "scale": "diagram-overlay",
+      "depthPlane": "07-energy-pathways",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-volume-ratios",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-volume-ratios.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-volume-ratios.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-volume-ratios)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07"
+      ],
+      "scale": "exact-cubic-ratio-1-15-20",
+      "depthPlane": "05-central-subject",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-efficiency-bars",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-efficiency-bars.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-efficiency-bars.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-efficiency-bars)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-07"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-startup-scale",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-startup-scale.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-startup-scale.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-startup-scale)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-07"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-fuel-savings-gauge",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-fuel-savings-gauge.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-fuel-savings-gauge.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-fuel-savings-gauge)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-08"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-co2-unit-scale",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-co2-unit-scale.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-co2-unit-scale.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-co2-unit-scale)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-08"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-1000-unit-matrix",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-1000-unit-matrix.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-1000-unit-matrix.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-1000-unit-matrix)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-08"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-cars-equivalent-grid",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-cars-equivalent-grid.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-cars-equivalent-grid.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-cars-equivalent-grid)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-08"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-acoustic-decibel-ruler",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-acoustic-decibel-ruler.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-acoustic-decibel-ruler.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-acoustic-decibel-ruler)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-08"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    },
+    {
+      "id": "cmp-tco-conceptual",
+      "category": "environmental-comparison",
+      "sourceImage": "source-artwork/handcrafted/cmp-tco-conceptual.svg",
+      "handcraftedSvg": "source-artwork/handcrafted/cmp-tco-conceptual.svg",
+      "prompt": "Mathematically engineered SVG schematic (cmp-tco-conceptual)",
+      "referenceImage": "docs/visual-constitution.md",
+      "intendedScenes": [
+        "scene-06",
+        "scene-07"
+      ],
+      "scale": "exact-schematic",
+      "depthPlane": "06-technical-details",
+      "animationCapabilities": [
+        "stroke-draw",
+        "flow-pulse"
+      ]
+    }
+  ]
+}

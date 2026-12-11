@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Serenity Power — Private Vector &amp; Scene Asset Gallery</title>
+  <style>
+    :root {
+      --ivory: #F4F1E8;
+      --mineral: #EAE5D9;
+      --paper: #FBFAF6;
+      --midnight: #0E1B26;
+      --slate: #1C2E3D;
+      --muted: #5A6B7A;
+      --copper: #B86524;
+      --amber: #E39B52;
+      --blue: #76BCE3;
+      --hairline: rgba(14, 27, 38, 0.14);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--ivory); color: var(--midnight); font-family: var(--sans); line-height: 1.45; }
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(14, 27, 38, 0.96); color: var(--ivory);
+      border-bottom: 1px solid rgba(227, 155, 82, 0.35);
+      padding: 14px 24px;
+      backdrop-filter: blur(8px);
+    }
+    .header-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; }
+    .header-top h1 { margin: 0; font-size: 18px; letter-spacing: 0.04em; text-transform: uppercase; font-weight: 600; }
+    .badge-private {
+      display: inline-block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
+      padding: 2px 8px; border: 1px solid var(--amber); color: var(--amber); border-radius: 2px; margin-left: 10px;
+    }
+    .telemetry { display: flex; flex-wrap: wrap; gap: 18px; font-family: var(--mono); font-size: 12px; color: #C9D7E2; }
+    .telemetry strong { color: #FFFFFF; }
+    .controls {
+      margin-top: 12px; display: grid; gap: 10px;
+      grid-template-columns: minmax(180px, 1.4fr) repeat(4, minmax(130px, 1fr)) auto;
+    }
+    @media (max-width: 1080px) {
+      .controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .controls { grid-template-columns: 1fr 1fr; }
+    }
+    input, select, button {
+      font-family: var(--sans); font-size: 13px; padding: 7px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 3px;
+      background: rgba(255, 255, 255, 0.08); color: #FFFFFF;
+    }
+    select option { background: var(--midnight); color: #FFFFFF; }
+    input::placeholder { color: rgba(255, 255, 255, 0.58); }
+    .surface-switch { display: inline-flex; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 3px; overflow: hidden; }
+    .surface-switch button {
+      border: 0; border-radius: 0; background: transparent; cursor: pointer; font-size: 12px; padding: 7px 10px;
+      color: #C9D7E2;
+    }
+    .surface-switch button[aria-pressed="true"] { background: var(--amber); color: var(--midnight); font-weight: 600; }
+
+    main { max-width: 1520px; margin: 0 auto; padding: 20px 24px 64px; }
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .cat-pill {
+      background: var(--paper); color: var(--slate); border: 1px solid var(--hairline);
+      font-family: var(--mono); font-size: 11px; padding: 4px 9px; border-radius: 2px; cursor: pointer;
+    }
+    .cat-pill[aria-pressed="true"] { background: var(--midnight); color: var(--ivory); border-color: var(--midnight); }
+
+    .grid {
+      display: grid; gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    }
+    .card {
+      background: var(--paper); border: 1px solid var(--hairline); border-radius: 3px;
+      display: flex; flex-direction: column; overflow: hidden; cursor: pointer;
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .card:hover, .card:focus-visible {
+      transform: translateY(-2px); border-color: var(--copper);
+      box-shadow: 0 8px 20px rgba(14, 27, 38, 0.08); outline: none;
+    }
+    .thumb {
+      height: 165px; display: flex; align-items: center; justify-content: center;
+      padding: 12px; border-bottom: 1px solid var(--hairline); position: relative; overflow: hidden;
+    }
+    .surface-ivory .thumb, .surface-ivory.stage-preview { background: var(--ivory); }
+    .surface-midnight .thumb, .surface-midnight.stage-preview { background: var(--midnight); }
+    .surface-checker .thumb, .surface-checker.stage-preview {
+      background-color: #EAE6DC;
+      background-image: linear-gradient(45deg, rgba(14,27,38,.08) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(14,27,38,.08) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(14,27,38,.08) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(14,27,38,.08) 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+    }
+    .thumb img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+    .thumb-tag {
+      position: absolute; top: 6px; right: 6px; font-family: var(--mono); font-size: 10px;
+      padding: 2px 5px; border-radius: 2px; text-transform: uppercase;
+      background: rgba(14, 27, 38, 0.84); color: #FFFFFF;
+    }
+    .thumb-tag.is-webp { background: var(--copper); }
+    .card-body { padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .card-id { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--midnight); word-break: break-word; }
+    .card-meta { font-family: var(--mono); font-size: 11px; color: var(--muted); display: flex; justify-content: space-between; gap: 6px; }
+    .card-scenes { font-size: 11px; color: var(--slate); margin-top: 2px; }
+    .card-prompt { font-size: 11.5px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    .load-bar { margin-top: 24px; display: flex; justify-content: center; gap: 12px; align-items: center; font-family: var(--mono); font-size: 12px; }
+    .load-bar button { background: var(--midnight); color: var(--ivory); border: 1px solid var(--midnight); cursor: pointer; padding: 8px 16px; }
+
+    dialog {
+      width: min(1080px, 94vw); max-height: 90vh; padding: 0; border: 1px solid var(--midnight);
+      background: var(--paper); color: var(--midnight); border-radius: 4px; overflow: hidden;
+    }
+    dialog::backdrop { background: rgba(14, 27, 38, 0.72); backdrop-filter: blur(4px); }
+    .modal-shell { display: flex; flex-direction: column; max-height: 90vh; }
+    .modal-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 12px 18px; background: var(--midnight); color: var(--ivory);
+    }
+    .modal-head h2 { margin: 0; font-family: var(--mono); font-size: 14px; word-break: break-all; }
+    .modal-actions { display: flex; gap: 8px; }
+    .modal-actions button { cursor: pointer; }
+    .modal-body { padding: 18px; overflow-y: auto; display: grid; grid-template-columns: minmax(280px, 1.15fr) 1fr; gap: 18px; }
+    @media (max-width: 860px) { .modal-body { grid-template-columns: 1fr; } }
+
+    .stage-preview {
+      position: relative; min-height: 300px; max-height: 440px; border: 1px solid var(--hairline);
+      border-radius: 3px; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden;
+    }
+    .stage-wrap { position: relative; display: inline-flex; max-width: 100%; max-height: 390px; }
+    .stage-wrap img { max-width: 100%; max-height: 390px; display: block; object-fit: contain; }
+    .anchor-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+    .detail-list { display: grid; grid-template-columns: 135px 1fr; gap: 6px 12px; font-size: 12.5px; margin: 0; }
+    .detail-list dt { font-family: var(--mono); font-size: 11px; color: var(--muted); text-transform: uppercase; }
+    .detail-list dd { margin: 0; font-family: var(--mono); font-size: 12px; word-break: break-word; }
+    .palette-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+    .swatch {
+      display: inline-flex; align-items: center; gap: 5px; padding: 2px 6px;
+      border: 1px solid var(--hairline); border-radius: 2px; font-family: var(--mono); font-size: 10.5px; background: #FFF;
+    }
+    .swatch-box { width: 11px; height: 11px; border: 1px solid rgba(0,0,0,0.2); }
+    .compare-box { margin-top: 14px; border-top: 1px solid var(--hairline); padding-top: 12px; }
+    .compare-box h3 { margin: 0 0 8px; font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--muted); }
+    .compare-box img { max-width: 100%; border: 1px solid var(--hairline); background: #FFF; }
+  </style>
+</head>
+<body class="surface-ivory">
+  <header>
+    <div class="header-top">
+      <div>
+        <h1>Serenity Power — Vector Universe Asset Browser <span class="badge-private">DEV TOOL · NOT PUBLIC</span></h1>
+      </div>
+      <div class="telemetry" id="telemetry">Loading registry…</div>
+    </div>
+    <div class="controls" aria-label="Asset filters">
+      <input id="q" type="search" placeholder="Search ID, prompt, palette…">
+      <select id="f-category" aria-label="Filter by category"><option value="all">All categories</option></select>
+      <select id="f-scene" aria-label="Filter by scene"><option value="all">All scenes</option></select>
+      <select id="f-format" aria-label="Filter by format">
+        <option value="all">All formats</option>
+        <option value="svg">SVG only</option>
+        <option value="webp">Raster WebP only</option>
+      </select>
+      <select id="f-sort" aria-label="Sort order">
+        <option value="id">Sort: ID (A–Z)</option>
+        <option value="size-desc">Sort: Largest KB</option>
+        <option value="size-asc">Sort: Smallest KB</option>
+        <option value="paths-desc">Sort: Most SVG paths</option>
+        <option value="ssim-asc">Sort: Lowest SSIM first</option>
+      </select>
+      <div class="surface-switch" role="group" aria-label="Preview backdrop">
+        <button type="button" data-surface="ivory" aria-pressed="true">Ivory</button>
+        <button type="button" data-surface="midnight" aria-pressed="false">Midnight</button>
+        <button type="button" data-surface="checker" aria-pressed="false">Grid</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="cat-pills" id="cat-pills"></div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <div class="load-bar" id="load-bar"></div>
+  </main>
+
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <div class="modal-head">
+        <h2 id="modal-title">Asset Inspector</h2>
+        <div class="modal-actions">
+          <button type="button" id="prev-asset">← Prev</button>
+          <button type="button" id="next-asset">Next →</button>
+          <button type="button" id="toggle-anchors" aria-pressed="true">Anchors: On</button>
+          <button type="button" id="close-modal">Close [Esc]</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div>
+          <div class="stage-preview surface-ivory" id="modal-stage">
+            <div class="stage-wrap" id="modal-stage-wrap"></div>
+          </div>
+          <div class="compare-box" id="modal-compare" hidden></div>
+        </div>
+        <div>
+          <dl class="detail-list" id="modal-details"></dl>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    const ROOT_PREFIX = location.pathname.includes('/gallery') ? '../' : './';
+    const els = {
+      telemetry: document.getElementById('telemetry'),
+      q: document.getElementById('q'),
+      category: document.getElementById('f-category'),
+      scene: document.getElementById('f-scene'),
+      format: document.getElementById('f-format'),
+      sort: document.getElementById('f-sort'),
+      pills: document.getElementById('cat-pills'),
+      grid: document.getElementById('grid'),
+      loadBar: document.getElementById('load-bar'),
+      modal: document.getElementById('modal'),
+      modalTitle: document.getElementById('modal-title'),
+      modalStage: document.getElementById('modal-stage'),
+      modalStageWrap: document.getElementById('modal-stage-wrap'),
+      modalCompare: document.getElementById('modal-compare'),
+      modalDetails: document.getElementById('modal-details'),
+      prevBtn: document.getElementById('prev-asset'),
+      nextBtn: document.getElementById('next-asset'),
+      anchorsBtn: document.getElementById('toggle-anchors'),
+      closeBtn: document.getElementById('close-modal'),
+    };
+
+    let registry = null;
+    let filtered = [];
+    let renderLimit = 90;
+    let activeIdx = -1;
+    let showAnchors = true;
+    let currentSurface = 'ivory';
+
+    const fmtKB = (b) => (b == null ? '—' : `${(b / 1024).toFixed(1)} KB`);
+
+    function setSurface(surface) {
+      currentSurface = surface;
+      document.body.className = `surface-${surface}`;
+      els.modalStage.className = `stage-preview surface-${surface}`;
+      document.querySelectorAll('.surface-switch button').forEach((btn) => {
+        btn.setAttribute('aria-pressed', btn.dataset.surface === surface ? 'true' : 'false');
+      });
+    }
+
+    document.querySelectorAll('.surface-switch button').forEach((btn) => {
+      btn.addEventListener('click', () => setSurface(btn.dataset.surface));
+    });
+
+    function escHtml(v) {
+      return String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function applyFilters(resetLimit = true) {
+      if (!registry) return;
+      if (resetLimit) renderLimit = 90;
+      const q = els.q.value.trim().toLowerCase();
+      const cat = els.category.value;
+      const scene = els.scene.value;
+      const fmt = els.format.value;
+      const sort = els.sort.value;
+
+      filtered = registry.assets.filter((a) => {
+        if (cat !== 'all' && a.category !== cat) return false;
+        if (fmt !== 'all' && a.format !== fmt) return false;
+        if (scene !== 'all' && !(a.intendedScenes || []).includes(scene)) return false;
+        if (q) {
+          const hay = `${a.id} ${a.prompt} ${a.category} ${(a.intendedScenes || []).join(' ')} ${(a.palette || []).join(' ')}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sort === 'size-desc') return (b.optimizedBytes || 0) - (a.optimizedBytes || 0);
+        if (sort === 'size-asc') return (a.optimizedBytes || 0) - (b.optimizedBytes || 0);
+        if (sort === 'paths-desc') return (b.svgPathCount || 0) - (a.svgPathCount || 0);
+        if (sort === 'ssim-asc') return (a.metrics?.ssim ?? 2) - (b.metrics?.ssim ?? 2);
+        return a.id.localeCompare(b.id);
+      });
+
+      document.querySelectorAll('.cat-pill').forEach((pill) => {
+        pill.setAttribute('aria-pressed', pill.dataset.cat === cat ? 'true' : 'false');
+      });
+
+      const shownBytes = filtered.reduce((s, a) => s + (a.optimizedBytes || 0), 0);
+      els.telemetry.innerHTML =
+        `<span>Total: <strong>${registry.count}</strong> (${registry.svgCount} SVG / ${registry.rasterCount} WebP)</span>` +
+        `<span>Filtered: <strong>${filtered.length}</strong> (${(shownBytes / 1024).toFixed(1)} KB)</span>`;
+
+      renderGrid();
+    }
+
+    function renderGrid() {
+      const slice = filtered.slice(0, renderLimit);
+      els.grid.innerHTML = slice.map((a, idx) => `
+        <article class="card" tabindex="0" data-idx="${idx}" aria-label="${escHtml(a.id)}">
+          <div class="thumb">
+            <img src="${ROOT_PREFIX}${escHtml(a.outputPath)}" alt="${escHtml(a.id)}" loading="lazy">
+            <span class="thumb-tag ${a.format !== 'svg' ? 'is-webp' : ''}">${escHtml(a.format)}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-id">${escHtml(a.id)}</div>
+            <div class="card-meta">
+              <span>${fmtKB(a.optimizedBytes)}</span>
+              <span>${a.format === 'svg' ? `${a.svgPathCount} paths` : `${a.viewBox?.[2] || 0}×${a.viewBox?.[3] || 0}`}</span>
+            </div>
+            <div class="card-scenes">${escHtml((a.intendedScenes || []).join(', ') || 'unassigned')}</div>
+            <div class="card-prompt" title="${escHtml(a.prompt)}">${escHtml(a.prompt)}</div>
+          </div>
+        </article>
+      `).join('');
+
+      els.grid.querySelectorAll('.card').forEach((card) => {
+        const open = () => openModal(Number(card.dataset.idx));
+        card.addEventListener('click', open);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+        });
+      });
+
+      if (filtered.length > renderLimit) {
+        els.loadBar.innerHTML =
+          `<span>Showing ${slice.length} of ${filtered.length}</span>` +
+          `<button type="button" id="btn-more">Load +90</button>` +
+          `<button type="button" id="btn-all">Show all (${filtered.length})</button>`;
+        document.getElementById('btn-more').addEventListener('click', () => { renderLimit += 90; renderGrid(); });
+        document.getElementById('btn-all').addEventListener('click', () => { renderLimit = filtered.length; renderGrid(); });
+      } else {
+        els.loadBar.innerHTML = filtered.length ? `<span>Showing all ${filtered.length} assets</span>` : `<span>No assets match current filters.</span>`;
+      }
+    }
+
+    function openModal(idx) {
+      if (idx < 0 || idx >= filtered.length) return;
+      activeIdx = idx;
+      const a = filtered[idx];
+      els.modalTitle.textContent = a.id;
+
+      const vb = a.viewBox || [0, 0, 100, 100];
+      const anchorCircles = Object.entries(a.anchors || {}).map(([name, pt]) => {
+        if (!Array.isArray(pt) || pt.length < 2) return '';
+        return `<g>
+          <circle cx="${pt[0]}" cy="${pt[1]}" r="${Math.max(vb[2], vb[3]) * 0.018}" fill="#E39B52" stroke="#0E1B26" stroke-width="${Math.max(vb[2], vb[3]) * 0.004}"></circle>
+          <text x="${pt[0] + Math.max(vb[2], vb[3]) * 0.025}" y="${pt[1] + 2}" font-size="${Math.max(vb[2], vb[3]) * 0.042}" fill="#E39B52" font-family="monospace">${escHtml(name)}</text>
+        </g>`;
+      }).join('');
+
+      els.modalStageWrap.innerHTML = `
+        <img src="${ROOT_PREFIX}${escHtml(a.outputPath)}" alt="${escHtml(a.id)}">
+        <svg class="anchor-overlay" viewBox="${vb.join(' ')}" ${showAnchors ? '' : 'hidden'}>${anchorCircles}</svg>
+      `;
+
+      if (a.comparisonSheet) {
+        els.modalCompare.hidden = false;
+        els.modalCompare.innerHTML = `<h3>Source vs Traced Comparison Sheet</h3><img src="${ROOT_PREFIX}${escHtml(a.comparisonSheet)}" alt="Comparison sheet for ${escHtml(a.id)}">`;
+      } else {
+        els.modalCompare.hidden = true;
+        els.modalCompare.innerHTML = '';
+      }
+
+      const swatches = (a.palette || []).slice(0, 12).map((c) => `
+        <span class="swatch"><span class="swatch-box" style="background:${escHtml(c)}"></span>${escHtml(c)}</span>
+      `).join('');
+
+      els.modalDetails.innerHTML = `
+        <dt>Category</dt><dd>${escHtml(a.category)}</dd>
+        <dt>Intended Scenes</dt><dd>${escHtml((a.intendedScenes || []).join(', '))}</dd>
+        <dt>Depth Plane</dt><dd>${escHtml(a.depthPlane)}</dd>
+        <dt>Format &amp; Size</dt><dd>${escHtml(a.format.toUpperCase())} · ${fmtKB(a.optimizedBytes)} (${a.optimizedBytes} B)</dd>
+        <dt>SVG Paths</dt><dd>${escHtml(a.svgPathCount ?? 0)}</dd>
+        <dt>ViewBox</dt><dd>[${vb.join(', ')}]</dd>
+        <dt>Bounding Box</dt><dd>[${(a.boundingBox || []).join(', ')}]</dd>
+        <dt>Scale</dt><dd>${escHtml(a.scale)}</dd>
+        <dt>Capabilities</dt><dd>${escHtml((a.animationCapabilities || []).join(', '))}</dd>
+        <dt>Quality Metrics</dt><dd>SSIM: ${a.metrics?.ssim ?? '—'} · IoU: ${a.metrics?.alphaIoU ?? '—'} · WebP Alt: ${fmtKB(a.metrics?.rasterWebpBytes)} · AVIF Alt: ${fmtKB(a.metrics?.rasterAvifBytes)}</dd>
+        <dt>Output Path</dt><dd>${escHtml(a.outputPath)}</dd>
+        <dt>Source Input</dt><dd>${escHtml(a.sourceImage)}</dd>
+        <dt>Reference Plate</dt><dd>${escHtml(a.referenceImage)}</dd>
+        <dt>Prompt / Spec</dt><dd>${escHtml(a.prompt)}</dd>
+        <dt>Palette</dt><dd><div class="palette-row">${swatches || '—'}</div></dd>
+      `;
+
+      if (!els.modal.open) els.modal.showModal();
+    }
+
+    els.prevBtn.addEventListener('click', () => openModal((activeIdx - 1 + filtered.length) % filtered.length));
+    els.nextBtn.addEventListener('click', () => openModal((activeIdx + 1) % filtered.length));
+    els.anchorsBtn.addEventListener('click', () => {
+      showAnchors = !showAnchors;
+      els.anchorsBtn.textContent = `Anchors: ${showAnchors ? 'On' : 'Off'}`;
+      els.anchorsBtn.setAttribute('aria-pressed', String(showAnchors));
+      const ov = els.modalStageWrap.querySelector('.anchor-overlay');
+      if (ov) ov.hidden = !showAnchors;
+    });
+    els.closeBtn.addEventListener('click', () => els.modal.close());
+    els.modal.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') openModal((activeIdx - 1 + filtered.length) % filtered.length);
+      if (e.key === 'ArrowRight') openModal((activeIdx + 1) % filtered.length);
+    });
+
+    [els.q, els.category, els.scene, els.format, els.sort].forEach((el) => {
+      el.addEventListener(el === els.q ? 'input' : 'change', () => applyFilters(true));
+    });
+
+    fetch(`${ROOT_PREFIX}docs/asset-registry.json`)
+      .then((r) => r.json())
+      .then((data) => {
+        registry = data;
+        const cats = {};
+        const scenes = new Set();
+        for (const a of data.assets) {
+          cats[a.category] = (cats[a.category] || 0) + 1;
+          for (const sc of a.intendedScenes || []) scenes.add(sc);
+        }
+        Object.keys(cats).sort().forEach((cat) => {
+          const opt = document.createElement('option');
+          opt.value = cat;
+          opt.textContent = `${cat} (${cats[cat]})`;
+          els.category.appendChild(opt);
+        });
+        [...scenes].sort().forEach((sc) => {
+          const opt = document.createElement('option');
+          opt.value = sc;
+          opt.textContent = sc;
+          els.scene.appendChild(opt);
+        });
+        els.pills.innerHTML =
+          `<button type="button" class="cat-pill" data-cat="all" aria-pressed="true">all (${data.count})</button>` +
+          Object.keys(cats).sort().map((c) => `<button type="button" class="cat-pill" data-cat="${escHtml(c)}" aria-pressed="false">${escHtml(c)} (${cats[c]})</button>`).join('');
+        els.pills.querySelectorAll('.cat-pill').forEach((pill) => {
+          pill.addEventListener('click', () => {
+            els.category.value = pill.dataset.cat;
+            applyFilters(true);
+          });
+        });
+        applyFilters(true);
+      })
+      .catch((err) => {
+        els.telemetry.textContent = `Error loading registry: ${err.message}`;
+      });
+  </script>
+</body>
+</html>

@@ -112,6 +112,7 @@ See `docs/storyboard.md` for sightlines and continuity and `docs/deployment.md` 
 python -m pip install -r tools/qa/requirements.txt
 python -m playwright install chromium webkit
 npm ci --prefix tools/qa
+node tools/restore-delivery.mjs --all
 npm run build
 python tools/qa/check-content.py
 python tools/qa/review.py --serve --directory dist --out docs/qa-final
